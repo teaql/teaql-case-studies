@@ -1,0 +1,95 @@
+{
+  "observed_at": "2026-12-07T02:00:45.768616+00:00",
+  "status": "PASS",
+  "scope": "Python generated application; file SQLite; RSVP preparation only",
+  "commands": [
+    {
+      "step": "client-version",
+      "exit_code": 0
+    },
+    {
+      "step": "stamp-evaluate",
+      "exit_code": 0
+    },
+    {
+      "step": "client-version-evaluate",
+      "exit_code": 0
+    },
+    {
+      "step": "evaluate",
+      "exit_code": 0
+    },
+    {
+      "step": "stamp-generate",
+      "exit_code": 0
+    },
+    {
+      "step": "client-version-generate",
+      "exit_code": 0
+    },
+    {
+      "step": "generate",
+      "exit_code": 0
+    },
+    {
+      "step": "venv",
+      "exit_code": 0
+    },
+    {
+      "step": "install",
+      "exit_code": 0
+    },
+    {
+      "step": "compile",
+      "exit_code": 0
+    },
+    {
+      "step": "sqlite-scenarios",
+      "exit_code": 0
+    },
+    {
+      "step": "runtime-version",
+      "exit_code": 0
+    }
+  ],
+  "case_id": "001-parent-confirmed-rsvp",
+  "runner_sha256": "03fe227cc5e9d1f6222e095f4cb15745214d9cbee8d3cc52399c9240079bff39",
+  "endpoint_prefix": "https://api.teaql.io/latest/",
+  "cli": "teaql 2.0.14",
+  "python": "3.15.0",
+  "model_source_sha256": "57c5a1c54ab560999c2095be62175ae168ca74d4e08866fd3a2185dc4f06babf",
+  "source_sha256": {
+    "rsvp_service.py": "6e81c19c9b0388507c967b7d182d2065f0442fa09b9fbbb3718e9b0b2089e4bc",
+    "example.py": "0af34c0f3089265933e36b9ec7f9e34fbdd7a3097bc1fdc473c22a17ad5d038f",
+    "dependencies.txt": "8cd562cd587add87f19a7307512bd676b1f334df68224309b2d98a3b7a959156"
+  },
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "evaluated_model_sha256": "57c5a1c54ab560999c2095be62175ae168ca74d4e08866fd3a2185dc4f06babf",
+  "tests": {
+    "passed": 10,
+    "failed": 0,
+    "names": [
+      "test_calendar_date_does_not_confirm_attendance",
+      "test_changed_recipient_cannot_reuse_approval",
+      "test_child_cannot_confirm",
+      "test_failure_after_queue_write_rolls_back",
+      "test_old_preview_cannot_approve_a_changed_trip",
+      "test_other_household_cannot_access_request",
+      "test_parent_confirmation_queues_one_command_and_replays",
+      "test_revoked_parent_authority_blocks_preparation",
+      "test_trip_change_invalidates_approval_until_reconfirmed",
+      "test_untrusted_caller_cannot_prepare_delivery"
+    ]
+  },
+  "runtime": "0.7.0",
+  "generated_files_unchanged": 25,
+  "warnings": [
+    "MUTATION-POLICY-001"
+  ],
+  "scratch_bytes_before_cleanup": 55184356,
+  "scratch_removed": true
+}

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root name="family-rsvp-service" org="example" data_service="sqlite" _module_key="root" model_uuid="8da80fd3-3bc9-490b-871d-86e91696536f" agent="codex" agent_version="0.171.0-alpha.13.2" llm_provider="openai" llm_model="gpt-6.1-sol" skill_version="77093b5fb9113ef869a129ffc6e67c4765000864-dirty">
+  <household _name="Household" _module="Family" _module_key="family" name="Example household" create_time="createTime()" update_time="updateTime()" />
+  <family_member _name="Family member" _module="Family" _module_key="family" household="household()" display_name="Alex" login_subject="example-parent" can_confirm="true" create_time="createTime()" update_time="updateTime()" />
+  <school_event _name="School event" _module="Calendar" _module_key="calendar" household="household()" event_title="Science museum field trip" event_date="2026-12-15" event_location="Example science museum" source_reference="school-message-example-001" consent_revision="1" create_time="createTime()" update_time="updateTime()" />
+  <rsvp_status _name="RSVP status" _module="RSVP" _module_key="rsvp" household="household()" id="id()" name="string()" code="string()" _constant="true" _identifier="code" color="string()" display_order="number()" progress="number()">
+    <_value id="1001" name="Pending confirmation" code="PENDING" color="#D97706" display_order="1" progress="0" />
+    <_value id="1002" name="Approved" code="APPROVED" color="#2563EB" display_order="2" progress="50" />
+    <_value id="1003" name="Queued" code="QUEUED" color="#059669" display_order="3" progress="100" />
+  </rsvp_status>
+  <rsvp_request _name="RSVP request" _module="RSVP" _module_key="rsvp" household="household()" school_event="school_event()" child="family_member()" response_choice="ATTENDING" recipient_address="school@example.invalid" request_status="rsvp_status()" approved_by="family_member()?" approved_digest="not-approved" command_key="rsvp-example-001" create_time="createTime()" update_time="updateTime()" />
+</root>

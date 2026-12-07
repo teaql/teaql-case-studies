@@ -1,0 +1,42 @@
+name: '001 Parent-confirmed RSVP'
+
+on:
+  push:
+    paths:
+      - '001-parent-confirmed-rsvp/**'
+      - '.github/workflows/001-parent-confirmed-rsvp.yml'
+  pull_request:
+    paths:
+      - '001-parent-confirmed-rsvp/**'
+      - '.github/workflows/001-parent-confirmed-rsvp.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  python-sqlite:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.15'
+      - name: Install the pinned TeaQL client
+        env:
+          CARGO_TARGET_DIR: ${{ runner.temp }}/teaql-case-studies-cli-build
+        shell: bash
+        run: |
+          set -euo pipefail
+          trap 'result=$?; rm -rf "$CARGO_TARGET_DIR"; exit "$result"' EXIT
+          cargo install cargo-teaql --version 2.0.14 --locked --jobs 2
+      - name: Generate, compile, and run ten SQLite scenarios
+        run: python3 001-parent-confirmed-rsvp/verify.py --report "${{ runner.temp }}/001-verification.json"
+      - name: Retain this run's verification receipt
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: 001-verification-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/001-verification.json
+          if-no-files-found: warn
