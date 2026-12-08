@@ -2,6 +2,13 @@
 
 - Put each case in one root-level `NNN-descriptive-name` directory. Use the next
   unused three-digit ID, keep it stable, and update the root README index.
+- A case is complete only when its README, implementation, verification receipt,
+  and catalog entry have been committed, pushed, and included in `origin/main`.
+  Passing checks on a task branch or opening a PR alone is not completion.
+- Before reporting completion, verify the public `main` case directory, README,
+  source, and linked receipt are accessible. Report the merged main commit and
+  verification outcome. Public blog/guide links must not depend on an unmerged
+  case branch. Dated evidence may pin a commit already included in main.
 - Keep each case flat. Its README covers problem/source, design, run instructions,
   verification results, and scope/limitations. Prefer English for public content.
 - Keep model, editable application code, fixtures, and the runner together. Use

@@ -38,6 +38,19 @@ reports; reruns produce new reports. Build outputs, virtual environments,
 temporary databases, and downloaded dependencies are disposable and stay out
 of Git. Mark proposals and blocked runs explicitly.
 
+## Complete and publish a case
+
+1. Run the checks relevant to the change, retain the actual verification result,
+   and update the case README and this index.
+2. Commit and push the work, merge its development branch into `main`, and push
+   the updated `main`. A branch or an open PR is a work in progress.
+3. Verify the case directory, README, source, and linked receipts are publicly
+   accessible from `main`. Report the merged commit and verification result.
+
+A completed case must be present on `origin/main` before a website article or
+other public response relies on it. Use `main` for case entry links; use a
+specific commit already included in main when citing dated source or evidence.
+
 ## Related projects
 
 - [TeaQL website](https://teaql.io/): guides and articles explaining the cases.
