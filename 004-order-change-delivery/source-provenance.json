@@ -1,0 +1,11 @@
+{
+  "status": "MODEL-SAVED-BEFORE-CLIENT",
+  "parent_case": "003-order-processing",
+  "parent_model": "model.xml",
+  "parent_case_commit": "2ffaa23cbe955c800da04b25a485fcbd35d38102",
+  "parent_model_sha256": "ef6c555b51e27de076892c6a88252d309342f8ef9090122f8cf0ef8a925dee5a",
+  "model_uuid": "2692e970-3f8e-43de-be82-a86cc9d50d4a",
+  "parent_model_uuid": "c685b667-db2a-4424-bab4-d50ed5a4bd77",
+  "scope": "New independent Case004 model keeps the complete original Order root/constants/relations/scalars; no UI/status/field removal to avoid generator defects. Fresh actual host provenance must replace unknown immediately before each model operation.",
+  "requested_profile": "Published Java6.4.0/Linux/fileSQLite actual runtime committed recorder/outbox/publisher/model-checked inbox/snapshot/tail; no custom simplified queue or callback substitution."
+}
