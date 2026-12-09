@@ -1,0 +1,54 @@
+{
+  "initial": [
+    {
+      "address": "12 River Road, Springfield",
+      "established_date": "1995-09-01",
+      "annual_budget": "12345.6700001",
+      "website": null,
+      "name": "Riverside School",
+      "campus_code": "CAMPUS-0042",
+      "student_capacity": 800,
+      "active": true
+    },
+    {
+      "address": "12 River Road, Springfield",
+      "established_date": "1995-09-01",
+      "annual_budget": "12345.6700001",
+      "website": null,
+      "name": "Hill School",
+      "campus_code": "CAMPUS-HILL",
+      "student_capacity": 400,
+      "active": false
+    },
+    {
+      "address": "12 River Road, Springfield",
+      "established_date": "1995-09-01",
+      "annual_budget": "12345.6700001",
+      "website": null,
+      "name": "Maple School",
+      "campus_code": "CAMPUS-MAPLE",
+      "student_capacity": 1200,
+      "active": true
+    },
+    {
+      "address": "12 River Road, Springfield",
+      "established_date": "1995-09-01",
+      "annual_budget": "12345.6700001",
+      "website": null,
+      "name": "Pine School",
+      "campus_code": "CAMPUS-PINE",
+      "student_capacity": 400,
+      "active": true
+    }
+  ],
+  "between_pages": {
+    "address": "12 River Road, Springfield",
+    "established_date": "1995-09-01",
+    "annual_budget": "12345.6700001",
+    "website": null,
+    "name": "Elm School",
+    "campus_code": "CAMPUS-ELM",
+    "student_capacity": 100,
+    "active": true
+  }
+}

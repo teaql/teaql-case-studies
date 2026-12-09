@@ -1,0 +1,1272 @@
+{
+  "status": "PASS",
+  "observed_at": "2026-12-09T15:26:30.591972+00:00",
+  "scope": "Public Python 0.7.0 / Linux / SQLite; additive School model, four native directory processes on a fresh DB; no grouped OR, snapshot, retained-ID page, TFP or other-runtime qualification",
+  "commands": [
+    {
+      "step": "client",
+      "argv": [
+        "cargo-teaql",
+        "--version"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "6c3907288560e18263c4c3ecd19e193f622b41aa37492c666e3f21f5f0cbf7f2"
+    },
+    {
+      "step": "deployed-components",
+      "argv": [
+        "cargo-teaql",
+        "version"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "8f9e41affb8e4df3381b5471363f7ca938dd8e0f1b08c30a25e55a45f2190394"
+    },
+    {
+      "step": "stamp-evaluate",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "ac3c7148efd2b31618ddf4dd88e01df5482d888292bde28a5c4e95d2814ede64"
+    },
+    {
+      "step": "evaluate",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml",
+        "evaluate"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "c4aafd1b07a264a29d4a3e519fa599f8c19c052bb5411e2c79a5102ba80d64c5"
+    },
+    {
+      "step": "stamp-generate",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "bcdb6caf219abdb504cddfad4794404dca2af2d3cff33df4d5d6bcf8977c36d5"
+    },
+    {
+      "step": "generate",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml",
+        "python-app-console",
+        "--output",
+        "/tmp/teaql-school-directory-7fo32fin/python-app-console"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "fddbe9660a15fc378cd2308da5b1f3696d84f5b93a3c821c201075fe46e3160f"
+    },
+    {
+      "step": "stamp-assist-ensure-schema",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "bcdb6caf219abdb504cddfad4794404dca2af2d3cff33df4d5d6bcf8977c36d5"
+    },
+    {
+      "step": "assist-ensure-schema",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml",
+        "python-assist-ensure-schema"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "87ce9f3518fe13093e8c0cb37dada97ad080e2bf11bef5aa302ea392a047cc05"
+    },
+    {
+      "step": "stamp-assist-write-school",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "bcdb6caf219abdb504cddfad4794404dca2af2d3cff33df4d5d6bcf8977c36d5"
+    },
+    {
+      "step": "assist-write-school",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml",
+        "python-assist-write/school"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "bbababb181153bd22991ccc58f5c4875ef0d227e5599ac6013f77d2b5d11bfb3"
+    },
+    {
+      "step": "stamp-assist-query-school",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "bcdb6caf219abdb504cddfad4794404dca2af2d3cff33df4d5d6bcf8977c36d5"
+    },
+    {
+      "step": "assist-query-school",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml",
+        "python-assist-query/school"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "1bdeaefef17413464664d8fa52171e5a1e6f0229b6e646a61c98b647cb5839f9"
+    },
+    {
+      "step": "stamp-assist-expression-school",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "bcdb6caf219abdb504cddfad4794404dca2af2d3cff33df4d5d6bcf8977c36d5"
+    },
+    {
+      "step": "assist-expression-school",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml",
+        "python-assist-expression/school"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "b41f67075eecc02204072252af500ad11865b2d2f7475d7e8d3ad199b4037398"
+    },
+    {
+      "step": "stamp-assist-list-page-school",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "bcdb6caf219abdb504cddfad4794404dca2af2d3cff33df4d5d6bcf8977c36d5"
+    },
+    {
+      "step": "assist-list-page-school",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml",
+        "python-assist-list-page/school"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "19613f801e18afce597e4091fc681688305ef5d8655e605c4066853aa582fdef"
+    },
+    {
+      "step": "stamp-assist-query-platform",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "bcdb6caf219abdb504cddfad4794404dca2af2d3cff33df4d5d6bcf8977c36d5"
+    },
+    {
+      "step": "assist-query-platform",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml",
+        "python-assist-query/platform"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "1bf4401e19e4b1c51c26c290ccbbf6233a736e62dd1a9a43310eb5cf3884afb9"
+    },
+    {
+      "step": "stamp-assist-query-platform-id",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "bcdb6caf219abdb504cddfad4794404dca2af2d3cff33df4d5d6bcf8977c36d5"
+    },
+    {
+      "step": "assist-query-platform-id",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml",
+        "python-assist-query/platform.id"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "88ad05129c4a5522c6289280bcd49c39c89eb3e3a15b335480e17b44bf2e0e18"
+    },
+    {
+      "step": "stamp-assist-query-school-name",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "bcdb6caf219abdb504cddfad4794404dca2af2d3cff33df4d5d6bcf8977c36d5"
+    },
+    {
+      "step": "assist-query-school-name",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml",
+        "python-assist-query/school.name"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "bdde622c55835d6dd2d394f26475ecf014e958d23f45830df7f29d2ce0576d81"
+    },
+    {
+      "step": "stamp-assist-query-school-id",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "bcdb6caf219abdb504cddfad4794404dca2af2d3cff33df4d5d6bcf8977c36d5"
+    },
+    {
+      "step": "assist-query-school-id",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml",
+        "python-assist-query/school.id"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "c38dba1780f2c00d87a74a9f4256bbb56842c78eb817c7686518116a3619fb4f"
+    },
+    {
+      "step": "stamp-assist-query-school-student_capacity",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "bcdb6caf219abdb504cddfad4794404dca2af2d3cff33df4d5d6bcf8977c36d5"
+    },
+    {
+      "step": "assist-query-school-student_capacity",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml",
+        "python-assist-query/school.student_capacity"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "3ff5334bd29a504c05286ea3fc026360cdf03bc85707f509363cce4b7ae9ce53"
+    },
+    {
+      "step": "stamp-assist-query-school-active",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "bcdb6caf219abdb504cddfad4794404dca2af2d3cff33df4d5d6bcf8977c36d5"
+    },
+    {
+      "step": "assist-query-school-active",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml",
+        "python-assist-query/school.active"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "4c740832063de7d53709c3fe201f444c3089865fc8798ab4dc06ef6e5d9e1a4a"
+    },
+    {
+      "step": "stamp-assist-query-school-campus_code",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "bcdb6caf219abdb504cddfad4794404dca2af2d3cff33df4d5d6bcf8977c36d5"
+    },
+    {
+      "step": "assist-query-school-campus_code",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml",
+        "python-assist-query/school.campus_code"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "6f6c148c193ddae90fe2bc77f9d0238fdde24964721ad4dd33b64a36fea604b5"
+    },
+    {
+      "step": "stamp-assist-debug-school",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "bcdb6caf219abdb504cddfad4794404dca2af2d3cff33df4d5d6bcf8977c36d5"
+    },
+    {
+      "step": "assist-debug-school",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-directory-7fo32fin/model.xml",
+        "python-assist-debug/school"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "1717db6bcfcb5b81027352db7cab0eb18cc208c1d26d5516f859b3c53e17e536"
+    },
+    {
+      "step": "venv",
+      "argv": [
+        "/usr/bin/python3",
+        "-m",
+        "venv",
+        "/tmp/teaql-school-directory-7fo32fin/venv"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "install",
+      "argv": [
+        "/tmp/teaql-school-directory-7fo32fin/venv/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "--disable-pip-version-check",
+        "--index-url",
+        "https://pypi.org/simple",
+        "-c",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/dependencies.txt",
+        "/tmp/teaql-school-directory-7fo32fin/python-app-console"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "e527d31c73d09dbb44e1f2c61466e68c362ccda3f5f6cfc116ead1e562b6d4c2"
+    },
+    {
+      "step": "resolved-dependencies",
+      "argv": [
+        "/tmp/teaql-school-directory-7fo32fin/venv/bin/python",
+        "-m",
+        "pip",
+        "freeze"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "54393a23b5976cb70716ee56a47d58d44365122cbb68715d94d60ecc7f3b87bc"
+    },
+    {
+      "step": "runtime-origin",
+      "argv": [
+        "/tmp/teaql-school-directory-7fo32fin/venv/bin/python",
+        "-c",
+        "import importlib.metadata as m,json;d=m.distribution('teaql');print(json.dumps({'version':d.version,'direct_url':d.read_text('direct_url.json')}))"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "67973c6ccaf218ec36a35891656fb99a16be19c237f34ff3158215f86f0cdbb2"
+    },
+    {
+      "step": "compile",
+      "argv": [
+        "/tmp/teaql-school-directory-7fo32fin/venv/bin/python",
+        "-m",
+        "py_compile",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_directory.py"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "seed",
+      "argv": [
+        "/tmp/teaql-school-directory-7fo32fin/venv/bin/python",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_directory.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/directory-first.evidence/school.sqlite",
+        "--phase",
+        "seed"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "70cd71d41793eb1d641f762cd1787cfbc1292ebc206e878b663f8efb13f25c5e"
+    },
+    {
+      "step": "inspect",
+      "argv": [
+        "/tmp/teaql-school-directory-7fo32fin/venv/bin/python",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_directory.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/directory-first.evidence/school.sqlite",
+        "--phase",
+        "inspect"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "1bfe8c22c0d3f79a22805a733c06928039ed654b3b1588779768eabd8b892425"
+    },
+    {
+      "step": "insert",
+      "argv": [
+        "/tmp/teaql-school-directory-7fo32fin/venv/bin/python",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_directory.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/directory-first.evidence/school.sqlite",
+        "--phase",
+        "insert"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "edad24fcc37da310a0c510cbe9688f7570f9d44826eecff7811f379ed2e39cf9"
+    },
+    {
+      "step": "after",
+      "argv": [
+        "/tmp/teaql-school-directory-7fo32fin/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_directory.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/directory-first.evidence/school.sqlite",
+        "--phase",
+        "after"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "5da3e3672cba9109ef353dd134fdf98e89fe5493345df5b8acd02b279c2d1d7e"
+    }
+  ],
+  "source_sha256": {
+    "school_app.py": "24feb2c778e613f57346f11d1184aeebdb2872ce31feeee0324eca0ed05d38d8",
+    "school_value_states.py": "678a1c927115b8d3de73816af4cc18c1d64220df8a83e0960d86d11f3e0d0bdc",
+    "school_directory.py": "998910a8bf7b1b11f8eb8b8bc7b5a91311d5041c0846a301811d05104ff32ff8",
+    "directory-fixture.json": "9e9709a287e730678c300f5a8c7ece8d5d41b59396077886dcc60dcc1cfe1424",
+    "query_consumer.py": "5cadcd6e5a5623ac9a2f5ecc01b61a863b915df37a566c9afbdc999a303cfe59",
+    "verify_directory.py": "5306eda400309df99b60d5e449102b7f7f1d16fcc5c2a0db04decdfc061a6d61",
+    "verify_value_states.py": "1ebb89f8fe8f8779bfa969b7ee362e1ddc95b1a6c94bf5f8eb030370a918ba51",
+    "value_states_consumer.py": "845b443d82dc1c552dc6f8d775e2804b9330f66b9bc8977021049a932773c093",
+    "verify.py": "e86f78531856194dc2a9fb199bd7198ff7466ab8982a491434e7643423c9d538",
+    "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df"
+  },
+  "model_source_sha256": "b4f1956d12c0d0d79a4ccc359368d5f525721df338c4d825e19f894c09bab70f",
+  "profile_model": "model-value-states.xml",
+  "python": "3.10.12",
+  "deployed_components": "using https://api.teaql.io/latest/version\n\n# TeaQL Component Versions\n\n| Component | Version |\n| --- | --- |\n| **Generator Server** | `20261203.115143` |\n| **teaql-java** | `6.4.0` |\n| **teaql-rs** | `8.3.0` |\n| **teaql-golang** | `v0.7.0` |\n| **teaql-python** | `0.7.0` |\n| **teaql-dotnet** | `0.7.0` |\n| **teaql-ts** | `0.7.0` |\n\n| **teaql-swift** | `0.7.0` |\n\n### Recent Server Commits\n\n```text\nf8e3f230 [2026-12-03 11:51:33] Merge pull request #357 from teaql/codex/cpp-assist-example-style\ne28347a0 [2026-12-03 11:48:31] Align C++ Assist examples with application workflows\ncfc4b187 [2026-12-03 07:15:31] Merge pull request #356 from teaql/codex/align-assist-preview-actions\n2d1f6def [2026-12-03 07:12:51] Align Assist preview rows by action\n3f9f6550 [2026-12-03 07:07:38] Merge pull request #355 from teaql/codex/cpp-assist-before-validation\n```\n\n",
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "generated_instructions": {
+    "AGENTS.md": "# school-management-service application instructions\n\n## TeaQL workspace rules\n\n- Work in application-owned files. Keep the generated domain library read-only.\n- Discover API names and signatures through model-aware Assist only.\n  Do not read or search generated library source for API discovery. Use the\n  original evaluated KSML file or directory and its exact entity and field names.\n- Ask for the current entity and action first. Request field-level query help\n  only for the fields you use. If Assist lacks the operation, report\n  `MISSING_ASSIST` with the entity, action, and relevant field or diagnostic.\n\n```text\ncargo teaql --input [model] python-assist-[action]/[entity]\ncargo teaql --input [model] python-assist-query/[entity].[field]\ncargo teaql --input [model] python-assist-write/[entity]\n```\n\nReplace the bracketed values with the actual model path, action, entity, and\nfield. Actions include `query`, `list-page`, `write`, and `expression`.\nUse `write` for creation, updates, and soft deletion. Validate API usage by\ncompiling and testing the application.\n\n- Use the trusted `UserContext` as the only runtime argument for generated query\n  execution and saves. Resolve tenant, actor, authorization, and provider\n  resources from trusted application setup.\n- Keep queries bounded and provide a non-empty purpose and comment. Supply a\n  non-empty audit reason for writes through the API shown by Assist.\n\n## Model entities\n\n| entity-name | display-name |\n|-------------|--------------|\n| platform | Platform |\n| school_type | School Type |\n| school | School |\n\n\n## Application entry and context\n\nStart in `app/main.py`. Use `create_context()` to install the generated\nRuntime Module and configure the provider before calling `context.ensure_schema()`.\n\nEvery query is bounded and has non-blank comment and purpose. Use generated Q\nfor loading and E for loaded traversal. Load all scalar fields before mutation;\nmark_for_deletion() and save(context) the composed graph with a non-blank audit_as\nreason. Child reasons remain local; unannotated children inherit their parent.\nPublic execution accepts only UserContext. Schema changes are explicit through\ncontext.ensure_schema(), with generated bootstrap intact.\n\nVerify twice on one SQLite file without database cleanup. Use unique test labels,\nkeep generated library hashes unchanged, and retain commands, exit statuses and\nskipped/unverified checks. Local source tests do not prove a published artifact.\n\n## Optional standard telemetry\n\nSee [STANDARD_TELEMETRY.md](STANDARD_TELEMETRY.md) for the selected runtime's optional module, trusted activation variables and safe startup diagnostics.\n",
+    "README.md": "# school-management-service Python console\n\nRun `python -m app.main`. Installing the generated Runtime Module is passive;\nschema reconciliation remains an explicit application action.\nThe console main() explicitly awaits `context.ensure_schema()` after `create_context()`\nand before reporting readiness. Importing the console or calling `create_context()`\ndoes not reconcile schema.\n\n\n## Optional standard telemetry\n\nSee [STANDARD_TELEMETRY.md](STANDARD_TELEMETRY.md) for the selected runtime's optional module, trusted activation variables and safe startup diagnostics.\n",
+    "pyproject.toml": "[project]\nname = \"school-management-service-lib\"\nversion = \"1.0.0\"\ndescription = \"Generated python library\"\ndependencies = [\"teaql==0.7.0\", \"aiosqlite>=0.22.1\"]\n\n[tool.setuptools]\npy-modules = [\"Q\", \"E\", \"runtime_module\", \"generated_search_models\"]\n\n[tool.setuptools.packages.find]\nwhere = [\".\"]\ninclude = [\"models*\", \"requests*\"]\n\n[build-system]\nrequires = [\"setuptools>=42\"]\nbuild-backend = \"setuptools.build_meta\""
+  },
+  "resolved_dependencies": [
+    "aiomysql==0.3.2",
+    "aiosqlite==0.22.1",
+    "annotated-types==0.8.0",
+    "anyio==4.16.0",
+    "async-timeout==5.0.1",
+    "asyncpg==0.32.0",
+    "certifi==2026.11.20",
+    "cffi==2.1.1",
+    "cryptography==51.0.1",
+    "exceptiongroup==1.3.2",
+    "h11==0.16.0",
+    "httpcore==1.0.9",
+    "httpx==0.29.0",
+    "idna==3.21",
+    "pycparser==3.11",
+    "pydantic==2.14.4",
+    "pydantic_core==2.50.5",
+    "PyMySQL==1.2.4",
+    "school-management-service-lib @ file:///tmp/teaql-school-directory-7fo32fin/python-app-console",
+    "teaql==0.7.0",
+    "typing-inspection==0.4.5",
+    "typing_extensions==4.16.0"
+  ],
+  "runtime": {
+    "version": "0.7.0",
+    "direct_url": null
+  },
+  "cases": [
+    {
+      "phase": "seed",
+      "value": {
+        "createdIds": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "phase": "inspect",
+      "value": {
+        "activePage": [
+          {
+            "capacity": 400,
+            "id": 4,
+            "name": "Pine School"
+          },
+          {
+            "capacity": 800,
+            "id": 1,
+            "name": "Riverside School"
+          }
+        ],
+        "activeTotal": 3,
+        "allowlisted": [
+          {
+            "capacity": 400,
+            "id": 4,
+            "name": "Pine School"
+          },
+          {
+            "capacity": 800,
+            "id": 1,
+            "name": "Riverside School"
+          }
+        ],
+        "allowlistedTotal": 3,
+        "countSql": [
+          {
+            "parameterCount": 2,
+            "resultCount": 2,
+            "sql": "SELECT id, version, name, student_capacity FROM school_data WHERE ((version >= ?) AND (student_capacity >= ?)) ORDER BY student_capacity ASC, id ASC LIMIT 10"
+          },
+          {
+            "parameterCount": 2,
+            "resultCount": 1,
+            "sql": "SELECT COUNT(id) AS count FROM school_data WHERE ((version >= ?) AND (active = ?))"
+          },
+          {
+            "parameterCount": 2,
+            "resultCount": 2,
+            "sql": "SELECT id, version, name, student_capacity FROM school_data WHERE ((version >= ?) AND (active = ?)) ORDER BY student_capacity ASC, id ASC LIMIT 2"
+          }
+        ],
+        "invalidBounds": [
+          {
+            "limit": 2,
+            "offset": -1,
+            "sql": 0
+          },
+          {
+            "limit": 0,
+            "offset": 0,
+            "sql": 0
+          },
+          {
+            "limit": 10001,
+            "offset": 0,
+            "sql": 0
+          },
+          {
+            "limit": 2,
+            "offset": true,
+            "sql": 0
+          }
+        ],
+        "offsetFirst": [
+          {
+            "capacity": 400,
+            "id": 2,
+            "name": "Hill School"
+          },
+          {
+            "capacity": 400,
+            "id": 4,
+            "name": "Pine School"
+          }
+        ],
+        "projection": {
+          "id": 1,
+          "name": "Riverside School",
+          "unselectedAddress": {
+            "additionalSql": 0,
+            "type": "TeaQLNotLoadedError",
+            "wire": {
+              "attemptedInstancePath": "/address",
+              "attemptedLocation": [
+                {
+                  "kind": "property",
+                  "name": "address"
+                }
+              ],
+              "breakPoint": "address",
+              "breakPointIndex": 0,
+              "code": "NOT_LOADED",
+              "expressionWithBrokenPoint": "E.school(<root>).address()<broken>.eval()",
+              "instancePath": "/address",
+              "location": [
+                {
+                  "kind": "property",
+                  "name": "address"
+                }
+              ],
+              "originalExpression": "E.school(<root>).address().eval()",
+              "suggestedFix": {
+                "action": "preload",
+                "location": [
+                  {
+                    "kind": "property",
+                    "name": "address"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "rejected": [
+          {
+            "diagnostic": "unknown directory filter",
+            "input": {
+              "merchant_id": 7
+            },
+            "sql": 0,
+            "type": "ValueError"
+          },
+          {
+            "diagnostic": "unknown directory filter",
+            "input": {
+              "context": {}
+            },
+            "sql": 0,
+            "type": "ValueError"
+          },
+          {
+            "diagnostic": "unknown directory filter",
+            "input": {
+              "sort": "raw_sql"
+            },
+            "sql": 0,
+            "type": "ValueError"
+          },
+          {
+            "diagnostic": "minimum_capacity must be a bounded integer",
+            "input": {
+              "minimum_capacity": true
+            },
+            "sql": 0,
+            "type": "ValueError"
+          },
+          {
+            "diagnostic": "minimum_capacity must be a bounded integer",
+            "input": {
+              "minimum_capacity": -1
+            },
+            "sql": 0,
+            "type": "ValueError"
+          },
+          {
+            "diagnostic": "minimum_capacity must be a bounded integer",
+            "input": {
+              "minimum_capacity": 100001
+            },
+            "sql": 0,
+            "type": "ValueError"
+          },
+          {
+            "diagnostic": "active must be a boolean",
+            "input": {
+              "active": "true"
+            },
+            "sql": 0,
+            "type": "ValueError"
+          }
+        ],
+        "typed": [
+          {
+            "capacity": 800,
+            "id": 1,
+            "name": "Riverside School"
+          },
+          {
+            "capacity": 1200,
+            "id": 3,
+            "name": "Maple School"
+          }
+        ]
+      }
+    },
+    {
+      "phase": "insert",
+      "value": {
+        "createdId": 5
+      }
+    },
+    {
+      "phase": "after",
+      "value": {
+        "currentTotal": 5,
+        "duplicateAcrossPages": [
+          4
+        ],
+        "offsetNext": [
+          {
+            "capacity": 400,
+            "id": 4,
+            "name": "Pine School"
+          },
+          {
+            "capacity": 800,
+            "id": 1,
+            "name": "Riverside School"
+          }
+        ],
+        "retainedEarlierPageIds": [
+          2,
+          4
+        ]
+      }
+    }
+  ],
+  "negative_oracle": {
+    "status": "PASS",
+    "rejected": "Independent directory row mismatch: 2",
+    "database_sha256": "984871b0646962907f8e4d57a7ee3e3c3f4e7a48e359150f5f3ee2216c4f08af"
+  },
+  "independent_snapshots": {
+    "seed": {
+      "platform_data": [
+        {
+          "id": 1,
+          "name": "Campus Learning Platform",
+          "base_url": "https://campus.example.com",
+          "create_time": 1796830027364,
+          "update_time": 1796830027364,
+          "version": 1
+        }
+      ],
+      "school_type_data": [
+        {
+          "platform": 1,
+          "id": 1001,
+          "name": "Primary",
+          "code": "PRIMARY",
+          "display_order": "1",
+          "version": 1
+        },
+        {
+          "platform": 1,
+          "id": 1002,
+          "name": "Secondary",
+          "code": "SECONDARY",
+          "display_order": "2",
+          "version": 1
+        }
+      ],
+      "school_data": [
+        {
+          "id": 1,
+          "platform": 1,
+          "school_type": 1001,
+          "name": "Riverside School",
+          "address": "12 River Road, Springfield",
+          "established_date": "1995-09-01",
+          "student_capacity": 800,
+          "active": 1,
+          "create_time": 1796830027430,
+          "update_time": 1796830027430,
+          "website": null,
+          "annual_budget": "12345.6700001",
+          "campus_code": "CAMPUS-0042",
+          "version": 1
+        },
+        {
+          "id": 2,
+          "platform": 1,
+          "school_type": 1001,
+          "name": "Hill School",
+          "address": "12 River Road, Springfield",
+          "established_date": "1995-09-01",
+          "student_capacity": 400,
+          "active": 0,
+          "create_time": 1796830027454,
+          "update_time": 1796830027454,
+          "website": null,
+          "annual_budget": "12345.6700001",
+          "campus_code": "CAMPUS-HILL",
+          "version": 1
+        },
+        {
+          "id": 3,
+          "platform": 1,
+          "school_type": 1001,
+          "name": "Maple School",
+          "address": "12 River Road, Springfield",
+          "established_date": "1995-09-01",
+          "student_capacity": 1200,
+          "active": 1,
+          "create_time": 1796830027478,
+          "update_time": 1796830027478,
+          "website": null,
+          "annual_budget": "12345.6700001",
+          "campus_code": "CAMPUS-MAPLE",
+          "version": 1
+        },
+        {
+          "id": 4,
+          "platform": 1,
+          "school_type": 1001,
+          "name": "Pine School",
+          "address": "12 River Road, Springfield",
+          "established_date": "1995-09-01",
+          "student_capacity": 400,
+          "active": 1,
+          "create_time": 1796830027501,
+          "update_time": 1796830027501,
+          "website": null,
+          "annual_budget": "12345.6700001",
+          "campus_code": "CAMPUS-PINE",
+          "version": 1
+        }
+      ]
+    },
+    "inspect": {
+      "platform_data": [
+        {
+          "id": 1,
+          "name": "Campus Learning Platform",
+          "base_url": "https://campus.example.com",
+          "create_time": 1796830027364,
+          "update_time": 1796830027364,
+          "version": 1
+        }
+      ],
+      "school_type_data": [
+        {
+          "platform": 1,
+          "id": 1001,
+          "name": "Primary",
+          "code": "PRIMARY",
+          "display_order": "1",
+          "version": 1
+        },
+        {
+          "platform": 1,
+          "id": 1002,
+          "name": "Secondary",
+          "code": "SECONDARY",
+          "display_order": "2",
+          "version": 1
+        }
+      ],
+      "school_data": [
+        {
+          "id": 1,
+          "platform": 1,
+          "school_type": 1001,
+          "name": "Riverside School",
+          "address": "12 River Road, Springfield",
+          "established_date": "1995-09-01",
+          "student_capacity": 800,
+          "active": 1,
+          "create_time": 1796830027430,
+          "update_time": 1796830027430,
+          "website": null,
+          "annual_budget": "12345.6700001",
+          "campus_code": "CAMPUS-0042",
+          "version": 1
+        },
+        {
+          "id": 2,
+          "platform": 1,
+          "school_type": 1001,
+          "name": "Hill School",
+          "address": "12 River Road, Springfield",
+          "established_date": "1995-09-01",
+          "student_capacity": 400,
+          "active": 0,
+          "create_time": 1796830027454,
+          "update_time": 1796830027454,
+          "website": null,
+          "annual_budget": "12345.6700001",
+          "campus_code": "CAMPUS-HILL",
+          "version": 1
+        },
+        {
+          "id": 3,
+          "platform": 1,
+          "school_type": 1001,
+          "name": "Maple School",
+          "address": "12 River Road, Springfield",
+          "established_date": "1995-09-01",
+          "student_capacity": 1200,
+          "active": 1,
+          "create_time": 1796830027478,
+          "update_time": 1796830027478,
+          "website": null,
+          "annual_budget": "12345.6700001",
+          "campus_code": "CAMPUS-MAPLE",
+          "version": 1
+        },
+        {
+          "id": 4,
+          "platform": 1,
+          "school_type": 1001,
+          "name": "Pine School",
+          "address": "12 River Road, Springfield",
+          "established_date": "1995-09-01",
+          "student_capacity": 400,
+          "active": 1,
+          "create_time": 1796830027501,
+          "update_time": 1796830027501,
+          "website": null,
+          "annual_budget": "12345.6700001",
+          "campus_code": "CAMPUS-PINE",
+          "version": 1
+        }
+      ]
+    },
+    "insert": {
+      "platform_data": [
+        {
+          "id": 1,
+          "name": "Campus Learning Platform",
+          "base_url": "https://campus.example.com",
+          "create_time": 1796830027364,
+          "update_time": 1796830027364,
+          "version": 1
+        }
+      ],
+      "school_type_data": [
+        {
+          "platform": 1,
+          "id": 1001,
+          "name": "Primary",
+          "code": "PRIMARY",
+          "display_order": "1",
+          "version": 1
+        },
+        {
+          "platform": 1,
+          "id": 1002,
+          "name": "Secondary",
+          "code": "SECONDARY",
+          "display_order": "2",
+          "version": 1
+        }
+      ],
+      "school_data": [
+        {
+          "id": 1,
+          "platform": 1,
+          "school_type": 1001,
+          "name": "Riverside School",
+          "address": "12 River Road, Springfield",
+          "established_date": "1995-09-01",
+          "student_capacity": 800,
+          "active": 1,
+          "create_time": 1796830027430,
+          "update_time": 1796830027430,
+          "website": null,
+          "annual_budget": "12345.6700001",
+          "campus_code": "CAMPUS-0042",
+          "version": 1
+        },
+        {
+          "id": 2,
+          "platform": 1,
+          "school_type": 1001,
+          "name": "Hill School",
+          "address": "12 River Road, Springfield",
+          "established_date": "1995-09-01",
+          "student_capacity": 400,
+          "active": 0,
+          "create_time": 1796830027454,
+          "update_time": 1796830027454,
+          "website": null,
+          "annual_budget": "12345.6700001",
+          "campus_code": "CAMPUS-HILL",
+          "version": 1
+        },
+        {
+          "id": 3,
+          "platform": 1,
+          "school_type": 1001,
+          "name": "Maple School",
+          "address": "12 River Road, Springfield",
+          "established_date": "1995-09-01",
+          "student_capacity": 1200,
+          "active": 1,
+          "create_time": 1796830027478,
+          "update_time": 1796830027478,
+          "website": null,
+          "annual_budget": "12345.6700001",
+          "campus_code": "CAMPUS-MAPLE",
+          "version": 1
+        },
+        {
+          "id": 4,
+          "platform": 1,
+          "school_type": 1001,
+          "name": "Pine School",
+          "address": "12 River Road, Springfield",
+          "established_date": "1995-09-01",
+          "student_capacity": 400,
+          "active": 1,
+          "create_time": 1796830027501,
+          "update_time": 1796830027501,
+          "website": null,
+          "annual_budget": "12345.6700001",
+          "campus_code": "CAMPUS-PINE",
+          "version": 1
+        },
+        {
+          "id": 5,
+          "platform": 1,
+          "school_type": 1001,
+          "name": "Elm School",
+          "address": "12 River Road, Springfield",
+          "established_date": "1995-09-01",
+          "student_capacity": 100,
+          "active": 1,
+          "create_time": 1796830028907,
+          "update_time": 1796830028907,
+          "website": null,
+          "annual_budget": "12345.6700001",
+          "campus_code": "CAMPUS-ELM",
+          "version": 1
+        }
+      ]
+    },
+    "after": {
+      "platform_data": [
+        {
+          "id": 1,
+          "name": "Campus Learning Platform",
+          "base_url": "https://campus.example.com",
+          "create_time": 1796830027364,
+          "update_time": 1796830027364,
+          "version": 1
+        }
+      ],
+      "school_type_data": [
+        {
+          "platform": 1,
+          "id": 1001,
+          "name": "Primary",
+          "code": "PRIMARY",
+          "display_order": "1",
+          "version": 1
+        },
+        {
+          "platform": 1,
+          "id": 1002,
+          "name": "Secondary",
+          "code": "SECONDARY",
+          "display_order": "2",
+          "version": 1
+        }
+      ],
+      "school_data": [
+        {
+          "id": 1,
+          "platform": 1,
+          "school_type": 1001,
+          "name": "Riverside School",
+          "address": "12 River Road, Springfield",
+          "established_date": "1995-09-01",
+          "student_capacity": 800,
+          "active": 1,
+          "create_time": 1796830027430,
+          "update_time": 1796830027430,
+          "website": null,
+          "annual_budget": "12345.6700001",
+          "campus_code": "CAMPUS-0042",
+          "version": 1
+        },
+        {
+          "id": 2,
+          "platform": 1,
+          "school_type": 1001,
+          "name": "Hill School",
+          "address": "12 River Road, Springfield",
+          "established_date": "1995-09-01",
+          "student_capacity": 400,
+          "active": 0,
+          "create_time": 1796830027454,
+          "update_time": 1796830027454,
+          "website": null,
+          "annual_budget": "12345.6700001",
+          "campus_code": "CAMPUS-HILL",
+          "version": 1
+        },
+        {
+          "id": 3,
+          "platform": 1,
+          "school_type": 1001,
+          "name": "Maple School",
+          "address": "12 River Road, Springfield",
+          "established_date": "1995-09-01",
+          "student_capacity": 1200,
+          "active": 1,
+          "create_time": 1796830027478,
+          "update_time": 1796830027478,
+          "website": null,
+          "annual_budget": "12345.6700001",
+          "campus_code": "CAMPUS-MAPLE",
+          "version": 1
+        },
+        {
+          "id": 4,
+          "platform": 1,
+          "school_type": 1001,
+          "name": "Pine School",
+          "address": "12 River Road, Springfield",
+          "established_date": "1995-09-01",
+          "student_capacity": 400,
+          "active": 1,
+          "create_time": 1796830027501,
+          "update_time": 1796830027501,
+          "website": null,
+          "annual_budget": "12345.6700001",
+          "campus_code": "CAMPUS-PINE",
+          "version": 1
+        },
+        {
+          "id": 5,
+          "platform": 1,
+          "school_type": 1001,
+          "name": "Elm School",
+          "address": "12 River Road, Springfield",
+          "established_date": "1995-09-01",
+          "student_capacity": 100,
+          "active": 1,
+          "create_time": 1796830028907,
+          "update_time": 1796830028907,
+          "website": null,
+          "annual_budget": "12345.6700001",
+          "campus_code": "CAMPUS-ELM",
+          "version": 1
+        }
+      ]
+    }
+  },
+  "database_sha256": "3e17d024493e1ce87377c7d4be5366dd05cff0ffbe1f67dc01e06634b3a21802",
+  "generated_files_unchanged": 22,
+  "generated_files_changed": [],
+  "scratch_logical_bytes_before_cleanup": 80771051,
+  "scratch_removed": true
+}

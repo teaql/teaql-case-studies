@@ -1,0 +1,31 @@
+{
+  "status": "MISSING_ASSIST",
+  "affected_episode": "TF-019",
+  "scope": "Only grouped Boolean School query composition; no global goal blocker",
+  "entity": "school",
+  "action": "query",
+  "fields": [
+    "active",
+    "student_capacity"
+  ],
+  "current_sources": [
+    "python-assist-query-school.md",
+    "python-assist-list-page-school.md",
+    "python-assist-expression-school.md",
+    "python-assist-query-school.active.md",
+    "python-assist-query-school.student_capacity.md"
+  ],
+  "diagnostic": "Current entity, list-page, expression and used-field Assist disclose exact individual predicates but no AND/OR grouping recipe or exact composition API. Generated application AGENTS requires Assist-only discovery. No methods are guessed and no generated SDK implementation is inspected. tool-api inventory is HTTP tools and does not resolve query composition.",
+  "compiler_diagnostic": null,
+  "compiler_not_attempted_reason": "Required method/token names have not been disclosed; do not guess a call to provoke discovery.",
+  "next": "Continue typed scalar filtering, allowlist, projection, stable bounds, count and offset tasks independently; resolve missing composition guidance through an owned upstream fix/protocol authority before TF-019 tutorial.",
+  "model_source_sha256": "b4f1956d12c0d0d79a4ccc359368d5f525721df338c4d825e19f894c09bab70f",
+  "observed_at": "2026-12-09",
+  "response_sha256": {
+    "python-assist-query-school.md": "04cece317de53018a73b7dcf94815df6f6f77274f032b034c740305b2d8ed163",
+    "python-assist-list-page-school.md": "7283d1012a5fc3cf330896206043db7595833d7e4f217a4aa16b57d0f6c41b47",
+    "python-assist-expression-school.md": "fb78255037f2ee4ed648847c697e4305ba4f10cf3cc12d2f8ef3ce8748f89ee1",
+    "python-assist-query-school.active.md": "d9f97c27ea704a04da1fc169892680b55a6e3ab9f9cba4236923cd0e42d1cfa2",
+    "python-assist-query-school.student_capacity.md": "a0d4946d7fee589834a828b9f22df3f980abbd412cf138e28c22ed84d04fe017"
+  }
+}
