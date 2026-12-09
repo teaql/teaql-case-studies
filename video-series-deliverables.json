@@ -19,7 +19,8 @@
         "quick-start.md",
         "opentelemetry.md",
         "growth.md",
-        "fundamentals.md"
+        "fundamentals.md",
+        "rules.md"
       ],
       "tutorial_status": "verified-first-task",
       "verified_scope": "TeaQL Python 0.7.0 / Python 3.10.12 / Linux x86_64 / file SQLite; first School create/read task; 7 tests",
@@ -27,7 +28,9 @@
       "telemetry_scope": "Python 0.7.0 with optional standard extra / Python 3.10.12 / Linux / SQLite / local Collector 0.159.0; 8 cases",
       "telemetry_receipt": "002-school-developer-journey/verification-2026-12-09.telemetry.json",
       "growth_scope": "Two fresh consumers; audited existing-row edit, blank-audit/not-found controls, unchanged application across optional-field model regeneration; 10 real business process tasks; no existing-database migration",
-      "growth_receipt": "002-school-developer-journey/verification-2026-12-09.growth.json"
+      "growth_receipt": "002-school-developer-journey/verification-2026-12-09.growth.json",
+      "rules_scope": "Public Python 0.7.0 / Linux / SQLite; registered application Fix/base-generated-checks/read-only Checker, delta field semantics, non-null required control, structured max violation and en/zh-CN presentation; no cross-field or other runtime qualification",
+      "rules_receipt": "002-school-developer-journey/verification-2026-12-09.rules.json"
     },
     {
       "id": "003",
@@ -361,9 +364,11 @@
     {
       "episode_id": "TF-041",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/rules.md",
+      "tutorial_status": "verified",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-09.rules.json",
+      "qualification": "Public Python 0.7.0 / Linux / SQLite; registered application Fix/base-generated-checks/read-only Checker, delta field semantics, non-null required control, structured max violation and en/zh-CN presentation; no cross-field or other runtime qualification"
     },
     {
       "episode_id": "TF-042",
@@ -382,16 +387,20 @@
     {
       "episode_id": "TF-044",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/rules.md",
+      "tutorial_status": "verified",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-09.rules.json",
+      "qualification": "Public Python 0.7.0 / Linux / SQLite; registered application Fix/base-generated-checks/read-only Checker, delta field semantics, non-null required control, structured max violation and en/zh-CN presentation; no cross-field or other runtime qualification"
     },
     {
       "episode_id": "TF-045",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/rules.md",
+      "tutorial_status": "verified",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-09.rules.json",
+      "qualification": "Public Python 0.7.0 / Linux / SQLite; registered application Fix/base-generated-checks/read-only Checker, delta field semantics, non-null required control, structured max violation and en/zh-CN presentation; no cross-field or other runtime qualification"
     },
     {
       "episode_id": "TF-046",

@@ -6,7 +6,7 @@ checks, and recorded results. Start with the case closest to your problem.
 | ID | Case | Question | Verified scope |
 | --- | --- | --- | --- |
 | 001 | [Parent-confirmed school RSVP](001-parent-confirmed-rsvp/) | How can an agent import a school event while leaving attendance confirmation to a parent? | TeaQL Python 0.7.0 + SQLite; 10/10 scenarios on 2026-12-07; [results](001-parent-confirmed-rsvp/README.md#verification-results) |
-| 002 | [School developer journey](002-school-developer-journey/) | How do I generate a School app, save a record and query it back in a new process? | TeaQL Python 0.7.0 + SQLite on Linux/Python 3.10.12; 7/7 core scenarios, 8 telemetry configuration/business cases and 10 growth process tasks on 2026-12-09; [tutorial](002-school-developer-journey/quick-start.md) · [receipt](002-school-developer-journey/verification-2026-12-09.json) |
+| 002 | [School developer journey](002-school-developer-journey/) | How do I generate a School app, save a record and query it back in a new process? | TeaQL Python 0.7.0 + SQLite on Linux/Python 3.10.12; 7/7 core scenarios, 8 telemetry configuration/business cases, 10 growth process tasks and registered-rule/i18n controls on 2026-12-09; [tutorial](002-school-developer-journey/quick-start.md) · [receipt](002-school-developer-journey/verification-2026-12-09.json) |
 | 003 | [Order processing](003-order-processing/) | How can I edit a complete Order graph and reject stale work? | Public TeaQL Python 0.7.0 / Linux / SQLite; 8 first-flow tasks + 2 conflict controls, with independent SQL and real rollback on 2026-12-09; [tutorial](003-order-processing/workflow.md) · [receipt](003-order-processing/verification-2026-12-09.json) |
 
 ## Planned video companion projects
@@ -29,7 +29,8 @@ case directories below are **planning briefs, not completed or runnable cases**:
 
 The [TF-000 quick-start tutorial](002-school-developer-journey/quick-start.md)
 is now maintained in case 002. Later tutorial bodies will grow with their case implementations; case 002
-currently verifies its first task and cases 003/004 remain planning briefs.
+verifies its first task, growth and rules; case 003 verifies its Order workflow.
+Case 004 remains a planning brief.
 Design-only subjects also have numbered tutorial owners in the register.
 
 For each actual video handoff, select the exact case revision already included

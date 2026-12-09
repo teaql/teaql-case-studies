@@ -1,0 +1,16 @@
+{
+  "status": "MISSING_ASSIST",
+  "scope": "Generated-library API discovery path only; other independent production continues",
+  "entity": "school",
+  "action": "runtime-custom / write",
+  "fields": [
+    "name",
+    "student_capacity"
+  ],
+  "requiredOperation": "Register an application Fix followed by an application Checker around a real School save",
+  "sourceModelCommit": "d30ec72507147c3adf3a51b398f8d9ed711cb436",
+  "actualDiagnostic": "Public python-assist-runtime-custom/school describes trusted context/provider/policy/audit assembly but provides no Fix/Checker registration or callback contract. Write and i18n Assist do not supply that registration contract either. No compiler probe was attempted because inventing the missing generated registration API would violate the discovery rule.",
+  "retainedAssistDirectory": ".alignment/evidence/video-production/school-rules-discovery-001",
+  "generatedDomainSourceRead": false,
+  "next": "Continue Order lessons; inspect exact published runtime documentation/framework interfaces and applicable producer documentation to resolve the missing guidance without generated-domain source fallback. Record any source-only Assist fix separately from the public service."
+}
