@@ -39,14 +39,15 @@ def check(database, fixture, profile, phase, created=None):
         require((row['id'], row['name'], row['code'], row['platform'], row['version']) ==
             (identity, name, code, 1, 1) and Decimal(row['display_order']) == order, 'Regeneration constant values')
     require((school['id'], school['platform'], school['school_type'], school['version']) ==
-        (1, 1, 1001, 1 if phase == 'create' else 2), 'Regeneration School identity/references/version')
+        (1, 1, 1001, 1 if phase == 'create' else 3 if phase == 'website' else 2), 'Regeneration School identity/references/version')
     expected = {field: fixture[field] for field in ['name', 'address', 'established_date', 'student_capacity']}
     if phase != 'create': expected['address'] = fixture['updated_address']
     for field, value in expected.items():
         require(school[field] == value, 'Regeneration School field: '+field)
     require(type(school['active']) is int and school['active'] == int(fixture['active']), 'Regeneration active value')
     if additive:
-        require(school['website'] is None, 'Regeneration optional website must stay SQL NULL')
+        expected_website = json.loads(Path(__file__).with_name('regeneration-fixture.json').read_text())['website'] if phase == 'website' else None
+        require(school['website'] == expected_website, 'Regeneration optional website must stay SQL NULL' if phase != 'website' else 'Regeneration reviewed website mismatch')
         _, nullable, default, primary = actual['column_metadata']['school_data']['website']
         require(nullable == 0 and default is None and primary == 0, 'Regeneration nullable website schema')
     for row in roots+schools:
@@ -73,7 +74,7 @@ def stable_business_values(actual):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('database', type=Path); parser.add_argument('--profile', choices=['baseline', 'regenerated'], required=True)
-    parser.add_argument('--phase', choices=['create', 'update', 'read', 'reject', 'missing'], required=True)
+    parser.add_argument('--phase', choices=['create', 'update', 'read', 'reject', 'missing', 'website'], required=True)
     parser.add_argument('--created', type=Path, required=True)
     args = parser.parse_args()
     try:

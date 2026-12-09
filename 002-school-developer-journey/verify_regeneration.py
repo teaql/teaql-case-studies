@@ -14,7 +14,8 @@ from verify import CASE, require, sha
 
 SOURCES = ['model.xml', 'model-growth.xml', 'school_app.py', 'school_edit.py', 'school-fixture.json',
     'dependencies.txt', 'framework-rules-source.json', 'verify.py', 'regeneration_consumer.py',
-    'check_admissions_database.py', 'check_readiness_database.py', 'check_regeneration_database.py', 'verify_regeneration.py']
+    'check_admissions_database.py', 'check_readiness_database.py', 'check_regeneration_database.py', 'verify_regeneration.py',
+    'regeneration-fixture.json', 'school_regeneration_probe.py']
 PHASES = ['create', 'update', 'read', 'reject', 'missing']
 
 
@@ -51,7 +52,7 @@ def verify(options, report, evidence):
         current = {}; report['profiles'].append(current)
         try:
             with consumer(options, profile, model, current, evidence, SOURCES) as (python, run):
-                run('compile', [python, '-m', 'py_compile', CASE/'school_app.py', CASE/'school_edit.py'])
+                run('compile', [python, '-m', 'py_compile', CASE/'school_app.py', CASE/'school_edit.py', CASE/'school_regeneration_probe.py'])
                 database = evidence/(profile+'.sqlite'); current.update(cases=[], independent_after={})
                 created = None; updated = None
                 for phase in PHASES:
@@ -86,6 +87,18 @@ def verify(options, report, evidence):
                     require(values == [{'status': 'FAIL', 'diagnostic': expected}], 'Precise optimized oracle rejection required')
                     current['negative_oracles'].append({'control': label, 'status': 'REJECTED', 'original_exit_code': 1, 'diagnostic': expected, 'database_sha256': sha(damaged)})
                     report['independent_oracle_processes'] += 1
+                if profile == 'regenerated':
+                    current['new_field_cases'] = []; current['independent_new_field_after'] = {}
+                    for phase in ['roundtrip', 'restart']:
+                        output = run('new-field-'+phase, [python, '-O', CASE/'school_regeneration_probe.py', '--database', database, '--phase', phase])
+                        values = [json.loads(line.removeprefix('REGENERATION_FIELD_RESULT ')) for line in output.splitlines() if line.startswith('REGENERATION_FIELD_RESULT ')]
+                        require(len(values) == 1 and values[0]['status'] == 'PASS', 'Actual new generated field API execution')
+                        actual = check(database, fixture, profile, 'website', created)
+                        if phase == 'restart': require(actual == current['independent_new_field_after']['roundtrip'], 'New-process field read changed stored values')
+                        current['new_field_cases'].append(values[0]); current['independent_new_field_after'][phase] = actual
+                    run('new-field-oracle-optimized', [sys.executable, '-O', CASE/'check_regeneration_database.py', database,
+                        '--profile', profile, '--phase', 'website', '--created', evidence/(profile+'-created.json')])
+                    report['independent_oracle_processes'] += 1
                 current['database_sha256'] = sha(database)
                 require(all(sha(CASE/n) == digest for n, digest in report['source_sha256'].items()), 'Application/model/tool source changed during verification')
             current['status'] = 'PASS'
@@ -103,7 +116,7 @@ def verify(options, report, evidence):
     submitted_first = ET.parse(evidence/'baseline-submitted-model.xml').getroot()
     submitted_second = ET.parse(evidence/'regenerated-submitted-model.xml').getroot()
     require(intended_change(submitted_first, submitted_second) == report['model_delta'], 'Submitted model intent changed during provenance stamping')
-    report.update(status='PASS', native_processes=10, native_business_processes=10,
+    report.update(status='PASS', native_processes=12, native_business_processes=12,
         fresh_consumers=2, fresh_databases=True, schema_migration_claimed=False,
         changed_generated_files=changed, application_files_unchanged=['school_app.py', 'school_edit.py'],
         model_uuid=submitted_first.get('model_uuid'), submitted_actor=baseline['submitted_actor'],
