@@ -1,5 +1,6 @@
 """Verify the actual PostgreSQL School values independently of TeaQL."""
 import argparse
+from datetime import datetime, timedelta
 from decimal import Decimal
 import json
 from pathlib import Path
@@ -20,9 +21,17 @@ def check(container,database=DATABASE):
     require((school['id'],school['version'],school['platform'],school['school_type'])==(1,1,1,1001),'PostgreSQL School identities')
     for field in ['name','address','established_date','student_capacity','active']:
         require(school[field]==fixture[field],'PostgreSQL business field: '+field)
+    types={(v['table_name'],v['column_name']):v['data_type'] for v in actual['schema']}
+    for table in ['platform_data','school_data']:
+        for field in ['create_time','update_time']:
+            require(types[table,field]=='timestamp with time zone','PostgreSQL native TIMESTAMPTZ schema')
     for row in [root,school]:
-        require(type(row['create_time']) is int and row['create_time']>0 and type(row['update_time']) is int
-            and row['update_time']>=row['create_time'],'PostgreSQL millisecond instants')
+        require(isinstance(row['create_time'],str) and isinstance(row['update_time'],str),
+            'PostgreSQL native timestamp JSON text')
+        created,updated=[datetime.fromisoformat(row[k]) for k in ['create_time','update_time']]
+        require(all(v.tzinfo is not None and v.utcoffset()==timedelta(0) and v.microsecond%1000==0
+            and v.timestamp()>0 for v in [created,updated]) and updated>=created,
+            'PostgreSQL TIMESTAMPTZ millisecond instants')
     return actual
 
 

@@ -31,6 +31,7 @@ def verify(options,report,evidence):
                     require(len(values)==1 and values[0]['status']=='PASS' and values[0]['cleanup']==['provider-closed','telemetry-stopped'],
                         'Actual PostgreSQL business result and awaited owner cleanup')
                     actual=snapshot(container)
+                    (evidence/('state-'+phase+'.json')).write_text(json.dumps(actual,indent=2)+'\n')
                     if phase=='passive':require(actual=={'schema':[],'tables':{}},'Passive generated module/provider setup must not reconcile schema')
                     else:
                         require(check(container)==actual,'Independent complete PostgreSQL model values')
@@ -42,7 +43,8 @@ def verify(options,report,evidence):
                 run('oracle-optimized',[sys.executable,'-O',CASE/'check_provider_database.py','--container',container])
                 current['negative_oracles']=[]
                 for label,sql,expected in [('capacity','UPDATE school_data SET student_capacity=7 WHERE id=1','PostgreSQL business field: student_capacity'),
-                    ('constant',"UPDATE school_type_data SET name='Unexpected' WHERE id=1001",'PostgreSQL constant fields')]:
+                    ('constant',"UPDATE school_type_data SET name='Unexpected' WHERE id=1001",'PostgreSQL constant fields'),
+                    ('timestamp',"UPDATE school_data SET update_time=update_time+interval '1 microsecond' WHERE id=1",'PostgreSQL TIMESTAMPTZ millisecond instants')]:
                     name='corrupted_'+label
                     query(container,'postgres','CREATE DATABASE '+name+' WITH TEMPLATE '+DATABASE)
                     query(container,name,sql)
@@ -56,7 +58,7 @@ def verify(options,report,evidence):
         current['status']='PASS'
     finally:
         if '_scratch' in current:current['scratch_removed']=not Path(current.pop('_scratch')).exists()
-    report.update(status='PASS',native_business_processes=3,startup_choice_guard_processes=1,independent_oracle_processes=3,
+    report.update(status='PASS',native_business_processes=3,startup_choice_guard_processes=1,independent_oracle_processes=4,
         scope='Public Python0.7.0 / Linux / immutable PostgreSQL16 image / fresh model1.0.6 database. Same School business functions; passive assembly, audited create, new-process bounded read. Loopback trust-auth fixture, no TLS/production authentication, provider parity, migration, other runtime, exporter or deployment qualification.')
 
 

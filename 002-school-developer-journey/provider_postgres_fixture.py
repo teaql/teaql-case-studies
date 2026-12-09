@@ -28,7 +28,8 @@ def snapshot(container,database=DATABASE):
     tables=sorted({v['table_name'] for v in schema});rows={}
     for table in tables:
         require(re.fullmatch('[a-z_][a-z0-9_]*',table) is not None,'Introspected table identifier')
-        rows[table]=json.loads(query(container,database,'SELECT coalesce(json_agg(x),\'[]\'::json) FROM (SELECT * FROM "'+table+'" ORDER BY 1) x'))
+        order='"id"' if any(v['table_name']==table and v['column_name']=='id' for v in schema) else '1'
+        rows[table]=json.loads(query(container,database,'SELECT coalesce(json_agg(x),\'[]\'::json) FROM (SELECT * FROM "'+table+'" ORDER BY '+order+') x'))
     return {'schema':schema,'tables':rows}
 
 

@@ -16,7 +16,7 @@ Git and cargo-teaql 2.0.14. Install the current
 from the current agent shell. From this case directory choose an unused path:
 
 ```sh
-python3 verify_tool_boundary.py --report .case-runs/tool-boundary-first.json
+python3 verify_tool_boundary.py --report .case-runs/tool-boundary-final.json
 ```
 
 The runner copies the saved complete original [model.xml](model.xml), captures
@@ -27,12 +27,16 @@ matches all 92 framework modules to the immutable public wheel. All 22 original
 generated files remain byte-identical. It never discovers APIs by reading the
 generated domain implementation.
 
-Five actual processes share a new SQLite file: create, successful confirmation,
+Five actual business/control processes share a new SQLite file: create, successful confirmation,
 trusted-policy rejection, input/tool guards, and a deliberately raised
 application error after an awaited SQL read and HTTP response. Each process
 owns and joins its loopback HTTP fixture. Complete schema/allocator/three-table
 snapshots must remain unchanged after creation. Three optimized independent
 oracle processes include two damaged-copy rejections with original exit 1.
+An additional native driver control deliberately repeats readiness and must be
+rejected by the same strict no-SQL boundary gate. Delegating instrumentation
+uses the real `sqlite3.connect`, records every statement and leaves the provider
+unmocked. A missing retained SQL entry alone is not evidence of zero SQL.
 Reports, original/corrupted databases, model copies and full command diagnostics
 remain beside the report; disposable consumers/venvs are removed at exit.
 
@@ -49,7 +53,9 @@ Business functions receive only `context`. They do not create a provider or
 accept a second provider argument. The `policy-deny` process installs a trusted
 query policy that raises the application's `BoundaryPolicyDenied`. The actual
 Q execution reaches that policy once and stops before any SQL or HTTP call.
-This tests the application-wide hook; it does not implement authentication,
+Actual delegated-driver connection and statement counts are both zero. The
+negative control performs real readiness DDL and is rejected by that unchanged
+zero-SQL gate. This tests the application-wide hook; it does not implement authentication,
 tenant row filtering, roles or row authorization. The resource name
 `trusted_tenant` is an application invariant here, not a tenancy guarantee by
 itself.
@@ -160,7 +166,7 @@ owned_server_closed = true
 The `fail` process deliberately raises `BoundaryProbeFailure` after a real
 SQLite read and real registry GET. Only that known planned application error is
 handled as a control; a runtime, unexpected transport, provider-close or
-telemetry-shutdown error is not swallowed. All five processes actually close
+telemetry-shutdown error is not swallowed. All six processes, including the driver negative control, actually close
 provider and telemetry once. Telemetry is disabled in this task, so shutdown
 of the no-op adapter does not qualify an exporter or a global SDK lifecycle.
 The existing [async ownership tutorial](async-ownership.md) retains its separate
@@ -178,7 +184,7 @@ own source/body versions.
 
 | Runtime | Qualification from this task |
 | --- | --- |
-| Python 0.7.0 / Linux / SQLite / owned HTTP fixture | Exact five-process task verified |
+| Python 0.7.0 / Linux / SQLite / owned HTTP fixture | Five core processes plus one real driver negative control verified |
 | Java, Rust, TypeScript, Go, .NET, Swift | Not executed by this task |
 | C++ | Separate profile; not executed by this task |
 
