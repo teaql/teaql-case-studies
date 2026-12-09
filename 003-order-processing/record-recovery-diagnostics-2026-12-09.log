@@ -1,0 +1,19 @@
+ORDER_RUST_READINESS_RESULT {"allEventKinds":["SchemaCreated","SchemaVerified","SchemaCreated","SchemaVerified","Created","SchemaVerified","SchemaVerified"],"firstMutationAudits":1,"secondEnsureSql":[],"secondMutationAudits":1}
+ORDER_RUST_RECOVERY_RESULT {"phase":"seed","status":"PASS","value":{"id":"1","note":"Retain this original Order","number":"ORD-RECOVERY-1001","totalMinor":0,"version":1}}
+TeaQL telemetry: supported, disabled. Enable full masked diagnostics with TEAQL_TELEMETRY_ENABLED=true TEAQL_TELEMETRY_SERVICE_NAME=<application-name> TEAQL_TELEMETRY_OTLP_ENDPOINT=<collector-url>
+[TeaQL][MUTATION-POLICY-001] request=CommercePlatform.saveGraph source=GeneratedDefault approval=NotApplicable
+[TeaQL][MUTATION-POLICY-001] request=CustomerOrder.saveGraph source=GeneratedDefault approval=NotApplicable
+ORDER_RUST_READINESS_RESULT {"allEventKinds":["SchemaVerified","SchemaVerified","SchemaVerified","SchemaVerified"],"firstMutationAudits":0,"secondEnsureSql":[],"secondMutationAudits":0}
+ORDER_RUST_RECOVERY_RESULT {"phase":"delete","status":"PASS","value":{"id":"1","note":"Retain this original Order","number":"ORD-RECOVERY-1001","totalMinor":0,"version":-2}}
+TeaQL telemetry: supported, disabled. Enable full masked diagnostics with TEAQL_TELEMETRY_ENABLED=true TEAQL_TELEMETRY_SERVICE_NAME=<application-name> TEAQL_TELEMETRY_OTLP_ENDPOINT=<collector-url>
+[TeaQL][MUTATION-POLICY-001] request=CustomerOrder.saveGraph source=GeneratedDefault approval=NotApplicable
+ORDER_RUST_READINESS_RESULT {"allEventKinds":["SchemaVerified","SchemaVerified","SchemaVerified","SchemaVerified"],"firstMutationAudits":0,"secondEnsureSql":[],"secondMutationAudits":0}
+ORDER_RUST_RECOVERY_RESULT {"phase":"mark-only","status":"PASS","value":{"id":"1","note":"Retain this original Order","number":"ORD-RECOVERY-1001","totalMinor":0,"version":-2}}
+TeaQL telemetry: supported, disabled. Enable full masked diagnostics with TEAQL_TELEMETRY_ENABLED=true TEAQL_TELEMETRY_SERVICE_NAME=<application-name> TEAQL_TELEMETRY_OTLP_ENDPOINT=<collector-url>
+ORDER_RUST_READINESS_RESULT {"allEventKinds":["SchemaVerified","SchemaVerified","SchemaVerified","SchemaVerified"],"firstMutationAudits":0,"secondEnsureSql":[],"secondMutationAudits":0}
+ORDER_RUST_RECOVERY_RESULT {"phase":"recover","status":"PASS","value":{"committedRecoveryAudits":1,"liveAndMissingNotRecovered":true,"recovered":{"id":"1","note":"Recovered original Order","number":"ORD-RECOVERY-1001","totalMinor":0,"version":3},"recoverySql":[{"affectedRows":1,"parameterCount":5,"sql":"UPDATE customer_order_data SET version = ?, order_note = ?, update_time = ? WHERE id = ? AND version = ?"}],"staleError":"optimistic lock conflict on CustomerOrder(U64(1))","staleSql":[{"affectedRows":0,"parameterCount":4,"sql":"UPDATE customer_order_data SET version = ?, update_time = ? WHERE id = ? AND version = ?"}]}}
+TeaQL telemetry: supported, disabled. Enable full masked diagnostics with TEAQL_TELEMETRY_ENABLED=true TEAQL_TELEMETRY_SERVICE_NAME=<application-name> TEAQL_TELEMETRY_OTLP_ENDPOINT=<collector-url>
+[TeaQL][MUTATION-POLICY-001] request=CustomerOrder.saveGraph source=GeneratedDefault approval=NotApplicable
+ORDER_RUST_READINESS_RESULT {"allEventKinds":["SchemaVerified","SchemaVerified","SchemaVerified","SchemaVerified"],"firstMutationAudits":0,"secondEnsureSql":[],"secondMutationAudits":0}
+ORDER_RUST_RECOVERY_RESULT {"phase":"restart","status":"PASS","value":{"id":"1","note":"Recovered original Order","number":"ORD-RECOVERY-1001","totalMinor":0,"version":3}}
+TeaQL telemetry: supported, disabled. Enable full masked diagnostics with TEAQL_TELEMETRY_ENABLED=true TEAQL_TELEMETRY_SERVICE_NAME=<application-name> TEAQL_TELEMETRY_OTLP_ENDPOINT=<collector-url>

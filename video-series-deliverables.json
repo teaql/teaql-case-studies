@@ -38,12 +38,14 @@
       "title": "Order processing",
       "status": "verified-first-task",
       "scope": "Read an Order graph, compute summaries and verify audited edits, conflicts and atomic transactions.",
-      "profile": "Executed public Python 0.7.0 / Python 3.10.12 / Linux / SQLite; other profiles unverified",
+      "profile": "Full Order tasks: public Python 0.7.0 / Python 3.10.12 / Linux / SQLite. Independent record-only recovery: current public generation and six Rust 8.3.0 packages / Rust 1.97.1 / Linux / SQLite. Original full-model Rust public generation remains separately FAIL.",
       "tutorial_documents": [
         "README.md",
         "workflow.md",
         "deletion.md",
-        "child-deletion.md"
+        "child-deletion.md",
+        "record-recovery.md",
+        "rust-recovery-status.md"
       ],
       "tutorial_status": "verified-first-task",
       "verified_scope": "Eight first-flow operations and two real version-guarded conflict/rollback controls; 12 native processes including bootstrap and fixture seed; no aggregate/paging/tenant qualification",
@@ -51,7 +53,9 @@
       "deletion_receipt": "003-order-processing/verification-2026-12-09.deletion.json",
       "deletion_scope": "Public Python 0.7.0 / Linux / SQLite; mark-only no-write, audited soft deletion, deleted population readback, rejected stale live update, full independent stored-state comparison; no recovery qualification",
       "child_deletion_receipt": "003-order-processing/verification-2026-12-09.child-deletion.json",
-      "child_deletion_scope": "Public Python 0.7.0 / Linux / SQLite; list-removal save and mark-only preserve all storage; explicit child mark + composed save changes only child version, independent full-table checks and fresh-process live/deleted visibility; no recovery/cascade qualification"
+      "child_deletion_scope": "Public Python 0.7.0 / Linux / SQLite; list-removal save and mark-only preserve all storage; explicit child mark + composed save changes only child version, independent full-table checks and fresh-process live/deleted visibility; no recovery/cascade qualification",
+      "record_recovery_receipt": "003-order-processing/verification-2026-12-09.record-recovery.json",
+      "record_recovery_scope": "Current public generator / Rust 1.97.1 / six public 8.3.0 crates / Linux / SQLite; independent two-entity record model, same-ID audited recovery with correction, stale-tombstone zero-row guard, mark-only no-write and fresh-process readback; no full Order status/item/inheritance or other-runtime qualification"
     },
     {
       "id": "004",
@@ -343,9 +347,11 @@
     {
       "episode_id": "TF-037",
       "case_id": "003",
-      "status": "planned",
-      "tutorial_path": "003-order-processing/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "003-order-processing/record-recovery.md",
+      "tutorial_status": "verified",
+      "verification_receipt": "003-order-processing/verification-2026-12-09.record-recovery.json",
+      "qualification": "Current public generator / Rust 1.97.1 / six public 8.3.0 crates / Linux / SQLite; independent two-entity record model, same-ID audited recovery with correction, stale-tombstone zero-row guard, mark-only no-write and fresh-process readback; no full Order status/item/inheritance or other-runtime qualification"
     },
     {
       "episode_id": "TF-038",

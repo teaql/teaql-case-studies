@@ -13,6 +13,17 @@ def require(ok,message):
     if not ok:raise RuntimeError(str(message))
 
 
+def check_current_receipt(case,path,receipt):
+    hashes=dict(receipt['source_sha256']);model=receipt.get('profile_model','model.xml')
+    require(isinstance(model,str) and Path(model).name==model,'Model must be case-local: '+str(path))
+    hashes[model]=receipt['model_source_sha256']
+    if 'runner_sha256' in receipt:hashes['verify.py']=receipt['runner_sha256']
+    for name,expected in hashes.items():
+        source=(case/name).resolve();require(source.is_relative_to(case),'Source path escape: '+name)
+        require(source.is_file(),source)
+        require(hashlib.sha256(source.read_bytes()).hexdigest()==expected,str(path)+': source drift: '+name)
+
+
 def main():
     index=(ROOT/'README.md').read_text();ids=set();profiles=0
     for case in sorted(p for p in ROOT.iterdir() if p.is_dir() and not p.name.startswith('.')):
@@ -32,15 +43,7 @@ def main():
             # Each profile gets its own current receipt; old dates keep their identity.
             current[match[2] or 'default']=(path,receipt)
         for profile,(path,receipt) in current.items():
-            hashes=dict(receipt['source_sha256'])
-            model=receipt.get('profile_model','model.xml')
-            require(isinstance(model,str) and Path(model).name==model,'Model must be case-local: '+str(path))
-            hashes[model]=receipt['model_source_sha256']
-            if 'runner_sha256' in receipt:hashes['verify.py']=receipt['runner_sha256']
-            for name,expected in hashes.items():
-                source=(case/name).resolve();require(source.is_relative_to(case),'Source path escape: '+name)
-                require(source.is_file(),source)
-                require(hashlib.sha256(source.read_bytes()).hexdigest()==expected,str(path)+': source drift: '+name)
+            check_current_receipt(case,path,receipt)
             profiles+=1
         print('PASS '+case.name+': layout, all Markdown links, Python syntax, '+str(len(current))+' current source profiles')
     print('PASS '+str(len(ids))+' stable cases; '+str(profiles)+' independent current receipt/source identities; no hosted Actions')

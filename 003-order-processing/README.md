@@ -84,3 +84,21 @@ graph save here does not prove every transaction or delivery mode. See the
 [Compare the three operations](child-deletion.md): remove a child from memory and save, mark it without saving, then mark it and save the composed root. The [separate child receipt](verification-2026-12-09.child-deletion.json) runs six native processes, independent complete four-table comparisons after every business phase, fresh-process live/deleted reads, and 24 unchanged generated files. This is the full TF-036 list question; the root-deletion continuation above retains its separate narrower scope.
 
 The [literal child tutorial rerun](reader-child-deletion-2026-12-09.json) separately repeats the comparison in another fresh published-package consumer.
+
+
+## Recover a retained Order record with public Rust packages
+
+[Run the record-recovery tutorial](record-recovery.md). The independent
+[record-only model](model-record-recovery.xml) uses current public generation and
+six pinned Rust 8.3.0 packages on Linux/SQLite. The [final native/reader receipt](verification-2026-12-09.record-recovery.json)
+runs five real processes, same-ID recovery with a note correction, a real stale
+tombstone zero-row version guard, exact two-table comparisons, and 23 unchanged
+generated files. The [literal walkthrough](reader-record-recovery-2026-12-09.json)
+identifies that same final execution; earlier locked/native runs remain separate.
+
+This model has its own UUID and no status/item graph. It does not inherit or
+extend the original full-model Python results. The full model's public Rust
+predicate-generation failure and verified source-candidate repair remain
+explicit in the [profile status](rust-recovery-status.md); no service or package
+was deployed. This replaces TF-037's earlier planned status with this exact
+public example, never with the rejected rollback video.
