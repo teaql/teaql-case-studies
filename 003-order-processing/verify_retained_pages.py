@@ -7,7 +7,7 @@ from pathlib import Path
 import shutil
 import sqlite3
 import sys
-from retained_consumer import retained_consumer
+from retained_source_consumer import selected_retained_consumer as retained_consumer
 from verify import CASE,SOURCES,sha
 from check_database import check,require
 from check_retained_database import check as check_retained,snapshot
@@ -16,7 +16,7 @@ PROFILE_SOURCES=[*SOURCES,'native_consumer.py','graph_consumer.py','graph-fixtur
     'order_graph_queries.py','order_aggregate_projection.py','retained_consumer.py','retained_setup.py',
     'retained_store.py','order_retained_pages.py','check_retained_database.py','verify_retained_pages.py',
     'retained-change-fixture.json','retained-assist-customer-order.md','retained-assist-source.json',
-    'missing-assist-retained-2026-12-10.json']
+    'missing-assist-retained-2026-12-10.json','retained_source_consumer.py','retained-runtime-source.json']
 
 
 def verify(options,report,evidence):
@@ -59,10 +59,12 @@ def verify(options,report,evidence):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--report',type=Path,required=True)
+    p.add_argument('--runtime-wheel',type=Path,help='Explicit locked local source candidate; never a published-package pass')
     p.add_argument('--skill-dir',type=Path);options=p.parse_args();options.report=options.report.resolve();evidence=options.report.with_suffix('.evidence')
     if options.report.exists() or evidence.exists():p.error('Protect earlier native evidence')
     evidence.mkdir(parents=True);report={'status':'FAIL','observed_at':datetime.now(timezone.utc).isoformat(),
-        'scope':'Published Python0.7.0 / Linux / SQLite; original model and five-Order graph fixture, source-rendered retained-page Assist candidate; real jump/expiry/capacity/actor+predicate-key/empty/guard/live-values/insertion/invalidation/restart controls, no distributed cache/authorization/other-provider qualification','commands':[]}
+        'scope':('Local source-candidate Python runtime wheel' if options.runtime_wheel else 'Published Python0.7.0')+
+            ' / Linux / SQLite; original model and five-Order graph fixture, source-rendered retained-page Assist candidate; real jump/expiry/capacity/actor+predicate-key/empty/guard/live-values/insertion/invalidation/restart controls, no distributed cache/authorization/other-provider qualification','commands':[]}
     try:verify(options,report,evidence);report['status']='PASS'
     except Exception as error:report['error']=str(error);print(str(error),file=sys.stderr)
     finally:
