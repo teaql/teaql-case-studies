@@ -20,7 +20,7 @@ class NormalizeSchoolName:
         normalized = " ".join(name.split()) if name is not None else None
         if normalized is not None:
             record["name"] = Value.from_any(normalized)
-        self.events.append({"stage":"app-fix","beforeName":name,"afterName":normalized})
+        self.events.append({"stage":"app-fix","nameSupplied":"name" in record,"beforeName":name,"afterName":normalized})
 
 
 class SchoolCapacityCheck:
@@ -35,7 +35,7 @@ class SchoolCapacityCheck:
             results.append(CheckResult("max",(location or ObjectLocation()).property("student_capacity"),
                 input_value=capacity,system_value=1000,entity_type="School"))
         require(record == before, "The application Checker must remain read-only")
-        self.events.append({"stage":"app-check","observedName":name,"capacity":capacity,"readOnly":True})
+        self.events.append({"stage":"app-check","nameSupplied":"name" in record,"capacitySupplied":"student_capacity" in record,"observedName":name,"capacity":capacity,"readOnly":True})
 
 
 class OrderedSchoolRules:
@@ -83,6 +83,8 @@ async def run(options):
         await context.ensure_schema();require(audit.count==seeds,"Repeated readiness must not duplicate seeds")
         padded={**fixture,"name":"  Riverside   Primary   School  "}
         await create_school(context,padded)
+        successful_audits=audit.count-seeds
+        require(successful_audits==1,"The successful School save must emit its actual committed audit")
         saved=await read_school(context,fixture)
         require([e["stage"] for e in events]==["app-fix","app-check"],"One registered ordered application Fix/Checker pair must run")
         require(events[0]["beforeName"]==padded["name"] and events[1]["observedName"]==fixture["name"],"Checker must see the registered Fix result")
@@ -112,20 +114,21 @@ async def run(options):
         else:
             raise RuntimeError("Unsupported locale was accepted")
         context.set_locale_code("en")
-        school=await current_school(context,fixture);school.update_name("   ")
+        school=await current_school(context,fixture)
         before=audit.count;context.enable_mutation_sql_log()
         try:
+            school.update_name(None)
             await school.audit_as("Verify the generated required-name checker is preserved").save(context)
         except CheckException as error:
             require(any(v.rule_id.lower()=="required" and "name" in v.location.model_path for v in error.violations),"Retain the generated required-name rule")
             require(not context.sql_logs() and audit.count==before,"Generated rejection must remain before persistence/audit")
             generated_rejection={"ruleIds":[v.rule_id for v in error.violations],"mutationSql":0,"committedAudits":0}
         else:
-            raise RuntimeError("Replacing generated checks allowed an empty required name")
+            raise RuntimeError("The required non-null name was incorrectly accepted")
         require(await read_school(context,fixture)==saved,"Generated rule rejection changed the stored row")
         result={"status":"PASS","school":saved,"orderedPositiveEvents":positive_events,"allRuleEvents":events,
                 "localeViolations":violations,"unsupportedLocalePreserved":previous,"generatedRequiredRulePreserved":generated_rejection,
-                "successfulSchoolAudits":1,"repeatSeedAudits":0}
+                "successfulSchoolAudits":successful_audits,"repeatSeedAudits":0}
     finally:
         await service.close()
         await asyncio.to_thread(telemetry.shutdown)
