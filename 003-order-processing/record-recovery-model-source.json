@@ -1,0 +1,10 @@
+{
+  "profile": "Independent minimal Order record recovery",
+  "parentModel": "model.xml",
+  "parentModelSha256": "ef6c555b51e27de076892c6a88252d309342f8ef9090122f8cf0ef8a925dee5a",
+  "parentModelUuid": "c685b667-db2a-4424-bab4-d50ed5a4bd77",
+  "model": "model-record-recovery.xml",
+  "modelUuid": "afe2ae2c-e5f9-423a-b8f5-7d5ec38c0203",
+  "scope": "CommercePlatform and CustomerOrder only; record lifecycle, optional note, currency and zero total. No status constants, item graph, UI progress or full Order conformance qualification.",
+  "authority": "The complete parent remains unchanged and separately tested: public generator compile FAIL; fixed source candidate full-model native recovery PASS. This minimal task model is a separate public-generation profile, not a repair or replacement of the parent."
+}

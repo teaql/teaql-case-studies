@@ -29,7 +29,7 @@ def verify(options, report, evidence):
     sources=['order_recovery.rs','rust-recovery.Cargo.toml','verify_rust_recovery.py','verify.py','verify_deletion.py','check_database.py']
     lock=CASE/'rust-recovery.Cargo.lock'
     if lock.exists():sources.append(lock.name)
-    report.update(source_sha256={n:sha(CASE/n) for n in sources},model_source_sha256=sha(CASE/'model.xml'),dependency_lock_mode='committed-input' if lock.exists() else 'initial-resolution-development')
+    report.update(source_sha256={n:sha(CASE/n) for n in sources},model_source_sha256=sha(CASE/'model.xml'),profile_model='model.xml',dependency_lock_mode='committed-input' if lock.exists() else 'initial-resolution-development')
     target=options.target_dir.resolve();require(target!=Path('/home/philip/shared-cargo-target'),'Never build into the inherited shared target')
     target.mkdir(parents=True,exist_ok=True);report['target_directory']=str(target)
     env={**os.environ,'CARGO_TARGET_DIR':str(target),'CARGO_INCREMENTAL':'0','CARGO_PROFILE_DEV_DEBUG':'0',
@@ -102,6 +102,19 @@ def verify(options, report, evidence):
         if lock.exists():shutil.copyfile(lock,app/'Cargo.lock')
         else:run('resolve-lock',['cargo','generate-lockfile','--manifest-path',app/'Cargo.toml'])
         shutil.copyfile(app/'Cargo.lock',evidence/'consumer-Cargo.lock');report['consumer_lock_sha256']=sha(app/'Cargo.lock')
+        def cleanup_owned_packages():
+            active_failure=sys.exc_info()[0] is not None
+            before=sum(p.stat().st_size for p in target.rglob('*') if p.is_file())
+            try:
+                run('cleanup-owned-consumer-packages',['cargo','clean','--manifest-path',app/'Cargo.toml',
+                    '-p','case003-order-recovery','-p','order-processing-service-core'])
+                after=sum(p.stat().st_size for p in target.rglob('*') if p.is_file())
+                report['owned_package_cleanup']={'status':'PASS','removed_bytes':before-after,
+                    'runtime_dependency_cache_retained_bytes':after,'shared_target_touched':False}
+            except (OSError,RuntimeError) as error:
+                report['owned_package_cleanup']={'status':'FAIL','error':str(error),'shared_target_touched':False}
+                if not active_failure:raise
+        finalizers.callback(cleanup_owned_packages)
         metadata=json.loads(run('cargo-metadata',['cargo','metadata','--format-version','1','--locked','--manifest-path',app/'Cargo.toml']))
         packages=[{'name':p['name'],'version':p['version'],'source':p['source']} for p in metadata['packages'] if p['name'].startswith('teaql-')]
         require({p['name'] for p in packages}==TEAQL,'Unexpected/missing TeaQL runtime packages')
