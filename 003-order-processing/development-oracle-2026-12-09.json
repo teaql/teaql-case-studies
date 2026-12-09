@@ -1,0 +1,714 @@
+{
+  "status": "FAIL",
+  "scope": "Earlier independent oracle assumption, not a runtime business failure",
+  "source_sha256": {
+    "order_app.py": "86b25ff22e05d942f81e4f3c444df0ee6d48b2e715bd5835b7f97098209721f2",
+    "check_database.py": "d460a5c6fbdb7583b3414516603e40373179da9cb13242631386560444e7c479",
+    "verify.py": "deda32dd4ee9d069293403a2145e823f4571c9847173b275cb5c32b527568de9",
+    "fixture.json": "b0180ff77b66ad175309c4b02e18f4b84227ed624dd952b5edd0058eaf7ecf32",
+    "expectations.json": "178cbb90fe28f013c976dab49a4d180e13e9adea72693c25f5dd77ccf638e461",
+    "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df"
+  },
+  "model_source_sha256": "ef6c555b51e27de076892c6a88252d309342f8ef9090122f8cf0ef8a925dee5a",
+  "error": "Missing timestamp",
+  "commands": [
+    {
+      "step": "client",
+      "argv": [
+        "cargo-teaql",
+        "--version"
+      ],
+      "exit_code": 0,
+      "seconds": 0.003,
+      "log_sha256": "6c3907288560e18263c4c3ecd19e193f622b41aa37492c666e3f21f5f0cbf7f2"
+    },
+    {
+      "step": "deployed-components",
+      "argv": [
+        "cargo-teaql",
+        "version"
+      ],
+      "exit_code": 0,
+      "seconds": 0.777,
+      "log_sha256": "8f9e41affb8e4df3381b5471363f7ca938dd8e0f1b08c30a25e55a45f2190394"
+    },
+    {
+      "step": "stamp-evaluate",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.147,
+      "log_sha256": "3389570fb41658a488759d04cb27ee8e12100de5ae5923812716f37a14f20989"
+    },
+    {
+      "step": "evaluate",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml",
+        "evaluate"
+      ],
+      "exit_code": 0,
+      "seconds": 0.728,
+      "log_sha256": "cd1aba3854590213a7bde25e18bb9a8ee1c263ca23fd2876b1c67cf66a66197a"
+    },
+    {
+      "step": "stamp-generate",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.108,
+      "log_sha256": "831be526cc09524794e211d461c30a8c2e5ebb9ac8fa919a4c4c159fe25212d0"
+    },
+    {
+      "step": "generate",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml",
+        "python-app-console",
+        "--output",
+        "/tmp/teaql-order-case-yoywj_8z/python-app-console"
+      ],
+      "exit_code": 0,
+      "seconds": 1.236,
+      "log_sha256": "87648ca96fc267b6cd46e047dd18cbdf4dac494d40fa1ebd8c6795634e69433e"
+    },
+    {
+      "step": "stamp-assist-ensure-schema",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.099,
+      "log_sha256": "831be526cc09524794e211d461c30a8c2e5ebb9ac8fa919a4c4c159fe25212d0"
+    },
+    {
+      "step": "assist-ensure-schema",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml",
+        "python-assist-ensure-schema"
+      ],
+      "exit_code": 0,
+      "seconds": 0.785,
+      "log_sha256": "6baabfab05b3969ddc4252d352cd8210216ef765a029b53fd2c07ba1d0de8430"
+    },
+    {
+      "step": "stamp-assist-query-commerce_platform",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.105,
+      "log_sha256": "831be526cc09524794e211d461c30a8c2e5ebb9ac8fa919a4c4c159fe25212d0"
+    },
+    {
+      "step": "assist-query-commerce_platform",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml",
+        "python-assist-query/commerce_platform"
+      ],
+      "exit_code": 0,
+      "seconds": 0.715,
+      "log_sha256": "8ab537a9802daba50bb321c9d9994af4db58926766b2efdcaf92f97e79f1d661"
+    },
+    {
+      "step": "stamp-assist-write-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.11,
+      "log_sha256": "831be526cc09524794e211d461c30a8c2e5ebb9ac8fa919a4c4c159fe25212d0"
+    },
+    {
+      "step": "assist-write-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml",
+        "python-assist-write/customer_order"
+      ],
+      "exit_code": 0,
+      "seconds": 0.808,
+      "log_sha256": "a1564fa8881c4b17a0f9bf748fc24a10abd5b9427e8e70d2c1d333a0661b164e"
+    },
+    {
+      "step": "stamp-assist-query-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.171,
+      "log_sha256": "831be526cc09524794e211d461c30a8c2e5ebb9ac8fa919a4c4c159fe25212d0"
+    },
+    {
+      "step": "assist-query-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml",
+        "python-assist-query/customer_order"
+      ],
+      "exit_code": 0,
+      "seconds": 0.785,
+      "log_sha256": "ce3014ced73ce0c6fa30b85f5a2be98d135c1bef99c7d2e23ee259e7727ec55a"
+    },
+    {
+      "step": "stamp-assist-expression-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.175,
+      "log_sha256": "831be526cc09524794e211d461c30a8c2e5ebb9ac8fa919a4c4c159fe25212d0"
+    },
+    {
+      "step": "assist-expression-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml",
+        "python-assist-expression/customer_order"
+      ],
+      "exit_code": 0,
+      "seconds": 0.793,
+      "log_sha256": "e96828a568e2c60ba8344f265f985cf9d39ad87a59fdba94951afa53d2fbc9f0"
+    },
+    {
+      "step": "stamp-assist-write-order_item",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.129,
+      "log_sha256": "831be526cc09524794e211d461c30a8c2e5ebb9ac8fa919a4c4c159fe25212d0"
+    },
+    {
+      "step": "assist-write-order_item",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml",
+        "python-assist-write/order_item"
+      ],
+      "exit_code": 0,
+      "seconds": 0.832,
+      "log_sha256": "f6ae59db26849900812cadb6a67e6069533d0273e7ddfadd65ac74fda9a7bf5a"
+    },
+    {
+      "step": "stamp-assist-query-order_item",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.115,
+      "log_sha256": "831be526cc09524794e211d461c30a8c2e5ebb9ac8fa919a4c4c159fe25212d0"
+    },
+    {
+      "step": "assist-query-order_item",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml",
+        "python-assist-query/order_item"
+      ],
+      "exit_code": 0,
+      "seconds": 0.708,
+      "log_sha256": "bd660f976b176fd7bce49e6ca05753aeefc2c03ac021a4c5f3c29acdc0b6ac94"
+    },
+    {
+      "step": "stamp-assist-expression-order_item",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.1,
+      "log_sha256": "831be526cc09524794e211d461c30a8c2e5ebb9ac8fa919a4c4c159fe25212d0"
+    },
+    {
+      "step": "assist-expression-order_item",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml",
+        "python-assist-expression/order_item"
+      ],
+      "exit_code": 0,
+      "seconds": 0.826,
+      "log_sha256": "204a3ad25f7658938f143c6f555266527f56a3bff1d1730b9b7cdf2f6501fa7a"
+    },
+    {
+      "step": "stamp-assist-debug-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.13,
+      "log_sha256": "831be526cc09524794e211d461c30a8c2e5ebb9ac8fa919a4c4c159fe25212d0"
+    },
+    {
+      "step": "assist-debug-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml",
+        "python-assist-debug/customer_order"
+      ],
+      "exit_code": 0,
+      "seconds": 0.768,
+      "log_sha256": "a2b3cb24f61bcb1393fa052c8ab4b32fc33d41f55f858ae43ef57aac13abb02c"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-order_item_list",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.156,
+      "log_sha256": "831be526cc09524794e211d461c30a8c2e5ebb9ac8fa919a4c4c159fe25212d0"
+    },
+    {
+      "step": "assist-query-customer_order-order_item_list",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml",
+        "python-assist-query/customer_order.order_item_list"
+      ],
+      "exit_code": 0,
+      "seconds": 0.824,
+      "log_sha256": "561277d035aa38188e38531a69dbd92a4cf68f054121fc545ae87ecbe94acd45"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-order_note",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.102,
+      "log_sha256": "831be526cc09524794e211d461c30a8c2e5ebb9ac8fa919a4c4c159fe25212d0"
+    },
+    {
+      "step": "assist-query-customer_order-order_note",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml",
+        "python-assist-query/customer_order.order_note"
+      ],
+      "exit_code": 0,
+      "seconds": 0.783,
+      "log_sha256": "b1d0b2208d2b5ec821d41c65046c164701307471bc03793fb57637c017e4481e"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-order_number",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.119,
+      "log_sha256": "831be526cc09524794e211d461c30a8c2e5ebb9ac8fa919a4c4c159fe25212d0"
+    },
+    {
+      "step": "assist-query-customer_order-order_number",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml",
+        "python-assist-query/customer_order.order_number"
+      ],
+      "exit_code": 0,
+      "seconds": 0.827,
+      "log_sha256": "210383a6a2b029f3e3482e437c3d239912031bab44739f8e4f30fc5a5b7bfaa4"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-order_status",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.11,
+      "log_sha256": "831be526cc09524794e211d461c30a8c2e5ebb9ac8fa919a4c4c159fe25212d0"
+    },
+    {
+      "step": "assist-query-customer_order-order_status",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml",
+        "python-assist-query/customer_order.order_status"
+      ],
+      "exit_code": 0,
+      "seconds": 0.824,
+      "log_sha256": "afad5998da703fb168f19eba671058436b873a34af3ee259d0cd671634f87214"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-currency_code",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.093,
+      "log_sha256": "831be526cc09524794e211d461c30a8c2e5ebb9ac8fa919a4c4c159fe25212d0"
+    },
+    {
+      "step": "assist-query-customer_order-currency_code",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml",
+        "python-assist-query/customer_order.currency_code"
+      ],
+      "exit_code": 0,
+      "seconds": 0.842,
+      "log_sha256": "fde15f4f627d253e9054389ee42c72d29a81e77878c8b002692c9c322a50bce9"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-total_minor",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.115,
+      "log_sha256": "831be526cc09524794e211d461c30a8c2e5ebb9ac8fa919a4c4c159fe25212d0"
+    },
+    {
+      "step": "assist-query-customer_order-total_minor",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml",
+        "python-assist-query/customer_order.total_minor"
+      ],
+      "exit_code": 0,
+      "seconds": 0.815,
+      "log_sha256": "a5c64ee0a0f937d8a6db603f928d24214e4f8393b1e8838c281e8b2d29d2c68b"
+    },
+    {
+      "step": "stamp-assist-query-order_item-sku_code",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.152,
+      "log_sha256": "831be526cc09524794e211d461c30a8c2e5ebb9ac8fa919a4c4c159fe25212d0"
+    },
+    {
+      "step": "assist-query-order_item-sku_code",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml",
+        "python-assist-query/order_item.sku_code"
+      ],
+      "exit_code": 0,
+      "seconds": 0.803,
+      "log_sha256": "9f77add5c39423168008b8fef789c0b19b3f0732c067ec6468f658e31f33d7b5"
+    },
+    {
+      "step": "stamp-assist-query-order_item-product_name",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.124,
+      "log_sha256": "831be526cc09524794e211d461c30a8c2e5ebb9ac8fa919a4c4c159fe25212d0"
+    },
+    {
+      "step": "assist-query-order_item-product_name",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml",
+        "python-assist-query/order_item.product_name"
+      ],
+      "exit_code": 0,
+      "seconds": 0.834,
+      "log_sha256": "faa67bf51cbea1b12cf2505cd89a0c98b10439896ba97be83785eac3a12109fa"
+    },
+    {
+      "step": "stamp-assist-query-order_item-quantity",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.166,
+      "log_sha256": "831be526cc09524794e211d461c30a8c2e5ebb9ac8fa919a4c4c159fe25212d0"
+    },
+    {
+      "step": "assist-query-order_item-quantity",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml",
+        "python-assist-query/order_item.quantity"
+      ],
+      "exit_code": 0,
+      "seconds": 0.798,
+      "log_sha256": "537ff49de478fbc1d50a13b0709ebb6099ae8cd4cb1142f02a78d3d890db5790"
+    },
+    {
+      "step": "stamp-assist-query-order_item-unit_price_minor",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.113,
+      "log_sha256": "831be526cc09524794e211d461c30a8c2e5ebb9ac8fa919a4c4c159fe25212d0"
+    },
+    {
+      "step": "assist-query-order_item-unit_price_minor",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml",
+        "python-assist-query/order_item.unit_price_minor"
+      ],
+      "exit_code": 0,
+      "seconds": 0.836,
+      "log_sha256": "6e182d000e9061bdbf6cdc40862c02d8c485d52a8e0bde07ad709e9fbc47fe78"
+    },
+    {
+      "step": "stamp-assist-query-order_item-line_total_minor",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.122,
+      "log_sha256": "831be526cc09524794e211d461c30a8c2e5ebb9ac8fa919a4c4c159fe25212d0"
+    },
+    {
+      "step": "assist-query-order_item-line_total_minor",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-case-yoywj_8z/model.xml",
+        "python-assist-query/order_item.line_total_minor"
+      ],
+      "exit_code": 0,
+      "seconds": 0.813,
+      "log_sha256": "f113a2e6ece2e51382bbae60d9da8c8f79de57785c4d002cba4915aef71a2907"
+    },
+    {
+      "step": "venv",
+      "argv": [
+        "/usr/bin/python3",
+        "-m",
+        "venv",
+        "/tmp/teaql-order-case-yoywj_8z/venv"
+      ],
+      "exit_code": 0,
+      "seconds": 5.96,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "install",
+      "argv": [
+        "/tmp/teaql-order-case-yoywj_8z/venv/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "--disable-pip-version-check",
+        "--index-url",
+        "https://pypi.org/simple",
+        "-c",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/dependencies.txt",
+        "/tmp/teaql-order-case-yoywj_8z/python-app-console"
+      ],
+      "exit_code": 0,
+      "seconds": 20.006,
+      "log_sha256": "801e201c20fda81fc76c3e0f08ae0219a19104b65599ffe67854f996091a546d"
+    },
+    {
+      "step": "resolved-dependencies",
+      "argv": [
+        "/tmp/teaql-order-case-yoywj_8z/venv/bin/python",
+        "-m",
+        "pip",
+        "freeze"
+      ],
+      "exit_code": 0,
+      "seconds": 0.684,
+      "log_sha256": "206ffcbbca4bed58abf7b1b257399f634a71f63c873902c2d7bdb03ad7d2aa15"
+    },
+    {
+      "step": "runtime-origin",
+      "argv": [
+        "/tmp/teaql-order-case-yoywj_8z/venv/bin/python",
+        "-c",
+        "import importlib.metadata as m,json;d=m.distribution('teaql');print(json.dumps({'version':d.version,'direct_url':d.read_text('direct_url.json')}))"
+      ],
+      "exit_code": 0,
+      "seconds": 0.08,
+      "log_sha256": "67973c6ccaf218ec36a35891656fb99a16be19c237f34ff3158215f86f0cdbb2"
+    },
+    {
+      "step": "compile",
+      "argv": [
+        "/tmp/teaql-order-case-yoywj_8z/venv/bin/python",
+        "-m",
+        "py_compile",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_app.py",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/check_database.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.048,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "bootstrap",
+      "argv": [
+        "/tmp/teaql-order-case-yoywj_8z/venv/bin/python",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_app.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/evidence/video-production/order-core-001.evidence/order.sqlite",
+        "--phase",
+        "bootstrap"
+      ],
+      "exit_code": 0,
+      "seconds": 0.631,
+      "log_sha256": "71cd065ba1d67245a7c52d9b6d8b6f4884e5a0d93db858806a1f095b15c91d74"
+    }
+  ],
+  "scratch_removed": true,
+  "repair": "The actual public Python SQLite provider persists create_time/update_time as Unix milliseconds, not ISO text. The read-only oracle now requires positive integer milliseconds, valid UTC conversion and creation <= update; full business/state checks remain."
+}
