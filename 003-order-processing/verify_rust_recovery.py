@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Run an isolated public Rust recovery consumer; retain DB/diagnostics, clean scratch."""
 import argparse
+from contextlib import ExitStack
 from datetime import datetime, timezone
 import json
 import os
@@ -34,7 +35,7 @@ def verify(options, report, evidence):
     env={**os.environ,'CARGO_TARGET_DIR':str(target),'CARGO_INCREMENTAL':'0','CARGO_PROFILE_DEV_DEBUG':'0',
          'TEAQL_TELEMETRY_ENABLED':'false','TOKIO_WORKER_THREADS':'2'}
     skill=options.skill_dir or os.environ.get('TEAQL_SKILL_DIR');cli=os.environ.get('TEAQL_CLI','cargo-teaql')
-    with tempfile.TemporaryDirectory(prefix='teaql-order-rust-recovery-') as own:
+    with tempfile.TemporaryDirectory(prefix='teaql-order-rust-recovery-') as own, ExitStack() as finalizers:
         scratch=Path(own);report['_scratch']=own;model=scratch/'model.xml';shutil.copyfile(CASE/'model.xml',model)
         (scratch/'tmp').mkdir();env['TMPDIR']=str(scratch/'tmp')
         if not skill:
@@ -86,6 +87,16 @@ def verify(options, report, evidence):
         report['generated_instructions']={n:(app/n).read_text() for n in ['AGENTS.md','README.md','Cargo.toml']}
         report['generated_library_cargo']=(library/'lib/Cargo.toml').read_text()
         original={str(p.relative_to(library)):sha(p) for p in library.rglob('*') if p.is_file()}
+        def retain_final_integrity():
+            changed=[]
+            for name,digest in original.items():
+                try:unchanged=(library/name).is_file() and sha(library/name)==digest
+                except OSError:unchanged=False
+                if not unchanged:changed.append(name)
+            report['generated_files_changed']=changed
+            report['generated_files_unchanged']=len(original)-len(changed)
+            report['scratch_bytes_before_cleanup']=sum(p.stat().st_size for p in scratch.rglob('*') if p.is_file())
+        finalizers.callback(retain_final_integrity)
         for action in ASSIST:teaql('assist-'+action.replace('/','-').replace('.','-'),'rust-assist-'+action)
         shutil.copyfile(CASE/'order_recovery.rs',app/'src/main.rs');shutil.copyfile(CASE/'rust-recovery.Cargo.toml',app/'Cargo.toml')
         if lock.exists():shutil.copyfile(lock,app/'Cargo.lock')

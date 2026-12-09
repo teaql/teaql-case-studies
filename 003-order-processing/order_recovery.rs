@@ -108,14 +108,23 @@ async fn main() -> Result<()> {
     .await?;
     let audit = AuditSink::default();
     context.set_custom_event_sink(audit.clone());
-    context.disable_sql_log();
+    context.set_sql_log_options(SqlLogOptions::mutation_only());
+    context.clear_sql_logs();
     context.ensure_schema().await?;
     let seeded = audit.count();
+    context.clear_sql_logs();
     context.ensure_schema().await?;
+    println!(
+        "ORDER_RUST_READINESS_RESULT {}",
+        json!({
+            "firstAudits":seeded,"secondTotalAudits":audit.count(),"secondEnsureSql":safe_sql(&context)
+        })
+    );
     require(
         audit.count() == seeded,
         "Repeated readiness duplicated a seed audit",
     )?;
+    context.disable_sql_log();
     let value = match args[2].as_str() {
         "seed" => {
             require(
