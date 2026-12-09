@@ -176,7 +176,9 @@ values unchanged; insertion preserves the four existing Schools and adds only
 Elm. A deliberately corrupted capacity in a separate database must fail the
 independent oracle. The final `after` process runs under `python -O`.
 
-Each run retains `SCHOOL_DIRECTORY_RESULT` records, exact source/model hashes,
+The [primary receipt](verification-2026-12-09.directory.json) and
+[literal tutorial record](reader-directory-2026-12-09.json) describe the same final
+execution without counting it twice. Each run retains `SCHOOL_DIRECTORY_RESULT` records, exact source/model hashes,
 public dependency origin, parameterized SQL evidence and generated-file
 integrity. Generated-default mutation-policy warnings remain in diagnostics.
 The fixture is synthetic, and this exercise approves no production policy.

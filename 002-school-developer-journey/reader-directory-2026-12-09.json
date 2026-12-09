@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "scope": "Literal directory guide command; SAME execution as the primary receipt, not a separately counted native run",
+  "command": "python3 verify_directory.py --report .case-runs/directory-first.json",
+  "primary_receipt": "verification-2026-12-09.directory.json",
+  "primary_receipt_sha256": "a0c6401c479297c9ddd98a5958ed4dac87c407ac47086e873c21b50e453aa106",
+  "executed_guide_sha256": "df1cab2e353fc1103f5c25cc494521edc2c10e5d737cee4f01d949a51838f646",
+  "phases": [
+    "seed",
+    "inspect",
+    "insert",
+    "after"
+  ],
+  "runtime": {
+    "version": "0.7.0",
+    "direct_url": null
+  },
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "model_source_sha256": "b4f1956d12c0d0d79a4ccc359368d5f525721df338c4d825e19f894c09bab70f",
+  "generated_files_unchanged": 22,
+  "scratch_removed": true,
+  "scratch_logical_bytes_removed": 80771051,
+  "database_sha256": "3e17d024493e1ce87377c7d4be5366dd05cff0ffbe1f67dc01e06634b3a21802",
+  "independent_snapshot_phases": [
+    "seed",
+    "inspect",
+    "insert",
+    "after"
+  ],
+  "negative_oracle": {
+    "status": "PASS",
+    "rejected": "Independent directory row mismatch: 2",
+    "database_sha256": "984871b0646962907f8e4d57a7ee3e3c3f4e7a48e359150f5f3ee2216c4f08af"
+  }
+}

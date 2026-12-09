@@ -19,6 +19,8 @@ same rerun application and independently inspected SQLite state.
 in English and Chinese.
 [Load relationships and preserve nullable/exact values](value-states.md) with
 the additive model on its own fresh database.
+[Build a typed bounded directory](directory.md), then inspect filters, projection,
+filtered totals and live offset-page changes.
 
 ## Design
 
@@ -113,6 +115,19 @@ allocated identity/business label. Full three-table snapshots, a damaged-value
 negative oracle and all 22 unchanged generated files pass; the owned 80.8 MB
 logical consumer files are removed. This does not migrate existing databases,
 enforce business-label uniqueness or qualify another runtime/provider.
+
+The [directory receipt](verification-2026-12-09.directory.json) and
+[literal tutorial execution](reader-directory-2026-12-09.json) describe the same
+four-process run on a fresh additive model. Typed capacity filtering, explicit
+input validation, omitted-field NotLoaded, stable capacity/ID ordering, active
+page length 2 versus filtered total 3 and an actual between-page insert pass.
+Offset browsing repeats ID 4 after the insertion; no snapshot is promised.
+Every persisted row/column is checked independently, the corrupt-capacity copy
+rejects, all 22 generated files retain their bytes and the owned 80.8 MB logical
+consumer is removed. It uses the base generated Checker registry; the custom
+1000-capacity rule is a separate registration profile. Grouped AND/OR Assist
+remains an [explicit gap](missing-assist-directory-2026-12-09.json), without
+blocking the six independently verified query lessons.
 
 ## Scope and limitations
 
