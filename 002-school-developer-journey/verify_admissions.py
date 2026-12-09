@@ -12,7 +12,7 @@ from admissions_consumer import admissions_consumer
 from verify import CASE, sha, require
 from check_admissions_database import snapshot, check_created, check
 
-SOURCES = ['school_app.py', 'school-fixture.json', 'dependencies.txt', 'verify.py', 'admissions_consumer.py',
+SOURCES = ['model.xml', 'school_app.py', 'school-fixture.json', 'dependencies.txt', 'verify.py', 'admissions_consumer.py',
     'admissions_rules.py', 'school_admissions.py', 'check_admissions_database.py', 'verify_admissions.py',
     'delta_setup.py', 'delta-assist-school.md', 'delta-assist-source.json',
     'framework-rules-source.json', 'missing-assist-admissions-2026-12-10.json']
