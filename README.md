@@ -7,6 +7,28 @@ checks, and recorded results. Start with the case closest to your problem.
 | --- | --- | --- | --- |
 | 001 | [Parent-confirmed school RSVP](001-parent-confirmed-rsvp/) | How can an agent import a school event while leaving attendance confirmation to a parent? | TeaQL Python 0.7.0 + SQLite; 10/10 scenarios on 2026-12-07; [results](001-parent-confirmed-rsvp/README.md#verification-results) |
 
+## Planned video companion projects
+
+All runnable projects delivered with the developer video series belong in this
+repository. Reuse a business case across lessons: model, editable application,
+fixtures, pinned dependencies, runner and receipts stay with that case. Video
+planning and visual production remain in TeaQL Conformance; the website explains
+and links the cases. Do not copy a separate application into each video folder.
+
+The [delivery register](video-series-deliverables.json) assigns all 97 planned
+videos. Four design-only subjects promise no runnable application. These new
+directories are **planning briefs, not completed or runnable cases**:
+
+| ID | Planned case | Intended task | State |
+| --- | --- | --- | --- |
+| 002 | [School developer journey](002-school-developer-journey/) | Full quick start, then model/query/rules/integration/diagnostic lessons | Planned; no implementation or execution receipt |
+| 003 | [Order processing](003-order-processing/) | Graph reads, summaries, audited edits and transactions | Planned; no implementation or execution receipt |
+| 004 | [Order change delivery](004-order-change-delivery/) | Durable capture, delivery retries and snapshot/tail recovery | Planned; no implementation or execution receipt |
+
+For each actual video handoff, select the exact case revision already included
+in main, run the affected scenario locally and supply public source/receipt
+links. A planned entry on main still does not satisfy working-case acceptance.
+
 ## Use a case
 
 Open its README for the requirement, design, setup, run command, verification

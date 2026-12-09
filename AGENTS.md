@@ -13,6 +13,10 @@
   verification results, and scope/limitations. Prefer English for public content.
 - Keep model, editable application code, fixtures, and the runner together. Use
   public or synthetic inputs; private messages and credentials are not case data.
+- Video companion applications also belong here. Reuse a numbered business case
+  across episodes, keep the delivery register and root index aligned, and label
+  reservations as planned until their implementation and receipts satisfy the
+  completion rule. Video scripts/visuals do not substitute for case source.
 - Follow the current TeaQL Agent Kit when building or changing a TeaQL application.
   Preserve model identity during migration. Do not edit generated domain code or
   discover generated APIs by searching its implementation; use current Assist.
