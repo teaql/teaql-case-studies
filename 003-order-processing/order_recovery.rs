@@ -6,7 +6,9 @@ use order_processing_service_core::{
 use serde_json::{json, Value};
 use std::error::Error;
 use std::sync::{Arc, Mutex};
-use teaql_runtime::{RuntimeError, SafeAuditEvent, SafeAuditEventSink, SqlLogOptions, UserContext};
+use teaql_runtime::{
+    RawAuditEventKind, RuntimeError, SafeAuditEvent, SafeAuditEventSink, SqlLogOptions, UserContext,
+};
 
 const NUMBER: &str = "ORD-RECOVERY-1001";
 const ORIGINAL: &str = "Retain this original Order";
@@ -24,7 +26,36 @@ fn require(ok: bool, message: &str) -> Result<()> {
 struct AuditSink(Arc<Mutex<Vec<SafeAuditEvent>>>);
 impl AuditSink {
     fn count(&self) -> usize {
+        self.0
+            .lock()
+            .expect("owned audit sink lock")
+            .iter()
+            .filter(|event| {
+                matches!(
+                    event.kind,
+                    RawAuditEventKind::Created
+                        | RawAuditEventKind::Updated
+                        | RawAuditEventKind::Deleted
+                        | RawAuditEventKind::Recovered
+                )
+            })
+            .count()
+    }
+    fn total(&self) -> usize {
         self.0.lock().expect("owned audit sink lock").len()
+    }
+    fn only_schema_verified_since(&self, offset: usize) -> bool {
+        self.0.lock().expect("owned audit sink lock")[offset..]
+            .iter()
+            .all(|event| event.kind == RawAuditEventKind::SchemaVerified)
+    }
+    fn kinds(&self) -> Vec<String> {
+        self.0
+            .lock()
+            .expect("owned audit sink lock")
+            .iter()
+            .map(|event| format!("{:?}", event.kind))
+            .collect()
     }
 }
 impl SafeAuditEventSink for AuditSink {
@@ -112,17 +143,27 @@ async fn main() -> Result<()> {
     context.clear_sql_logs();
     context.ensure_schema().await?;
     let seeded = audit.count();
+    let seeded_total = audit.total();
     context.clear_sql_logs();
     context.ensure_schema().await?;
     println!(
         "ORDER_RUST_READINESS_RESULT {}",
         json!({
-            "firstAudits":seeded,"secondTotalAudits":audit.count(),"secondEnsureSql":safe_sql(&context)
+            "firstMutationAudits":seeded,"secondMutationAudits":audit.count(),
+            "allEventKinds":audit.kinds(),"secondEnsureSql":safe_sql(&context)
         })
     );
     require(
         audit.count() == seeded,
         "Repeated readiness duplicated a seed audit",
+    )?;
+    require(
+        context.sql_logs().is_empty(),
+        "Repeated readiness executed mutation SQL",
+    )?;
+    require(
+        audit.only_schema_verified_since(seeded_total),
+        "Repeated readiness emitted a non-verification event",
     )?;
     context.disable_sql_log();
     let value = match args[2].as_str() {
