@@ -1,0 +1,29 @@
+2026-12-09T20:31:36.368Z [TeaQL][school-env][INFO] runtime.start runtime=python
+  TeaQL runtime started
+2026-12-09T20:31:36.378Z [TeaQL][school-env][INFO] operation.success runtime=python
+  TeaQL operation success
+  category="PROVIDER"
+  operation="DatabaseKind.Sqlite.query"
+  outcome="success"
+2026-12-09T20:31:36.380Z [TeaQL][school-env][INFO] sql.select runtime=python
+  TeaQL SQL execution
+  affected_rows=null
+  audit_reason=null
+  category="SQL"
+  comment="Look up the diagnostic school with a private address binding"
+  duration_ms=1.382
+  log_mode="masked"
+  omission_reason=null
+  outcome="success"
+  purpose="Verify declared private bindings stay outside public diagnostics"
+  result_count=1
+  sql:
+    -- TeaQL MASKED; NOT REPLAYABLE
+    SELECT id, version, name FROM school_data WHERE ((version >= 1) AND (address = 'TE*************************************9C' /* masked */)) ORDER BY id ASC LIMIT 2
+  trace_chain=["TraceNode(entity_type='', entity_id=None, comment='Verify declared private bindings stay outside public diagnostics', kind='purpose', name='School')","TraceNode(entity_type='', entity_id=None, comment='Look up the diagnostic school with a private address binding', kind='comment', name='School')"]
+  trace_path=["TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='School')","TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='School')","TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')","TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"]
+2026-12-09T20:31:36.380Z [TeaQL][school-env][INFO] operation.success runtime=python
+  TeaQL operation success
+  category="QUERY"
+  operation="School.list"
+  outcome="success"

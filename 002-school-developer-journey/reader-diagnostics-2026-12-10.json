@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "command": "python3 verify_diagnostics.py --report .case-runs/diagnostics-first.json",
+  "source_commit": "fcdb8f6a5e42e1f1656f7e2723999aabe713b941",
+  "executed_guide_sha256": "6847a6331489a62eb3d5fa6666f93133913c0a2678acbc4acc3c41341388d6d4",
+  "primary_receipt_sha256": "c964a3f23640a6c5854c3c77f983b69d62b7c93c538cbd6d9a6b33a4cbd78d0b",
+  "native_business_processes": 5,
+  "independent_oracle_processes": 3,
+  "primary_and_reader_same_execution": true,
+  "actor": {
+    "agent": "codex",
+    "agent_version": "0.172.0",
+    "llm_provider": "openai",
+    "llm_model": "gpt-6.1-sol"
+  },
+  "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+  "modeled_operations": 20,
+  "scope": "Literal documented runner under actual host context, public Python0.7.0/SQLite; one final execution, not two native runs"
+}
