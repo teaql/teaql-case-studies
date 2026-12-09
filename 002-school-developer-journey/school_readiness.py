@@ -101,6 +101,11 @@ async def run(options):
                         'Observe actual ordinary reads without DDL')
                 if options.phase != 'create-business':
                     require(trace.kinds()['mutations'] == 0, 'Ordinary read must not mutate persistence')
+        except Exception as error:
+            print('SCHOOL_READINESS_FAILURE '+json.dumps({'phase': options.phase,
+                'errorType': type(error).__name__, 'diagnostic': str(error),
+                'sql': trace.sql, 'kinds': trace.kinds(), 'audits': audit.count}, sort_keys=True), flush=True)
+            raise
         finally:
             try:
                 events.append('provider-close-start'); await service.close(); events.append('provider-close-finished')
