@@ -23,16 +23,21 @@ def verify(options, report, evidence):
         run('seed',[python,CASE/'order_app.py','--database',database,'--fixture',CASE/'graph-fixture.json','--phase','seed'])
         before=check(database,'seed',fixture)
         require(len(before['orders'])==5 and len(before['items'])==7,'Require multiple parents and null/zero controls')
-        report['cases']=[]
+        report['cases']=[];failures=[]
         for phase in ('deep','top','n-plus-one','statistics','grouped','facets','deep-restart'):
             actual='deep' if phase=='deep-restart' else phase
-            output=run(phase,[python,*(['-O'] if phase=='deep-restart' else []),
-                CASE/'order_graph_queries.py','--database',database,'--phase',actual])
-            values=[json.loads(line.removeprefix('ORDER_GRAPH_QUERY_RESULT ')) for line in output.splitlines()
-                if line.startswith('ORDER_GRAPH_QUERY_RESULT ')]
-            require(len(values)==1 and values[0]['status']=='PASS','Require exactly one actual native task result')
-            report['cases'].append({'phase':phase,'value':values[0]['value']})
+            try:
+                output=run(phase,[python,*(['-O'] if phase=='deep-restart' else []),
+                    CASE/'order_graph_queries.py','--database',database,'--phase',actual])
+                values=[json.loads(line.removeprefix('ORDER_GRAPH_QUERY_RESULT ')) for line in output.splitlines()
+                    if line.startswith('ORDER_GRAPH_QUERY_RESULT ')]
+                require(len(values)==1 and values[0]['status']=='PASS','Require exactly one actual native task result')
+                report['cases'].append({'phase':phase,'status':'PASS','value':values[0]['value']})
+            except RuntimeError as error:
+                failures.append(phase)
+                report['cases'].append({'phase':phase,'status':'FAIL','diagnostic':str(error)})
             require(check(database,'seed',fixture)==before,'Read changed stored values in the complete graph')
+        require(not failures,'Native phases failed (original diagnostics retained): '+', '.join(failures))
         # Derive the amount grouping independently from retained SQLite rows, not app output.
         with sqlite3.connect(database.as_uri()+'?mode=ro',uri=True) as connection:
             grouped=[dict(zip(['buyer','amount','orders'],row)) for row in connection.execute(

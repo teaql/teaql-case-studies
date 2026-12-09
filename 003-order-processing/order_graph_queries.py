@@ -93,7 +93,8 @@ async def n_plus_one(context):
     batch_sql=safe_reads(context)
     count=lambda entries:sum('FROM order_status_data' in entry['sql'] for entry in entries)
     require(repeated==names==['Draft']*5,'Both reads must return the same five status values')
-    require(count(loop_sql)==5 and count(batch_sql)==1,'Require actual repeated versus batched target SELECTs')
+    require(count(loop_sql)==5 and count(batch_sql)==1,
+        'Require actual repeated versus batched target SELECTs: '+json.dumps({'loop':loop_sql,'batch':batch_sql},sort_keys=True))
     return {'statusNames':names,'applicationLoopTargetSelects':5,'generatedBatchTargetSelects':1,
         'applicationLoopSql':loop_sql,'generatedBatchSql':batch_sql,
         'scope':'Application-owned repeated forward lookups; not runtime-managed SQLite per-parent TopN probes'}
