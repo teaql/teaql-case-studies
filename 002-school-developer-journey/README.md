@@ -13,6 +13,8 @@ Then follow [the real local OpenTelemetry path](opentelemetry.md) to receive the
 same School operation's traces, logs and metrics with the optional module.
 [Correct its address and regenerate](growth.md), then explore the
 [focused first-task lessons](fundamentals.md).
+[Normalize and validate a School](rules.md), then use structured field errors
+in English and Chinese.
 
 ## Design
 
@@ -86,6 +88,15 @@ zero diagnostics and both libraries retain 22 unchanged original files. The
 same application hashes work before and after generation. This does not test
 an existing database migration. Required-field and generic-model failures remain
 in their separate development report.
+
+The [registered-rule receipt](verification-2026-12-09.rules.json) verifies a
+real application Fix before a read-only custom Checker, preserved generated
+required-name validation, rejected capacity edits before SQL/audit, and stable
+field/rule identities across English and Chinese presentation. Independent SQL
+retains the normalized School at capacity 800/version 1; all 22 generated files
+are unchanged. The public Assist registration gap and Chinese field-label
+fallback remain explicit in [the tutorial](rules.md). Cross-field rules are not
+qualified by this run.
 
 ## Scope and limitations
 

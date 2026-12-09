@@ -1,0 +1,16 @@
+{
+  "status": "FAIL",
+  "sourceReceipt": "school-rules-001.json",
+  "source_sha256": {
+    "school_app.py": "24feb2c778e613f57346f11d1184aeebdb2872ce31feeee0324eca0ed05d38d8",
+    "school_rules.py": "12e2bec74e10c1bd235439ef7779aad9af7da46c42757db139f6fe09b9badd0b",
+    "school-fixture.json": "0ca01db749c5bedbbbb2a7ec6f2ed1fb2710275f5fb124e25a7d840aa413429c",
+    "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df",
+    "verify.py": "e86f78531856194dc2a9fb199bd7198ff7466ab8982a491434e7643423c9d538",
+    "verify_rules.py": "b02d50bb8a485c45100e56d2da4831b9efd3e46b1bd4514a30450cccabdb222b",
+    "framework-rules-source.json": "43b2e6b9e5eb7aecb8b0b3127a4b1e0961bf6547b910c11d6fba20771564a7b6"
+  },
+  "error": "native-rules failed (1):\nTeaQL telemetry: supported, disabled. Enable full masked diagnostics with TEAQL_TELEMETRY_ENABLED=true TEAQL_TELEMETRY_SERVICE_NAME=<application-name> TEAQL_TELEMETRY_OTLP_ENDPOINT=<collector-url>\nTeaQL mutation policy warning code=MUTATION-POLICY-001 request_key=Platform.saveGraph source=generated_default approval=not_applicable\nTeaQL mutation policy warning code=MUTATION-POLICY-001 request_key=SchoolType.saveGraph source=generated_default approval=not_applicable\nTeaQL mutation policy warning code=MUTATION-POLICY-001 request_key=School.saveGraph source=generated_default approval=not_applicable\nCHECKER_MESSAGE_LABEL_FALLBACK\nCHECKER_MESSAGE_LABEL_FALLBACK\nTraceback (most recent call last):\n  File \"/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_rules.py\", line 136, in <module>\n    p=argparse.ArgumentParser(description=__doc__);p.add_argument(\"--database\",type=Path,required=True);p.add_argument(\"--catalog\",type=Path,required=True);p.add_argument(\"--fixture\",type=Path,default=Path(__file__).with_name(\"school-fixture.json\"));asyncio.run(run(p.parse_args()))\n  File \"/usr/lib/python3.10/asyncio/runners.py\", line 44, in run\n    return loop.run_until_complete(main)\n  File \"/usr/lib/python3.10/asyncio/base_events.py\", line 649, in run_until_complete\n    return future.result()\n  File \"/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_rules.py\", line 124, in run\n    raise RuntimeError(\"Replacing generated checks allowed an empty required name\")\nRuntimeError: Replacing generated checks allowed an empty required name\n",
+  "runtimeBehavior": "With the current model, empty text is a present string. The test incorrectly expected required to mean non-empty. The registered base checker was still present.",
+  "repair": "Submit actual None for the non-null required-name control; preserve the specific required-rule, zero mutation SQL and zero committed-audit assertions. Record field-presence flags and measure the successful audit count. Original failed receipt/DB/diagnostics remain unchanged."
+}

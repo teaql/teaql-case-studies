@@ -1,0 +1,187 @@
+{
+  "status": "PASS",
+  "scope": "Literal rules.md command run after writing the tutorial, fresh public consumer; independent complete SQL and preserved generated files from actual runner",
+  "guide_sha256": "1b971f577d3b33ee8ecd26d3b03fef0448b0a76aced60c637f1087fa24a9e0c3",
+  "command": "python3 verify_rules.py --report .case-runs/rules-first.json",
+  "observed_at": "2026-12-09T13:27:26.688710+00:00",
+  "raw_report_sha256": "d405a4c3176a5b4210015f9f8ce0bfb3b6787a72025a0f47217f41729b51a282",
+  "source_sha256": {
+    "school_app.py": "24feb2c778e613f57346f11d1184aeebdb2872ce31feeee0324eca0ed05d38d8",
+    "school_rules.py": "2f2af3c3f5a54c0dba918fee73d1265335606d83585fd21a62090aae53791661",
+    "school-fixture.json": "0ca01db749c5bedbbbb2a7ec6f2ed1fb2710275f5fb124e25a7d840aa413429c",
+    "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df",
+    "verify.py": "e86f78531856194dc2a9fb199bd7198ff7466ab8982a491434e7643423c9d538",
+    "verify_rules.py": "b02d50bb8a485c45100e56d2da4831b9efd3e46b1bd4514a30450cccabdb222b",
+    "framework-rules-source.json": "43b2e6b9e5eb7aecb8b0b3127a4b1e0961bf6547b910c11d6fba20771564a7b6"
+  },
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "runtime": {
+    "version": "0.7.0",
+    "direct_url": null
+  },
+  "generated_files_unchanged": 22,
+  "independent_sql": [
+    [
+      1,
+      1,
+      1001,
+      "Riverside Primary School",
+      "12 River Road, Springfield",
+      "1995-09-01",
+      800,
+      1,
+      1
+    ]
+  ],
+  "business": {
+    "allRuleEvents": [
+      {
+        "afterName": "Riverside Primary School",
+        "beforeName": "  Riverside   Primary   School  ",
+        "nameSupplied": true,
+        "stage": "app-fix"
+      },
+      {
+        "capacity": 800,
+        "capacitySupplied": true,
+        "nameSupplied": true,
+        "observedName": "Riverside Primary School",
+        "readOnly": true,
+        "stage": "app-check"
+      },
+      {
+        "afterName": null,
+        "beforeName": null,
+        "nameSupplied": false,
+        "stage": "app-fix"
+      },
+      {
+        "capacity": 2000,
+        "capacitySupplied": true,
+        "nameSupplied": false,
+        "observedName": null,
+        "readOnly": true,
+        "stage": "app-check"
+      },
+      {
+        "afterName": null,
+        "beforeName": null,
+        "nameSupplied": false,
+        "stage": "app-fix"
+      },
+      {
+        "capacity": 2000,
+        "capacitySupplied": true,
+        "nameSupplied": false,
+        "observedName": null,
+        "readOnly": true,
+        "stage": "app-check"
+      },
+      {
+        "afterName": null,
+        "beforeName": null,
+        "nameSupplied": true,
+        "stage": "app-fix"
+      },
+      {
+        "capacity": null,
+        "capacitySupplied": false,
+        "nameSupplied": true,
+        "observedName": null,
+        "readOnly": true,
+        "stage": "app-check"
+      }
+    ],
+    "generatedRequiredRulePreserved": {
+      "committedAudits": 0,
+      "mutationSql": 0,
+      "ruleIds": [
+        "required"
+      ]
+    },
+    "localeViolations": [
+      {
+        "committedAudits": 0,
+        "locale": "en",
+        "message": "Check failed: The student capacity must not exceed 1000.",
+        "mutationSql": 0,
+        "ruleIds": [
+          "max"
+        ],
+        "wire": [
+          {
+            "entityType": "School",
+            "inputValue": 2000,
+            "instancePath": "/studentCapacity",
+            "location": [
+              {
+                "kind": "property",
+                "name": "student_capacity"
+              }
+            ],
+            "message": "The student capacity must not exceed 1000.",
+            "ruleId": "max",
+            "systemValue": 1000
+          }
+        ]
+      },
+      {
+        "committedAudits": 0,
+        "locale": "zh-CN",
+        "message": "Check failed: student capacity不得大于1000。",
+        "mutationSql": 0,
+        "ruleIds": [
+          "max"
+        ],
+        "wire": [
+          {
+            "entityType": "School",
+            "inputValue": 2000,
+            "instancePath": "/studentCapacity",
+            "location": [
+              {
+                "kind": "property",
+                "name": "student_capacity"
+              }
+            ],
+            "message": "student capacity不得大于1000。",
+            "ruleId": "max",
+            "systemValue": 1000
+          }
+        ]
+      }
+    ],
+    "orderedPositiveEvents": [
+      {
+        "afterName": "Riverside Primary School",
+        "beforeName": "  Riverside   Primary   School  ",
+        "nameSupplied": true,
+        "stage": "app-fix"
+      },
+      {
+        "capacity": 800,
+        "capacitySupplied": true,
+        "nameSupplied": true,
+        "observedName": "Riverside Primary School",
+        "readOnly": true,
+        "stage": "app-check"
+      }
+    ],
+    "repeatSeedAudits": 0,
+    "school": {
+      "address": "12 River Road, Springfield",
+      "id": 1,
+      "name": "Riverside Primary School",
+      "student_capacity": 800
+    },
+    "status": "PASS",
+    "successfulSchoolAudits": 1,
+    "unsupportedLocalePreserved": "zh-CN"
+  },
+  "scratch_removed": true,
+  "scratch_bytes_removed": 80601127
+}
