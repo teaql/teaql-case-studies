@@ -1,0 +1,40 @@
+# 004 — Order change delivery
+
+**Status: planned.** This directory reserves the source home for the video
+companion project; it contains no application implementation or passing run.
+See the [series delivery register](../video-series-deliverables.json).
+
+## Problem and source
+
+After an Order commits, a consumer needs its facts despite publisher restarts,
+retries and initial synchronization. This is a synthetic delivery scenario.
+
+## Design
+
+TF-089–091 examine the difference between an in-memory callback and durable
+capture, ordered dispatch/Inbox handling and snapshot plus tail recovery. The
+case must identify the actual transaction boundary, durable state and receiver
+application semantics before claiming reliability.
+
+## Run
+
+**Not runnable yet.** Review the public Java 6.4.0 and Rust 8.3.1 SQLite source
+identified by the video planning inputs, then select and run the exact released
+consumer profile. Keep the complete model, editable producer/consumer code,
+fixtures, pinned packages and bounded runner here. A source implementation is
+not automatically a passing published-package consumer.
+
+## Verification results
+
+**Planned; no execution receipt.** Required evidence includes committed capture,
+restart/retry, duplicate delivery, receiver state and recovery from a snapshot
+boundary. Exercise a failed delivery and document its relation to the committed
+business result. Report ordering/deduplication within the demonstrated scope;
+do not claim universal exactly-once processing.
+
+## Scope and limitations
+
+No provider, transport, cloud service or runtime parity is established here.
+Protected field reveal, governed export, incremental aggregation and Workbench
+review videos remain design discussions; they are not executable deliverables
+of this planned case. The engineering name stays `teaql-harness-workbench`.
