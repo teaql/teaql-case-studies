@@ -16,6 +16,19 @@ from cache_lock_recipe import (cached_school_view,remember_school_view,forget_sc
     try_school_lock,release_school_lock,require_remote_lock_provider)
 
 
+def scoped_cache_key(context,application,school_id):
+    scope=context.require_resource('trusted_tenant')
+    require(isinstance(scope,str)and bool(scope.strip()),'Trusted cache scope must be configured')
+    if type(school_id)is not int or school_id<=0:raise ValueError('school_id must be a positive integer')
+    return json.dumps([application,scope,'School',school_id],separators=(',',':'))
+
+
+def lookup_cached_school(context,application,payload):
+    if type(payload)is not dict or set(payload)!={'school_id'}:
+        raise ValueError('Only school_id is accepted; scope and cache key belong to startup')
+    return cached_school_view(context,scoped_cache_key(context,application,payload['school_id']))
+
+
 async def child_process(options,key,lock_key):
     argv=[sys.executable,'-O',str(Path(__file__).resolve()),'--database',str(options.database),
         '--phase','child','--key',key,'--lock-key',lock_key]
@@ -35,9 +48,11 @@ async def run(options,trace):
     config=json.loads(Path(__file__).with_name('cache-lock-fixture.json').read_text())
     updated={**fixture,'student_capacity':config['updated_capacity']}
     context,service,audit=create_context(options.database);telemetry=context.runtime_telemetry()
-    peer=UserContext.new();prefix='case002:'+str(uuid4());keys=[];locks=[];result={'phase':options.phase};cleanup=[]
+    context.insert_resource('trusted_tenant',config['trusted_scope'])
+    peer=UserContext.new().insert_resource('trusted_tenant',config['trusted_scope'])
+    prefix='case002:'+str(uuid4());keys=[];locks=[];result={'phase':options.phase};cleanup=[]
     def key(label):
-        value=prefix+':'+label;keys.append(value);return value
+        value=scoped_cache_key(context,prefix,1)+':'+label;keys.append(value);return value
     try:
         if options.phase=='create':
             await context.ensure_schema();await context.ensure_schema();await create_school(context,fixture)
@@ -50,9 +65,24 @@ async def run(options,trace):
             finally:release_school_lock(context,options.lock_key)
             require(audit.count==0 and trace.kinds()=={'ddl':0,'mutations':0,'selects':1},'Child performs one real bounded read only')
         elif options.phase=='cache':
-            view=await read_school(context,fixture);cache_key=key('school:1');remember_school_view(context,cache_key,view,None)
-            start=(trace.connections,len(trace.sql));hit=cached_school_view(peer,cache_key)
+            view=await read_school(context,fixture);cache_key=scoped_cache_key(context,prefix,view['id']);keys.append(cache_key)
+            remember_school_view(context,cache_key,view,None)
+            start=(trace.connections,len(trace.sql));hit=lookup_cached_school(peer,prefix,{'school_id':view['id']})
             require(hit==view,'Different contexts in one process share the cache namespace')
+            other=UserContext.new().insert_resource('trusted_tenant',config['other_scope'])
+            require(scoped_cache_key(other,prefix,view['id'])!=cache_key and lookup_cached_school(other,prefix,{'school_id':view['id']})is None,
+                'The application adapter binds cache lookup to the trusted context scope')
+            require(cached_school_view(other,cache_key)==view,'Raw process cache does not enforce tenant authorization')
+            rejected=[]
+            for label,payload in [('scope',{'school_id':1,'trusted_tenant':config['trusted_scope']}),
+                ('raw-key',{'school_id':1,'key':cache_key}),('bool-id',{'school_id':True}),('text-id',{'school_id':'1'})]:
+                try:lookup_cached_school(other,prefix,payload)
+                except ValueError:rejected.append(label)
+                else:raise RuntimeError('Client cache governance accepted: '+label)
+            try:lookup_cached_school(UserContext.new(),prefix,{'school_id':1})
+            except Exception as error:
+                require(str(error)=='Resource trusted_tenant not found','Exact missing trusted scope diagnostic');rejected.append('missing-trusted-scope')
+            else:raise RuntimeError('Cache lookup accepted missing trusted scope')
             hit['student_capacity']=7;require(cached_school_view(context,cache_key)==view,'Application helper copies mutable cached views')
             require(context.get_from_local_cache(cache_key,list)is None,'Wrong expected type is a cache miss')
             require((trace.connections,len(trace.sql))==start,'Memory hits/type checks cannot open SQLite or issue SQL')
@@ -79,7 +109,8 @@ async def run(options,trace):
             require(cached_school_view(peer,ttl_key)is None,'Positive-second TTL expires')
             require(all(cached_school_view(peer,k)==fresh for k in [zero_key,default_key,negative_key]),'Unset and non-positive TTL do not expire automatically')
             require((trace.connections,len(trace.sql))==start,'TTL/cache operations do not query SQL')
-            result.update(cached_capacity=stale['student_capacity'],persisted_capacity=fresh['student_capacity'],refreshed_capacity=cached_school_view(peer,cache_key)['student_capacity'],same_process_shared=True,mutable_view_copied=True,type_mismatch_is_miss=True,cache_hits_sql_free=True,invalidation_sql_free=True,ttl_sql_free=True,ttl_elapsed_seconds=time.monotonic()-before,positive_ttl_expired=True,nonpositive_ttl_retained=True,child=child)
+            result.update(cache_key_trusted_scope=True,other_scope_miss=True,raw_cross_scope_read_possible=True,scope_rejections=rejected,
+                cached_capacity=stale['student_capacity'],persisted_capacity=fresh['student_capacity'],refreshed_capacity=cached_school_view(peer,cache_key)['student_capacity'],same_process_shared=True,mutable_view_copied=True,type_mismatch_is_miss=True,cache_hits_sql_free=True,invalidation_sql_free=True,ttl_sql_free=True,ttl_elapsed_seconds=time.monotonic()-before,positive_ttl_expired=True,nonpositive_ttl_retained=True,child=child)
         elif options.phase=='locks':
             local_key=prefix+':ownership';lease_key=prefix+':lease';locks.extend([local_key,lease_key])
             require(try_school_lock(context,local_key,0,0),'Initial actual local acquisition')

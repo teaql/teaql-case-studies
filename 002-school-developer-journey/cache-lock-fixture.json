@@ -4,5 +4,7 @@
   "ttl_wait_seconds": 1.15,
   "lock_wait_millis": 80,
   "lock_expire_millis": 180,
-  "lock_expire_wait_seconds": 0.22
+  "lock_expire_wait_seconds": 0.22,
+  "trusted_scope": "campus-north",
+  "other_scope": "campus-south"
 }

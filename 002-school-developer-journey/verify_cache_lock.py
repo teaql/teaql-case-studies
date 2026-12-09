@@ -35,6 +35,9 @@ def verify(options,report,evidence):
                 actual=check(database,phase!='create');p['independent_after'][phase]=actual;p['cases'].append(result)
                 if phase=='cache':
                     require(result['cached_capacity']==800 and result['persisted_capacity']==result['refreshed_capacity']==900,'Actual stale view and confirmed refresh')
+                    require(result['cache_key_trusted_scope']and result['other_scope_miss']and result['raw_cross_scope_read_possible']
+                        and result['scope_rejections']==['scope','raw-key','bool-id','text-id','missing-trusted-scope'],
+                        'Trusted scoped adapter versus ungoverned raw cache; five fail-closed input/setup guards')
                     child=result['child'];require(child['phase']=='child'and child['status']=='PASS'and child['parent_cache_visible']is False and child['same_local_lock_acquired']is True and child['school']['student_capacity']==900 and child['cleanup']==['provider-closed','telemetry-stopped']and child['committed_audits']==0,'Real child process has separate memory and reads the committed update')
                 if phase in ['locks','read']:require(actual==p['independent_after']['cache'],'Local locks/fresh read cannot alter full schema, allocator or domain state')
                 if phase=='locks':require(result['driver_connections']==result['driver_statements']==0 and result['missing_remote_provider_guard']=='REJECTED'and result['unconfigured_remote_fallback']is True and result['remote_exclusion_qualified']is False,'Zero-SQL local primitives and fail-closed remote guard, no fake distributed claim')
