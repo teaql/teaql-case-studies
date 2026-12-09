@@ -1,0 +1,23 @@
+{
+  "status": "MISSING_ASSIST",
+  "affected_episode": "TF-030",
+  "scope": "Aggregate-only projection setup, not a global goal blocker",
+  "entity": "customer_order",
+  "action": "query",
+  "fields": [
+    "buyer_reference",
+    "currency_code",
+    "total_minor"
+  ],
+  "public_generator": "20261203.115143 / f8e3f230",
+  "published_runtime": "PyPI teaql 0.7.0",
+  "responses_sha256": {
+    "python-assist-query-customer_order.log": "b49272148ff01eff92c9b814c2d0d4833b51bf9cc2fd27fcc9c900b0cfeeb553",
+    "python-assist-query-customer_order.total_minor.log": "e2f86e0a04648d3c47f369fa2dfb9f00d237e5de86bd0f6e530795cb8cd2d7bd"
+  },
+  "buyer_field_sha256": "991a6bc13212f7ed20b4cbe1f912a8c3258228f95386b8d8774bc623fe566ba4",
+  "native_failure_receipt": "order-graph-third.json retained in the task evidence",
+  "native_diagnostic": "Raw grouped rows include auto-selected id/version and both canonical group key and its alias; exact three-column native shape assertion fails. Actual source/model/SDK hashes and full SQL remain in the failed receipt.",
+  "missing_recipe": "Current entity and used-field Assist disclose group/aggregate methods and execute_for_rows, but not how to prepare an aggregate-only projection without inherited entity identity/version. Do not infer a grouped row is a real entity.",
+  "next": "Source-rendered Assist candidate using the exact published runtime SelectQuery projection protocol; validate unchanged public SDK/runtime and preserve strict native/business shape checks. No generated domain library source inspection or modification."
+}

@@ -6,6 +6,7 @@ from pathlib import Path
 from E import E
 from Q import Q
 from order_app import create_context, require
+from order_aggregate_projection import prepare_customer_orders_aggregate
 
 
 def safe_reads(context):
@@ -133,17 +134,26 @@ async def relation_statistics(context):
 
 async def grouped_amounts(context):
     context.enable_select_sql_log()
-    rows=await (Q.customer_orders_minimal().with_currency_code_is('USD')
-        .group_by_buyer_reference_as('buyer').sum_total_minor_as('amount').count_as('orders')
+    request=(Q.customer_orders_minimal().with_currency_code_is('USD')
+        .group_by_buyer_reference().sum_total_minor_as('amount').count_as('orders')
         .order_by_buyer_reference_ascending().limit(10)
-        .comment('Group the USD fixture Orders by buyer before computing SUM and count')
+        .comment('Group the USD fixture Orders by buyer before computing SUM and count'))
+    rows=await (prepare_customer_orders_aggregate(request)
         .purpose('Summarize a declared currency population without mixing monetary units').execute_for_rows(context))
-    actual=[dict(row) for row in rows]
+    native=[dict(row) for row in rows]
+    require(native==[{'buyer_reference':'BUYER-A','amount':7700,'orders':2},
+        {'buyer_reference':'BUYER-B','amount':3850,'orders':2},{'buyer_reference':'BUYER-C','amount':0,'orders':1}],
+        'Aggregate-only native rows must have exactly canonical group key and aggregate aliases: '+json.dumps(native))
+    actual=[{'buyer':row['buyer_reference'],'amount':row['amount'],'orders':row['orders']} for row in native]
     require(actual==[{'buyer':'BUYER-A','amount':7700,'orders':2},
         {'buyer':'BUYER-B','amount':3850,'orders':2},{'buyer':'BUYER-C','amount':0,'orders':1}],
-        'Native grouped rows must preserve buyer/amount/orders aliases and numeric zero: '+
+        'Business grouped rows must preserve buyer/amount/orders values and numeric zero: '+
         json.dumps({'rows':actual,'sql':safe_reads(context)},sort_keys=True))
-    return {'currency':'USD','rows':actual,'sql':safe_reads(context)}
+    sql=safe_reads(context)
+    require(sql[0]['sql'].split(' FROM ',1)[0]==
+        'SELECT buyer_reference, SUM(total_minor) AS amount, COUNT(id) AS orders',
+        'Aggregate SELECT must not contain arbitrary entity ID/version')
+    return {'currency':'USD','rows':actual,'nativeRows':native,'sql':sql}
 
 
 async def facets(context):

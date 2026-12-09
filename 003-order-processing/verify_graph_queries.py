@@ -12,7 +12,9 @@ from verify import CASE, SOURCES, sha
 from check_database import check, require
 
 PROFILE_SOURCES=[*SOURCES,'native_consumer.py','graph_consumer.py','graph-fixture.json',
-    'order_graph_queries.py','verify_graph_queries.py']
+    'order_graph_queries.py','verify_graph_queries.py','order_query_guards.py',
+    'order_aggregate_projection.py','aggregate-assist-customer-order.md','aggregate-assist-source.json',
+    'missing-assist-aggregate-2026-12-10.json']
 
 
 def verify(options, report, evidence):
@@ -38,6 +40,13 @@ def verify(options, report, evidence):
                 report['cases'].append({'phase':phase,'status':'FAIL','diagnostic':str(error)})
             require(check(database,'seed',fixture)==before,'Read changed stored values in the complete graph')
         require(not failures,'Native phases failed (original diagnostics retained): '+', '.join(failures))
+        output=run('query-guards',[python,'-O',CASE/'order_query_guards.py','--database',database])
+        guards=[json.loads(line.removeprefix('ORDER_QUERY_GUARDS_RESULT ')) for line in output.splitlines()
+            if line.startswith('ORDER_QUERY_GUARDS_RESULT ')]
+        require(len(guards)==1 and guards[0]['status']=='PASS' and len(guards[0]['cases'])==4,
+            'Require four real query guard rejections')
+        report['query_guards']=guards[0]['cases'];report['native_processes']=9
+        require(check(database,'seed',fixture)==before,'Rejected query changed the complete stored graph')
         # Derive the amount grouping independently from retained SQLite rows, not app output.
         with sqlite3.connect(database.as_uri()+'?mode=ro',uri=True) as connection:
             grouped=[dict(zip(['buyer','amount','orders'],row)) for row in connection.execute(
