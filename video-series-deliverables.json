@@ -332,17 +332,17 @@
     {
       "episode_id": "TF-037",
       "case_id": "003",
-      "status": "example-verified",
-      "tutorial_path": "003-order-processing/workflow.md",
-      "tutorial_status": "verified-first-task",
-      "verification_receipt": "003-order-processing/verification-2026-12-09.json"
+      "status": "planned",
+      "tutorial_path": "003-order-processing/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-038",
       "case_id": "003",
-      "status": "planned",
-      "tutorial_path": "003-order-processing/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "003-order-processing/workflow.md",
+      "tutorial_status": "verified-first-task",
+      "verification_receipt": "003-order-processing/verification-2026-12-09.json"
     },
     {
       "episode_id": "TF-039",
@@ -764,5 +764,14 @@
       "verification_receipt": "002-school-developer-journey/verification-2026-12-09.json"
     }
   ],
-  "ownershipRule": "Every companion tutorial text and its model, editable application, fixtures, dependencies, runner and receipts belong together in the numbered case. Conformance owns video production planning/visuals; the website links the case. Design-only text has a case owner but promises no runnable implementation."
+  "ownershipRule": "Every companion tutorial text and its model, editable application, fixtures, dependencies, runner and receipts belong together in the numbered case. Conformance owns video production planning/visuals; the website links the case. Design-only text has a case owner but promises no runnable implementation.",
+  "mappingCorrections": [
+    {
+      "date": "2026-12-09",
+      "episode": "TF-038",
+      "task": "Composed atomic Order graph save and rollback",
+      "correction": "The prior tutorial/register labeled this TF-037. TF-037 remains the original deleted-record recovery topic, not a verified capability of this native receipt. Episode IDs and original catalogue subjects are unchanged.",
+      "nativeEvidenceUnchanged": true
+    }
+  ]
 }

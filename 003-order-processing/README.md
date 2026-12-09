@@ -68,7 +68,7 @@ warnings remain; this is not production authorization approval.
 
 ## Scope and limitations
 
-This first task does not qualify aggregates, Facets, retained-ID paging, deeper
+This first task does not qualify deletion/recovery, aggregates, Facets, retained-ID paging, deeper
 relations, cross-save transactions, tenant policy, another runtime/provider or
 network endpoints. Those episode assignments require their own affected runs.
 TF-094 is a design-only incremental-aggregation discussion. A successful composed
