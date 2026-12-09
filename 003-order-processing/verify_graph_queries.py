@@ -19,6 +19,14 @@ PROFILE_SOURCES=[*SOURCES,'native_consumer.py','graph_consumer.py','graph-fixtur
 
 def verify(options, report, evidence):
     fixture=json.loads((CASE/'graph-fixture.json').read_text())
+    authority=json.loads((CASE/'aggregate-assist-source.json').read_text())
+    rendered=(CASE/'aggregate-assist-customer-order.md').read_text()
+    require(authority['status']=='source-rendered-candidate-not-deployed' and
+        sha(CASE/'aggregate-assist-customer-order.md')==authority['rendered_customer_order_sha256'],
+        'Preserve the aggregate Assist candidate/source distinction')
+    recipe=(CASE/'order_aggregate_projection.py').read_text().split('\n',1)[1].strip()
+    require(recipe in rendered,'Application aggregate preparation must match retained Assist exactly')
+    report['aggregate_assist_authority']=authority
     with graph_consumer(options,report,evidence,PROFILE_SOURCES) as (python,run):
         run('compile',[python,'-m','py_compile',CASE/'order_graph_queries.py'])
         database=evidence/'order.sqlite'
