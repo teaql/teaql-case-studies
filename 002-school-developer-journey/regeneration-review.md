@@ -5,14 +5,14 @@ the actual application before accepting the replacement. Also exercise the new
 field: unchanged old code compiling is only part of the task.
 
 This tutorial uses the original School model and its optional-website extension
-with public TeaQL Python0.7.0 on Linux/Python3.10/SQLite. Both databases are fresh;
+with public TeaQL Python 0.7.0 on Linux/Python 3.10/SQLite. Both databases are fresh;
 this is regeneration/API compatibility, not an existing-database migration.
 Start with the [complete first application](quick-start.md) and
 [existing-row address correction](growth.md).
 
 ## Run the complete review
 
-Install Python3.10 with venv support and cargo-teaql2.0.14 as in the quick start.
+Install Python 3.10 with venv support and cargo-teaql 2.0.14 as in the quick start.
 Use the current [TeaQL Agent Kit](https://github.com/teaql/teaql-agent-kit).
 From a workspace containing your cloned `teaql-case-studies`, install the kit
 once if you do not already have it:
@@ -34,7 +34,7 @@ python3 verify_regeneration.py --report .case-runs/regeneration-first.json
 The runner copies each complete committed model into its own temporary project,
 captures current caller metadata, stamps before every model operation, evaluates,
 generates an advertised application target, reads its instructions and requests
-progressive Assist. It installs the pinned public runtime and matches all92
+progressive Assist. It installs the pinned public runtime and matches all 92
 runtime Python modules to the exact public wheel. It then compiles and runs the
 business tasks and independent database oracles. Temporary consumers/venvs are
 removed after their children exit; reports, evaluated/submitted model copies,
@@ -43,8 +43,8 @@ The committed model fixtures and original generated files are not modified.
 
 ## 1. Review the intended model change — TF-048
 
-[model.xml](model.xml) is version1.0.0. [model-growth.xml](model-growth.xml)
-is version1.0.1 and adds this concrete optional attribute on School:
+[model.xml](model.xml) is version 1.0.0. [model-growth.xml](model-growth.xml)
+is version 1.0.1 and adds this concrete optional attribute on School:
 
 ```xml
 website="https://school.example.org?"
@@ -58,14 +58,14 @@ removed address and required-instead-of-optional website. These are local
 intent controls, not fabricated Generation Service evaluator diagnostics.
 
 The actual submitted models both evaluate with zero errors, warnings and
-suggestions. Model version1.0.1 does not upgrade runtime0.7.0. The representative
+suggestions. Model version 1.0.1 does not upgrade runtime 0.7.0. The representative
 website literal does not assign a business default: the initial new column
 really contains SQL NULL.
 
 ## 2. Inspect changed output without discovering APIs from source
 
 The runner fingerprints generated files before any application execution and
-again afterward. Each library retains all22 original file bytes during its
+again afterward. Each library retains all 22 original file bytes during its
 own task. Comparing the two generated inventories reports these nine changed
 outputs in the recorded run:
 
@@ -105,8 +105,8 @@ school.update_address(address)
 await school.audit_as(reason).save(context)
 ```
 
-After the edit, independent SQL finds School ID1/version2 at
-`18 River Road, Springfield`, capacity800, with the same classification and
+After the edit, independent SQL finds School ID 1/version 2 at
+`18 River Road, Springfield`, capacity 800, with the same classification and
 Platform references. It checks every domain column, schema object and allocator
 row after each phase; rejected/read-only phases preserve complete snapshots,
 including timestamps. The two fresh profiles have equivalent established
@@ -125,7 +125,7 @@ await entity.audit_as('Adopt the reviewed School website after additive model re
 ```
 
 A separate bounded minimal query explicitly calls `select_website()`. The
-observed value is `https://riverside.example.org`, identity1/version3. The real
+observed value is `https://riverside.example.org`, identity 1/version 3. The real
 mutation SQL assigns website under `WHERE id = ? AND version = ?`, affects one
 row and delivers one committed audit. Independent SQL verifies that all other
 business fields, seeds, schema and allocator state remain intact.
@@ -142,9 +142,11 @@ verifies the newly adopted API.
 before every evaluate/generation/Assist call. Every stamp is checked against
 fresh actual-host discovery. A detected actor change triggers evaluation again
 before the next generation or Assist operation. The model UUID and parent UUID
-must survive every operation.
+must survive every operation. The recorded run uses a stable caller; the
+mid-run actor-switch/re-evaluation path is implemented but is not exercised
+by this receipt.
 
-The recorded pair has25 fresh capture/stamp pairs, all belonging to the actual
+The recorded pair has 25 fresh capture/stamp pairs, all belonging to the actual
 current Codex session and the same continuing model UUID. `agent`,
 `agent_version`, `llm_provider`, `llm_model` and `skill_version` are recorded from
 discovery, including explicit `unknown` when unavailable. Never copy a plausible
@@ -169,7 +171,7 @@ the actual native results above supply that separate evidence.
 The [primary receipt](verification-2026-12-10.regeneration.json) retains exact
 source/runtime/service/Assist/fingerprint identities and twelve actual business
 processes. Seven independent optimized-Python oracle processes include four
-corrupted-copy rejections, each retaining its original exit1. The
+corrupted-copy rejections, each retaining its original exit 1. The
 [literal reader receipt](reader-regeneration-2026-12-10.json) identifies the
 same final execution, not another counted run.
 

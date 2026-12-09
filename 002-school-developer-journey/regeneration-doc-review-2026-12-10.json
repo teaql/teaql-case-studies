@@ -1,0 +1,10 @@
+{
+  "scope": "Documentation copy edit and explicit stable-caller qualification only; no new native execution",
+  "before_guide_sha256": "251477474c37601589c58960e55ddcaac8662d29f77360509c210c06ed276241",
+  "after_guide_sha256": "62bc8ecabc1863bca7b11ba39e72b99ee26b90128a340d0092ba9b673d64ba33",
+  "executed_guide_case_source": "2e9f3cfdb0102df601e16accbfe73cc65d1ce22f",
+  "commands_and_code_examples_byte_identical": true,
+  "receipt": "verification-2026-12-10.regeneration.json",
+  "limitation": "Mid-run actor-switch/re-evaluation implemented but not exercised by stable-caller receipt",
+  "preservation": "Original primary/reader/provenance/data receipts remain unchanged; dated video/evidence pins the actually executed source/guide."
+}
