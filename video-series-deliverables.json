@@ -33,13 +33,16 @@
       "id": "003",
       "path": "003-order-processing",
       "title": "Order processing",
-      "status": "planned",
+      "status": "verified-first-task",
       "scope": "Read an Order graph, compute summaries and verify audited edits, conflicts and atomic transactions.",
-      "profile": "Choose and pin the public runtime/provider from the executed task; no profile newly qualified.",
+      "profile": "Executed public Python 0.7.0 / Python 3.10.12 / Linux / SQLite; other profiles unverified",
       "tutorial_documents": [
-        "README.md"
+        "README.md",
+        "workflow.md"
       ],
-      "tutorial_status": "planned"
+      "tutorial_status": "verified-first-task",
+      "verified_scope": "Eight first-flow operations and two real version-guarded conflict/rollback controls; 12 native processes including bootstrap and fixture seed; no aggregate/paging/tenant qualification",
+      "verification_receipt": "003-order-processing/verification-2026-12-09.json"
     },
     {
       "id": "004",
@@ -241,9 +244,10 @@
     {
       "episode_id": "TF-025",
       "case_id": "003",
-      "status": "planned",
-      "tutorial_path": "003-order-processing/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "003-order-processing/workflow.md",
+      "tutorial_status": "verified-first-task",
+      "verification_receipt": "003-order-processing/verification-2026-12-09.json"
     },
     {
       "episode_id": "TF-026",
@@ -297,23 +301,26 @@
     {
       "episode_id": "TF-033",
       "case_id": "003",
-      "status": "planned",
-      "tutorial_path": "003-order-processing/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "003-order-processing/workflow.md",
+      "tutorial_status": "verified-first-task",
+      "verification_receipt": "003-order-processing/verification-2026-12-09.json"
     },
     {
       "episode_id": "TF-034",
       "case_id": "003",
-      "status": "planned",
-      "tutorial_path": "003-order-processing/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "003-order-processing/workflow.md",
+      "tutorial_status": "verified-first-task",
+      "verification_receipt": "003-order-processing/verification-2026-12-09.json"
     },
     {
       "episode_id": "TF-035",
       "case_id": "003",
-      "status": "planned",
-      "tutorial_path": "003-order-processing/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "003-order-processing/workflow.md",
+      "tutorial_status": "verified-first-task",
+      "verification_receipt": "003-order-processing/verification-2026-12-09.json"
     },
     {
       "episode_id": "TF-036",
@@ -325,9 +332,10 @@
     {
       "episode_id": "TF-037",
       "case_id": "003",
-      "status": "planned",
-      "tutorial_path": "003-order-processing/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "003-order-processing/workflow.md",
+      "tutorial_status": "verified-first-task",
+      "verification_receipt": "003-order-processing/verification-2026-12-09.json"
     },
     {
       "episode_id": "TF-038",

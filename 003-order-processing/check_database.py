@@ -1,5 +1,5 @@
 """Independent read-only SQLite acceptance; all checks survive python -O."""
-from datetime import datetime
+from datetime import datetime, timezone
 from decimal import Decimal
 import json
 from pathlib import Path
@@ -55,8 +55,9 @@ def check(database, phase, fixture):
     require(all(any(order["id"]==item["customer_order"] for order in orders) for item in items),"Orphan item")
     for row in roots+orders+items:
         for field in ["create_time","update_time"]:
-            require(isinstance(row[field],str) and bool(row[field]),"Missing timestamp")
-            datetime.fromisoformat(row[field].replace("Z","+00:00"))
+            require(type(row[field]) is int and row[field] > 0,"Expected the published SQLite Unix-millisecond timestamp")
+            datetime.fromtimestamp(row[field] / 1000, tz=timezone.utc)
+        require(row["create_time"] <= row["update_time"], "Timestamp order")
     return {"roots":roots,"statuses":statuses,"orders":orders,"items":items}
 
 

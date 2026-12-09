@@ -46,11 +46,11 @@ def verify(options,report,evidence):
             tree=ET.parse(model)
             for key in ['agent','agent_version','llm_provider','llm_model','skill_version']:tree.getroot().set(key,'unknown')
             tree.write(model,encoding='utf-8',xml_declaration=True)
-        def run(label,argv,cwd=scratch):
+        def run(label,argv,cwd=scratch,allowed=(0,)):
             argv=[str(v) for v in argv];start=time.monotonic();r=subprocess.run(argv,cwd=cwd,env=env,text=True,capture_output=True,timeout=300)
             output=r.stdout+r.stderr;log=evidence/(label+'.log');log.write_text(output)
             report['commands'].append({'step':label,'argv':argv,'exit_code':r.returncode,'seconds':round(time.monotonic()-start,3),'log_sha256':sha(log)})
-            require(r.returncode==0,label+' failed:\n'+output);print('PASS '+label,flush=True);return r.stdout
+            require(r.returncode in allowed,label+' failed:\n'+output);print('PASS '+label,flush=True);return r.stdout
         def teaql(label,action,extra=()):
             if skill:run('stamp-'+label,[sys.executable,Path(skill)/'scripts/model_provenance.py','stamp','--input',model])
             return run(label,[cli,'--endpoint-prefix','https://api.teaql.io/latest/','--input',model,action,*extra])
@@ -93,6 +93,12 @@ def verify(options,report,evidence):
         execute('rollback-probe',rollback);report['rollback_snapshot']=check(rollback,'rollback-probe',fixture)
         # Read-only oracle must retain its checks when Python optimization is enabled.
         for path,phase in [(db,'edited'),(stale,'stale-order'),(rollback,'rollback-probe')]:run('oracle-optimized-'+phase,[sys.executable,'-O',CASE/'check_database.py',path,phase])
+        damaged=evidence/'corrupted-order.sqlite';clone(db,damaged)
+        with sqlite3.connect(damaged) as writer:
+            writer.execute("UPDATE order_item_data SET quantity=quantity+1 WHERE sku_code='SKU-NOTEBOOK' AND customer_order=(SELECT id FROM customer_order_data WHERE order_number='ORD-2026-1001')")
+        run('oracle-negative-optimized',[sys.executable,'-O',CASE/'check_database.py',damaged,'edited'],allowed=(1,))
+        require('Item quantity' in (evidence/'oracle-negative-optimized.log').read_text(),'Damaged fixture must fail its precise independent quantity check')
+        report['negative_oracle']={'exit_code':1,'python_optimized':True,'diagnostic':'Item quantity','original_databases_preserved':True}
         changed=[name for name,digest in original.items() if not (app/name).is_file() or sha(app/name)!=digest]
         require(not changed,'Generated files changed: '+str(changed));report['generated_files_unchanged']=len(original)
         require(len(report['cases'])==12,'All native business processes must complete');report['native_processes']=12

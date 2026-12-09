@@ -1,43 +1,76 @@
 # 003 — Order processing
 
-**Status: planned.** This directory reserves the source home for the video
-companion project; it contains no application implementation or passing run.
-See the [series delivery register](../video-series-deliverables.json).
-
 ## Problem and source
 
-An application must show an Order and its lines, change a quantity or total,
-reject stale edits and preserve atomicity. This is a synthetic business scenario.
+An application reads a complete Order and its lines, changes a quantity and total,
+rejects a stale edit and preserves the independently committed winner. This is a
+synthetic business scenario. Start with the [complete task tutorial](workflow.md).
+Model, application, fixture, oracle, runner and receipt belong to this numbered
+case; video production stays in Conformance.
+
+The [source provenance](source-provenance.json) identifies the historical synthetic
+inputs used as a template. This case has its own stable model UUID and a fresh
+public-package run. Historical School/Order receipts were not moved or relabeled.
 
 ## Design
 
-Keep the full Order model, application-owned actions, fixtures and independent
-expected state together. Reuse one implementation for graph/aggregate and
-transaction lessons rather than making a disconnected project per short video.
-TF-025–040 are the initial episode assignments.
+[model.xml](model.xml) defines Commerce Platform, complete Order Status constants,
+Customer Order and Order Item. [fixture.json](fixture.json) contains three Orders
+with two lines each and distinct note value/NULL/empty states. The owned
+[application](order_app.py) uses current Assist-derived graph creation/queries and
+one audited root save for a composed edit. Money is integer USD cents, with
+application-owned validation and arithmetic.
 
-This README owns the corresponding tutorial text alongside the future model,
-application, fixtures, runner and receipts. TF-094 is an additional design-only
-incremental-aggregation discussion; it does not promise an implemented feature.
+The [read-only independent oracle](check_database.py) checks every fixture value,
+relations, counts, versions, totals and timestamp carriers, including winners and
+rollback. Rejected operations compare complete stored snapshots. Safe conflict
+SQL evidence retains parameterized statements and affected counts, without raw
+parameters. Generated domain-library files remain unchanged.
 
 ## Run
 
-**Not runnable yet.** Select the concrete published runtime/provider and retain
-its generator, manifest and toolchain identities when implementing. Add model,
-editable application source, fixture inputs, pinned dependencies and a standalone
-runner here. Discover exact generated APIs with Assist rather than translations
-from another runtime. The website repository must not be a build dependency.
+Prerequisites: Python with venv/pip, cargo-teaql 2.0.14, network for the public
+generator/package index and the current Agent Kit for an agent-driven run.
+
+```sh
+python3 003-order-processing/verify.py --report /path/to/new-order-run.json
+```
+
+See the tutorial for one-time setup, an editable workspace, actual commands and
+expected results. Every run uses a fresh temporary consumer/venv and retains its
+DBs, model and complete diagnostics beside the report. Temporary build/dependency
+outputs are removed on success/failure; earlier receipts cannot be overwritten.
 
 ## Verification results
 
-**Planned; no execution receipt.** Require complete graph reads, selected fields,
-bounded pages, useful summaries, audited edits and readback, stale-edit conflict
-and rollback/atomicity checks. Include independent stored-state checks and keep
-failures. Existing historical School/Order reports are dated inputs, not this
-case's new qualification.
+The [2026-12-09 execution](verification-2026-12-09.json) uses **published TeaQL
+Python 0.7.0 / Python 3.10.12 / Linux / file SQLite**. Model evaluation is 0/0/0;
+all 24 original generated files remain byte-identical. Twelve real native
+processes cover two setup operations, eight first-flow operations and two
+additional conflict controls:
+
+- Complete three-Order/six-item graph and loaded note value/NULL/empty/NotLoaded.
+- Audited notebook edit, complete total recomputation and optimized new-process read.
+- Five invalid quantities rejected through the actual business entry point.
+- Stale Order's real zero-row version-guarded UPDATE, preserving the winner.
+- Successful root UPDATE followed by zero-row stale child UPDATE, full rollback
+  and zero committed audits from that failed graph.
+
+Independent SQL validates all paths; three oracle runs also pass under `python -O`. A
+deliberately corrupted item quantity is independently rejected under optimization;
+the damaged copy and diagnostic are retained.
+[Earlier timestamp-oracle](development-oracle-2026-12-09.json) and
+[model-evaluation](development-model-2026-12-09.md) failures are retained.
+A [fresh editable-workspace reader run](reader-walkthrough-2026-12-09.json) also
+executes 20 tutorial commands, retains all 24 generated file hashes, reads total
+5100 in a new process and passes independent optimized SQL. Temporary consumer cleanup is confirmed. Generated-default mutation policy
+warnings remain; this is not production authorization approval.
 
 ## Scope and limitations
 
-No runtime/provider is currently qualified for this new case. Transaction owners,
-load-state rules and aggregate lineage must follow the actual selected runtime.
-A case directory or available package is not an executed business demonstration.
+This first task does not qualify aggregates, Facets, retained-ID paging, deeper
+relations, cross-save transactions, tenant policy, another runtime/provider or
+network endpoints. Those episode assignments require their own affected runs.
+TF-094 is a design-only incremental-aggregation discussion. A successful composed
+graph save here does not prove every transaction or delivery mode. See the
+[series delivery register](../video-series-deliverables.json).

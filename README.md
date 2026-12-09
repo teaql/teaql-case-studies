@@ -7,6 +7,7 @@ checks, and recorded results. Start with the case closest to your problem.
 | --- | --- | --- | --- |
 | 001 | [Parent-confirmed school RSVP](001-parent-confirmed-rsvp/) | How can an agent import a school event while leaving attendance confirmation to a parent? | TeaQL Python 0.7.0 + SQLite; 10/10 scenarios on 2026-12-07; [results](001-parent-confirmed-rsvp/README.md#verification-results) |
 | 002 | [School developer journey](002-school-developer-journey/) | How do I generate a School app, save a record and query it back in a new process? | TeaQL Python 0.7.0 + SQLite on Linux/Python 3.10.12; 7/7 core scenarios, 8 telemetry configuration/business cases and 10 growth process tasks on 2026-12-09; [tutorial](002-school-developer-journey/quick-start.md) · [receipt](002-school-developer-journey/verification-2026-12-09.json) |
+| 003 | [Order processing](003-order-processing/) | How can I edit a complete Order graph and reject stale work? | Public TeaQL Python 0.7.0 / Linux / SQLite; 8 first-flow tasks + 2 conflict controls, with independent SQL and real rollback on 2026-12-09; [tutorial](003-order-processing/workflow.md) · [receipt](003-order-processing/verification-2026-12-09.json) |
 
 ## Planned video companion projects
 
@@ -19,12 +20,11 @@ links that canonical tutorial. Do not keep a second authoritative tutorial or
 application in a video folder.
 
 The [delivery register](video-series-deliverables.json) assigns all 97 planned
-videos. Four design-only subjects promise no runnable application. Case 002 now includes its verified first Python/SQLite tutorial. The remaining
+videos. Four design-only subjects promise no runnable application. Cases 002 and 003 include their verified first Python/SQLite tutorials. The remaining
 case directories below are **planning briefs, not completed or runnable cases**:
 
 | ID | Planned case | Intended task | State |
 | --- | --- | --- | --- |
-| 003 | [Order processing](003-order-processing/) | Graph reads, summaries, audited edits and transactions | Planned; no implementation or execution receipt |
 | 004 | [Order change delivery](004-order-change-delivery/) | Durable capture, delivery retries and snapshot/tail recovery | Planned; no implementation or execution receipt |
 
 The [TF-000 quick-start tutorial](002-school-developer-journey/quick-start.md)
