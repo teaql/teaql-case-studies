@@ -42,13 +42,16 @@
       "tutorial_documents": [
         "README.md",
         "workflow.md",
-        "deletion.md"
+        "deletion.md",
+        "child-deletion.md"
       ],
       "tutorial_status": "verified-first-task",
       "verified_scope": "Eight first-flow operations and two real version-guarded conflict/rollback controls; 12 native processes including bootstrap and fixture seed; no aggregate/paging/tenant qualification",
       "verification_receipt": "003-order-processing/verification-2026-12-09.json",
       "deletion_receipt": "003-order-processing/verification-2026-12-09.deletion.json",
-      "deletion_scope": "Public Python 0.7.0 / Linux / SQLite; mark-only no-write, audited soft deletion, deleted population readback, rejected stale live update, full independent stored-state comparison; no recovery qualification"
+      "deletion_scope": "Public Python 0.7.0 / Linux / SQLite; mark-only no-write, audited soft deletion, deleted population readback, rejected stale live update, full independent stored-state comparison; no recovery qualification",
+      "child_deletion_receipt": "003-order-processing/verification-2026-12-09.child-deletion.json",
+      "child_deletion_scope": "Public Python 0.7.0 / Linux / SQLite; list-removal save and mark-only preserve all storage; explicit child mark + composed save changes only child version, independent full-table checks and fresh-process live/deleted visibility; no recovery/cascade qualification"
     },
     {
       "id": "004",
@@ -332,10 +335,10 @@
       "episode_id": "TF-036",
       "case_id": "003",
       "status": "example-verified",
-      "tutorial_path": "003-order-processing/deletion.md",
+      "tutorial_path": "003-order-processing/child-deletion.md",
       "tutorial_status": "verified",
-      "verification_receipt": "003-order-processing/verification-2026-12-09.deletion.json",
-      "qualification": "Public Python 0.7.0 / Linux / SQLite; mark-only no-write, audited soft deletion, deleted population readback, rejected stale live update, full independent stored-state comparison; no recovery qualification"
+      "verification_receipt": "003-order-processing/verification-2026-12-09.child-deletion.json",
+      "qualification": "Public Python 0.7.0 / Linux / SQLite; list-removal save and mark-only preserve all storage; explicit child mark + composed save changes only child version, independent full-table checks and fresh-process live/deleted visibility; no recovery/cascade qualification"
     },
     {
       "episode_id": "TF-037",

@@ -78,3 +78,9 @@ graph save here does not prove every transaction or delivery mode. See the
 ## Audited soft deletion
 
 [Delete a loaded Order by saving intent](deletion.md). The [separate native receipt](verification-2026-12-09.deletion.json) verifies live/tombstone visibility, mark-only and blank-audit controls, a stale live-copy zero-row UPDATE, new-process readback, all physical rows retained and 24 original generated files unchanged. Public Python 0.7.0 / Linux / SQLite only; recovery remains unverified because current public Assist lacks its recipe.
+
+## List removal versus child deletion intent
+
+[Compare the three operations](child-deletion.md): remove a child from memory and save, mark it without saving, then mark it and save the composed root. The [separate child receipt](verification-2026-12-09.child-deletion.json) runs six native processes, independent complete four-table comparisons after every business phase, fresh-process live/deleted reads, and 24 unchanged generated files. This is the full TF-036 list question; the root-deletion continuation above retains its separate narrower scope.
+
+The [literal child tutorial rerun](reader-child-deletion-2026-12-09.json) separately repeats the comparison in another fresh published-package consumer.

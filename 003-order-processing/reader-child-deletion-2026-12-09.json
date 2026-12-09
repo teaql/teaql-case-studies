@@ -1,0 +1,110 @@
+{
+  "status": "PASS",
+  "scope": "Literal child-deletion.md command: fresh public consumer and six native processes with independent four-table checks after each business phase",
+  "guide_sha256": "00a8edc725f881f02031817be3e561c7cf43eaee95e003682b222a276c0015bc",
+  "command": "python3 verify_child_deletion.py --report .case-runs/child-deletion-first.json",
+  "observed_at": "2026-12-09T13:46:19.663251+00:00",
+  "runtime": {
+    "version": "0.7.0",
+    "direct_url": null
+  },
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "source_sha256": {
+    "order_app.py": "86b25ff22e05d942f81e4f3c444df0ee6d48b2e715bd5835b7f97098209721f2",
+    "check_database.py": "de79f76bc0ddb3518e0a37158447437a9597d07ae41d39489fa47ebc20621b62",
+    "verify.py": "a7d7be85e8daee1609003f48ed618de39d1bf2c8b9cbc3011b0bcae5579f7a80",
+    "fixture.json": "b0180ff77b66ad175309c4b02e18f4b84227ed624dd952b5edd0058eaf7ecf32",
+    "expectations.json": "178cbb90fe28f013c976dab49a4d180e13e9adea72693c25f5dd77ccf638e461",
+    "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df",
+    "verify_deletion.py": "1b70a0a6240e324b818c4308157817b68191cd173c0750ceda19e54304a06af4",
+    "native_consumer.py": "2c38a21c88f3559bec52a6da94b1f8d0261b847785222aae945f2321f8af440c",
+    "order_child_deletion.py": "c3142ffc4025f22282bd85df9236d3daaf7e7a562a48fc82f550b776cae2a6c0",
+    "verify_child_deletion.py": "34b85689ca08cbb6997f23d1bd79d3a8bc8bb421e8160a5a5d66bad14c955c1c"
+  },
+  "generated_files_unchanged": 24,
+  "native_phases": [
+    "remove-only",
+    "mark-only",
+    "save-child",
+    "restart"
+  ],
+  "cases": [
+    {
+      "phase": "remove-only",
+      "status": "PASS",
+      "value": {
+        "committedAudits": 0,
+        "memoryItems": 1,
+        "mutationSql": 0,
+        "removedFromMemory": {
+          "id": 1,
+          "sku": "SKU-NOTEBOOK",
+          "version": 1
+        }
+      }
+    },
+    {
+      "phase": "mark-only",
+      "status": "PASS",
+      "value": {
+        "committedAudits": 0,
+        "marked": {
+          "id": 1,
+          "sku": "SKU-NOTEBOOK",
+          "version": 1
+        },
+        "mutationSql": 0
+      }
+    },
+    {
+      "phase": "save-child",
+      "status": "PASS",
+      "value": {
+        "before": {
+          "id": 1,
+          "sku": "SKU-NOTEBOOK",
+          "version": 1
+        },
+        "committedAudits": 1,
+        "mutationEvidence": [
+          {
+            "affectedRows": 1,
+            "parameterCount": 3,
+            "sql": "UPDATE order_item_data SET version = ? WHERE id = ? AND version = ?",
+            "traceChain": [],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='mutation', kind='operation', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='entity', name='OrderItem')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='delete')"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "phase": "restart",
+      "status": "PASS",
+      "value": {
+        "liveItems": [
+          {
+            "id": 2,
+            "sku": "SKU-PEN",
+            "version": 1
+          }
+        ],
+        "tombstone": {
+          "id": 1,
+          "sku": "SKU-NOTEBOOK",
+          "version": -2
+        }
+      }
+    }
+  ],
+  "scratch_removed": true,
+  "scratch_bytes_removed": 81244246
+}
