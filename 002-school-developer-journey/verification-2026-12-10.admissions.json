@@ -1,0 +1,2423 @@
+{
+  "status": "PASS",
+  "observed_at": "2026-12-09T18:57:59.055279+00:00",
+  "commands": [
+    {
+      "step": "client",
+      "argv": [
+        "cargo-teaql",
+        "--version"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "6c3907288560e18263c4c3ecd19e193f622b41aa37492c666e3f21f5f0cbf7f2"
+    },
+    {
+      "step": "deployed-components",
+      "argv": [
+        "cargo-teaql",
+        "version"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "8f9e41affb8e4df3381b5471363f7ca938dd8e0f1b08c30a25e55a45f2190394"
+    },
+    {
+      "step": "stamp-evaluate",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "70a8163551ca7d40b4634cf8524cec8fae71a50838a3f1622f8fdff34980686f"
+    },
+    {
+      "step": "evaluate",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml",
+        "evaluate"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "95dc2705daa82441574248fd4338c0dc1383f4b837d71cc6847ec9f619f5a636"
+    },
+    {
+      "step": "stamp-generate",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "2525ee2a62e313134612676db78744d69dd35cd525ccb5a28dce347c1ba86901"
+    },
+    {
+      "step": "generate",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml",
+        "python-app-console",
+        "--output",
+        "/tmp/teaql-school-admissions-ft1s2vnu/python-app-console"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "b13ce1d4d8b33a1433a819ff7c6fc9977c9662c36129634feb06c591b01d0fb0"
+    },
+    {
+      "step": "stamp-assist-ensure-schema",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "2525ee2a62e313134612676db78744d69dd35cd525ccb5a28dce347c1ba86901"
+    },
+    {
+      "step": "assist-ensure-schema",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml",
+        "python-assist-ensure-schema"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "d115321f78c6e6edfc16896a18e597e1a9552dfa09215b2c5853f1ab01ecc280"
+    },
+    {
+      "step": "stamp-assist-write-school",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "2525ee2a62e313134612676db78744d69dd35cd525ccb5a28dce347c1ba86901"
+    },
+    {
+      "step": "assist-write-school",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml",
+        "python-assist-write/school"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "c42adbd77961a20661ce5a69a657b4da416a0a1cf79553b014faaf07d8fee0f0"
+    },
+    {
+      "step": "stamp-assist-query-school",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "2525ee2a62e313134612676db78744d69dd35cd525ccb5a28dce347c1ba86901"
+    },
+    {
+      "step": "assist-query-school",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml",
+        "python-assist-query/school"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "8c5c21fa1303b44cecdd9933a560adf70bf6ed38fc651bf3a3865e715768dedc"
+    },
+    {
+      "step": "stamp-assist-expression-school",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "2525ee2a62e313134612676db78744d69dd35cd525ccb5a28dce347c1ba86901"
+    },
+    {
+      "step": "assist-expression-school",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml",
+        "python-assist-expression/school"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "58672ae6dba36afa93d970093b79bf184ca55a1022d149719fcd50095ee8561f"
+    },
+    {
+      "step": "stamp-assist-query-platform",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "2525ee2a62e313134612676db78744d69dd35cd525ccb5a28dce347c1ba86901"
+    },
+    {
+      "step": "assist-query-platform",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml",
+        "python-assist-query/platform"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "b828f344388572390d0a05f7590cea10efa7de3bc1a291e619cfe16040ebfb3e"
+    },
+    {
+      "step": "stamp-assist-query-platform-id",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "2525ee2a62e313134612676db78744d69dd35cd525ccb5a28dce347c1ba86901"
+    },
+    {
+      "step": "assist-query-platform-id",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml",
+        "python-assist-query/platform.id"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "d919fa98af16c3d8da085f7e41a6c030e7ee186ff30358ada1a0023afa6be4ae"
+    },
+    {
+      "step": "stamp-assist-query-school-name",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "2525ee2a62e313134612676db78744d69dd35cd525ccb5a28dce347c1ba86901"
+    },
+    {
+      "step": "assist-query-school-name",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml",
+        "python-assist-query/school.name"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "c48808747f212aa5d5353452fc54648bb7f43ae06135e947d2cb008428887719"
+    },
+    {
+      "step": "stamp-assist-query-school-address",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "2525ee2a62e313134612676db78744d69dd35cd525ccb5a28dce347c1ba86901"
+    },
+    {
+      "step": "assist-query-school-address",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml",
+        "python-assist-query/school.address"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "8e0355c2582163d4c3538d43caf19a3662dd3d5554245b27a91136ea37fae6bb"
+    },
+    {
+      "step": "stamp-assist-query-school-student_capacity",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "2525ee2a62e313134612676db78744d69dd35cd525ccb5a28dce347c1ba86901"
+    },
+    {
+      "step": "assist-query-school-student_capacity",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml",
+        "python-assist-query/school.student_capacity"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "e8f800b6c921bc66994095bc54a6170b3167901abd529cc6d88036dfde63eb44"
+    },
+    {
+      "step": "stamp-assist-query-school-id",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "2525ee2a62e313134612676db78744d69dd35cd525ccb5a28dce347c1ba86901"
+    },
+    {
+      "step": "assist-query-school-id",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml",
+        "python-assist-query/school.id"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "edf8539e6c156c60a325a81bc1aef71bb6343ecd105a4d43ef57a7b3ec8e1c60"
+    },
+    {
+      "step": "stamp-assist-query-school-version",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "2525ee2a62e313134612676db78744d69dd35cd525ccb5a28dce347c1ba86901"
+    },
+    {
+      "step": "assist-query-school-version",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml",
+        "python-assist-query/school.version"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "914d640db1409d9bfb278daf79608f73879d3a2279776ea4bd3234b0468777b6"
+    },
+    {
+      "step": "stamp-assist-query-school-active",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "2525ee2a62e313134612676db78744d69dd35cd525ccb5a28dce347c1ba86901"
+    },
+    {
+      "step": "assist-query-school-active",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml",
+        "python-assist-query/school.active"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "c1b56973dd10919ad8cf69a50178541912130ac8e68ca981f715c68b0bbe9e81"
+    },
+    {
+      "step": "stamp-assist-query-school-established_date",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "2525ee2a62e313134612676db78744d69dd35cd525ccb5a28dce347c1ba86901"
+    },
+    {
+      "step": "assist-query-school-established_date",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml",
+        "python-assist-query/school.established_date"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "8c85435b3e52b34efd301a647528306600d432cee69cfc7b5f62c83ed3297268"
+    },
+    {
+      "step": "stamp-assist-query-school-reviewed_by_reference",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "2525ee2a62e313134612676db78744d69dd35cd525ccb5a28dce347c1ba86901"
+    },
+    {
+      "step": "assist-query-school-reviewed_by_reference",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml",
+        "python-assist-query/school.reviewed_by_reference"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "143e82398f2042a8c76be2cfc90a5b050d3f48087096025d5c99be4fdeafc003"
+    },
+    {
+      "step": "stamp-assist-runtime-custom-school",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "2525ee2a62e313134612676db78744d69dd35cd525ccb5a28dce347c1ba86901"
+    },
+    {
+      "step": "assist-runtime-custom-school",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml",
+        "python-assist-runtime-custom/school"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "11538a60c093b21cec0e7bd9c9d72749f9d5ccdb808c1ec597893c460591b6f1"
+    },
+    {
+      "step": "stamp-assist-i18n-school",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "2525ee2a62e313134612676db78744d69dd35cd525ccb5a28dce347c1ba86901"
+    },
+    {
+      "step": "assist-i18n-school",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-admissions-ft1s2vnu/model.xml",
+        "python-assist-i18n/school"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "7237d3272c1392f00f7a7d8b7dcb48b54fb1176929c898cd97124c5c42218249"
+    },
+    {
+      "step": "venv",
+      "argv": [
+        "/usr/bin/python3",
+        "-m",
+        "venv",
+        "/tmp/teaql-school-admissions-ft1s2vnu/venv"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "install",
+      "argv": [
+        "/tmp/teaql-school-admissions-ft1s2vnu/venv/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "--disable-pip-version-check",
+        "--index-url",
+        "https://pypi.org/simple",
+        "-c",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/dependencies.txt",
+        "/tmp/teaql-school-admissions-ft1s2vnu/python-app-console"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "00b4955e9a37068be36c8050eb1c4d83fc8a0c07c26a2a8ffdebbf67be75614c"
+    },
+    {
+      "step": "resolved-dependencies",
+      "argv": [
+        "/tmp/teaql-school-admissions-ft1s2vnu/venv/bin/python",
+        "-m",
+        "pip",
+        "freeze"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "b8c1e66710ca949003acd8e5aaf150cf94ccbc9e867fdb3a5efc6a9f91117ab5"
+    },
+    {
+      "step": "runtime-origin",
+      "argv": [
+        "/tmp/teaql-school-admissions-ft1s2vnu/venv/bin/python",
+        "-c",
+        "import importlib.metadata as m,json;d=m.distribution('teaql');print(json.dumps({'version':d.version,'direct_url':d.read_text('direct_url.json')}))"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "67973c6ccaf218ec36a35891656fb99a16be19c237f34ff3158215f86f0cdbb2"
+    },
+    {
+      "step": "published-framework-fingerprints",
+      "argv": [
+        "/tmp/teaql-school-admissions-ft1s2vnu/venv/bin/python",
+        "-c",
+        "import importlib.metadata as m,hashlib,json;d=m.distribution('teaql');names=['teaql/runtime/context.py', 'teaql/runtime/i18n.py', 'teaql/runtime/extensions.py', 'teaql/core/value.py'];print(json.dumps({n:hashlib.sha256(d.locate_file(n).read_bytes()).hexdigest() for n in names}))"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "e11998e06d9d2e0120046213a436a533859756a2ed55e8b3e4db539c2460dd4f"
+    },
+    {
+      "step": "compile",
+      "argv": [
+        "/tmp/teaql-school-admissions-ft1s2vnu/venv/bin/python",
+        "-m",
+        "py_compile",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/admissions_rules.py",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_admissions.py",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/delta_setup.py"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "create",
+      "argv": [
+        "/tmp/teaql-school-admissions-ft1s2vnu/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_admissions.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/school-admissions-first.evidence/admissions.sqlite",
+        "--phase",
+        "create"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "f73f61ec6066970c5f89f33fe1b2231fd10716574c31f6b8b8f013bf38db37f9"
+    },
+    {
+      "step": "capacity-reject",
+      "argv": [
+        "/tmp/teaql-school-admissions-ft1s2vnu/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_admissions.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/school-admissions-first.evidence/admissions.sqlite",
+        "--phase",
+        "capacity-reject"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "fdf63d7ebc45498c2ad90fbc48e5ba8252911d5315acdce5fc87efba5c170110"
+    },
+    {
+      "step": "close",
+      "argv": [
+        "/tmp/teaql-school-admissions-ft1s2vnu/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_admissions.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/school-admissions-first.evidence/admissions.sqlite",
+        "--phase",
+        "close"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9e25bde24a58c6630e1b0442b6f994afc2ab94f694cc3546033e8aa29435c1e4"
+    },
+    {
+      "step": "zero-capacity",
+      "argv": [
+        "/tmp/teaql-school-admissions-ft1s2vnu/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_admissions.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/school-admissions-first.evidence/admissions.sqlite",
+        "--phase",
+        "zero-capacity"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "47c93410a44f21b42520556fce3bcfbb65e65aacfce896994dd9b848ddf00455"
+    },
+    {
+      "step": "reopen-reject",
+      "argv": [
+        "/tmp/teaql-school-admissions-ft1s2vnu/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_admissions.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/school-admissions-first.evidence/admissions.sqlite",
+        "--phase",
+        "reopen-reject"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "a5cd33df938d0ca11350fc6c209694f2ab9f8620e81d7ee8f371badff558779d"
+    },
+    {
+      "step": "positive-reopen",
+      "argv": [
+        "/tmp/teaql-school-admissions-ft1s2vnu/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_admissions.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/school-admissions-first.evidence/admissions.sqlite",
+        "--phase",
+        "positive-reopen"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dc6b0310f3de21aaf28ebaf1fbe9c1ea8293c38f580b8c1b4b33dc0fa18d6e9a"
+    },
+    {
+      "step": "unrelated-edit",
+      "argv": [
+        "/tmp/teaql-school-admissions-ft1s2vnu/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_admissions.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/school-admissions-first.evidence/admissions.sqlite",
+        "--phase",
+        "unrelated-edit"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "42a9e6e9094eefd90440ee343086abdf742b60a3e202da8e1a6b617e6c028677"
+    },
+    {
+      "step": "guards",
+      "argv": [
+        "/tmp/teaql-school-admissions-ft1s2vnu/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_admissions.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/school-admissions-first.evidence/admissions.sqlite",
+        "--phase",
+        "guards"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dd5a59fe6b84ce11b4e3484ff9d904543a28f0f8bec5b6577cbd963550e0bef8"
+    },
+    {
+      "step": "restart",
+      "argv": [
+        "/tmp/teaql-school-admissions-ft1s2vnu/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_admissions.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/school-admissions-first.evidence/admissions.sqlite",
+        "--phase",
+        "restart"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "ee08c21e3790d21bc406c8afc27bed2b7b696fb19401ab9417faa571ba0a7879"
+    },
+    {
+      "step": "concurrency",
+      "argv": [
+        "/tmp/teaql-school-admissions-ft1s2vnu/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_admissions.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/school-admissions-first.evidence/concurrency.sqlite",
+        "--phase",
+        "concurrency"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "2c378b166ea6f8857ca9fb026caa7318058079a769f6f03dc8ba3cdf64648b32"
+    },
+    {
+      "step": "restart-concurrency",
+      "argv": [
+        "/tmp/teaql-school-admissions-ft1s2vnu/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_admissions.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/school-admissions-first.evidence/concurrency.sqlite",
+        "--phase",
+        "restart-concurrency"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dc51fd9ce1b11ad683979c3924bc3ee7f976e823ba22bf6dca10a9d5609ab284"
+    },
+    {
+      "step": "oracle-optimized-restart",
+      "argv": [
+        "/usr/bin/python3",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/check_admissions_database.py",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/school-admissions-first.evidence/admissions.sqlite",
+        "--baseline",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/school-admissions-first.evidence/baseline.json",
+        "--phase",
+        "restart"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "a91a7ce23168689104798f54d26807667d20b4574d57ea24c7299066cd11acd8"
+    },
+    {
+      "step": "oracle-optimized-restart-concurrency",
+      "argv": [
+        "/usr/bin/python3",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/check_admissions_database.py",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/school-admissions-first.evidence/concurrency.sqlite",
+        "--baseline",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/school-admissions-first.evidence/baseline.json",
+        "--phase",
+        "restart-concurrency"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "a91a7ce23168689104798f54d26807667d20b4574d57ea24c7299066cd11acd8"
+    }
+  ],
+  "scope": "Published Python0.7.0 / Python3.10 / Linux / file SQLite; additive School1.0.3 on fresh DB, single-save owner/version-bound full validation view over real delta-only callbacks, active/capacity invariant, context-derived reviewer field, DTO/scope/base-check/NotLoaded controls and real concurrent version guard. Undeployed bundled Assist candidate; no migration, authorization or other-runtime/provider qualification.",
+  "model_scope": {
+    "version": "1.0.3",
+    "same_model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+    "database": "Fresh SQLite only; no existing-database migration qualification"
+  },
+  "assist_authority": {
+    "status": "source-rendered-candidate-not-deployed",
+    "producer_repository": "https://github.com/teaql/teaql-code-gen",
+    "producer_base": "f8e3f23020e054a72c116a4d485223589afe69eb",
+    "producer_commit": "d22c80409716cdbef8d6c1f37886732230d22656",
+    "template": "generator/src/main/resources/generator/python-assist-runtime-custom/prompt.md.stg",
+    "rendered_school_sha256": "75303fb26e71ac1f5043ba64c75ee0e026a690c395e4398a22f9e7bfc7ee87dc",
+    "runtime": "Published Python0.7.0; no source runtime override",
+    "runtime_wheel_sha256": "64dfa07435b5412ab1261a118af12b3f34c675660cf49298037230e4f4e9d3e5",
+    "scope": "Generic registered-delta Checker/Value/text derivation protocol only. Application binds same-object/version single-save view; callback updates lack identity metadata. No generic full-state/row-authorization or seven-runtime parity claim."
+  },
+  "source_sha256": {
+    "model.xml": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+    "school_app.py": "24feb2c778e613f57346f11d1184aeebdb2872ce31feeee0324eca0ed05d38d8",
+    "school-fixture.json": "0ca01db749c5bedbbbb2a7ec6f2ed1fb2710275f5fb124e25a7d840aa413429c",
+    "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df",
+    "verify.py": "e86f78531856194dc2a9fb199bd7198ff7466ab8982a491434e7643423c9d538",
+    "admissions_consumer.py": "b869ad838abb1950faca3ff291642cfd7f0f1e9fc8b161bd71d740e66b0a9e43",
+    "admissions_rules.py": "5f4cbd8a5fa21e5776ba4b20db825a8610510b91de8408f34517eaea7b8b9355",
+    "school_admissions.py": "477a671616cd126e989aab991260b93b3b99a9b022ee6920bc1702914298c38e",
+    "check_admissions_database.py": "66f5a479b1d2238a6e2eb4291b4201676b5222ebc50c3f8fe6f1b659ad537347",
+    "verify_admissions.py": "4197f5c5f70edc46e958c8b6427f57cf0b5472a682f4a054ee73fb41ec9cdba1",
+    "delta_setup.py": "2b31e702905bcea8dcaa30477a61fa05f5355a824a3a7f013693472832d48f93",
+    "delta-assist-school.md": "75303fb26e71ac1f5043ba64c75ee0e026a690c395e4398a22f9e7bfc7ee87dc",
+    "delta-assist-source.json": "6d1eba04292c3594b7a8fb384860f830fa146d06a80d10947a0021db672fba43",
+    "framework-rules-source.json": "43b2e6b9e5eb7aecb8b0b3127a4b1e0961bf6547b910c11d6fba20771564a7b6",
+    "missing-assist-admissions-2026-12-10.json": "337673a41014c5164fb0964e7c116e91907c559d6395babd0fa0052f7b70631e"
+  },
+  "model_source_sha256": "3ad611603c8ce17d09f2a63cedf8035066aa7209ab177cb299b0a39b03ce2257",
+  "profile_model": "model-admissions.xml",
+  "python": "3.10.12",
+  "deployed_components": "using https://api.teaql.io/latest/version\n\n# TeaQL Component Versions\n\n| Component | Version |\n| --- | --- |\n| **Generator Server** | `20261203.115143` |\n| **teaql-java** | `6.4.0` |\n| **teaql-rs** | `8.3.0` |\n| **teaql-golang** | `v0.7.0` |\n| **teaql-python** | `0.7.0` |\n| **teaql-dotnet** | `0.7.0` |\n| **teaql-ts** | `0.7.0` |\n\n| **teaql-swift** | `0.7.0` |\n\n### Recent Server Commits\n\n```text\nf8e3f230 [2026-12-03 11:51:33] Merge pull request #357 from teaql/codex/cpp-assist-example-style\ne28347a0 [2026-12-03 11:48:31] Align C++ Assist examples with application workflows\ncfc4b187 [2026-12-03 07:15:31] Merge pull request #356 from teaql/codex/align-assist-preview-actions\n2d1f6def [2026-12-03 07:12:51] Align Assist preview rows by action\n3f9f6550 [2026-12-03 07:07:38] Merge pull request #355 from teaql/codex/cpp-assist-before-validation\n```\n\n",
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "generated_instructions": {
+    "AGENTS.md": "# school-management-service application instructions\n\n## TeaQL workspace rules\n\n- Work in application-owned files. Keep the generated domain library read-only.\n- Discover API names and signatures through model-aware Assist only.\n  Do not read or search generated library source for API discovery. Use the\n  original evaluated KSML file or directory and its exact entity and field names.\n- Ask for the current entity and action first. Request field-level query help\n  only for the fields you use. If Assist lacks the operation, report\n  `MISSING_ASSIST` with the entity, action, and relevant field or diagnostic.\n\n```text\ncargo teaql --input [model] python-assist-[action]/[entity]\ncargo teaql --input [model] python-assist-query/[entity].[field]\ncargo teaql --input [model] python-assist-write/[entity]\n```\n\nReplace the bracketed values with the actual model path, action, entity, and\nfield. Actions include `query`, `list-page`, `write`, and `expression`.\nUse `write` for creation, updates, and soft deletion. Validate API usage by\ncompiling and testing the application.\n\n- Use the trusted `UserContext` as the only runtime argument for generated query\n  execution and saves. Resolve tenant, actor, authorization, and provider\n  resources from trusted application setup.\n- Keep queries bounded and provide a non-empty purpose and comment. Supply a\n  non-empty audit reason for writes through the API shown by Assist.\n\n## Model entities\n\n| entity-name | display-name |\n|-------------|--------------|\n| platform | Platform |\n| school_type | School Type |\n| school | School |\n\n\n## Application entry and context\n\nStart in `app/main.py`. Use `create_context()` to install the generated\nRuntime Module and configure the provider before calling `context.ensure_schema()`.\n\nEvery query is bounded and has non-blank comment and purpose. Use generated Q\nfor loading and E for loaded traversal. Load all scalar fields before mutation;\nmark_for_deletion() and save(context) the composed graph with a non-blank audit_as\nreason. Child reasons remain local; unannotated children inherit their parent.\nPublic execution accepts only UserContext. Schema changes are explicit through\ncontext.ensure_schema(), with generated bootstrap intact.\n\nVerify twice on one SQLite file without database cleanup. Use unique test labels,\nkeep generated library hashes unchanged, and retain commands, exit statuses and\nskipped/unverified checks. Local source tests do not prove a published artifact.\n\n## Optional standard telemetry\n\nSee [STANDARD_TELEMETRY.md](STANDARD_TELEMETRY.md) for the selected runtime's optional module, trusted activation variables and safe startup diagnostics.\n",
+    "README.md": "# school-management-service Python console\n\nRun `python -m app.main`. Installing the generated Runtime Module is passive;\nschema reconciliation remains an explicit application action.\nThe console main() explicitly awaits `context.ensure_schema()` after `create_context()`\nand before reporting readiness. Importing the console or calling `create_context()`\ndoes not reconcile schema.\n\n\n## Optional standard telemetry\n\nSee [STANDARD_TELEMETRY.md](STANDARD_TELEMETRY.md) for the selected runtime's optional module, trusted activation variables and safe startup diagnostics.\n",
+    "pyproject.toml": "[project]\nname = \"school-management-service-lib\"\nversion = \"1.0.0\"\ndescription = \"Generated python library\"\ndependencies = [\"teaql==0.7.0\", \"aiosqlite>=0.22.1\"]\n\n[tool.setuptools]\npy-modules = [\"Q\", \"E\", \"runtime_module\", \"generated_search_models\"]\n\n[tool.setuptools.packages.find]\nwhere = [\".\"]\ninclude = [\"models*\", \"requests*\"]\n\n[build-system]\nrequires = [\"setuptools>=42\"]\nbuild-backend = \"setuptools.build_meta\""
+  },
+  "resolved_dependencies": [
+    "aiomysql==0.3.2",
+    "aiosqlite==0.22.1",
+    "annotated-types==0.8.0",
+    "anyio==4.16.0",
+    "async-timeout==5.0.1",
+    "asyncpg==0.32.0",
+    "certifi==2026.11.20",
+    "cffi==2.1.1",
+    "cryptography==51.0.1",
+    "exceptiongroup==1.3.2",
+    "h11==0.16.0",
+    "httpcore==1.0.9",
+    "httpx==0.29.0",
+    "idna==3.21",
+    "pycparser==3.11",
+    "pydantic==2.14.4",
+    "pydantic_core==2.50.5",
+    "PyMySQL==1.2.4",
+    "school-management-service-lib @ file:///tmp/teaql-school-admissions-ft1s2vnu/python-app-console",
+    "teaql==0.7.0",
+    "typing-inspection==0.4.5",
+    "typing_extensions==4.16.0"
+  ],
+  "runtime": {
+    "version": "0.7.0",
+    "direct_url": null
+  },
+  "framework_files": {
+    "teaql/runtime/context.py": "11c4d69025dee0334067c022677e75f68101f67e42c5e17dc4bcec15202034b6",
+    "teaql/runtime/i18n.py": "0e59c43338f6b20a0e5547e1f1b03e887ad4054e89bb1c9f0ffea42afb765362",
+    "teaql/runtime/extensions.py": "a9337135ffde476c95438c10d651ef84d7554a9604da599c0316dd5665bb808e",
+    "teaql/core/value.py": "22ae8eb92ee05c7eb8ee761835fc367c3cbf4df62963581fb59387a2280fc534"
+  },
+  "cases": [
+    {
+      "events": [
+        {
+          "active": true,
+          "activeSupplied": true,
+          "baseline": null,
+          "capacity": 800,
+          "capacitySupplied": true,
+          "idSupplied": true,
+          "readOnlyCheck": true,
+          "reviewedBy": "registry-admin-7",
+          "stage": "bound-cross-check",
+          "suppliedBeforeFix": [
+            "active",
+            "address",
+            "established_date",
+            "id",
+            "name",
+            "platform",
+            "school_type",
+            "student_capacity"
+          ],
+          "versionSupplied": false
+        }
+      ],
+      "phase": "create",
+      "schoolCommittedAudits": 1,
+      "scopeReleased": true,
+      "status": "PASS",
+      "trustedActor": "registry-admin-7",
+      "value": {
+        "active": true,
+        "address": "12 River Road, Springfield",
+        "capacity": 800,
+        "id": 1,
+        "name": "Riverside Primary School",
+        "reviewedBy": "registry-admin-7",
+        "version": 1
+      }
+    },
+    {
+      "events": [
+        {
+          "active": true,
+          "activeSupplied": false,
+          "baseline": {
+            "active": true,
+            "capacity": 800,
+            "id": 1,
+            "version": 1
+          },
+          "capacity": 0,
+          "capacitySupplied": true,
+          "idSupplied": false,
+          "readOnlyCheck": true,
+          "reviewedBy": "registry-admin-9",
+          "stage": "bound-cross-check",
+          "suppliedBeforeFix": [
+            "student_capacity"
+          ],
+          "versionSupplied": false
+        }
+      ],
+      "phase": "capacity-reject",
+      "schoolCommittedAudits": 0,
+      "scopeReleased": true,
+      "status": "PASS",
+      "trustedActor": "registry-admin-9",
+      "value": {
+        "committedAudits": 0,
+        "mutationSql": 0,
+        "wire": [
+          {
+            "entityType": "School",
+            "inputValue": 0,
+            "instancePath": "/studentCapacity",
+            "location": [
+              {
+                "kind": "property",
+                "name": "student_capacity"
+              }
+            ],
+            "message": "The student capacity must be at least 1.",
+            "ruleId": "min",
+            "systemValue": 1
+          }
+        ]
+      }
+    },
+    {
+      "events": [
+        {
+          "active": false,
+          "activeSupplied": true,
+          "baseline": {
+            "active": true,
+            "capacity": 800,
+            "id": 1,
+            "version": 1
+          },
+          "capacity": 800,
+          "capacitySupplied": false,
+          "idSupplied": false,
+          "readOnlyCheck": true,
+          "reviewedBy": "registry-admin-9",
+          "stage": "bound-cross-check",
+          "suppliedBeforeFix": [
+            "active"
+          ],
+          "versionSupplied": false
+        }
+      ],
+      "phase": "close",
+      "schoolCommittedAudits": 1,
+      "scopeReleased": true,
+      "status": "PASS",
+      "trustedActor": "registry-admin-9",
+      "value": {
+        "active": false,
+        "address": "12 River Road, Springfield",
+        "capacity": 800,
+        "id": 1,
+        "name": "Riverside Primary School",
+        "reviewedBy": "registry-admin-9",
+        "version": 2
+      }
+    },
+    {
+      "events": [
+        {
+          "active": false,
+          "activeSupplied": false,
+          "baseline": {
+            "active": false,
+            "capacity": 800,
+            "id": 1,
+            "version": 2
+          },
+          "capacity": 0,
+          "capacitySupplied": true,
+          "idSupplied": false,
+          "readOnlyCheck": true,
+          "reviewedBy": "registry-admin-9",
+          "stage": "bound-cross-check",
+          "suppliedBeforeFix": [
+            "student_capacity"
+          ],
+          "versionSupplied": false
+        }
+      ],
+      "phase": "zero-capacity",
+      "schoolCommittedAudits": 1,
+      "scopeReleased": true,
+      "status": "PASS",
+      "trustedActor": "registry-admin-9",
+      "value": {
+        "active": false,
+        "address": "12 River Road, Springfield",
+        "capacity": 0,
+        "id": 1,
+        "name": "Riverside Primary School",
+        "reviewedBy": "registry-admin-9",
+        "version": 3
+      }
+    },
+    {
+      "events": [
+        {
+          "active": true,
+          "activeSupplied": true,
+          "baseline": {
+            "active": false,
+            "capacity": 0,
+            "id": 1,
+            "version": 3
+          },
+          "capacity": 0,
+          "capacitySupplied": false,
+          "idSupplied": false,
+          "readOnlyCheck": true,
+          "reviewedBy": "registry-admin-9",
+          "stage": "bound-cross-check",
+          "suppliedBeforeFix": [
+            "active"
+          ],
+          "versionSupplied": false
+        }
+      ],
+      "phase": "reopen-reject",
+      "schoolCommittedAudits": 0,
+      "scopeReleased": true,
+      "status": "PASS",
+      "trustedActor": "registry-admin-9",
+      "value": {
+        "committedAudits": 0,
+        "mutationSql": 0,
+        "wire": [
+          {
+            "entityType": "School",
+            "inputValue": 0,
+            "instancePath": "/studentCapacity",
+            "location": [
+              {
+                "kind": "property",
+                "name": "student_capacity"
+              }
+            ],
+            "message": "The student capacity must be at least 1.",
+            "ruleId": "min",
+            "systemValue": 1
+          }
+        ]
+      }
+    },
+    {
+      "events": [
+        {
+          "active": true,
+          "activeSupplied": true,
+          "baseline": {
+            "active": false,
+            "capacity": 0,
+            "id": 1,
+            "version": 3
+          },
+          "capacity": 400,
+          "capacitySupplied": true,
+          "idSupplied": false,
+          "readOnlyCheck": true,
+          "reviewedBy": "registry-admin-9",
+          "stage": "bound-cross-check",
+          "suppliedBeforeFix": [
+            "active",
+            "student_capacity"
+          ],
+          "versionSupplied": false
+        }
+      ],
+      "phase": "positive-reopen",
+      "schoolCommittedAudits": 1,
+      "scopeReleased": true,
+      "status": "PASS",
+      "trustedActor": "registry-admin-9",
+      "value": {
+        "active": true,
+        "address": "12 River Road, Springfield",
+        "capacity": 400,
+        "id": 1,
+        "name": "Riverside Primary School",
+        "reviewedBy": "registry-admin-9",
+        "version": 4
+      }
+    },
+    {
+      "events": [
+        {
+          "active": true,
+          "activeSupplied": false,
+          "baseline": {
+            "active": true,
+            "capacity": 400,
+            "id": 1,
+            "version": 4
+          },
+          "capacity": 400,
+          "capacitySupplied": false,
+          "idSupplied": false,
+          "readOnlyCheck": true,
+          "reviewedBy": "registry-admin-7",
+          "stage": "bound-cross-check",
+          "suppliedBeforeFix": [
+            "address"
+          ],
+          "versionSupplied": false
+        }
+      ],
+      "phase": "unrelated-edit",
+      "schoolCommittedAudits": 1,
+      "scopeReleased": true,
+      "status": "PASS",
+      "trustedActor": "registry-admin-7",
+      "value": {
+        "active": true,
+        "address": "18 River Road, Springfield",
+        "capacity": 400,
+        "id": 1,
+        "name": "Riverside Primary School",
+        "reviewedBy": "registry-admin-7",
+        "sql": [
+          {
+            "affectedRows": 1,
+            "parameterCount": 6,
+            "sql": "UPDATE school_data SET address = ?, update_time = ?, reviewed_by_reference = ?, version = ? WHERE id = ? AND version = ?"
+          }
+        ],
+        "version": 5
+      }
+    },
+    {
+      "events": [
+        {
+          "active": true,
+          "activeSupplied": false,
+          "baseline": {
+            "active": true,
+            "capacity": 400,
+            "id": 1,
+            "version": 5
+          },
+          "capacity": 400,
+          "capacitySupplied": false,
+          "idSupplied": false,
+          "readOnlyCheck": true,
+          "reviewedBy": "registry-admin-9",
+          "stage": "bound-cross-check",
+          "suppliedBeforeFix": [
+            "name"
+          ],
+          "versionSupplied": false
+        }
+      ],
+      "phase": "guards",
+      "schoolCommittedAudits": 0,
+      "scopeReleased": true,
+      "status": "PASS",
+      "trustedActor": "registry-admin-9",
+      "value": {
+        "controls": [
+          {
+            "audits": 0,
+            "case": "untrusted-or-invalid-input",
+            "diagnostic": "Unsupported School input",
+            "sql": 0
+          },
+          {
+            "audits": 0,
+            "case": "untrusted-or-invalid-input",
+            "diagnostic": "Unsupported School input",
+            "sql": 0
+          },
+          {
+            "audits": 0,
+            "case": "untrusted-or-invalid-input",
+            "diagnostic": "Unsupported School input",
+            "sql": 0
+          },
+          {
+            "audits": 0,
+            "case": "untrusted-or-invalid-input",
+            "diagnostic": "Unsupported School input",
+            "sql": 0
+          },
+          {
+            "audits": 0,
+            "case": "untrusted-or-invalid-input",
+            "diagnostic": "Unsupported School input",
+            "sql": 0
+          },
+          {
+            "audits": 0,
+            "case": "untrusted-or-invalid-input",
+            "diagnostic": "Unsupported School input",
+            "sql": 0
+          },
+          {
+            "audits": 0,
+            "case": "untrusted-or-invalid-input",
+            "diagnostic": "Unsupported School input",
+            "sql": 0
+          },
+          {
+            "audits": 0,
+            "case": "untrusted-or-invalid-input",
+            "diagnostic": "Unsupported School input",
+            "sql": 0
+          },
+          {
+            "audits": 0,
+            "case": "untrusted-or-invalid-input",
+            "diagnostic": "Invalid School input",
+            "sql": 0
+          },
+          {
+            "audits": 0,
+            "case": "untrusted-or-invalid-input",
+            "diagnostic": "Invalid School input",
+            "sql": 0
+          },
+          {
+            "audits": 0,
+            "case": "other-object",
+            "diagnostic": "School save scope belongs to another object",
+            "mutationSql": 0
+          },
+          {
+            "audits": 0,
+            "case": "wrong-original-version",
+            "diagnostic": "School save scope identity or original version changed",
+            "mutationSql": 0
+          },
+          {
+            "audits": 0,
+            "case": "unbound-sdk-save",
+            "diagnostic": "Bound School validation scope required",
+            "mutationSql": 0
+          },
+          {
+            "audits": 0,
+            "case": "missing-trusted-actor",
+            "diagnostic": "trusted text resource required",
+            "mutationSql": 0
+          },
+          {
+            "audits": 0,
+            "case": "closed-scope",
+            "diagnostic": "School save scope is closed",
+            "mutationSql": 0
+          },
+          {
+            "audits": 0,
+            "case": "generated-required",
+            "mutationSql": 0,
+            "rules": [
+              "required"
+            ]
+          },
+          {
+            "case": "incomplete-entity",
+            "mutationSql": 0,
+            "type": "TeaQLNotLoadedError"
+          }
+        ]
+      }
+    },
+    {
+      "events": [],
+      "phase": "restart",
+      "schoolCommittedAudits": 0,
+      "scopeReleased": true,
+      "status": "PASS",
+      "trustedActor": "registry-admin-7",
+      "value": {
+        "active": true,
+        "address": "18 River Road, Springfield",
+        "capacity": 400,
+        "id": 1,
+        "name": "Riverside Primary School",
+        "reviewedBy": "registry-admin-7",
+        "version": 5
+      }
+    },
+    {
+      "events": [
+        {
+          "active": false,
+          "activeSupplied": true,
+          "baseline": {
+            "active": true,
+            "capacity": 800,
+            "id": 1,
+            "version": 1
+          },
+          "capacity": 800,
+          "capacitySupplied": false,
+          "idSupplied": false,
+          "readOnlyCheck": true,
+          "reviewedBy": "registry-admin-9",
+          "stage": "bound-cross-check",
+          "suppliedBeforeFix": [
+            "active"
+          ],
+          "versionSupplied": false
+        },
+        {
+          "active": false,
+          "activeSupplied": false,
+          "baseline": {
+            "active": false,
+            "capacity": 800,
+            "id": 1,
+            "version": 2
+          },
+          "capacity": 0,
+          "capacitySupplied": true,
+          "idSupplied": false,
+          "readOnlyCheck": true,
+          "reviewedBy": "registry-admin-9",
+          "stage": "bound-cross-check",
+          "suppliedBeforeFix": [
+            "student_capacity"
+          ],
+          "versionSupplied": false
+        }
+      ],
+      "phase": "concurrency",
+      "schoolCommittedAudits": 1,
+      "scopeReleased": true,
+      "status": "PASS",
+      "trustedActor": "registry-admin-9",
+      "value": {
+        "committedAuditsFromFailedSave": 0,
+        "diagnostic": "Mutation provider did not return authoritative persisted state for School",
+        "sql": [
+          {
+            "affectedRows": 0,
+            "parameterCount": 6,
+            "sql": "UPDATE school_data SET student_capacity = ?, update_time = ?, reviewed_by_reference = ?, version = ? WHERE id = ? AND version = ?"
+          }
+        ],
+        "staleLogicalActive": false,
+        "staleLogicalCapacity": 0,
+        "staleOriginalVersion": 2,
+        "winner": {
+          "active": true,
+          "address": "12 River Road, Springfield",
+          "capacity": 800,
+          "id": 1,
+          "name": "Riverside Primary School",
+          "reviewedBy": "registry-admin-7",
+          "version": 3
+        }
+      }
+    },
+    {
+      "events": [],
+      "phase": "restart-concurrency",
+      "schoolCommittedAudits": 0,
+      "scopeReleased": true,
+      "status": "PASS",
+      "trustedActor": "registry-admin-9",
+      "value": {
+        "active": true,
+        "address": "12 River Road, Springfield",
+        "capacity": 800,
+        "id": 1,
+        "name": "Riverside Primary School",
+        "reviewedBy": "registry-admin-7",
+        "version": 3
+      }
+    }
+  ],
+  "independent_after": {
+    "create": {
+      "platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "base_url",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Campus Learning Platform",
+            "https://campus.example.com",
+            1796842711995,
+            1796842711995,
+            1
+          ]
+        ]
+      },
+      "school_type_data": {
+        "columns": [
+          "platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Primary",
+            "PRIMARY",
+            "1",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Secondary",
+            "SECONDARY",
+            "2",
+            1
+          ]
+        ]
+      },
+      "school_data": {
+        "columns": [
+          "id",
+          "platform",
+          "school_type",
+          "name",
+          "address",
+          "established_date",
+          "student_capacity",
+          "active",
+          "create_time",
+          "update_time",
+          "reviewed_by_reference",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "Riverside Primary School",
+            "12 River Road, Springfield",
+            "1995-09-01",
+            800,
+            1,
+            1796842712048,
+            1796842712048,
+            "registry-admin-7",
+            1
+          ]
+        ]
+      }
+    },
+    "capacity-reject": {
+      "platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "base_url",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Campus Learning Platform",
+            "https://campus.example.com",
+            1796842711995,
+            1796842711995,
+            1
+          ]
+        ]
+      },
+      "school_type_data": {
+        "columns": [
+          "platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Primary",
+            "PRIMARY",
+            "1",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Secondary",
+            "SECONDARY",
+            "2",
+            1
+          ]
+        ]
+      },
+      "school_data": {
+        "columns": [
+          "id",
+          "platform",
+          "school_type",
+          "name",
+          "address",
+          "established_date",
+          "student_capacity",
+          "active",
+          "create_time",
+          "update_time",
+          "reviewed_by_reference",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "Riverside Primary School",
+            "12 River Road, Springfield",
+            "1995-09-01",
+            800,
+            1,
+            1796842712048,
+            1796842712048,
+            "registry-admin-7",
+            1
+          ]
+        ]
+      }
+    },
+    "close": {
+      "platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "base_url",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Campus Learning Platform",
+            "https://campus.example.com",
+            1796842711995,
+            1796842711995,
+            1
+          ]
+        ]
+      },
+      "school_type_data": {
+        "columns": [
+          "platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Primary",
+            "PRIMARY",
+            "1",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Secondary",
+            "SECONDARY",
+            "2",
+            1
+          ]
+        ]
+      },
+      "school_data": {
+        "columns": [
+          "id",
+          "platform",
+          "school_type",
+          "name",
+          "address",
+          "established_date",
+          "student_capacity",
+          "active",
+          "create_time",
+          "update_time",
+          "reviewed_by_reference",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "Riverside Primary School",
+            "12 River Road, Springfield",
+            "1995-09-01",
+            800,
+            0,
+            1796842712048,
+            1796842713214,
+            "registry-admin-9",
+            2
+          ]
+        ]
+      }
+    },
+    "zero-capacity": {
+      "platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "base_url",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Campus Learning Platform",
+            "https://campus.example.com",
+            1796842711995,
+            1796842711995,
+            1
+          ]
+        ]
+      },
+      "school_type_data": {
+        "columns": [
+          "platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Primary",
+            "PRIMARY",
+            "1",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Secondary",
+            "SECONDARY",
+            "2",
+            1
+          ]
+        ]
+      },
+      "school_data": {
+        "columns": [
+          "id",
+          "platform",
+          "school_type",
+          "name",
+          "address",
+          "established_date",
+          "student_capacity",
+          "active",
+          "create_time",
+          "update_time",
+          "reviewed_by_reference",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "Riverside Primary School",
+            "12 River Road, Springfield",
+            "1995-09-01",
+            0,
+            0,
+            1796842712048,
+            1796842713797,
+            "registry-admin-9",
+            3
+          ]
+        ]
+      }
+    },
+    "reopen-reject": {
+      "platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "base_url",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Campus Learning Platform",
+            "https://campus.example.com",
+            1796842711995,
+            1796842711995,
+            1
+          ]
+        ]
+      },
+      "school_type_data": {
+        "columns": [
+          "platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Primary",
+            "PRIMARY",
+            "1",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Secondary",
+            "SECONDARY",
+            "2",
+            1
+          ]
+        ]
+      },
+      "school_data": {
+        "columns": [
+          "id",
+          "platform",
+          "school_type",
+          "name",
+          "address",
+          "established_date",
+          "student_capacity",
+          "active",
+          "create_time",
+          "update_time",
+          "reviewed_by_reference",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "Riverside Primary School",
+            "12 River Road, Springfield",
+            "1995-09-01",
+            0,
+            0,
+            1796842712048,
+            1796842713797,
+            "registry-admin-9",
+            3
+          ]
+        ]
+      }
+    },
+    "positive-reopen": {
+      "platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "base_url",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Campus Learning Platform",
+            "https://campus.example.com",
+            1796842711995,
+            1796842711995,
+            1
+          ]
+        ]
+      },
+      "school_type_data": {
+        "columns": [
+          "platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Primary",
+            "PRIMARY",
+            "1",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Secondary",
+            "SECONDARY",
+            "2",
+            1
+          ]
+        ]
+      },
+      "school_data": {
+        "columns": [
+          "id",
+          "platform",
+          "school_type",
+          "name",
+          "address",
+          "established_date",
+          "student_capacity",
+          "active",
+          "create_time",
+          "update_time",
+          "reviewed_by_reference",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "Riverside Primary School",
+            "12 River Road, Springfield",
+            "1995-09-01",
+            400,
+            1,
+            1796842712048,
+            1796842714992,
+            "registry-admin-9",
+            4
+          ]
+        ]
+      }
+    },
+    "unrelated-edit": {
+      "platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "base_url",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Campus Learning Platform",
+            "https://campus.example.com",
+            1796842711995,
+            1796842711995,
+            1
+          ]
+        ]
+      },
+      "school_type_data": {
+        "columns": [
+          "platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Primary",
+            "PRIMARY",
+            "1",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Secondary",
+            "SECONDARY",
+            "2",
+            1
+          ]
+        ]
+      },
+      "school_data": {
+        "columns": [
+          "id",
+          "platform",
+          "school_type",
+          "name",
+          "address",
+          "established_date",
+          "student_capacity",
+          "active",
+          "create_time",
+          "update_time",
+          "reviewed_by_reference",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "Riverside Primary School",
+            "18 River Road, Springfield",
+            "1995-09-01",
+            400,
+            1,
+            1796842712048,
+            1796842715595,
+            "registry-admin-7",
+            5
+          ]
+        ]
+      }
+    },
+    "guards": {
+      "platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "base_url",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Campus Learning Platform",
+            "https://campus.example.com",
+            1796842711995,
+            1796842711995,
+            1
+          ]
+        ]
+      },
+      "school_type_data": {
+        "columns": [
+          "platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Primary",
+            "PRIMARY",
+            "1",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Secondary",
+            "SECONDARY",
+            "2",
+            1
+          ]
+        ]
+      },
+      "school_data": {
+        "columns": [
+          "id",
+          "platform",
+          "school_type",
+          "name",
+          "address",
+          "established_date",
+          "student_capacity",
+          "active",
+          "create_time",
+          "update_time",
+          "reviewed_by_reference",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "Riverside Primary School",
+            "18 River Road, Springfield",
+            "1995-09-01",
+            400,
+            1,
+            1796842712048,
+            1796842715595,
+            "registry-admin-7",
+            5
+          ]
+        ]
+      }
+    },
+    "restart": {
+      "platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "base_url",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Campus Learning Platform",
+            "https://campus.example.com",
+            1796842711995,
+            1796842711995,
+            1
+          ]
+        ]
+      },
+      "school_type_data": {
+        "columns": [
+          "platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Primary",
+            "PRIMARY",
+            "1",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Secondary",
+            "SECONDARY",
+            "2",
+            1
+          ]
+        ]
+      },
+      "school_data": {
+        "columns": [
+          "id",
+          "platform",
+          "school_type",
+          "name",
+          "address",
+          "established_date",
+          "student_capacity",
+          "active",
+          "create_time",
+          "update_time",
+          "reviewed_by_reference",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "Riverside Primary School",
+            "18 River Road, Springfield",
+            "1995-09-01",
+            400,
+            1,
+            1796842712048,
+            1796842715595,
+            "registry-admin-7",
+            5
+          ]
+        ]
+      }
+    },
+    "concurrency": {
+      "platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "base_url",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Campus Learning Platform",
+            "https://campus.example.com",
+            1796842711995,
+            1796842711995,
+            1
+          ]
+        ]
+      },
+      "school_type_data": {
+        "columns": [
+          "platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Primary",
+            "PRIMARY",
+            "1",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Secondary",
+            "SECONDARY",
+            "2",
+            1
+          ]
+        ]
+      },
+      "school_data": {
+        "columns": [
+          "id",
+          "platform",
+          "school_type",
+          "name",
+          "address",
+          "established_date",
+          "student_capacity",
+          "active",
+          "create_time",
+          "update_time",
+          "reviewed_by_reference",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "Riverside Primary School",
+            "12 River Road, Springfield",
+            "1995-09-01",
+            800,
+            1,
+            1796842712048,
+            1796842717459,
+            "registry-admin-7",
+            3
+          ]
+        ]
+      }
+    },
+    "restart-concurrency": {
+      "platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "base_url",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Campus Learning Platform",
+            "https://campus.example.com",
+            1796842711995,
+            1796842711995,
+            1
+          ]
+        ]
+      },
+      "school_type_data": {
+        "columns": [
+          "platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Primary",
+            "PRIMARY",
+            "1",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Secondary",
+            "SECONDARY",
+            "2",
+            1
+          ]
+        ]
+      },
+      "school_data": {
+        "columns": [
+          "id",
+          "platform",
+          "school_type",
+          "name",
+          "address",
+          "established_date",
+          "student_capacity",
+          "active",
+          "create_time",
+          "update_time",
+          "reviewed_by_reference",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "Riverside Primary School",
+            "12 River Road, Springfield",
+            "1995-09-01",
+            800,
+            1,
+            1796842712048,
+            1796842717459,
+            "registry-admin-7",
+            3
+          ]
+        ]
+      }
+    }
+  },
+  "independent_before": {
+    "platform_data": {
+      "columns": [
+        "id",
+        "name",
+        "base_url",
+        "create_time",
+        "update_time",
+        "version"
+      ],
+      "rows": [
+        [
+          1,
+          "Campus Learning Platform",
+          "https://campus.example.com",
+          1796842711995,
+          1796842711995,
+          1
+        ]
+      ]
+    },
+    "school_type_data": {
+      "columns": [
+        "platform",
+        "id",
+        "name",
+        "code",
+        "display_order",
+        "version"
+      ],
+      "rows": [
+        [
+          1,
+          1001,
+          "Primary",
+          "PRIMARY",
+          "1",
+          1
+        ],
+        [
+          1,
+          1002,
+          "Secondary",
+          "SECONDARY",
+          "2",
+          1
+        ]
+      ]
+    },
+    "school_data": {
+      "columns": [
+        "id",
+        "platform",
+        "school_type",
+        "name",
+        "address",
+        "established_date",
+        "student_capacity",
+        "active",
+        "create_time",
+        "update_time",
+        "reviewed_by_reference",
+        "version"
+      ],
+      "rows": [
+        [
+          1,
+          1,
+          1001,
+          "Riverside Primary School",
+          "12 River Road, Springfield",
+          "1995-09-01",
+          800,
+          1,
+          1796842712048,
+          1796842712048,
+          "registry-admin-7",
+          1
+        ]
+      ]
+    }
+  },
+  "negative_oracles": [
+    {
+      "status": "PASS",
+      "diagnostic": "Admissions field mismatch: reviewed_by_reference",
+      "database_sha256": "bd712311efac6c2c2e305ed62d3dc9322858ff09f38a55aff3942653498592b5"
+    },
+    {
+      "status": "PASS",
+      "diagnostic": "Unrelated admissions domain table changed: school_type_data",
+      "database_sha256": "d357218221ece019a20282b1ea5e1f36c855ee34c10eda5a5a01181ca5000ef3"
+    }
+  ],
+  "native_processes": 11,
+  "database_sha256": {
+    "corrupted-constant.sqlite": "d357218221ece019a20282b1ea5e1f36c855ee34c10eda5a5a01181ca5000ef3",
+    "corrupted-actor.sqlite": "bd712311efac6c2c2e305ed62d3dc9322858ff09f38a55aff3942653498592b5",
+    "concurrency.sqlite": "1a6570acdec4c009ffd2681ff164248182ad5111b7c8a8c64f960bd2356f113d",
+    "admissions.sqlite": "2e3456f3d1541a8c6335adcd8a66a19b9b4f1ea1a1aa866323257d1fbee1e63e"
+  },
+  "policy_boundary": "Application-owned single-School validation/attribution; generated-default mutation policy retained, not tenant or row-authorization approval",
+  "generated_files_unchanged": 22,
+  "generated_files_changed": [],
+  "scratch_logical_bytes_before_cleanup": 80702046,
+  "scratch_removed": true
+}

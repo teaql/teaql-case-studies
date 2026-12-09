@@ -168,3 +168,22 @@ unchanged public SDK and published Python 0.7.0 runtime, with a retained
 an undeployed source candidate (PR359); the public Assist omission recorded
 above remains explicit. This is no permission, migration, TFP or other-runtime
 qualification.
+
+## Cross-field admissions and trusted reviewer derivation — TF-042/043
+
+[Validate an admissions edit](admissions.md) with an application-bound complete
+view over real delta-only Checker callbacks. Active School requires positive
+capacity, while inactive zero capacity is allowed. A trusted context reviewer is
+derived before generated validation; client overrides are rejected. Original
+object/version binding, permanent unbound-save guard, registry cleanup, generated
+required checks and NotLoaded semantics are preserved. A real independent winner
+forces stale UPDATE0 even when the old logical view passes the invariant.
+
+The [separate public Python0.7.0/SQLite receipt](verification-2026-12-10.admissions.json)
+passes eleven processes, seventeen controls, full three-table checks/two
+corruption controls and 22 unchanged generated files. The
+[literal reader record](reader-admissions-2026-12-10.json) pins the final run.
+Model1.0.3 is an additive fresh-database profile with the original UUID, not a
+migration. Detailed Assist is an undeployed bundled source candidate. This is
+single-School validation and attribution, not row authorization, generic graph
+validation or another runtime/provider's qualification.
