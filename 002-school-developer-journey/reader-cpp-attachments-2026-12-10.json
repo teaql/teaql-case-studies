@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "source_commit": "0ba722f4dd4f8474dc1d704a27ee40990a9c57d1",
+  "command": "python3 verify_cpp_attachments.py --report .case-runs/cpp-attachments-final.json --conan \"$CASE_CONAN\" --conan-home \"$CASE_CONAN_HOME\" --toolchain-root \"$CASE_TOOLCHAIN_ROOT\"",
+  "original_exit_code": 0,
+  "primary_and_reader_same_execution": true,
+  "primary_receipt_sha256": "51146151fcb4144e5ff4184b3fda208900c50639a1e82eee29758d04660c43ce",
+  "executed_guide_sha256": "9ea35f10ca77dc6d5aa938f18e266c81aaf663e079b1909f2c9dbacbbba5e76f",
+  "actor": {
+    "agent": "codex",
+    "agent_version": "0.172.0",
+    "llm_provider": "openai",
+    "llm_model": "gpt-6.1-sol"
+  },
+  "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+  "fresh_model_operations": 16,
+  "generated_files_unchanged": 13,
+  "installed_public_runtime_files": 338,
+  "scratch_removed": true,
+  "raw_private_receipt_sha256": "ea361c0fa117572ad2ae3ec985e02dd7698d769d919fb373a7c8a034062b0858",
+  "generated_instructions_identical_to_reviewed_first_run": true,
+  "scope": "Published C++0.2.0/C++20/Linux/SQLite3.53.2; application-owned local file/SQLite provider and explicit nullable string keys. Optional Blob module, content verification, cloud/HTTP read URLs, encryption and other-runtime/provider support are not qualified.",
+  "counting": "Primary and reader identify one final literal execution, not two additional native runs."
+}

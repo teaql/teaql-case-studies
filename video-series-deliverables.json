@@ -33,7 +33,8 @@
         "logging.md",
         "tool-boundary.md",
         "provider-switch.md",
-        "cache-lock.md"
+        "cache-lock.md",
+        "cpp-attachments.md"
       ],
       "tutorial_status": "verified-first-task",
       "verified_scope": "TeaQL Python 0.7.0 / Python 3.10.12 / Linux x86_64 / file SQLite; first School create/read task; 7 tests",
@@ -66,7 +67,9 @@
       "provider_postgres_scope": "Public Python0.7.0 / Linux / immutable PostgreSQL16 image / fresh model1.0.6 database. Same School business functions; passive assembly, audited create, new-process bounded read. Loopback trust-auth fixture, no TLS/production authentication, provider parity, migration, other runtime, exporter or deployment qualification.",
       "cache_lock_receipt": "002-school-developer-journey/verification-2026-12-10.cache-lock.json",
       "cache_lock_scope": "Published Python0.7.0 immutable wheel / Linux / original School model / SQLite. Trusted-context scoped cache keys/five input or setup rejections versus raw ungoverned process cache; actual audited800->900 update, stale process-memory view, explicit invalidation/refill, positive and unset/nonpositive TTL, native same-process lock contention/ownership/lease/timeout, actual child cache miss and same-name local lock acquisition while parent still holds it. Source-rendered undeployed Assist candidate only, not deployed public help. No remote cache/lock, distributed exclusion/fencing, authentication, other runtime/provider/host or migration qualification.",
-      "cache_lock_assist_status": "Source-rendered undeployed generator candidate PR365; native runtime remains immutable published0.7.0"
+      "cache_lock_assist_status": "Source-rendered undeployed generator candidate PR365; native runtime remains immutable published0.7.0",
+      "cpp_attachments_receipt": "002-school-developer-journey/verification-2026-12-10.cpp-attachments.json",
+      "cpp_attachments_scope": "Separate public C++0.2.0/C++20/Linux/SQLite3.53.2/local ObjectStorage application adapter; real PDF/PNG put/read/replace/NULL clear/stale compensation/committed audit failure; not optional Blob module/cloud/HTTP/encryption or parity."
     },
     {
       "id": "003",
@@ -84,7 +87,8 @@
         "rust-recovery-status.md",
         "graph-queries.md",
         "retained-pages.md",
-        "transaction-outcomes.md"
+        "transaction-outcomes.md",
+        "cpp-documents.md"
       ],
       "tutorial_status": "verified-first-task",
       "verified_scope": "Eight first-flow operations and two real version-guarded conflict/rollback controls; 12 native processes including bootstrap and fixture seed; no aggregate/paging/tenant qualification",
@@ -101,7 +105,9 @@
       "retained_pages_public_receipt": "003-order-processing/verification-2026-12-10.retained-public.json",
       "retained_pages_scope": "Linux/Python3.10/SQLite; original Order model. Public Python0.7.0 capacity-observation FAIL, separate pinned unpublished runtime source candidate full lifecycle PASS; source-rendered Assist candidate undeployed; no snapshot/distributed cache/authorization or other-runtime qualification",
       "transaction_outcomes_receipt": "003-order-processing/verification-2026-12-10.outcomes.json",
-      "transaction_outcomes_scope": "Public Python0.7.0 / Linux / SQLite original Order model; nine processes: actual rollback and retained-intent retry, explicitly injected before/after delegate-commit acknowledgement loss with native unknown fences, actual App Audit post-commit failure and delivery-only retry; source-rendered Assist candidate undeployed; no natural SQLite network fault/durable Outbox/other runtime or provider qualification"
+      "transaction_outcomes_scope": "Public Python0.7.0 / Linux / SQLite original Order model; nine processes: actual rollback and retained-intent retry, explicitly injected before/after delegate-commit acknowledgement loss with native unknown fences, actual App Audit post-commit failure and delivery-only retry; source-rendered Assist candidate undeployed; no natural SQLite network fault/durable Outbox/other runtime or provider qualification",
+      "cpp_documents_receipt": "003-order-processing/verification-2026-12-10.cpp-documents.json",
+      "cpp_documents_scope": "Separate public C++0.2.0/C++20/Linux/SQLite3.53.2/private CLI document SPI adapter; protected metadata/Order edit/delete/replay/current permission/expiry/rotation/rollback/concurrency. No HTTP/browser auth/optional module/cloud/KMS/body encryption/parity."
     },
     {
       "id": "004",
@@ -617,14 +623,14 @@
       "episode_id": "TF-062",
       "case_id": "002",
       "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_path": "002-school-developer-journey/cpp-attachments.md",
       "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-063",
-      "case_id": "002",
+      "case_id": "003",
       "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_path": "003-order-processing/cpp-documents.md",
       "tutorial_status": "planned"
     },
     {
@@ -728,9 +734,9 @@
     },
     {
       "episode_id": "TF-077",
-      "case_id": "002",
+      "case_id": "003",
       "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_path": "003-order-processing/cpp-documents.md",
       "tutorial_status": "planned"
     },
     {
@@ -808,7 +814,7 @@
       "episode_id": "TF-088",
       "case_id": "002",
       "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_path": "002-school-developer-journey/cpp-attachments.md",
       "tutorial_status": "planned"
     },
     {
@@ -880,6 +886,16 @@
       "episode": "TF-038",
       "task": "Composed atomic Order graph save and rollback",
       "correction": "The prior tutorial/register labeled this TF-037. TF-037 remains the original deleted-record recovery topic, not a verified capability of this native receipt. Episode IDs and original catalogue subjects are unchanged.",
+      "nativeEvidenceUnchanged": true
+    },
+    {
+      "date": "2026-12-10",
+      "episodes": [
+        "TF-063",
+        "TF-077"
+      ],
+      "task": "Protected business-document edits and opaque document references",
+      "correction": "Move tutorial ownership from planned School Case002 to existing Order Case003, where the complete verified C++ Order document application belongs. Stable episode IDs, original topics and dated historical evidence remain unchanged.",
       "nativeEvidenceUnchanged": true
     }
   ]

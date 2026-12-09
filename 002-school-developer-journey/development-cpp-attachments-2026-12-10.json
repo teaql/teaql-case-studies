@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "source_import_commit": "faecfe7",
+  "origin_commit": "0794ab0762aef2bfecb32adb4fd742f7d64b5fc6",
+  "origin_sources_byte_unchanged": true,
+  "first_native": {
+    "status": "PASS",
+    "source_commit": "faecfe7",
+    "raw_receipt_sha256": "a120d7c47bbb7f1769648476b74e03ac57aa3b8903b6e2d99fa3f8de43980853",
+    "original_exit_code": 0,
+    "fresh_model_operations": 16,
+    "scratch_removed": true,
+    "scratch_logical_bytes_removed": 826408986
+  },
+  "isolation_repair_commit": "dc2ac6f",
+  "guide_commit": "0ba722f4dd4f8474dc1d704a27ee40990a9c57d1",
+  "final_literal_receipt_sha256": "51146151fcb4144e5ff4184b3fda208900c50639a1e82eee29758d04660c43ce",
+  "conan_preflight_incident": {
+    "observed_ambient_client": "2.0.10",
+    "required_client": "2.35.0",
+    "ambient_version_query_had_side_effects": true,
+    "original_incident_exit_code": null,
+    "original_incident_exit_note": "Inspection shell continued; individual original command exit was not retained and is not invented.",
+    "recovered": "Only known version marker and removed back-migration restored exactly from compatible2.35 source, no package/cache deletion or unrelated process stop.",
+    "independent_isolated_negative": {
+      "status": "REJECTED-AS-EXPECTED",
+      "original_exit_code": 0,
+      "observed_version": "Conan version 2.0.10",
+      "required_version": "Conan version 2.35.0",
+      "own_probe_root": "/tmp/teaql-conan-version-negative-v3243ezm",
+      "own_probe_cache_selected": true,
+      "all_shared_markers_unchanged": true,
+      "stdout_sha256": "13186b5890568795c6281a1b9ba0d3e91d0b955532fc6ae4a9e67001ca13e03d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "owned_probe_removed": true,
+      "scope": "Real old client in owned nearest .conanrc and empty CONAN_HOME; logical version mismatch rejects before package cache use. No default/shared marker mutations; no package/cache cleanup."
+    }
+  },
+  "scope": "First native execution precedes tutorial; final literal execution follows isolated-Conan fix and tutorial. Old dated origin receipts and known public failures are unchanged. No hosted Actions."
+}
