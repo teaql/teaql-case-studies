@@ -11,3 +11,7 @@ dist/
 *.sqlite-shm
 *.sqlite-wal
 verification.local.json
+
+# Runtime log sinks are local outputs; retain selected dated diagnostics explicitly.
+logs/
+.case-runs/

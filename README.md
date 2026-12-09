@@ -6,6 +6,7 @@ checks, and recorded results. Start with the case closest to your problem.
 | ID | Case | Question | Verified scope |
 | --- | --- | --- | --- |
 | 001 | [Parent-confirmed school RSVP](001-parent-confirmed-rsvp/) | How can an agent import a school event while leaving attendance confirmation to a parent? | TeaQL Python 0.7.0 + SQLite; 10/10 scenarios on 2026-12-07; [results](001-parent-confirmed-rsvp/README.md#verification-results) |
+| 002 | [School developer journey](002-school-developer-journey/) | How do I generate a School app, save a record and query it back in a new process? | TeaQL Python 0.7.0 + SQLite on Linux/Python 3.10.12; 7/7 scenarios on 2026-12-09; [tutorial](002-school-developer-journey/quick-start.md) · [receipt](002-school-developer-journey/verification-2026-12-09.json) |
 
 ## Planned video companion projects
 
@@ -18,18 +19,17 @@ links that canonical tutorial. Do not keep a second authoritative tutorial or
 application in a video folder.
 
 The [delivery register](video-series-deliverables.json) assigns all 97 planned
-videos. Four design-only subjects promise no runnable application. These new
-directories are **planning briefs, not completed or runnable cases**:
+videos. Four design-only subjects promise no runnable application. Case 002 now includes its verified first Python/SQLite tutorial. The remaining
+case directories below are **planning briefs, not completed or runnable cases**:
 
 | ID | Planned case | Intended task | State |
 | --- | --- | --- | --- |
-| 002 | [School developer journey](002-school-developer-journey/) | Full quick start, then model/query/rules/integration/diagnostic lessons | Planned; no implementation or execution receipt |
 | 003 | [Order processing](003-order-processing/) | Graph reads, summaries, audited edits and transactions | Planned; no implementation or execution receipt |
 | 004 | [Order change delivery](004-order-change-delivery/) | Durable capture, delivery retries and snapshot/tail recovery | Planned; no implementation or execution receipt |
 
-The [TF-000 quick-start tutorial outline](002-school-developer-journey/quick-start.md)
-is now maintained in case 002. The other tutorial bodies will grow with their
-case implementations; currently their case READMEs are planning briefs.
+The [TF-000 quick-start tutorial](002-school-developer-journey/quick-start.md)
+is now maintained in case 002. Later tutorial bodies will grow with their case implementations; case 002
+currently verifies its first task and cases 003/004 remain planning briefs.
 Design-only subjects also have numbered tutorial owners in the register.
 
 For each actual video handoff, select the exact case revision already included

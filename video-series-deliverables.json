@@ -11,14 +11,16 @@
       "id": "002",
       "path": "002-school-developer-journey",
       "title": "School developer journey",
-      "status": "planned",
+      "status": "verified-first-task",
       "scope": "Create and query a School application; evolve its model, rules, runtime assembly and diagnostics.",
       "profile": "Proposed initial Python + SQLite on Linux; other native profiles need separate runs.",
       "tutorial_documents": [
         "README.md",
         "quick-start.md"
       ],
-      "tutorial_status": "planned"
+      "tutorial_status": "verified-first-task",
+      "verified_scope": "TeaQL Python 0.7.0 / Python 3.10.12 / Linux x86_64 / file SQLite; first School create/read task; 7 tests",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-09.json"
     },
     {
       "id": "003",
@@ -49,9 +51,10 @@
     {
       "episode_id": "TF-000",
       "case_id": "002",
-      "status": "planned",
+      "status": "example-verified",
       "tutorial_path": "002-school-developer-journey/quick-start.md",
-      "tutorial_status": "planned"
+      "tutorial_status": "verified-first-task",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-09.json"
     },
     {
       "episode_id": "TF-001",

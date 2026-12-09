@@ -1,53 +1,80 @@
 # 002 — School developer journey
 
-**Status: implementation in progress.** The first application-owned School
-flow has passed local create/readback and negative-intent checks; the standalone
-runner, final tutorial and public-main verification are still being completed.
-See the [series delivery register](../video-series-deliverables.json).
-
 ## Problem and source
 
-A developer needs a first small application they can continue modifying: create
-one School, query it back and retain the data across a fresh process. This is a
-synthetic learning scenario, not a report of a customer's deployment.
+A developer needs a first application they can continue modifying: create one
+School, query it back and retain its values across a new process. This synthetic
+learning scenario underpins TF-000 and later feature lessons; it is not a report
+of a customer's deployment.
+
+Start with the **[complete quick-start tutorial](quick-start.md)**. Its model,
+application and checks are maintained here, not in a website/video source copy.
 
 ## Design
 
-Start with a complete Platform/School Type/School model and generated domain
-library, then keep business operations in editable application code. The same
-case can support later modeling, querying, validation, regeneration, resource
-ownership, diagnostic, observability and trust-boundary lessons.
+[model.xml](model.xml) defines Platform, School Type constants and School.
+[school_app.py](school_app.py) separates trusted provider/module assembly from
+Assist-discovered create/read business functions. It loads the seeded Platform,
+creates Riverside School with an audit reason and performs a bounded projection.
+The provider closes after each task. Generated library files remain unchanged.
 
-TF-000 is the full quick start. TF-001–024, TF-041–088 and TF-096 are planned
-feature views of this case. Native variants keep separate package/provider/host
-identities; C++ retains its separate experimental SQLite qualification.
+[school-fixture.json](school-fixture.json) holds the synthetic inputs.
+[test_school.py](test_school.py) exercises real generated APIs in fresh processes,
+independent stored-state checks and rejected operations. The malformed constant
+[model fixture](model-invalid-constant.xml) is an expected evaluator rejection;
+[its report](evaluation-invalid-2026-12-09.md) identifies KSML-CONSTANT-008.
 
-The [quick-start tutorial and follow-along outline](quick-start.md) are maintained
-here, with the future application. This README owns the other case tutorial
-sections until the implementation needs separate documents. TF-092 and TF-095
-are design-only tutorial notes assigned here, with no runnable feature promised.
+The case's later lessons are assigned in the [delivery register](../video-series-deliverables.json).
+Only the first Python/SQLite task is currently executed. The other native,
+telemetry, regeneration, authorization and design topics do not inherit this pass.
 
 ## Run
 
-The first implementation uses Python + SQLite on Linux.
-Implementation must include the complete model, editable application, synthetic
-fixtures, pinned public dependencies and a standalone runner here. The viewer
-must not need the website or conformance checkout. Run model evaluation before
-generation, discover APIs with current Assist and preserve generated libraries.
+The recorded profile is Python **3.10.12**, TeaQL Python **0.7.0**, Linux x86_64,
+file SQLite and cargo-teaql **2.0.14**. See the tutorial for one-time setup and an
+editable workspace. Runtime and test dependencies are pinned in
+[dependencies.txt](dependencies.txt) and [test-dependencies.txt](test-dependencies.txt).
+
+```sh
+python3 002-school-developer-journey/verify.py --report /path/to/new-school-run.json
+```
+
+Run from any directory; the verifier resolves its own model/application files.
+It evaluates before generating `python-app-console`, reads its instructions,
+requests progressive Assist, installs the published runtime, compiles, runs the
+console and executes seven business tests. Set `TEAQL_SKILL_DIR` to the current
+Agent Kit `skills/build-teaql-app` directory when an agent runs the task.
+
+The temporary generated consumer/venv are removed on success and failure. The
+report's sibling evidence directory retains commands, captures and the original
+and deliberately corrupted SQLite files. Earlier report/evidence paths are never
+overwritten. This runner does not depend on the website/conformance checkout.
 
 ## Verification results
 
-The [development run](development-check-2026-12-09.json) retains the first actual
-checks and the repaired test-diagnostic mismatch. It is not final standalone
-case acceptance or a completed public-main delivery. Required first acceptance: generate/build,
-startup/schema, audited School save, bounded query with comment/purpose,
-new-process readback and independent SQLite state confirmation. Preserve exact
-commands, source hashes, versions and failures. Each later feature needs its own
-affected checks before a video claims that it works.
+The [2026-12-09 standalone run](verification-2026-12-09.json) passes **7/7**:
+
+- Audited creation and a new process reading the identical School.
+- Blank purpose, blank comment and blank audit reason rejected with RequestIntentError.
+- Repeated readiness without duplicate seed writes or constants.
+- Independent SQLite verification of relation IDs and every persisted business value.
+- Corrupted capacity rejected by the application under `python -O`.
+
+Evaluation is 0 errors, 0 warnings and 0 suggestions. All 22 original generated
+files retain their bytes; no local runtime override is used. Temporary consumer
+cleanup is confirmed. [The earlier development check](development-check-2026-12-09.json)
+and [failed test-diagnostic assumption](development-negative-control-2026-12-09.log)
+are preserved separately; the repair asserts the actual typed rejection.
 
 ## Scope and limitations
 
-The eight-minute TF-000 target is edited video duration, not cold install time.
-No runtime, provider, host or telemetry exporter is newly verified by this brief.
-Later language variants must retain their own evidence. The existing RSVP case
-001 remains independently qualified; its receipt does not qualify this case.
+This is a first create/read task, not full runtime conformance. It has no HTTP
+endpoint, production authorization policy or enabled telemetry exporter.
+`MUTATION-POLICY-001` generated-default policy warnings remain in the evidence.
+Other languages/providers/hosts require independent execution; historical
+seven-runtime reports do not extend to C++.
+
+TF-092 and TF-095 remain design-only tutorial notes, with no implemented feature
+promised. Future model, fixture, code, tutorial and receipt changes stay together
+under this stable case number. The video target is about eight edited minutes,
+not cold installation time. Video production lives in the Conformance campaign.
