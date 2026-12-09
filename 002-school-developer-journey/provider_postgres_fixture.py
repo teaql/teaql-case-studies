@@ -59,6 +59,7 @@ def postgres(run,profile,evidence,scratch):
             time.sleep(.2)
         else:raise RuntimeError('Owned PostgreSQL did not become ready')
         profile['postgres_server_version']=query(container,DATABASE,'SHOW server_version')
+        profile['postgres_session_timezone']=query(container,DATABASE,'SHOW TimeZone')
         with os.fdopen(os.open(settings,os.O_WRONLY|os.O_CREAT|os.O_EXCL,0o600),'w') as f:
             json.dump({'host':'127.0.0.1','port':port,'user':USER,'database':DATABASE},f)
         yield container,settings

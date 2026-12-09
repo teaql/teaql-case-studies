@@ -11,7 +11,7 @@ from check_provider_database import check
 from verify import CASE,require,sha
 
 SOURCES=['model.xml','model-postgres.xml','school_app.py','school-fixture.json','dependencies.txt',
-    'framework-rules-source.json','provider-switch-source.json','verify.py','regeneration_consumer.py','school_provider_switch.py',
+    'framework-rules-source.json','provider-switch-source.json','provider-time-fixture.json','verify.py','regeneration_consumer.py','school_provider_switch.py',
     'provider_postgres_fixture.py','check_provider_database.py','verify_provider_switch.py']
 
 
@@ -19,6 +19,15 @@ def verify(options,report,evidence):
     report.update(source_sha256={n:sha(CASE/n) for n in SOURCES},profile_model='model-postgres.xml',
         model_source_sha256=sha(CASE/'model-postgres.xml'),profiles=[])
     current={};report['profiles'].append(current)
+    from check_provider_database import postgres_instant
+    fixture=json.loads((CASE/'provider-time-fixture.json').read_text());controls=[]
+    for text in fixture['accepted']:
+        postgres_instant(text);controls.append({'value':text,'status':'ACCEPTED'})
+    for text in fixture['rejected']:
+        try:postgres_instant(text)
+        except RuntimeError:controls.append({'value':text,'status':'REJECTED'})
+        else:raise RuntimeError('Unsupported timestamp accepted by independent oracle')
+    report['timestamp_parser_controls']=controls
     try:
         with consumer(options,'provider-postgres','model-postgres.xml',current,evidence,SOURCES) as (python,run):
             run('compile',[python,'-m','py_compile',CASE/'school_provider_switch.py'])

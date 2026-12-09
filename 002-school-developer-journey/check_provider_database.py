@@ -4,8 +4,22 @@ from datetime import datetime, timedelta
 from decimal import Decimal
 import json
 from pathlib import Path
+import re
 from provider_postgres_fixture import snapshot,DATABASE
 from verify import require
+
+
+def postgres_instant(value):
+    # PostgreSQL JSON trims trailing fractional zeroes. Python3.10's parser
+    # accepts only some widths, so pad (never truncate) the native 0..6 digits.
+    require(isinstance(value,str),'PostgreSQL native timestamp JSON text')
+    match=re.fullmatch(r'(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2})(?:\.(\d{1,6}))?([+-]\d{2}:\d{2})',value)
+    require(match is not None,'PostgreSQL TIMESTAMPTZ millisecond instants')
+    base,fraction,offset=match.groups()
+    parsed=datetime.fromisoformat(base+('.'+fraction.ljust(6,'0') if fraction else '')+offset)
+    require(parsed.utcoffset()==timedelta(0) and parsed.microsecond%1000==0 and parsed.timestamp()>0,
+        'PostgreSQL TIMESTAMPTZ millisecond instants')
+    return parsed
 
 
 def check(container,database=DATABASE):
@@ -28,9 +42,8 @@ def check(container,database=DATABASE):
     for row in [root,school]:
         require(isinstance(row['create_time'],str) and isinstance(row['update_time'],str),
             'PostgreSQL native timestamp JSON text')
-        created,updated=[datetime.fromisoformat(row[k]) for k in ['create_time','update_time']]
-        require(all(v.tzinfo is not None and v.utcoffset()==timedelta(0) and v.microsecond%1000==0
-            and v.timestamp()>0 for v in [created,updated]) and updated>=created,
+        created,updated=[postgres_instant(row[k]) for k in ['create_time','update_time']]
+        require(updated>=created,
             'PostgreSQL TIMESTAMPTZ millisecond instants')
     return actual
 
