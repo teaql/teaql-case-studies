@@ -98,3 +98,9 @@ Case 003 also contains [retained-ID paging](003-order-processing/retained-pages.
 public Python 0.7.0 has a retained capacity-observation failure; a locked,
 unpublished source runtime passes the complete Linux/SQLite lifecycle. The
 source build, tutorial, application, fixtures and both receipts stay in the case.
+
+Case 003's [transaction outcome tutorial](003-order-processing/transaction-outcomes.md)
+executes confirmed rollback with retained intent, explicitly injected uncertain
+commit acknowledgements and post-commit application delivery failure. Public
+Python0.7.0/SQLite is verified; the detailed Assist recipe is a source candidate,
+and volatile delivery is separate from Case 004's planned durable stream work.

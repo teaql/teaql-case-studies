@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "scope": "Literal transaction-outcome guide command; SAME final execution as primary receipt, not an extra native acceptance run",
+  "command": "python3 verify_outcomes.py --report .case-runs/order-outcomes-first.json",
+  "primary_receipt": "verification-2026-12-10.outcomes.json",
+  "primary_receipt_sha256": "9a43c70196a025d2f8083cf3fa11be7d6c6417522ea27d688d102a54ce8dd490",
+  "executed_guide_sha256": "b46ce1b1ddadfb656c09f2df549fb9855cc60cedde770517de5fb5d59d10de36",
+  "runtime": {
+    "version": "0.7.0",
+    "direct_url": null
+  },
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "native_processes": 9,
+  "phases": [
+    "confirmed",
+    "restart-confirmed",
+    "unknown-before",
+    "restart-unknown-before",
+    "unknown-after",
+    "restart-unknown-after",
+    "delivery",
+    "restart-delivery"
+  ],
+  "generated_files_unchanged": 24,
+  "generated_files_changed": [],
+  "scratch_removed": true,
+  "scratch_bytes_before_cleanup": 81268885,
+  "negative_oracles": [
+    {
+      "status": "PASS",
+      "diagnostic": "Outcome version mismatch",
+      "database_sha256": "96273bac97e27297045e537fc29a36cf12c600784e7819b046b3b62a8166d186"
+    },
+    {
+      "status": "PASS",
+      "diagnostic": "Unrelated domain table changed: order_item_data",
+      "database_sha256": "31e28322a25e5e0d06776bb7808d6a03a78382aa5c6fa89e31630fbe3297b41a"
+    }
+  ],
+  "assist_candidate": "Undeployed producer1ffc332f, draft PR362; public detailed outcome recipe omission remains",
+  "injection_boundary": "Explicit before/after delegate-commit acknowledgement loss over real SQLite, not a natural network fault",
+  "delivery_boundary": "Actual App Audit callback failure after commit; pending safe event volatile, not a durable Outbox"
+}

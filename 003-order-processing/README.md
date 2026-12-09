@@ -145,3 +145,23 @@ four-table checks and a corruption control with 24 unchanged SDK files. The
 [reader record](reader-retained-2026-12-10.json) reproduces the exact remote source
 build and both dependency modes. Assist is an undeployed source-rendered recipe.
 This does not qualify a row snapshot, distributed cache or authorization policy.
+
+## Confirmed rollback, unknown outcome and failed completion — TF-039/040
+
+[Identify the transaction outcome](transaction-outcomes.md) before deciding what
+can be retried. A real explicit-transaction UPDATE rolls back after a deliberate
+callback failure; the same object's note intent survives with its original
+version and saves once on retry. Controlled before/after commit acknowledgement
+loss yields native unknown outcomes with different independent storage, and
+fences the original object even in a new context. A real failing App Audit
+callback reports GraphCommittedError after data commits; retrying only the local
+delivery emits no additional UPDATE. Volatile pending capture is not a durable
+Outbox or a natural SQLite network-failure test.
+
+The [published-package receipt](verification-2026-12-10.outcomes.json) passes nine
+Linux/Python0.7.0/SQLite processes, four complete-domain oracles under optimization,
+two corruption controls and 24 unchanged SDK files. The
+[literal reader record](reader-outcomes-2026-12-10.json) and
+[Assist source candidate](transaction-assist-source.json) keep native execution
+separate from the undeployed guidance improvement. Existing rollback and
+historical receipts retain their own narrower identities.

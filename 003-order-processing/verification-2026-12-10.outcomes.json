@@ -1,0 +1,3182 @@
+{
+  "status": "PASS",
+  "observed_at": "2026-12-09T18:13:57.903116+00:00",
+  "commands": [
+    {
+      "step": "client",
+      "argv": [
+        "cargo-teaql",
+        "--version"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "6c3907288560e18263c4c3ecd19e193f622b41aa37492c666e3f21f5f0cbf7f2"
+    },
+    {
+      "step": "deployed-components",
+      "argv": [
+        "cargo-teaql",
+        "version"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "8f9e41affb8e4df3381b5471363f7ca938dd8e0f1b08c30a25e55a45f2190394"
+    },
+    {
+      "step": "stamp-evaluate",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "737c461d9b4d9c8ff06cbfc377f41bf678bc16a29285632f9dd5add47adf7f95"
+    },
+    {
+      "step": "evaluate",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml",
+        "evaluate"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "2c6578c21e132fb550d2c97b6a63d6168ba4072bfce8f61f1cec668bbda7c34a"
+    },
+    {
+      "step": "stamp-generate",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dc79d4f857e622fb7d1869241a93417b4e45ab681d732f2ada193c029b14da1a"
+    },
+    {
+      "step": "generate",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml",
+        "python-app-console",
+        "--output",
+        "/tmp/teaql-order-outcomes-x43wg08x/python-app-console"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "63581d49d3fe56fe1660af4ffc1bf799267af0c3e38fad7b0f7b9b4b5e3c1468"
+    },
+    {
+      "step": "stamp-assist-ensure-schema",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dc79d4f857e622fb7d1869241a93417b4e45ab681d732f2ada193c029b14da1a"
+    },
+    {
+      "step": "assist-ensure-schema",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml",
+        "python-assist-ensure-schema"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "e2dc4c7a204ae62556fb86817ae48ac9b0ef9ddbb002eac0e561cf1b157ab4f0"
+    },
+    {
+      "step": "stamp-assist-query-commerce_platform",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dc79d4f857e622fb7d1869241a93417b4e45ab681d732f2ada193c029b14da1a"
+    },
+    {
+      "step": "assist-query-commerce_platform",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml",
+        "python-assist-query/commerce_platform"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "cf14f27c954a4a99b4a591363a7f7b66cf07c9b97a707e4d2412c76f995a0d6d"
+    },
+    {
+      "step": "stamp-assist-write-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dc79d4f857e622fb7d1869241a93417b4e45ab681d732f2ada193c029b14da1a"
+    },
+    {
+      "step": "assist-write-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml",
+        "python-assist-write/customer_order"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "49fbd739c9b40699085c0e3a984f85234ee7672289cdfeceb1d1f40ac3342ef1"
+    },
+    {
+      "step": "stamp-assist-query-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dc79d4f857e622fb7d1869241a93417b4e45ab681d732f2ada193c029b14da1a"
+    },
+    {
+      "step": "assist-query-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml",
+        "python-assist-query/customer_order"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "8c8b0673b8cb09b6e26fcb90dcdde5cd5a426b99814012bf7ef4dd2115a0aeb4"
+    },
+    {
+      "step": "stamp-assist-expression-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dc79d4f857e622fb7d1869241a93417b4e45ab681d732f2ada193c029b14da1a"
+    },
+    {
+      "step": "assist-expression-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml",
+        "python-assist-expression/customer_order"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "304c187c07306725a280d798f6f2830f4a041414813b26a24ff049c141c5d7fd"
+    },
+    {
+      "step": "stamp-assist-write-order_item",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dc79d4f857e622fb7d1869241a93417b4e45ab681d732f2ada193c029b14da1a"
+    },
+    {
+      "step": "assist-write-order_item",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml",
+        "python-assist-write/order_item"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "67d26bb8878e78d470f18592730235478e080492f9caedf1ef3c45cdaf850b6d"
+    },
+    {
+      "step": "stamp-assist-query-order_item",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dc79d4f857e622fb7d1869241a93417b4e45ab681d732f2ada193c029b14da1a"
+    },
+    {
+      "step": "assist-query-order_item",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml",
+        "python-assist-query/order_item"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "ca377ef2bfc77a305252736f6e80099010f6f3d399bf22690b72dc2eb1a2701a"
+    },
+    {
+      "step": "stamp-assist-expression-order_item",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dc79d4f857e622fb7d1869241a93417b4e45ab681d732f2ada193c029b14da1a"
+    },
+    {
+      "step": "assist-expression-order_item",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml",
+        "python-assist-expression/order_item"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "57604c701da87181d07f77e1392909989cb521dc5decd97da4ad73de439afdba"
+    },
+    {
+      "step": "stamp-assist-debug-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dc79d4f857e622fb7d1869241a93417b4e45ab681d732f2ada193c029b14da1a"
+    },
+    {
+      "step": "assist-debug-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml",
+        "python-assist-debug/customer_order"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "e25f77bf5c2c40c1f0904dcfbc6c168bcb8aeff239ab26d68374050d2acf3fdf"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-order_item_list",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dc79d4f857e622fb7d1869241a93417b4e45ab681d732f2ada193c029b14da1a"
+    },
+    {
+      "step": "assist-query-customer_order-order_item_list",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml",
+        "python-assist-query/customer_order.order_item_list"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "a613f1240692150f8d42d664f95f95194af7c0ba2f2a157dfbcb1087c446531d"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-order_note",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dc79d4f857e622fb7d1869241a93417b4e45ab681d732f2ada193c029b14da1a"
+    },
+    {
+      "step": "assist-query-customer_order-order_note",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml",
+        "python-assist-query/customer_order.order_note"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "655a082400f7f4fde03ce104b0c2db0e1c3629844e7ddc9db0b9b640158e53a9"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-order_number",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dc79d4f857e622fb7d1869241a93417b4e45ab681d732f2ada193c029b14da1a"
+    },
+    {
+      "step": "assist-query-customer_order-order_number",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml",
+        "python-assist-query/customer_order.order_number"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "909dc41c40fa503e08cab138b1cfaa4010b3bd57968be40cef2bd2c4afb38d73"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-order_status",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dc79d4f857e622fb7d1869241a93417b4e45ab681d732f2ada193c029b14da1a"
+    },
+    {
+      "step": "assist-query-customer_order-order_status",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml",
+        "python-assist-query/customer_order.order_status"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "1cc2a25c4d8676267dfef455a04cad5953b8b771cef6fbca25dbc91fab0d8333"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-currency_code",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dc79d4f857e622fb7d1869241a93417b4e45ab681d732f2ada193c029b14da1a"
+    },
+    {
+      "step": "assist-query-customer_order-currency_code",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml",
+        "python-assist-query/customer_order.currency_code"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "229728d4983bb7067507825e75c3839a00d5e43e5ce54e7a50fd197c9d4e05f7"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-total_minor",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dc79d4f857e622fb7d1869241a93417b4e45ab681d732f2ada193c029b14da1a"
+    },
+    {
+      "step": "assist-query-customer_order-total_minor",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml",
+        "python-assist-query/customer_order.total_minor"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "4c0490eb31c5b02f14b60b6e6ce157ef2a571a22ce822bc47a75f4c7b176306b"
+    },
+    {
+      "step": "stamp-assist-query-order_item-sku_code",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dc79d4f857e622fb7d1869241a93417b4e45ab681d732f2ada193c029b14da1a"
+    },
+    {
+      "step": "assist-query-order_item-sku_code",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml",
+        "python-assist-query/order_item.sku_code"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "e9bf190bb9fd8673e22f191af8d8b6cc806c2ff4389062ce4c2c4c0a6afe426e"
+    },
+    {
+      "step": "stamp-assist-query-order_item-product_name",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dc79d4f857e622fb7d1869241a93417b4e45ab681d732f2ada193c029b14da1a"
+    },
+    {
+      "step": "assist-query-order_item-product_name",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml",
+        "python-assist-query/order_item.product_name"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "ed6403620abbf88a33c790f99b8800a3a278496231bc8a8869e23f925fb3864f"
+    },
+    {
+      "step": "stamp-assist-query-order_item-quantity",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dc79d4f857e622fb7d1869241a93417b4e45ab681d732f2ada193c029b14da1a"
+    },
+    {
+      "step": "assist-query-order_item-quantity",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml",
+        "python-assist-query/order_item.quantity"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "74debcac40b083c404c45727df8012e843ac329e36013bfcf9f7d0173df03a50"
+    },
+    {
+      "step": "stamp-assist-query-order_item-unit_price_minor",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dc79d4f857e622fb7d1869241a93417b4e45ab681d732f2ada193c029b14da1a"
+    },
+    {
+      "step": "assist-query-order_item-unit_price_minor",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml",
+        "python-assist-query/order_item.unit_price_minor"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "1a285f661dd09614392b9818cbb5c5af4df4fee8d53c9156cb8ad42ac54b9d96"
+    },
+    {
+      "step": "stamp-assist-query-order_item-line_total_minor",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dc79d4f857e622fb7d1869241a93417b4e45ab681d732f2ada193c029b14da1a"
+    },
+    {
+      "step": "assist-query-order_item-line_total_minor",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml",
+        "python-assist-query/order_item.line_total_minor"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "6cb11b2803004daf5f6ad1f8433ec8f334d1ca422b45f44e4997bfe94266596a"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-id",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dc79d4f857e622fb7d1869241a93417b4e45ab681d732f2ada193c029b14da1a"
+    },
+    {
+      "step": "assist-query-customer_order-id",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml",
+        "python-assist-query/customer_order.id"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "47d7f20bfdde623ce3bf949b788036b48ee5a968ec97fdf88f03f7090e6560d8"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-version",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dc79d4f857e622fb7d1869241a93417b4e45ab681d732f2ada193c029b14da1a"
+    },
+    {
+      "step": "assist-query-customer_order-version",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml",
+        "python-assist-query/customer_order.version"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "417faec5fb890923c53c316e811706f5cc6d457357f7db72b54fc0ccd7b570f8"
+    },
+    {
+      "step": "stamp-assist-runtime-custom-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dc79d4f857e622fb7d1869241a93417b4e45ab681d732f2ada193c029b14da1a"
+    },
+    {
+      "step": "assist-runtime-custom-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-outcomes-x43wg08x/model.xml",
+        "python-assist-runtime-custom/customer_order"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "95f68c9c709d12e51a06513aa2d794d457c501f35d30297a22b0256b3bf98a49"
+    },
+    {
+      "step": "venv",
+      "argv": [
+        "/usr/bin/python3",
+        "-m",
+        "venv",
+        "/tmp/teaql-order-outcomes-x43wg08x/venv"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "install",
+      "argv": [
+        "/tmp/teaql-order-outcomes-x43wg08x/venv/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "--disable-pip-version-check",
+        "--index-url",
+        "https://pypi.org/simple",
+        "-c",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/dependencies.txt",
+        "/tmp/teaql-order-outcomes-x43wg08x/python-app-console"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "162b4fb868ebc278f906565789fc9fce96b9347af1d760d9cb2432a081aee70a"
+    },
+    {
+      "step": "resolved-dependencies",
+      "argv": [
+        "/tmp/teaql-order-outcomes-x43wg08x/venv/bin/python",
+        "-m",
+        "pip",
+        "freeze"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "ca4d3be051abad868912b6c6b336630df85f96f0e14683d3bb787776f2ad63e7"
+    },
+    {
+      "step": "runtime-origin",
+      "argv": [
+        "/tmp/teaql-order-outcomes-x43wg08x/venv/bin/python",
+        "-c",
+        "import importlib.metadata as m,json;d=m.distribution('teaql');print(json.dumps({'version':d.version,'direct_url':d.read_text('direct_url.json')}))"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "67973c6ccaf218ec36a35891656fb99a16be19c237f34ff3158215f86f0cdbb2"
+    },
+    {
+      "step": "compile",
+      "argv": [
+        "/tmp/teaql-order-outcomes-x43wg08x/venv/bin/python",
+        "-m",
+        "py_compile",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_outcomes.py",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/outcome_adapter.py",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/transaction_setup.py"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "seed",
+      "argv": [
+        "/tmp/teaql-order-outcomes-x43wg08x/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_app.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/order-outcomes-first.evidence/seed.sqlite",
+        "--phase",
+        "seed"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "ec2f58fe9fda326a81b08fb286af1b66c67746b0e5dbe30c6a2b3d0abb6df643"
+    },
+    {
+      "step": "confirmed",
+      "argv": [
+        "/tmp/teaql-order-outcomes-x43wg08x/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_outcomes.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/order-outcomes-first.evidence/confirmed.sqlite",
+        "--phase",
+        "confirmed"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "8b32a0c7afaa1b520e043b7b38b685ee1a6f7836b23f14d91c30630140d259a4"
+    },
+    {
+      "step": "restart-confirmed",
+      "argv": [
+        "/tmp/teaql-order-outcomes-x43wg08x/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_outcomes.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/order-outcomes-first.evidence/confirmed.sqlite",
+        "--phase",
+        "restart-confirmed"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "a8e124e8c265b11cc0e5c916fca4061e672e18ea9716d80100ee1e15f85338f5"
+    },
+    {
+      "step": "unknown-before",
+      "argv": [
+        "/tmp/teaql-order-outcomes-x43wg08x/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_outcomes.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/order-outcomes-first.evidence/unknown-before.sqlite",
+        "--phase",
+        "unknown-before"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "1ac94d8efbd8cfd89e391ad9ddeab19fe3ee4e962ad41b01c1d4269cfcb620ba"
+    },
+    {
+      "step": "restart-unknown-before",
+      "argv": [
+        "/tmp/teaql-order-outcomes-x43wg08x/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_outcomes.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/order-outcomes-first.evidence/unknown-before.sqlite",
+        "--phase",
+        "restart-unknown-before"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9c1aae24bd48dc831636f50f8114f00fd61134805e17851ed046ffda9377bd23"
+    },
+    {
+      "step": "unknown-after",
+      "argv": [
+        "/tmp/teaql-order-outcomes-x43wg08x/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_outcomes.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/order-outcomes-first.evidence/unknown-after.sqlite",
+        "--phase",
+        "unknown-after"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "84bc50a620b4b6fffa6e86fe02ae85117044d7f5db0b2092d034c0c37e432849"
+    },
+    {
+      "step": "restart-unknown-after",
+      "argv": [
+        "/tmp/teaql-order-outcomes-x43wg08x/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_outcomes.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/order-outcomes-first.evidence/unknown-after.sqlite",
+        "--phase",
+        "restart-unknown-after"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "36d6f32b83e90a5f9a1838d88b210ed7765beda5103d76a8018fad46caedccd8"
+    },
+    {
+      "step": "delivery",
+      "argv": [
+        "/tmp/teaql-order-outcomes-x43wg08x/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_outcomes.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/order-outcomes-first.evidence/delivery.sqlite",
+        "--phase",
+        "delivery"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "ee264aefe6e5810dea7927e077771edd9dc7b4e4351ab1f286bd8c76f85767c7"
+    },
+    {
+      "step": "restart-delivery",
+      "argv": [
+        "/tmp/teaql-order-outcomes-x43wg08x/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_outcomes.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/order-outcomes-first.evidence/delivery.sqlite",
+        "--phase",
+        "restart-delivery"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "b1b619ea3222fb37514c0590fa7ff671cf76053180ffce60aa54aa88a55c110c"
+    },
+    {
+      "step": "oracle-optimized-confirmed",
+      "argv": [
+        "/usr/bin/python3",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/check_outcome_database.py",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/order-outcomes-first.evidence/confirmed.sqlite",
+        "--baseline",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/order-outcomes-first.evidence/baseline.json",
+        "--fixture",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/outcome-fixture.json",
+        "--phase",
+        "confirmed"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "8dd4d9253b9bbd643db41449ac036f1ef03053ccfda017410ca75b835e66a36c"
+    },
+    {
+      "step": "oracle-optimized-unknown-before",
+      "argv": [
+        "/usr/bin/python3",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/check_outcome_database.py",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/order-outcomes-first.evidence/unknown-before.sqlite",
+        "--baseline",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/order-outcomes-first.evidence/baseline.json",
+        "--fixture",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/outcome-fixture.json",
+        "--phase",
+        "unknown-before"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "8dd4d9253b9bbd643db41449ac036f1ef03053ccfda017410ca75b835e66a36c"
+    },
+    {
+      "step": "oracle-optimized-unknown-after",
+      "argv": [
+        "/usr/bin/python3",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/check_outcome_database.py",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/order-outcomes-first.evidence/unknown-after.sqlite",
+        "--baseline",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/order-outcomes-first.evidence/baseline.json",
+        "--fixture",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/outcome-fixture.json",
+        "--phase",
+        "unknown-after"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "8dd4d9253b9bbd643db41449ac036f1ef03053ccfda017410ca75b835e66a36c"
+    },
+    {
+      "step": "oracle-optimized-delivery",
+      "argv": [
+        "/usr/bin/python3",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/check_outcome_database.py",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/order-outcomes-first.evidence/delivery.sqlite",
+        "--baseline",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/order-outcomes-first.evidence/baseline.json",
+        "--fixture",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/outcome-fixture.json",
+        "--phase",
+        "delivery"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "8dd4d9253b9bbd643db41449ac036f1ef03053ccfda017410ca75b835e66a36c"
+    }
+  ],
+  "scope": "Published Python0.7.0 / Python3.10 / Linux / file SQLite original Order model. Actual explicit transactions: rollback and retained intent/retry, injected before/after delegate commit acknowledgement loss with native unknown fences, post-commit App Audit failure and separate volatile delivery retry. Source-rendered Assist candidate undeployed. No natural SQLite network fault, durable Outbox, production policy or other-runtime/provider qualification.",
+  "assist_authority": {
+    "status": "source-rendered-candidate-not-deployed",
+    "producer_repository": "https://github.com/teaql/teaql-code-gen",
+    "producer_base": "f8e3f23020e054a72c116a4d485223589afe69eb",
+    "producer_commit": "1ffc332fd3a9fdcdf81036f1cab0359bdcdd555a",
+    "template": "generator/src/main/resources/generator/python-assist-write/update.md.stg",
+    "rendered_customer_order_sha256": "798f4bac1f6f4f9b3431ffd253e7c6015efd28af34501a167cd6806b690daef0",
+    "runtime": "Published Python0.7.0, no source override",
+    "runtime_wheel_sha256": "64dfa07435b5412ab1261a118af12b3f34c675660cf49298037230e4f4e9d3e5",
+    "scope": "Classifies completion outcomes; not a universal retry policy. Native rollback/retained intent/unknown fences/committed failure require separate execution; no deployment/publication."
+  },
+  "source_sha256": {
+    "order_app.py": "86b25ff22e05d942f81e4f3c444df0ee6d48b2e715bd5835b7f97098209721f2",
+    "check_database.py": "de79f76bc0ddb3518e0a37158447437a9597d07ae41d39489fa47ebc20621b62",
+    "verify.py": "a7d7be85e8daee1609003f48ed618de39d1bf2c8b9cbc3011b0bcae5579f7a80",
+    "fixture.json": "b0180ff77b66ad175309c4b02e18f4b84227ed624dd952b5edd0058eaf7ecf32",
+    "expectations.json": "178cbb90fe28f013c976dab49a4d180e13e9adea72693c25f5dd77ccf638e461",
+    "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df",
+    "outcome_consumer.py": "d4e48e8c938a22f5c5211bbe6a6136fcdbe36f5c309ba5476c584b9b3a527c85",
+    "order_outcomes.py": "880e61cc3761caf81e9c98e761b679bbfa1cf2a094385964557b46ac9cc0bc59",
+    "outcome_adapter.py": "b04d457e8f741ca6f04561f9b6cbc02fd873221d9458ac326b9fb90b54d5c31b",
+    "outcome-fixture.json": "060fe113019fd0b8d6fa1382f88ac4844b1aeda42e60959deb9bfa0c6cd12e7b",
+    "check_retained_database.py": "dcbe5b126304a6e6c6d960461439d11594b442cc7f236617bfa11b90cff180fa",
+    "check_outcome_database.py": "3bad41cde613877ca729a0b8ea845fc2d2a7396696380dda7e87265727b9eca0",
+    "verify_outcomes.py": "1d534bde8abe8f0f9ebc89e4d8cc41cae0e2be06b859f59b4981c5190e3c2850",
+    "transaction_setup.py": "8f19da1360fc1340d08df145827df67c1f50ec51b1c9601c5cecd88703329c87",
+    "transaction-assist-customer-order.md": "798f4bac1f6f4f9b3431ffd253e7c6015efd28af34501a167cd6806b690daef0",
+    "transaction-assist-source.json": "2a9720e415a5ac9b388b491379ff66e8520ffd3c9338f9be674bf9353f1b0936",
+    "outcome-framework-authority.json": "0355f1a19ac37668692fb899421cff2067afd96357eb0894742f9cb3dc77eccf",
+    "missing-assist-outcomes-2026-12-10.json": "aec564fea9720994f1e486c9159012b12102f3f25789d6b71139b6c1680cd673"
+  },
+  "model_source_sha256": "ef6c555b51e27de076892c6a88252d309342f8ef9090122f8cf0ef8a925dee5a",
+  "python": "3.10.12",
+  "deployed_components": "using https://api.teaql.io/latest/version\n\n# TeaQL Component Versions\n\n| Component | Version |\n| --- | --- |\n| **Generator Server** | `20261203.115143` |\n| **teaql-java** | `6.4.0` |\n| **teaql-rs** | `8.3.0` |\n| **teaql-golang** | `v0.7.0` |\n| **teaql-python** | `0.7.0` |\n| **teaql-dotnet** | `0.7.0` |\n| **teaql-ts** | `0.7.0` |\n\n| **teaql-swift** | `0.7.0` |\n\n### Recent Server Commits\n\n```text\nf8e3f230 [2026-12-03 11:51:33] Merge pull request #357 from teaql/codex/cpp-assist-example-style\ne28347a0 [2026-12-03 11:48:31] Align C++ Assist examples with application workflows\ncfc4b187 [2026-12-03 07:15:31] Merge pull request #356 from teaql/codex/align-assist-preview-actions\n2d1f6def [2026-12-03 07:12:51] Align Assist preview rows by action\n3f9f6550 [2026-12-03 07:07:38] Merge pull request #355 from teaql/codex/cpp-assist-before-validation\n```\n\n",
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "generated_instructions": {
+    "AGENTS.md": "# order-processing-service application instructions\n\n## TeaQL workspace rules\n\n- Work in application-owned files. Keep the generated domain library read-only.\n- Discover API names and signatures through model-aware Assist only.\n  Do not read or search generated library source for API discovery. Use the\n  original evaluated KSML file or directory and its exact entity and field names.\n- Ask for the current entity and action first. Request field-level query help\n  only for the fields you use. If Assist lacks the operation, report\n  `MISSING_ASSIST` with the entity, action, and relevant field or diagnostic.\n\n```text\ncargo teaql --input [model] python-assist-[action]/[entity]\ncargo teaql --input [model] python-assist-query/[entity].[field]\ncargo teaql --input [model] python-assist-write/[entity]\n```\n\nReplace the bracketed values with the actual model path, action, entity, and\nfield. Actions include `query`, `list-page`, `write`, and `expression`.\nUse `write` for creation, updates, and soft deletion. Validate API usage by\ncompiling and testing the application.\n\n- Use the trusted `UserContext` as the only runtime argument for generated query\n  execution and saves. Resolve tenant, actor, authorization, and provider\n  resources from trusted application setup.\n- Keep queries bounded and provide a non-empty purpose and comment. Supply a\n  non-empty audit reason for writes through the API shown by Assist.\n\n## Model entities\n\n| entity-name | display-name |\n|-------------|--------------|\n| commerce_platform | Commerce Platform |\n| order_status | Order Status |\n| customer_order | Customer Order |\n| order_item | Order Item |\n\n\n## Application entry and context\n\nStart in `app/main.py`. Use `create_context()` to install the generated\nRuntime Module and configure the provider before calling `context.ensure_schema()`.\n\nEvery query is bounded and has non-blank comment and purpose. Use generated Q\nfor loading and E for loaded traversal. Load all scalar fields before mutation;\nmark_for_deletion() and save(context) the composed graph with a non-blank audit_as\nreason. Child reasons remain local; unannotated children inherit their parent.\nPublic execution accepts only UserContext. Schema changes are explicit through\ncontext.ensure_schema(), with generated bootstrap intact.\n\nVerify twice on one SQLite file without database cleanup. Use unique test labels,\nkeep generated library hashes unchanged, and retain commands, exit statuses and\nskipped/unverified checks. Local source tests do not prove a published artifact.\n\n## Optional standard telemetry\n\nSee [STANDARD_TELEMETRY.md](STANDARD_TELEMETRY.md) for the selected runtime's optional module, trusted activation variables and safe startup diagnostics.\n",
+    "README.md": "# order-processing-service Python console\n\nRun `python -m app.main`. Installing the generated Runtime Module is passive;\nschema reconciliation remains an explicit application action.\nThe console main() explicitly awaits `context.ensure_schema()` after `create_context()`\nand before reporting readiness. Importing the console or calling `create_context()`\ndoes not reconcile schema.\n\n\n## Optional standard telemetry\n\nSee [STANDARD_TELEMETRY.md](STANDARD_TELEMETRY.md) for the selected runtime's optional module, trusted activation variables and safe startup diagnostics.\n",
+    "pyproject.toml": "[project]\nname = \"order-processing-service-lib\"\nversion = \"1.0.0\"\ndescription = \"Generated python library\"\ndependencies = [\"teaql==0.7.0\", \"aiosqlite>=0.22.1\"]\n\n[tool.setuptools]\npy-modules = [\"Q\", \"E\", \"runtime_module\", \"generated_search_models\"]\n\n[tool.setuptools.packages.find]\nwhere = [\".\"]\ninclude = [\"models*\", \"requests*\"]\n\n[build-system]\nrequires = [\"setuptools>=42\"]\nbuild-backend = \"setuptools.build_meta\""
+  },
+  "resolved_dependencies": [
+    "aiomysql==0.3.2",
+    "aiosqlite==0.22.1",
+    "annotated-types==0.8.0",
+    "anyio==4.16.0",
+    "async-timeout==5.0.1",
+    "asyncpg==0.32.0",
+    "certifi==2026.11.20",
+    "cffi==2.1.1",
+    "cryptography==51.0.1",
+    "exceptiongroup==1.3.2",
+    "h11==0.16.0",
+    "httpcore==1.0.9",
+    "httpx==0.29.0",
+    "idna==3.21",
+    "order-processing-service-lib @ file:///tmp/teaql-order-outcomes-x43wg08x/python-app-console",
+    "pycparser==3.11",
+    "pydantic==2.14.4",
+    "pydantic_core==2.50.5",
+    "PyMySQL==1.2.4",
+    "teaql==0.7.0",
+    "typing-inspection==0.4.5",
+    "typing_extensions==4.16.0"
+  ],
+  "runtime": {
+    "version": "0.7.0",
+    "direct_url": null
+  },
+  "independent_before": {
+    "commerce_platform_data": {
+      "columns": [
+        "id",
+        "name",
+        "create_time",
+        "update_time",
+        "version"
+      ],
+      "rows": [
+        [
+          1,
+          "Example Order Platform",
+          1796840079921,
+          1796840079921,
+          1
+        ]
+      ]
+    },
+    "order_status_data": {
+      "columns": [
+        "commerce_platform",
+        "id",
+        "name",
+        "code",
+        "display_order",
+        "color",
+        "progress",
+        "version"
+      ],
+      "rows": [
+        [
+          1,
+          1001,
+          "Draft",
+          "DRAFT",
+          "1",
+          "#9CA3AF",
+          "0",
+          1
+        ],
+        [
+          1,
+          1002,
+          "Confirmed",
+          "CONFIRMED",
+          "2",
+          "#398DE8",
+          "100",
+          1
+        ],
+        [
+          1,
+          1003,
+          "Cancelled",
+          "CANCELLED",
+          "3",
+          "#DC2626",
+          "0",
+          1
+        ]
+      ]
+    },
+    "customer_order_data": {
+      "columns": [
+        "id",
+        "commerce_platform",
+        "order_status",
+        "order_number",
+        "buyer_reference",
+        "currency_code",
+        "total_minor",
+        "order_note",
+        "create_time",
+        "update_time",
+        "version"
+      ],
+      "rows": [
+        [
+          1,
+          1,
+          1001,
+          "ORD-2026-1001",
+          "BUYER-A",
+          "USD",
+          3850,
+          "Leave at reception",
+          1796840080041,
+          1796840080041,
+          1
+        ],
+        [
+          2,
+          1,
+          1001,
+          "ORD-2026-1002",
+          "BUYER-A",
+          "USD",
+          3850,
+          null,
+          1796840080084,
+          1796840080084,
+          1
+        ],
+        [
+          3,
+          1,
+          1001,
+          "ORD-2026-1003",
+          "BUYER-A",
+          "USD",
+          3850,
+          "",
+          1796840080122,
+          1796840080122,
+          1
+        ]
+      ]
+    },
+    "order_item_data": {
+      "columns": [
+        "id",
+        "customer_order",
+        "sku_code",
+        "product_name",
+        "quantity",
+        "unit_price_minor",
+        "line_total_minor",
+        "create_time",
+        "update_time",
+        "version"
+      ],
+      "rows": [
+        [
+          1,
+          1,
+          "SKU-NOTEBOOK",
+          "Notebook",
+          2,
+          1250,
+          2500,
+          1796840080041,
+          1796840080041,
+          1
+        ],
+        [
+          2,
+          1,
+          "SKU-PEN",
+          "Pen",
+          3,
+          450,
+          1350,
+          1796840080041,
+          1796840080041,
+          1
+        ],
+        [
+          3,
+          2,
+          "SKU-NOTEBOOK",
+          "Notebook",
+          2,
+          1250,
+          2500,
+          1796840080084,
+          1796840080084,
+          1
+        ],
+        [
+          4,
+          2,
+          "SKU-PEN",
+          "Pen",
+          3,
+          450,
+          1350,
+          1796840080084,
+          1796840080084,
+          1
+        ],
+        [
+          5,
+          3,
+          "SKU-NOTEBOOK",
+          "Notebook",
+          2,
+          1250,
+          2500,
+          1796840080122,
+          1796840080122,
+          1
+        ],
+        [
+          6,
+          3,
+          "SKU-PEN",
+          "Pen",
+          3,
+          450,
+          1350,
+          1796840080122,
+          1796840080122,
+          1
+        ]
+      ]
+    }
+  },
+  "cases": [
+    {
+      "phase": "confirmed",
+      "status": "PASS",
+      "value": {
+        "before": {
+          "id": 1,
+          "note": "Leave at reception",
+          "version": 1
+        },
+        "classification": "operation_failed_verify_rollback",
+        "committedAuditsFromFailedTransaction": 0,
+        "committedAuditsFromRetry": 1,
+        "independentAfterRetry": {
+          "id": 1,
+          "note": "Retry validated note intent after confirmed rollback",
+          "version": 2
+        },
+        "independentAfterRollback": {
+          "id": 1,
+          "note": "Leave at reception",
+          "version": 1
+        },
+        "retainedAfterRollback": {
+          "id": 1,
+          "note": "Retry validated note intent after confirmed rollback",
+          "version": 1
+        },
+        "retrySql": [
+          {
+            "affectedRows": 1,
+            "parameterCount": 5,
+            "sql": "UPDATE customer_order_data SET order_note = ?, update_time = ?, version = ? WHERE id = ? AND version = ?",
+            "traceChain": [],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='mutation', kind='operation', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='entity', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='update')"
+            ]
+          }
+        ],
+        "rolledBackSql": [
+          {
+            "affectedRows": 1,
+            "parameterCount": 5,
+            "sql": "UPDATE customer_order_data SET order_note = ?, update_time = ?, version = ? WHERE id = ? AND version = ?",
+            "traceChain": [],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='mutation', kind='operation', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='entity', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='update')"
+            ]
+          }
+        ],
+        "secondBusinessEditApplied": false,
+        "staged": {
+          "id": 1,
+          "note": "Retry validated note intent after confirmed rollback",
+          "version": 2
+        }
+      }
+    },
+    {
+      "phase": "restart-confirmed",
+      "status": "PASS",
+      "value": {
+        "id": 1,
+        "note": "Retry validated note intent after confirmed rollback",
+        "version": 2
+      }
+    },
+    {
+      "phase": "unknown-before",
+      "status": "PASS",
+      "value": {
+        "additionalRetrySql": 0,
+        "automaticBusinessReplay": false,
+        "classification": "unknown_reload",
+        "committedAppAuditDeliveries": 0,
+        "diagnostic": "transaction outcome unknown; reload the affected records",
+        "freshContextRetryFenced": true,
+        "independentAfter": {
+          "id": 1,
+          "note": "Leave at reception",
+          "version": 1
+        },
+        "independentBefore": {
+          "id": 1,
+          "note": "Leave at reception",
+          "version": 1
+        },
+        "nativeErrorType": "TransactionOutcomeUnknown",
+        "providerBegins": 1,
+        "providerEvents": [
+          "real-sqlite-transaction-begun",
+          "injected-commit-acknowledgement-loss-before",
+          "real-provider-rollback-returned"
+        ],
+        "sameObjectRetryFenced": true,
+        "sql": [
+          {
+            "affectedRows": 1,
+            "parameterCount": 5,
+            "sql": "UPDATE customer_order_data SET order_note = ?, update_time = ?, version = ? WHERE id = ? AND version = ?",
+            "traceChain": [],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='mutation', kind='operation', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='entity', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='update')"
+            ]
+          }
+        ],
+        "testInjection": "acknowledgement loss before the delegate commit; not a natural SQLite network failure"
+      }
+    },
+    {
+      "phase": "restart-unknown-before",
+      "status": "PASS",
+      "value": {
+        "id": 1,
+        "note": "Leave at reception",
+        "version": 1
+      }
+    },
+    {
+      "phase": "unknown-after",
+      "status": "PASS",
+      "value": {
+        "additionalRetrySql": 0,
+        "automaticBusinessReplay": false,
+        "classification": "unknown_reload",
+        "committedAppAuditDeliveries": 0,
+        "diagnostic": "transaction outcome unknown; reload the affected records",
+        "freshContextRetryFenced": true,
+        "independentAfter": {
+          "id": 1,
+          "note": "Attempt with acknowledgement loss after delegate commit",
+          "version": 2
+        },
+        "independentBefore": {
+          "id": 1,
+          "note": "Leave at reception",
+          "version": 1
+        },
+        "nativeErrorType": "TransactionOutcomeUnknown",
+        "providerBegins": 1,
+        "providerEvents": [
+          "real-sqlite-transaction-begun",
+          "real-sqlite-commit-returned",
+          "injected-commit-acknowledgement-loss-after",
+          "real-provider-rollback-returned"
+        ],
+        "sameObjectRetryFenced": true,
+        "sql": [
+          {
+            "affectedRows": 1,
+            "parameterCount": 5,
+            "sql": "UPDATE customer_order_data SET order_note = ?, update_time = ?, version = ? WHERE id = ? AND version = ?",
+            "traceChain": [],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='mutation', kind='operation', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='entity', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='update')"
+            ]
+          }
+        ],
+        "testInjection": "acknowledgement loss after the delegate commit; not a natural SQLite network failure"
+      }
+    },
+    {
+      "phase": "restart-unknown-after",
+      "status": "PASS",
+      "value": {
+        "id": 1,
+        "note": "Attempt with acknowledgement loss after delegate commit",
+        "version": 2
+      }
+    },
+    {
+      "phase": "delivery",
+      "status": "PASS",
+      "value": {
+        "additionalDeliveryRetrySql": 0,
+        "before": {
+          "id": 1,
+          "note": "Leave at reception",
+          "version": 1
+        },
+        "businessMutationReplayed": false,
+        "classification": "committed_delivery_failed",
+        "committed": true,
+        "deliveryAttempts": 2,
+        "diagnostic": "graph committed; one or more completion actions failed",
+        "independentAfter": {
+          "id": 1,
+          "note": "Committed Order note while App Audit delivery is unavailable",
+          "version": 2
+        },
+        "nativeErrorType": "GraphCommittedError",
+        "scope": "Safe-event App Audit callback in this process; volatile pending capture is not a durable Outbox",
+        "sql": [
+          {
+            "affectedRows": 1,
+            "parameterCount": 5,
+            "sql": "UPDATE customer_order_data SET order_note = ?, update_time = ?, version = ? WHERE id = ? AND version = ?",
+            "traceChain": [],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='mutation', kind='operation', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='entity', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='update')"
+            ]
+          }
+        ],
+        "successfulDeliveryCallbacks": 1
+      }
+    },
+    {
+      "phase": "restart-delivery",
+      "status": "PASS",
+      "value": {
+        "id": 1,
+        "note": "Committed Order note while App Audit delivery is unavailable",
+        "version": 2
+      }
+    }
+  ],
+  "independent_after": {
+    "confirmed": {
+      "commerce_platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Example Order Platform",
+            1796840079921,
+            1796840079921,
+            1
+          ]
+        ]
+      },
+      "order_status_data": {
+        "columns": [
+          "commerce_platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "color",
+          "progress",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Draft",
+            "DRAFT",
+            "1",
+            "#9CA3AF",
+            "0",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Confirmed",
+            "CONFIRMED",
+            "2",
+            "#398DE8",
+            "100",
+            1
+          ],
+          [
+            1,
+            1003,
+            "Cancelled",
+            "CANCELLED",
+            "3",
+            "#DC2626",
+            "0",
+            1
+          ]
+        ]
+      },
+      "customer_order_data": {
+        "columns": [
+          "id",
+          "commerce_platform",
+          "order_status",
+          "order_number",
+          "buyer_reference",
+          "currency_code",
+          "total_minor",
+          "order_note",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "ORD-2026-1001",
+            "BUYER-A",
+            "USD",
+            3850,
+            "Retry validated note intent after confirmed rollback",
+            1796840080041,
+            1796840080893,
+            2
+          ],
+          [
+            2,
+            1,
+            1001,
+            "ORD-2026-1002",
+            "BUYER-A",
+            "USD",
+            3850,
+            null,
+            1796840080084,
+            1796840080084,
+            1
+          ],
+          [
+            3,
+            1,
+            1001,
+            "ORD-2026-1003",
+            "BUYER-A",
+            "USD",
+            3850,
+            "",
+            1796840080122,
+            1796840080122,
+            1
+          ]
+        ]
+      },
+      "order_item_data": {
+        "columns": [
+          "id",
+          "customer_order",
+          "sku_code",
+          "product_name",
+          "quantity",
+          "unit_price_minor",
+          "line_total_minor",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            "SKU-NOTEBOOK",
+            "Notebook",
+            2,
+            1250,
+            2500,
+            1796840080041,
+            1796840080041,
+            1
+          ],
+          [
+            2,
+            1,
+            "SKU-PEN",
+            "Pen",
+            3,
+            450,
+            1350,
+            1796840080041,
+            1796840080041,
+            1
+          ],
+          [
+            3,
+            2,
+            "SKU-NOTEBOOK",
+            "Notebook",
+            2,
+            1250,
+            2500,
+            1796840080084,
+            1796840080084,
+            1
+          ],
+          [
+            4,
+            2,
+            "SKU-PEN",
+            "Pen",
+            3,
+            450,
+            1350,
+            1796840080084,
+            1796840080084,
+            1
+          ],
+          [
+            5,
+            3,
+            "SKU-NOTEBOOK",
+            "Notebook",
+            2,
+            1250,
+            2500,
+            1796840080122,
+            1796840080122,
+            1
+          ],
+          [
+            6,
+            3,
+            "SKU-PEN",
+            "Pen",
+            3,
+            450,
+            1350,
+            1796840080122,
+            1796840080122,
+            1
+          ]
+        ]
+      }
+    },
+    "restart-confirmed": {
+      "commerce_platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Example Order Platform",
+            1796840079921,
+            1796840079921,
+            1
+          ]
+        ]
+      },
+      "order_status_data": {
+        "columns": [
+          "commerce_platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "color",
+          "progress",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Draft",
+            "DRAFT",
+            "1",
+            "#9CA3AF",
+            "0",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Confirmed",
+            "CONFIRMED",
+            "2",
+            "#398DE8",
+            "100",
+            1
+          ],
+          [
+            1,
+            1003,
+            "Cancelled",
+            "CANCELLED",
+            "3",
+            "#DC2626",
+            "0",
+            1
+          ]
+        ]
+      },
+      "customer_order_data": {
+        "columns": [
+          "id",
+          "commerce_platform",
+          "order_status",
+          "order_number",
+          "buyer_reference",
+          "currency_code",
+          "total_minor",
+          "order_note",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "ORD-2026-1001",
+            "BUYER-A",
+            "USD",
+            3850,
+            "Retry validated note intent after confirmed rollback",
+            1796840080041,
+            1796840080893,
+            2
+          ],
+          [
+            2,
+            1,
+            1001,
+            "ORD-2026-1002",
+            "BUYER-A",
+            "USD",
+            3850,
+            null,
+            1796840080084,
+            1796840080084,
+            1
+          ],
+          [
+            3,
+            1,
+            1001,
+            "ORD-2026-1003",
+            "BUYER-A",
+            "USD",
+            3850,
+            "",
+            1796840080122,
+            1796840080122,
+            1
+          ]
+        ]
+      },
+      "order_item_data": {
+        "columns": [
+          "id",
+          "customer_order",
+          "sku_code",
+          "product_name",
+          "quantity",
+          "unit_price_minor",
+          "line_total_minor",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            "SKU-NOTEBOOK",
+            "Notebook",
+            2,
+            1250,
+            2500,
+            1796840080041,
+            1796840080041,
+            1
+          ],
+          [
+            2,
+            1,
+            "SKU-PEN",
+            "Pen",
+            3,
+            450,
+            1350,
+            1796840080041,
+            1796840080041,
+            1
+          ],
+          [
+            3,
+            2,
+            "SKU-NOTEBOOK",
+            "Notebook",
+            2,
+            1250,
+            2500,
+            1796840080084,
+            1796840080084,
+            1
+          ],
+          [
+            4,
+            2,
+            "SKU-PEN",
+            "Pen",
+            3,
+            450,
+            1350,
+            1796840080084,
+            1796840080084,
+            1
+          ],
+          [
+            5,
+            3,
+            "SKU-NOTEBOOK",
+            "Notebook",
+            2,
+            1250,
+            2500,
+            1796840080122,
+            1796840080122,
+            1
+          ],
+          [
+            6,
+            3,
+            "SKU-PEN",
+            "Pen",
+            3,
+            450,
+            1350,
+            1796840080122,
+            1796840080122,
+            1
+          ]
+        ]
+      }
+    },
+    "unknown-before": {
+      "commerce_platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Example Order Platform",
+            1796840079921,
+            1796840079921,
+            1
+          ]
+        ]
+      },
+      "order_status_data": {
+        "columns": [
+          "commerce_platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "color",
+          "progress",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Draft",
+            "DRAFT",
+            "1",
+            "#9CA3AF",
+            "0",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Confirmed",
+            "CONFIRMED",
+            "2",
+            "#398DE8",
+            "100",
+            1
+          ],
+          [
+            1,
+            1003,
+            "Cancelled",
+            "CANCELLED",
+            "3",
+            "#DC2626",
+            "0",
+            1
+          ]
+        ]
+      },
+      "customer_order_data": {
+        "columns": [
+          "id",
+          "commerce_platform",
+          "order_status",
+          "order_number",
+          "buyer_reference",
+          "currency_code",
+          "total_minor",
+          "order_note",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "ORD-2026-1001",
+            "BUYER-A",
+            "USD",
+            3850,
+            "Leave at reception",
+            1796840080041,
+            1796840080041,
+            1
+          ],
+          [
+            2,
+            1,
+            1001,
+            "ORD-2026-1002",
+            "BUYER-A",
+            "USD",
+            3850,
+            null,
+            1796840080084,
+            1796840080084,
+            1
+          ],
+          [
+            3,
+            1,
+            1001,
+            "ORD-2026-1003",
+            "BUYER-A",
+            "USD",
+            3850,
+            "",
+            1796840080122,
+            1796840080122,
+            1
+          ]
+        ]
+      },
+      "order_item_data": {
+        "columns": [
+          "id",
+          "customer_order",
+          "sku_code",
+          "product_name",
+          "quantity",
+          "unit_price_minor",
+          "line_total_minor",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            "SKU-NOTEBOOK",
+            "Notebook",
+            2,
+            1250,
+            2500,
+            1796840080041,
+            1796840080041,
+            1
+          ],
+          [
+            2,
+            1,
+            "SKU-PEN",
+            "Pen",
+            3,
+            450,
+            1350,
+            1796840080041,
+            1796840080041,
+            1
+          ],
+          [
+            3,
+            2,
+            "SKU-NOTEBOOK",
+            "Notebook",
+            2,
+            1250,
+            2500,
+            1796840080084,
+            1796840080084,
+            1
+          ],
+          [
+            4,
+            2,
+            "SKU-PEN",
+            "Pen",
+            3,
+            450,
+            1350,
+            1796840080084,
+            1796840080084,
+            1
+          ],
+          [
+            5,
+            3,
+            "SKU-NOTEBOOK",
+            "Notebook",
+            2,
+            1250,
+            2500,
+            1796840080122,
+            1796840080122,
+            1
+          ],
+          [
+            6,
+            3,
+            "SKU-PEN",
+            "Pen",
+            3,
+            450,
+            1350,
+            1796840080122,
+            1796840080122,
+            1
+          ]
+        ]
+      }
+    },
+    "restart-unknown-before": {
+      "commerce_platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Example Order Platform",
+            1796840079921,
+            1796840079921,
+            1
+          ]
+        ]
+      },
+      "order_status_data": {
+        "columns": [
+          "commerce_platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "color",
+          "progress",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Draft",
+            "DRAFT",
+            "1",
+            "#9CA3AF",
+            "0",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Confirmed",
+            "CONFIRMED",
+            "2",
+            "#398DE8",
+            "100",
+            1
+          ],
+          [
+            1,
+            1003,
+            "Cancelled",
+            "CANCELLED",
+            "3",
+            "#DC2626",
+            "0",
+            1
+          ]
+        ]
+      },
+      "customer_order_data": {
+        "columns": [
+          "id",
+          "commerce_platform",
+          "order_status",
+          "order_number",
+          "buyer_reference",
+          "currency_code",
+          "total_minor",
+          "order_note",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "ORD-2026-1001",
+            "BUYER-A",
+            "USD",
+            3850,
+            "Leave at reception",
+            1796840080041,
+            1796840080041,
+            1
+          ],
+          [
+            2,
+            1,
+            1001,
+            "ORD-2026-1002",
+            "BUYER-A",
+            "USD",
+            3850,
+            null,
+            1796840080084,
+            1796840080084,
+            1
+          ],
+          [
+            3,
+            1,
+            1001,
+            "ORD-2026-1003",
+            "BUYER-A",
+            "USD",
+            3850,
+            "",
+            1796840080122,
+            1796840080122,
+            1
+          ]
+        ]
+      },
+      "order_item_data": {
+        "columns": [
+          "id",
+          "customer_order",
+          "sku_code",
+          "product_name",
+          "quantity",
+          "unit_price_minor",
+          "line_total_minor",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            "SKU-NOTEBOOK",
+            "Notebook",
+            2,
+            1250,
+            2500,
+            1796840080041,
+            1796840080041,
+            1
+          ],
+          [
+            2,
+            1,
+            "SKU-PEN",
+            "Pen",
+            3,
+            450,
+            1350,
+            1796840080041,
+            1796840080041,
+            1
+          ],
+          [
+            3,
+            2,
+            "SKU-NOTEBOOK",
+            "Notebook",
+            2,
+            1250,
+            2500,
+            1796840080084,
+            1796840080084,
+            1
+          ],
+          [
+            4,
+            2,
+            "SKU-PEN",
+            "Pen",
+            3,
+            450,
+            1350,
+            1796840080084,
+            1796840080084,
+            1
+          ],
+          [
+            5,
+            3,
+            "SKU-NOTEBOOK",
+            "Notebook",
+            2,
+            1250,
+            2500,
+            1796840080122,
+            1796840080122,
+            1
+          ],
+          [
+            6,
+            3,
+            "SKU-PEN",
+            "Pen",
+            3,
+            450,
+            1350,
+            1796840080122,
+            1796840080122,
+            1
+          ]
+        ]
+      }
+    },
+    "unknown-after": {
+      "commerce_platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Example Order Platform",
+            1796840079921,
+            1796840079921,
+            1
+          ]
+        ]
+      },
+      "order_status_data": {
+        "columns": [
+          "commerce_platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "color",
+          "progress",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Draft",
+            "DRAFT",
+            "1",
+            "#9CA3AF",
+            "0",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Confirmed",
+            "CONFIRMED",
+            "2",
+            "#398DE8",
+            "100",
+            1
+          ],
+          [
+            1,
+            1003,
+            "Cancelled",
+            "CANCELLED",
+            "3",
+            "#DC2626",
+            "0",
+            1
+          ]
+        ]
+      },
+      "customer_order_data": {
+        "columns": [
+          "id",
+          "commerce_platform",
+          "order_status",
+          "order_number",
+          "buyer_reference",
+          "currency_code",
+          "total_minor",
+          "order_note",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "ORD-2026-1001",
+            "BUYER-A",
+            "USD",
+            3850,
+            "Attempt with acknowledgement loss after delegate commit",
+            1796840080041,
+            1796840083537,
+            2
+          ],
+          [
+            2,
+            1,
+            1001,
+            "ORD-2026-1002",
+            "BUYER-A",
+            "USD",
+            3850,
+            null,
+            1796840080084,
+            1796840080084,
+            1
+          ],
+          [
+            3,
+            1,
+            1001,
+            "ORD-2026-1003",
+            "BUYER-A",
+            "USD",
+            3850,
+            "",
+            1796840080122,
+            1796840080122,
+            1
+          ]
+        ]
+      },
+      "order_item_data": {
+        "columns": [
+          "id",
+          "customer_order",
+          "sku_code",
+          "product_name",
+          "quantity",
+          "unit_price_minor",
+          "line_total_minor",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            "SKU-NOTEBOOK",
+            "Notebook",
+            2,
+            1250,
+            2500,
+            1796840080041,
+            1796840080041,
+            1
+          ],
+          [
+            2,
+            1,
+            "SKU-PEN",
+            "Pen",
+            3,
+            450,
+            1350,
+            1796840080041,
+            1796840080041,
+            1
+          ],
+          [
+            3,
+            2,
+            "SKU-NOTEBOOK",
+            "Notebook",
+            2,
+            1250,
+            2500,
+            1796840080084,
+            1796840080084,
+            1
+          ],
+          [
+            4,
+            2,
+            "SKU-PEN",
+            "Pen",
+            3,
+            450,
+            1350,
+            1796840080084,
+            1796840080084,
+            1
+          ],
+          [
+            5,
+            3,
+            "SKU-NOTEBOOK",
+            "Notebook",
+            2,
+            1250,
+            2500,
+            1796840080122,
+            1796840080122,
+            1
+          ],
+          [
+            6,
+            3,
+            "SKU-PEN",
+            "Pen",
+            3,
+            450,
+            1350,
+            1796840080122,
+            1796840080122,
+            1
+          ]
+        ]
+      }
+    },
+    "restart-unknown-after": {
+      "commerce_platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Example Order Platform",
+            1796840079921,
+            1796840079921,
+            1
+          ]
+        ]
+      },
+      "order_status_data": {
+        "columns": [
+          "commerce_platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "color",
+          "progress",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Draft",
+            "DRAFT",
+            "1",
+            "#9CA3AF",
+            "0",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Confirmed",
+            "CONFIRMED",
+            "2",
+            "#398DE8",
+            "100",
+            1
+          ],
+          [
+            1,
+            1003,
+            "Cancelled",
+            "CANCELLED",
+            "3",
+            "#DC2626",
+            "0",
+            1
+          ]
+        ]
+      },
+      "customer_order_data": {
+        "columns": [
+          "id",
+          "commerce_platform",
+          "order_status",
+          "order_number",
+          "buyer_reference",
+          "currency_code",
+          "total_minor",
+          "order_note",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "ORD-2026-1001",
+            "BUYER-A",
+            "USD",
+            3850,
+            "Attempt with acknowledgement loss after delegate commit",
+            1796840080041,
+            1796840083537,
+            2
+          ],
+          [
+            2,
+            1,
+            1001,
+            "ORD-2026-1002",
+            "BUYER-A",
+            "USD",
+            3850,
+            null,
+            1796840080084,
+            1796840080084,
+            1
+          ],
+          [
+            3,
+            1,
+            1001,
+            "ORD-2026-1003",
+            "BUYER-A",
+            "USD",
+            3850,
+            "",
+            1796840080122,
+            1796840080122,
+            1
+          ]
+        ]
+      },
+      "order_item_data": {
+        "columns": [
+          "id",
+          "customer_order",
+          "sku_code",
+          "product_name",
+          "quantity",
+          "unit_price_minor",
+          "line_total_minor",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            "SKU-NOTEBOOK",
+            "Notebook",
+            2,
+            1250,
+            2500,
+            1796840080041,
+            1796840080041,
+            1
+          ],
+          [
+            2,
+            1,
+            "SKU-PEN",
+            "Pen",
+            3,
+            450,
+            1350,
+            1796840080041,
+            1796840080041,
+            1
+          ],
+          [
+            3,
+            2,
+            "SKU-NOTEBOOK",
+            "Notebook",
+            2,
+            1250,
+            2500,
+            1796840080084,
+            1796840080084,
+            1
+          ],
+          [
+            4,
+            2,
+            "SKU-PEN",
+            "Pen",
+            3,
+            450,
+            1350,
+            1796840080084,
+            1796840080084,
+            1
+          ],
+          [
+            5,
+            3,
+            "SKU-NOTEBOOK",
+            "Notebook",
+            2,
+            1250,
+            2500,
+            1796840080122,
+            1796840080122,
+            1
+          ],
+          [
+            6,
+            3,
+            "SKU-PEN",
+            "Pen",
+            3,
+            450,
+            1350,
+            1796840080122,
+            1796840080122,
+            1
+          ]
+        ]
+      }
+    },
+    "delivery": {
+      "commerce_platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Example Order Platform",
+            1796840079921,
+            1796840079921,
+            1
+          ]
+        ]
+      },
+      "order_status_data": {
+        "columns": [
+          "commerce_platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "color",
+          "progress",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Draft",
+            "DRAFT",
+            "1",
+            "#9CA3AF",
+            "0",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Confirmed",
+            "CONFIRMED",
+            "2",
+            "#398DE8",
+            "100",
+            1
+          ],
+          [
+            1,
+            1003,
+            "Cancelled",
+            "CANCELLED",
+            "3",
+            "#DC2626",
+            "0",
+            1
+          ]
+        ]
+      },
+      "customer_order_data": {
+        "columns": [
+          "id",
+          "commerce_platform",
+          "order_status",
+          "order_number",
+          "buyer_reference",
+          "currency_code",
+          "total_minor",
+          "order_note",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "ORD-2026-1001",
+            "BUYER-A",
+            "USD",
+            3850,
+            "Committed Order note while App Audit delivery is unavailable",
+            1796840080041,
+            1796840084876,
+            2
+          ],
+          [
+            2,
+            1,
+            1001,
+            "ORD-2026-1002",
+            "BUYER-A",
+            "USD",
+            3850,
+            null,
+            1796840080084,
+            1796840080084,
+            1
+          ],
+          [
+            3,
+            1,
+            1001,
+            "ORD-2026-1003",
+            "BUYER-A",
+            "USD",
+            3850,
+            "",
+            1796840080122,
+            1796840080122,
+            1
+          ]
+        ]
+      },
+      "order_item_data": {
+        "columns": [
+          "id",
+          "customer_order",
+          "sku_code",
+          "product_name",
+          "quantity",
+          "unit_price_minor",
+          "line_total_minor",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            "SKU-NOTEBOOK",
+            "Notebook",
+            2,
+            1250,
+            2500,
+            1796840080041,
+            1796840080041,
+            1
+          ],
+          [
+            2,
+            1,
+            "SKU-PEN",
+            "Pen",
+            3,
+            450,
+            1350,
+            1796840080041,
+            1796840080041,
+            1
+          ],
+          [
+            3,
+            2,
+            "SKU-NOTEBOOK",
+            "Notebook",
+            2,
+            1250,
+            2500,
+            1796840080084,
+            1796840080084,
+            1
+          ],
+          [
+            4,
+            2,
+            "SKU-PEN",
+            "Pen",
+            3,
+            450,
+            1350,
+            1796840080084,
+            1796840080084,
+            1
+          ],
+          [
+            5,
+            3,
+            "SKU-NOTEBOOK",
+            "Notebook",
+            2,
+            1250,
+            2500,
+            1796840080122,
+            1796840080122,
+            1
+          ],
+          [
+            6,
+            3,
+            "SKU-PEN",
+            "Pen",
+            3,
+            450,
+            1350,
+            1796840080122,
+            1796840080122,
+            1
+          ]
+        ]
+      }
+    },
+    "restart-delivery": {
+      "commerce_platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Example Order Platform",
+            1796840079921,
+            1796840079921,
+            1
+          ]
+        ]
+      },
+      "order_status_data": {
+        "columns": [
+          "commerce_platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "color",
+          "progress",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Draft",
+            "DRAFT",
+            "1",
+            "#9CA3AF",
+            "0",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Confirmed",
+            "CONFIRMED",
+            "2",
+            "#398DE8",
+            "100",
+            1
+          ],
+          [
+            1,
+            1003,
+            "Cancelled",
+            "CANCELLED",
+            "3",
+            "#DC2626",
+            "0",
+            1
+          ]
+        ]
+      },
+      "customer_order_data": {
+        "columns": [
+          "id",
+          "commerce_platform",
+          "order_status",
+          "order_number",
+          "buyer_reference",
+          "currency_code",
+          "total_minor",
+          "order_note",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "ORD-2026-1001",
+            "BUYER-A",
+            "USD",
+            3850,
+            "Committed Order note while App Audit delivery is unavailable",
+            1796840080041,
+            1796840084876,
+            2
+          ],
+          [
+            2,
+            1,
+            1001,
+            "ORD-2026-1002",
+            "BUYER-A",
+            "USD",
+            3850,
+            null,
+            1796840080084,
+            1796840080084,
+            1
+          ],
+          [
+            3,
+            1,
+            1001,
+            "ORD-2026-1003",
+            "BUYER-A",
+            "USD",
+            3850,
+            "",
+            1796840080122,
+            1796840080122,
+            1
+          ]
+        ]
+      },
+      "order_item_data": {
+        "columns": [
+          "id",
+          "customer_order",
+          "sku_code",
+          "product_name",
+          "quantity",
+          "unit_price_minor",
+          "line_total_minor",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            "SKU-NOTEBOOK",
+            "Notebook",
+            2,
+            1250,
+            2500,
+            1796840080041,
+            1796840080041,
+            1
+          ],
+          [
+            2,
+            1,
+            "SKU-PEN",
+            "Pen",
+            3,
+            450,
+            1350,
+            1796840080041,
+            1796840080041,
+            1
+          ],
+          [
+            3,
+            2,
+            "SKU-NOTEBOOK",
+            "Notebook",
+            2,
+            1250,
+            2500,
+            1796840080084,
+            1796840080084,
+            1
+          ],
+          [
+            4,
+            2,
+            "SKU-PEN",
+            "Pen",
+            3,
+            450,
+            1350,
+            1796840080084,
+            1796840080084,
+            1
+          ],
+          [
+            5,
+            3,
+            "SKU-NOTEBOOK",
+            "Notebook",
+            2,
+            1250,
+            2500,
+            1796840080122,
+            1796840080122,
+            1
+          ],
+          [
+            6,
+            3,
+            "SKU-PEN",
+            "Pen",
+            3,
+            450,
+            1350,
+            1796840080122,
+            1796840080122,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "negative_oracles": [
+    {
+      "status": "PASS",
+      "diagnostic": "Outcome version mismatch",
+      "database_sha256": "96273bac97e27297045e537fc29a36cf12c600784e7819b046b3b62a8166d186"
+    },
+    {
+      "status": "PASS",
+      "diagnostic": "Unrelated domain table changed: order_item_data",
+      "database_sha256": "31e28322a25e5e0d06776bb7808d6a03a78382aa5c6fa89e31630fbe3297b41a"
+    }
+  ],
+  "native_processes": 9,
+  "database_sha256": {
+    "seed.sqlite": "46ef9fe15b847abbef80e119df67b63f851894d7cfc12dfcd4b5ec30320c0450",
+    "corrupted-changed-item.sqlite": "31e28322a25e5e0d06776bb7808d6a03a78382aa5c6fa89e31630fbe3297b41a",
+    "confirmed.sqlite": "f0dd42db2acc747e6016894be0089c0b43795731f199043264d8efb8e5df6e60",
+    "corrupted-wrong-version.sqlite": "96273bac97e27297045e537fc29a36cf12c600784e7819b046b3b62a8166d186",
+    "unknown-before.sqlite": "88f5bdf0022f1848baf0da263fb8b1c52793aa0fb216520f88aeaa4415ecb885",
+    "delivery.sqlite": "a933a2cb4e91ccdf95a8153bafe924a8507ecd7fef1ef5cff84b470599d4689f",
+    "unknown-after.sqlite": "6ee2e6666336851c3dd66b7a369abb1d5f511687562285c79035577299b9102c"
+  },
+  "policy_warning": "Generated-default mutation policy retained; no production authorization approval",
+  "generated_files_unchanged": 24,
+  "generated_files_changed": [],
+  "scratch_bytes_before_cleanup": 81268885,
+  "scratch_removed": true
+}
