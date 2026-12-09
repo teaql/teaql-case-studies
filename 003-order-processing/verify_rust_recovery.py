@@ -66,7 +66,23 @@ def verify(options, report, evidence):
             found=re.search(r'\*\*'+key+r'\*\*:\s*(\d+)',evaluated);require(found is not None,'Malformed evaluation');counts[key.lower()]=int(found[1])
         require(not any(counts.values()),'Repair model before generation');report['evaluation']=counts;shutil.copyfile(model,evidence/'evaluated-model.xml')
         library=scratch/'rust-lib-core';app=scratch/'rust-app-console'
-        teaql('generate-library','rust-lib-core',['--output',library]);teaql('generate-workspace','rust-app-console',['--output',app])
+        if options.generator_checkout:
+            generator=options.generator_checkout.resolve()
+            require(not run('generator-dirty',['git','status','--porcelain'],cwd=generator).strip(),'Source candidate must be committed and clean')
+            report['generator_source_candidate']={'commit':run('generator-commit',['git','rev-parse','HEAD'],cwd=generator).strip(),
+                'public_generator_qualified':False,'runtime_override':False}
+            teaql('generate-workspace','rust-app-console',['--output',app])
+            require(not library.exists(),'Source candidate must be generated into a fresh library directory')
+            if skill:run('stamp-source-generation',[sys.executable,Path(skill)/'scripts/model_provenance.py','stamp','--input',model])
+            # Local producer test exports its ordinary output; no emitted-file patches.
+            env['JAVA_HOME']='/usr/lib/jvm/java-17-openjdk-amd64'
+            env['PATH']=env['JAVA_HOME']+'/bin:'+env['PATH']
+            run('generate-library-source',['mvn','-B','-pl','generator','-am',
+                '-Dtest=RustRepeatedCandidateGenerationTest','-Dsurefire.failIfNoSpecifiedTests=false','-Dexec.skip=true',
+                '-Dteaql.video.model='+str(model),'-Dteaql.video.library.dir='+str(library),'test'],cwd=generator,timeout=1800)
+            require(not run('generator-dirty-after',['git','status','--porcelain'],cwd=generator).strip(),'Source generator files changed during verification')
+        else:
+            teaql('generate-library','rust-lib-core',['--output',library]);teaql('generate-workspace','rust-app-console',['--output',app])
         report['generated_instructions']={n:(app/n).read_text() for n in ['AGENTS.md','README.md','Cargo.toml']}
         report['generated_library_cargo']=(library/'lib/Cargo.toml').read_text()
         original={str(p.relative_to(library)):sha(p) for p in library.rglob('*') if p.is_file()}
@@ -112,9 +128,10 @@ def verify(options, report, evidence):
 
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--report',type=Path,required=True);p.add_argument('--skill-dir',type=Path);p.add_argument('--target-dir',type=Path,default=CASE/'.case-runs/rust-target-8.3.0-debug0');options=p.parse_args();options.report=options.report.resolve();evidence=options.report.with_suffix('.evidence')
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--report',type=Path,required=True);p.add_argument('--skill-dir',type=Path);p.add_argument('--target-dir',type=Path,default=CASE/'.case-runs/rust-target-8.3.0-debug0');p.add_argument('--generator-checkout',type=Path,help='Explicit committed source candidate; never a public generator PASS');options=p.parse_args();options.report=options.report.resolve();evidence=options.report.with_suffix('.evidence')
     if options.report.exists() or evidence.exists():p.error('Choose fresh report/evidence paths')
     evidence.mkdir(parents=True);r={'status':'FAIL','observed_at':datetime.now(timezone.utc).isoformat(),'scope':'Public Rust 8.3.0 packages / Linux / SQLite root Order recovery; no Python recovery, child graph or inheritance qualification','commands':[]}
+    if options.generator_checkout:r['scope']='Explicit source-generator candidate with public Rust 8.3.0 runtime packages / Linux / SQLite root Order recovery; public generator result remains separately FAIL'
     try:verify(options,r,evidence);r['status']='PASS'
     except (OSError,RuntimeError,ValueError) as error:r['error']=str(error);print(str(error),file=sys.stderr)
     finally:
