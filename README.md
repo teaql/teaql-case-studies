@@ -104,3 +104,9 @@ executes confirmed rollback with retained intent, explicitly injected uncertain
 commit acknowledgements and post-commit application delivery failure. Public
 Python0.7.0/SQLite is verified; the detailed Assist recipe is a source candidate,
 and volatile delivery is separate from Case 004's planned durable stream work.
+
+Case 002's [admissions tutorial](002-school-developer-journey/admissions.md)
+contains the complete cross-field/partial-update and trusted-reviewer application,
+additive model, fixtures, helper recipe, runner and independent receipts. It
+verifies public Python0.7.0/SQLite and a real concurrent version guard; its
+application-bound validation view is not runtime-supplied update identity.

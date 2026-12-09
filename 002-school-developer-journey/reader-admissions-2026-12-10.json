@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "scope": "Literal admissions tutorial command, SAME final execution as primary receipt, not an extra counted acceptance run",
+  "command": "python3 verify_admissions.py --report .case-runs/school-admissions-first.json",
+  "primary_receipt": "verification-2026-12-10.admissions.json",
+  "primary_receipt_sha256": "9b11d87dcdb3ab71b8677fc9c75b47c6c186685ed7cf1056a32ccea373e03551",
+  "executed_guide_sha256": "f83c9fe45454341e4b931ab5ee8c3f6d8c8de4163d7dab4da623c4583351643c",
+  "runtime": {
+    "version": "0.7.0",
+    "direct_url": null
+  },
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "profile_model": "model-admissions.xml",
+  "model_source_sha256": "3ad611603c8ce17d09f2a63cedf8035066aa7209ab177cb299b0a39b03ce2257",
+  "native_processes": 11,
+  "guard_controls": 17,
+  "generated_files_unchanged": 22,
+  "generated_files_changed": [],
+  "scratch_removed": true,
+  "negative_oracles": [
+    {
+      "status": "PASS",
+      "diagnostic": "Admissions field mismatch: reviewed_by_reference",
+      "database_sha256": "bd712311efac6c2c2e305ed62d3dc9322858ff09f38a55aff3942653498592b5"
+    },
+    {
+      "status": "PASS",
+      "diagnostic": "Unrelated admissions domain table changed: school_type_data",
+      "database_sha256": "d357218221ece019a20282b1ea5e1f36c855ee34c10eda5a5a01181ca5000ef3"
+    }
+  ],
+  "assist_boundary": "Bundled source-rendered candidate d22c8040, not public deployment",
+  "bound_view_boundary": "Application same-object/original-version per-save view; delta callbacks do not supply update identity/full rows",
+  "attribution_boundary": "Trusted context reviewer derivation, not authentication or row/tenant authorization"
+}

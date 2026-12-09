@@ -1,0 +1,54 @@
+{
+  "status": "MISSING_ASSIST",
+  "entity": "school",
+  "action": "runtime-custom/write/i18n",
+  "field": "active/student_capacity/reviewed_by_reference",
+  "public_generator": "20261203.115143 / f8e3f230",
+  "exact_diagnostic": "Current action and used-field Assist describe field APIs/trusted resources but omit registration of delta-only Checkers and context-derived Value injection. The real update callback contains only student_capacity, without id/version/active; full-record or callback identity assumptions are invalid.",
+  "public_responses": {
+    "assist-runtime-custom-school.log": "823c4199fe1f6904f3b04691a6482e4afa6c0ed72391008125685eafa8ce98a1",
+    "assist-write-school.log": "2cffc68fbaad0b5e160e40039474c11ef76ec2211296cc2a4338e3bd87d1f439",
+    "assist-i18n-school.log": "d49b92eb01558c910b16215fb5a7ca666da4b53e91c23ae29e5db7ed880fd513",
+    "assist-query-school-reviewed_by_reference.log": "27698fcece07659dee558a7f3f7e5513d9796660b105201cf1bc76dea9888f12",
+    "assist-expression-school.log": "246c3503f84e4e613fcf77bf69cde70867c25cbe08b7aa7c8df687497b47911a"
+  },
+  "native_probe_result": {
+    "active": true,
+    "capacity": 700,
+    "committedAudits": 5,
+    "events": [
+      {
+        "active": true,
+        "capacity": 800,
+        "id": 1,
+        "keys": [
+          "active",
+          "address",
+          "established_date",
+          "id",
+          "name",
+          "platform",
+          "school_type",
+          "student_capacity"
+        ],
+        "reviewedFieldSuppliedBeforeFix": false,
+        "version": null
+      },
+      {
+        "active": null,
+        "capacity": 700,
+        "id": null,
+        "keys": [
+          "student_capacity"
+        ],
+        "reviewedFieldSuppliedBeforeFix": false,
+        "version": null
+      }
+    ],
+    "id": 1,
+    "reviewedBy": "registry-probe-9",
+    "status": "PASS",
+    "version": 2
+  },
+  "scope": "Published framework protocol, not emitted SDK source; app-owned same-object single-save view required; no generic cross-graph identity or tenant authorization claim"
+}

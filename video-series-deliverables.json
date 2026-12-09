@@ -25,7 +25,8 @@
         "value-states.md",
         "directory.md",
         "async-ownership.md",
-        "boolean-groups.md"
+        "boolean-groups.md",
+        "admissions.md"
       ],
       "tutorial_status": "verified-first-task",
       "verified_scope": "TeaQL Python 0.7.0 / Python 3.10.12 / Linux x86_64 / file SQLite; first School create/read task; 7 tests",
@@ -45,7 +46,9 @@
       "async_owned_receipt": "002-school-developer-journey/verification-2026-12-09.async-owned.json",
       "async_owned_scope": "Public Python 0.7.0 / Linux / SQLite original School model, three real processes; actual awaited work, provider-close and telemetry-shutdown calls in normal and planned application-error paths; no mocks, cancellation/web-host/exporter or other-runtime qualification",
       "boolean_groups_receipt": "002-school-developer-journey/verification-2026-12-10.boolean-groups.json",
-      "boolean_groups_scope": "Published Python 0.7.0 / Linux / SQLite; public generated additive School SDK plus source-rendered Assist recipe; grouping, count, branch-copy and live-row controls; no public Assist deployment, policy/permission, other runtime or provider qualification"
+      "boolean_groups_scope": "Published Python 0.7.0 / Linux / SQLite; public generated additive School SDK plus source-rendered Assist recipe; grouping, count, branch-copy and live-row controls; no public Assist deployment, policy/permission, other runtime or provider qualification",
+      "admissions_receipt": "002-school-developer-journey/verification-2026-12-10.admissions.json",
+      "admissions_scope": "Public Python0.7.0 / Linux / file SQLite, additive School1.0.3/fresh DB/same UUID. Eleven processes, active/capacity cross-field constraint over delta callbacks with bound complete view, context-derived reviewer and seventeen controls/real stale UPDATE0. Bundled Assist candidate undeployed; no migration, row/tenant authorization, generic graph or other-runtime/provider qualification."
     },
     {
       "id": "003",
@@ -440,16 +443,20 @@
     {
       "episode_id": "TF-042",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/admissions.md",
+      "tutorial_status": "verified-public-package",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-10.admissions.json",
+      "qualification": "Public Python0.7.0 / Linux / file SQLite, additive School1.0.3/fresh DB/same UUID. Eleven processes, active/capacity cross-field constraint over delta callbacks with bound complete view, context-derived reviewer and seventeen controls/real stale UPDATE0. Bundled Assist candidate undeployed; no migration, row/tenant authorization, generic graph or other-runtime/provider qualification."
     },
     {
       "episode_id": "TF-043",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/admissions.md",
+      "tutorial_status": "verified-public-package",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-10.admissions.json",
+      "qualification": "Public Python0.7.0 / Linux / file SQLite, additive School1.0.3/fresh DB/same UUID. Eleven processes, active/capacity cross-field constraint over delta callbacks with bound complete view, context-derived reviewer and seventeen controls/real stale UPDATE0. Bundled Assist candidate undeployed; no migration, row/tenant authorization, generic graph or other-runtime/provider qualification."
     },
     {
       "episode_id": "TF-044",

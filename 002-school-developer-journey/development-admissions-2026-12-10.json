@@ -1,0 +1,127 @@
+{
+  "scope": "Earlier development/probe/failure/pilot runs remain separate from the final literal primary acceptance",
+  "attempts": [
+    {
+      "report": "school-admissions-probe-first.json",
+      "sha256": "6692d17d7c15fd4c1e245fac2ac21cdcc74d751326c7a5485fc7b43004ecb477",
+      "status": "PASS",
+      "observed_at": "2026-12-09T18:42:49.567725+00:00",
+      "runtime": {
+        "version": "0.7.0",
+        "direct_url": null
+      },
+      "error": null,
+      "source_sha256": {
+        "school_app.py": "24feb2c778e613f57346f11d1184aeebdb2872ce31feeee0324eca0ed05d38d8",
+        "school-fixture.json": "0ca01db749c5bedbbbb2a7ec6f2ed1fb2710275f5fb124e25a7d840aa413429c",
+        "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df",
+        "verify.py": "e86f78531856194dc2a9fb199bd7198ff7466ab8982a491434e7643423c9d538",
+        "admissions_consumer.py": "b869ad838abb1950faca3ff291642cfd7f0f1e9fc8b161bd71d740e66b0a9e43",
+        "probe_admissions_protocol.py": "d0d734d0f3dc81424b10bb46d5470147cfa28f8d4cbad3a1d059988ae50e675a",
+        "probe_admissions_profile.py": "431ba8b2bb9296c87c3774bb12ac4cb7634a1924a5e339832cc1b7ec72096643"
+      },
+      "model_source_sha256": "3ad611603c8ce17d09f2a63cedf8035066aa7209ab177cb299b0a39b03ce2257",
+      "generated_files_unchanged": 22,
+      "scratch_removed": true,
+      "probe": {
+        "active": true,
+        "capacity": 700,
+        "committedAudits": 5,
+        "events": [
+          {
+            "active": true,
+            "capacity": 800,
+            "id": 1,
+            "keys": [
+              "active",
+              "address",
+              "established_date",
+              "id",
+              "name",
+              "platform",
+              "school_type",
+              "student_capacity"
+            ],
+            "reviewedFieldSuppliedBeforeFix": false,
+            "version": null
+          },
+          {
+            "active": null,
+            "capacity": 700,
+            "id": null,
+            "keys": [
+              "student_capacity"
+            ],
+            "reviewedFieldSuppliedBeforeFix": false,
+            "version": null
+          }
+        ],
+        "id": 1,
+        "reviewedBy": "registry-probe-9",
+        "status": "PASS",
+        "version": 2
+      }
+    },
+    {
+      "report": "school-admissions-first.json",
+      "sha256": "3d57c087751d339b0a839621eb318ba458d3a08bbf8a744bc334c575bf7d4ed1",
+      "status": "FAIL",
+      "observed_at": "2026-12-09T18:53:08.393228+00:00",
+      "runtime": {
+        "version": "0.7.0",
+        "direct_url": null
+      },
+      "error": "create failed:\nTeaQL telemetry: supported, disabled. Enable full masked diagnostics with TEAQL_TELEMETRY_ENABLED=true TEAQL_TELEMETRY_SERVICE_NAME=<application-name> TEAQL_TELEMETRY_OTLP_ENDPOINT=<collector-url>\nTeaQL mutation policy warning code=MUTATION-POLICY-001 request_key=Platform.saveGraph source=generated_default approval=not_applicable\nTeaQL mutation policy warning code=MUTATION-POLICY-001 request_key=SchoolType.saveGraph source=generated_default approval=not_applicable\nTraceback (most recent call last):\n  File \"/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_admissions.py\", line 229, in <module>\n    asyncio.run(run(p.parse_args()))\n  File \"/usr/lib/python3.10/asyncio/runners.py\", line 44, in run\n    return loop.run_until_complete(main)\n  File \"/usr/lib/python3.10/asyncio/base_events.py\", line 649, in run_until_complete\n    return future.result()\n  File \"/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_admissions.py\", line 201, in run\n    if options.phase == 'create': value = brief(await create_admissions_school(context, FIXTURE, events))\n  File \"/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_admissions.py\", line 57, in create_admissions_school\n    data = business_input(payload, creation=True)\n  File \"/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_admissions.py\", line 21, in business_input\n    raise ValueError('Unsupported School input')\nValueError: Unsupported School input\n",
+      "source_sha256": {
+        "school_app.py": "24feb2c778e613f57346f11d1184aeebdb2872ce31feeee0324eca0ed05d38d8",
+        "school-fixture.json": "0ca01db749c5bedbbbb2a7ec6f2ed1fb2710275f5fb124e25a7d840aa413429c",
+        "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df",
+        "verify.py": "e86f78531856194dc2a9fb199bd7198ff7466ab8982a491434e7643423c9d538",
+        "admissions_consumer.py": "b869ad838abb1950faca3ff291642cfd7f0f1e9fc8b161bd71d740e66b0a9e43",
+        "admissions_rules.py": "5f4cbd8a5fa21e5776ba4b20db825a8610510b91de8408f34517eaea7b8b9355",
+        "school_admissions.py": "becbc1e3dbf94401290944a2666ac18f68e9dbb85f6f685ac40938547eb0b4e5",
+        "check_admissions_database.py": "66f5a479b1d2238a6e2eb4291b4201676b5222ebc50c3f8fe6f1b659ad537347",
+        "verify_admissions.py": "a218399d2f79a7f6d5bcd7715fd0495d6230fa5eac7c6b5bfacbffdb221419f1",
+        "delta_setup.py": "2b31e702905bcea8dcaa30477a61fa05f5355a824a3a7f013693472832d48f93",
+        "delta-assist-school.md": "75303fb26e71ac1f5043ba64c75ee0e026a690c395e4398a22f9e7bfc7ee87dc",
+        "delta-assist-source.json": "6d1eba04292c3594b7a8fb384860f830fa146d06a80d10947a0021db672fba43",
+        "framework-rules-source.json": "43b2e6b9e5eb7aecb8b0b3127a4b1e0961bf6547b910c11d6fba20771564a7b6",
+        "missing-assist-admissions-2026-12-10.json": "337673a41014c5164fb0964e7c116e91907c559d6395babd0fa0052f7b70631e"
+      },
+      "model_source_sha256": "3ad611603c8ce17d09f2a63cedf8035066aa7209ab177cb299b0a39b03ce2257",
+      "generated_files_unchanged": 22,
+      "scratch_removed": true
+    },
+    {
+      "report": "school-admissions-second.json",
+      "sha256": "a7316e3268e4ea53ca9a1e1db2367aafc0d49b208532149255a14c1bb30db853",
+      "status": "PASS",
+      "observed_at": "2026-12-09T18:55:04.611593+00:00",
+      "runtime": {
+        "version": "0.7.0",
+        "direct_url": null
+      },
+      "error": null,
+      "source_sha256": {
+        "school_app.py": "24feb2c778e613f57346f11d1184aeebdb2872ce31feeee0324eca0ed05d38d8",
+        "school-fixture.json": "0ca01db749c5bedbbbb2a7ec6f2ed1fb2710275f5fb124e25a7d840aa413429c",
+        "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df",
+        "verify.py": "e86f78531856194dc2a9fb199bd7198ff7466ab8982a491434e7643423c9d538",
+        "admissions_consumer.py": "b869ad838abb1950faca3ff291642cfd7f0f1e9fc8b161bd71d740e66b0a9e43",
+        "admissions_rules.py": "5f4cbd8a5fa21e5776ba4b20db825a8610510b91de8408f34517eaea7b8b9355",
+        "school_admissions.py": "477a671616cd126e989aab991260b93b3b99a9b022ee6920bc1702914298c38e",
+        "check_admissions_database.py": "66f5a479b1d2238a6e2eb4291b4201676b5222ebc50c3f8fe6f1b659ad537347",
+        "verify_admissions.py": "a218399d2f79a7f6d5bcd7715fd0495d6230fa5eac7c6b5bfacbffdb221419f1",
+        "delta_setup.py": "2b31e702905bcea8dcaa30477a61fa05f5355a824a3a7f013693472832d48f93",
+        "delta-assist-school.md": "75303fb26e71ac1f5043ba64c75ee0e026a690c395e4398a22f9e7bfc7ee87dc",
+        "delta-assist-source.json": "6d1eba04292c3594b7a8fb384860f830fa146d06a80d10947a0021db672fba43",
+        "framework-rules-source.json": "43b2e6b9e5eb7aecb8b0b3127a4b1e0961bf6547b910c11d6fba20771564a7b6",
+        "missing-assist-admissions-2026-12-10.json": "337673a41014c5164fb0964e7c116e91907c559d6395babd0fa0052f7b70631e"
+      },
+      "model_source_sha256": "3ad611603c8ce17d09f2a63cedf8035066aa7209ab177cb299b0a39b03ce2257",
+      "generated_files_unchanged": 22,
+      "scratch_removed": true,
+      "native_processes": 11
+    }
+  ]
+}
