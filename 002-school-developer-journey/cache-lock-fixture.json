@@ -1,0 +1,8 @@
+{
+  "updated_capacity": 900,
+  "ttl_seconds": 1,
+  "ttl_wait_seconds": 1.15,
+  "lock_wait_millis": 80,
+  "lock_expire_millis": 180,
+  "lock_expire_wait_seconds": 0.22
+}

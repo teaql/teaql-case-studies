@@ -1,0 +1,50 @@
+{
+  "scope": "Exact released runtime framework APIs only, never generated domain source; source inspection is separate from native qualification",
+  "source_repository": "teaql/teaql-python",
+  "source_commit": "97fef1f0a703f462cf0aa530e55baac1a537d323",
+  "source_path": "src/teaql/runtime/context.py",
+  "framework_sha256": "11c4d69025dee0334067c022677e75f68101f67e42c5e17dc4bcec15202034b6",
+  "wheel_sha256": "64dfa07435b5412ab1261a118af12b3f34c675660cf49298037230e4f4e9d3e5",
+  "excerpts": [
+    {
+      "symbol": "UserContext.get_resource",
+      "start_line": 565,
+      "text": "    def get_resource(self, resource_type: str) -> Optional[Any]:\n        if resource_type == \"dataService\":\n            if self._business_operation is not None:\n                self._business_operation.require_active()\n            if self._context_transaction is not None:\n                self._context_transaction.require_access()\n        return self._resources.get(resource_type)"
+    },
+    {
+      "symbol": "UserContext.require_resource",
+      "start_line": 573,
+      "text": "    def require_resource(self, resource_type: str) -> Any:\n        res = self.get_resource(resource_type)\n        if res is None:\n            raise Exception(f\"Resource {resource_type} not found\")\n        return res"
+    },
+    {
+      "symbol": "UserContext.put_to_local_cache",
+      "start_line": 1546,
+      "text": "    def put_to_local_cache(self, key: str, value: Any, time_to_live_in_seconds: Optional[int] = None):\n        def put():\n            expires_at = (\n                time.monotonic() + time_to_live_in_seconds\n                if time_to_live_in_seconds is not None and time_to_live_in_seconds > 0\n                else None\n            )\n            with _local_cache_lock:\n                _local_cache[key] = (value, expires_at)\n\n        self._observe_cache(\"local.put\", \"put\", put, lambda _: {\"teaql.cache.result\": \"stored\"})"
+    },
+    {
+      "symbol": "UserContext.get_from_local_cache",
+      "start_line": 1558,
+      "text": "    def get_from_local_cache(self, key: str, clazz: Any = None) -> Optional[Any]:\n        def get():\n            with _local_cache_lock:\n                entry = _local_cache.get(key)\n                if entry is None:\n                    return None\n                value, expires_at = entry\n                if expires_at is not None and time.monotonic() >= expires_at:\n                    _local_cache.pop(key, None)\n                    return None\n                if clazz is not None and not isinstance(value, clazz):\n                    return None\n                return value\n\n        return self._observe_cache(\n            \"local.get\", \"get\", get,\n            lambda value: {\"teaql.cache.result\": \"miss\" if value is None else \"hit\"},\n        )"
+    },
+    {
+      "symbol": "UserContext.remove_from_local_cache",
+      "start_line": 1577,
+      "text": "    def remove_from_local_cache(self, key: str):\n        def remove():\n            with _local_cache_lock:\n                _local_cache.pop(key, None)\n\n        self._observe_cache(\n            \"local.remove\", \"remove\", remove,\n            lambda _: {\"teaql.cache.result\": \"removed\"},\n        )"
+    },
+    {
+      "symbol": "UserContext.try_local_lock",
+      "start_line": 1634,
+      "text": "    def try_local_lock(self, key: str, timeout_millis: int, expire_millis: int) -> bool:\n        owner = id(self)\n        deadline = time.monotonic() + max(timeout_millis, 0) / 1000\n        with _local_lock_condition:\n            while True:\n                now = time.monotonic()\n                current = _local_locks.get(key)\n                if current is None or (current[1] is not None and now >= current[1]):\n                    expires_at = now + expire_millis / 1000 if expire_millis > 0 else None\n                    _local_locks[key] = (owner, expires_at)\n                    return True\n                if current[0] == owner:\n                    expires_at = now + expire_millis / 1000 if expire_millis > 0 else None\n                    _local_locks[key] = (owner, expires_at)\n                    return True\n                remaining = deadline - now\n                if remaining <= 0:\n                    return False\n                lease_remaining = current[1] - now if current[1] is not None else remaining\n                _local_lock_condition.wait(min(remaining, max(lease_remaining, 0.001)))"
+    },
+    {
+      "symbol": "UserContext.unlock_local",
+      "start_line": 1655,
+      "text": "    def unlock_local(self, key: str):\n        owner = id(self)\n        with _local_lock_condition:\n            current = _local_locks.get(key)\n            if current is not None and current[0] == owner:\n                _local_locks.pop(key, None)\n                _local_lock_condition.notify_all()"
+    },
+    {
+      "symbol": "UserContext.try_remote_lock",
+      "start_line": 1666,
+      "text": "    def try_remote_lock(self, key: str, timeout_millis: int, expire_millis: int) -> bool:\n        provider = self.get_resource(\"RemoteLockProvider\")\n        if provider and hasattr(provider, 'try_remote_lock'):\n            return provider.try_remote_lock(key, timeout_millis, expire_millis)\n        return True"
+    }
+  ]
+}

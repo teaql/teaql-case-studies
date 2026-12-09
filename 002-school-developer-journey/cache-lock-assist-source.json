@@ -1,0 +1,15 @@
+{
+  "status": "SOURCE-RENDERED-CANDIDATE-UNDEPLOYED",
+  "public_generator_baseline": "f8e3f23020e054a72c116a4d485223589afe69eb",
+  "candidate_commit": "caf8eb632823f1975dd0c812a0ab5b5df2d64606",
+  "action": "python-assist-runtime-custom/school",
+  "rendered_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+  "rendered_assist_sha256": "6866b4659dcc5a442194d3d599509d677335698095ae9c0ea9fb4c3962eefc0b",
+  "extracted_recipe_sha256": "15c7ae6671900bb1981e00e90c64f061c06ec813d8e28972d7a1c15e6f7f1ad1",
+  "current_public_assist_missing": [
+    "local cache",
+    "local locks"
+  ],
+  "scope": "Only the second Python block is extracted as an application-owned helper. This source-rendered recipe is not returned by the deployed public service; separate consumer verifies published runtime0.7.0. Existing first-block composition/telemetry guidance is not requalified by this profile.",
+  "applicable_render_version_tests": 6
+}
