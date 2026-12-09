@@ -1,0 +1,17 @@
+{
+  "status": "MISSING_ASSIST",
+  "entity": "customer_order",
+  "action": "write/runtime-custom",
+  "field": "order_note / entity mutation outcome",
+  "public_generator": "20261203.115143 / f8e3f230",
+  "model_uuid": "c685b667-db2a-4424-bab4-d50ed5a4bd77",
+  "exact_diagnostic": "Current public entity/action Write and Runtime Custom Assist describe context.transaction but omit native GraphCommittedError/TransactionOutcomeUnknown classification, unknown-ledger fencing and confirmed rollback retained intent. Generic RuntimeError is insufficient as a retry decision.",
+  "public_responses": {
+    "write": "f5ff3c021ee542d1660cc06252632cd324cc9086b9536c2922e1cba6673bce40",
+    "custom": "764a75d8027d229feec5fe64acf77bc0407c59327a9f3e39724c48d818f27aa9",
+    "debug": "c18d3a3a74737b2014d9a52776df02704c0eafaa59fa220cd1172e1e9b6fa548"
+  },
+  "candidate_source": "1ffc332fd3a9fdcdf81036f1cab0359bdcdd555a",
+  "framework_authority": "outcome-framework-authority.json",
+  "scope": "Published framework protocol inspected for maintainer Assist repair. No generated domain-library implementation read or edited."
+}
