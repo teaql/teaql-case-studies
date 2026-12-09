@@ -215,3 +215,6 @@ that cold setup completes within eight minutes.
 The [OpenTelemetry continuation](opentelemetry.md) now has its own executed
 Python/SQLite/Collector profile and separate receipt. It adds optional startup
 configuration while reusing this same application-owned School task.
+
+Continue with [an audited address correction and library regeneration](growth.md),
+or [focused explanations of this first task](fundamentals.md).
