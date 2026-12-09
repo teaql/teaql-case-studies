@@ -9,6 +9,8 @@ of a customer's deployment.
 
 Start with the **[complete quick-start tutorial](quick-start.md)**. Its model,
 application and checks are maintained here, not in a website/video source copy.
+Then follow [the real local OpenTelemetry path](opentelemetry.md) to receive the
+same School operation's traces, logs and metrics with the optional module.
 
 ## Design
 
@@ -25,8 +27,9 @@ independent stored-state checks and rejected operations. The malformed constant
 [its report](evaluation-invalid-2026-12-09.md) identifies KSML-CONSTANT-008.
 
 The case's later lessons are assigned in the [delivery register](../video-series-deliverables.json).
-Only the first Python/SQLite task is currently executed. The other native,
-telemetry, regeneration, authorization and design topics do not inherit this pass.
+The first Python/SQLite task and the separately recorded Python standard-telemetry
+path are executed. Other native, regeneration, authorization and design topics
+do not inherit these passes.
 
 ## Run
 
@@ -66,10 +69,19 @@ cleanup is confirmed. [The earlier development check](development-check-2026-12-
 and [failed test-diagnostic assumption](development-negative-control-2026-12-09.log)
 are preserved separately; the repair asserts the actual typed rejection.
 
+The [separate standard-telemetry receipt](verification-2026-12-09.telemetry.json)
+passes eight configuration/business cases against a real owned Collector. Its
+[received data](telemetry-capture-2026-12-09/) contains 38 spans, 55 logs, 17 SQL
+logs and five metric names, with matching span partners for the actual School
+query. Default/empty/invalid activation remains passive; exporter failure leaves
+the independently checked business values unchanged. This is a fresh run,
+separate from the migrated helper source and any older seven-runtime receipts.
+
 ## Scope and limitations
 
-This is a first create/read task, not full runtime conformance. It has no HTTP
-endpoint, production authorization policy or enabled telemetry exporter.
+These are a first create/read task and one explicitly enabled local OTLP/HTTP
+profile, not full runtime conformance. They provide no application HTTP endpoint
+or production authorization policy.
 `MUTATION-POLICY-001` generated-default policy warnings remain in the evidence.
 Other languages/providers/hosts require independent execution; historical
 seven-runtime reports do not extend to C++.

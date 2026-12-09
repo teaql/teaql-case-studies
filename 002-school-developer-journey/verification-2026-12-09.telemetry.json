@@ -1,0 +1,973 @@
+{
+  "status": "PASS",
+  "observed_at": "2026-12-09T11:48:32.324978+00:00",
+  "scope": "Fresh Python 0.7.0 / Linux / SQLite consumer and real local Collector; no other runtime qualification",
+  "commands": [
+    {
+      "step": "client",
+      "argv": [
+        "cargo-teaql",
+        "--version"
+      ],
+      "exit_code": 0,
+      "seconds": 0.001,
+      "log_sha256": "6c3907288560e18263c4c3ecd19e193f622b41aa37492c666e3f21f5f0cbf7f2"
+    },
+    {
+      "step": "deployed-components",
+      "argv": [
+        "cargo-teaql",
+        "version"
+      ],
+      "exit_code": 0,
+      "seconds": 0.796,
+      "log_sha256": "8f9e41affb8e4df3381b5471363f7ca938dd8e0f1b08c30a25e55a45f2190394"
+    },
+    {
+      "step": "stamp-evaluate",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-telemetry-kspoiune/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.057,
+      "log_sha256": "fb43d48ff93e6ab16f8f06ed036c1f7a7a4f1cc9bab60c58493d72b7cbbebdaf"
+    },
+    {
+      "step": "evaluate",
+      "argv": [
+        "cargo-teaql",
+        "--input",
+        "/tmp/teaql-school-telemetry-kspoiune/model.xml",
+        "evaluate"
+      ],
+      "exit_code": 0,
+      "seconds": 0.708,
+      "log_sha256": "4bc06325dc0de77081d7ba2b028caa7639faaa85f288387852f72dcd0c58067b"
+    },
+    {
+      "step": "stamp-generate",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-telemetry-kspoiune/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.053,
+      "log_sha256": "1e2455f09dcc70d03baef307c1a90bd4d243a1701a6a7b15040302e9a609e1cc"
+    },
+    {
+      "step": "generate",
+      "argv": [
+        "cargo-teaql",
+        "--input",
+        "/tmp/teaql-school-telemetry-kspoiune/model.xml",
+        "python-app-console",
+        "--output",
+        "/tmp/teaql-school-telemetry-kspoiune/python-app-console"
+      ],
+      "exit_code": 0,
+      "seconds": 1.208,
+      "log_sha256": "a185ea7c8f0330a50e7e4a5779c68efac02572babd183cf9804afd0e8067f03f"
+    },
+    {
+      "step": "stamp-assist-ensure-schema",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-telemetry-kspoiune/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.054,
+      "log_sha256": "1e2455f09dcc70d03baef307c1a90bd4d243a1701a6a7b15040302e9a609e1cc"
+    },
+    {
+      "step": "assist-ensure-schema",
+      "argv": [
+        "cargo-teaql",
+        "--input",
+        "/tmp/teaql-school-telemetry-kspoiune/model.xml",
+        "python-assist-ensure-schema"
+      ],
+      "exit_code": 0,
+      "seconds": 0.699,
+      "log_sha256": "88c938d350e67d5626d07e89e5ba87875adb4de34ef0eb9d062fb074562d6c81"
+    },
+    {
+      "step": "stamp-assist-write-school",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-telemetry-kspoiune/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.053,
+      "log_sha256": "1e2455f09dcc70d03baef307c1a90bd4d243a1701a6a7b15040302e9a609e1cc"
+    },
+    {
+      "step": "assist-write-school",
+      "argv": [
+        "cargo-teaql",
+        "--input",
+        "/tmp/teaql-school-telemetry-kspoiune/model.xml",
+        "python-assist-write/school"
+      ],
+      "exit_code": 0,
+      "seconds": 0.697,
+      "log_sha256": "7ed78c57db92721fb7a3b412b635e1f49c15f6a8fbfdecd512a429b55da6e331"
+    },
+    {
+      "step": "stamp-assist-query-school",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-telemetry-kspoiune/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.053,
+      "log_sha256": "1e2455f09dcc70d03baef307c1a90bd4d243a1701a6a7b15040302e9a609e1cc"
+    },
+    {
+      "step": "assist-query-school",
+      "argv": [
+        "cargo-teaql",
+        "--input",
+        "/tmp/teaql-school-telemetry-kspoiune/model.xml",
+        "python-assist-query/school"
+      ],
+      "exit_code": 0,
+      "seconds": 0.703,
+      "log_sha256": "59dbf750b97dd9e6e70082c504eb4896ab65ceb686bbb4687074f349ef8362b0"
+    },
+    {
+      "step": "stamp-assist-expression-school",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-telemetry-kspoiune/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.062,
+      "log_sha256": "1e2455f09dcc70d03baef307c1a90bd4d243a1701a6a7b15040302e9a609e1cc"
+    },
+    {
+      "step": "assist-expression-school",
+      "argv": [
+        "cargo-teaql",
+        "--input",
+        "/tmp/teaql-school-telemetry-kspoiune/model.xml",
+        "python-assist-expression/school"
+      ],
+      "exit_code": 0,
+      "seconds": 0.755,
+      "log_sha256": "ab4c8f182ecd2595abe55f375c3442b8fa2410253938127cff7ff5a5b99cebd3"
+    },
+    {
+      "step": "stamp-assist-query-platform",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-telemetry-kspoiune/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.053,
+      "log_sha256": "1e2455f09dcc70d03baef307c1a90bd4d243a1701a6a7b15040302e9a609e1cc"
+    },
+    {
+      "step": "assist-query-platform",
+      "argv": [
+        "cargo-teaql",
+        "--input",
+        "/tmp/teaql-school-telemetry-kspoiune/model.xml",
+        "python-assist-query/platform"
+      ],
+      "exit_code": 0,
+      "seconds": 0.753,
+      "log_sha256": "db19c426e44150d64b0c98891b5869792819680352af891f836a7548e56ff85a"
+    },
+    {
+      "step": "stamp-assist-query-school-name",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-telemetry-kspoiune/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.053,
+      "log_sha256": "1e2455f09dcc70d03baef307c1a90bd4d243a1701a6a7b15040302e9a609e1cc"
+    },
+    {
+      "step": "assist-query-school-name",
+      "argv": [
+        "cargo-teaql",
+        "--input",
+        "/tmp/teaql-school-telemetry-kspoiune/model.xml",
+        "python-assist-query/school.name"
+      ],
+      "exit_code": 0,
+      "seconds": 0.754,
+      "log_sha256": "0351bef5afc6a62c08ef79c61f6e464eb60d9e225a1b02bb50fd683fe04f659c"
+    },
+    {
+      "step": "stamp-assist-query-school-address",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-telemetry-kspoiune/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.053,
+      "log_sha256": "1e2455f09dcc70d03baef307c1a90bd4d243a1701a6a7b15040302e9a609e1cc"
+    },
+    {
+      "step": "assist-query-school-address",
+      "argv": [
+        "cargo-teaql",
+        "--input",
+        "/tmp/teaql-school-telemetry-kspoiune/model.xml",
+        "python-assist-query/school.address"
+      ],
+      "exit_code": 0,
+      "seconds": 0.748,
+      "log_sha256": "ee185c252f7381656d503ecf09e2f57e2283161526631bb5bed5e79483ea12b0"
+    },
+    {
+      "step": "stamp-assist-query-school-student_capacity",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-telemetry-kspoiune/model.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 0.054,
+      "log_sha256": "1e2455f09dcc70d03baef307c1a90bd4d243a1701a6a7b15040302e9a609e1cc"
+    },
+    {
+      "step": "assist-query-school-student_capacity",
+      "argv": [
+        "cargo-teaql",
+        "--input",
+        "/tmp/teaql-school-telemetry-kspoiune/model.xml",
+        "python-assist-query/school.student_capacity"
+      ],
+      "exit_code": 0,
+      "seconds": 0.667,
+      "log_sha256": "0cdf2392444a165d3e39224c2bfe08fb989926131f980ea57dd8c3ccbc224721"
+    },
+    {
+      "step": "venv",
+      "argv": [
+        "/usr/bin/python3",
+        "-m",
+        "venv",
+        "/tmp/teaql-school-telemetry-kspoiune/venv"
+      ],
+      "exit_code": 0,
+      "seconds": 2.54,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "install-public-extra",
+      "argv": [
+        "/tmp/teaql-school-telemetry-kspoiune/venv/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "--disable-pip-version-check",
+        "--index-url",
+        "https://pypi.org/simple",
+        "-c",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/dependencies.txt",
+        "-c",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/telemetry-dependencies.txt",
+        "/tmp/teaql-school-telemetry-kspoiune/python-app-console",
+        "teaql[telemetry]==0.7.0"
+      ],
+      "exit_code": 0,
+      "seconds": 11.716,
+      "log_sha256": "9a2fbcc824573978bb7f802593113f2eea10e645601a21cf1a89334c805df7ba"
+    },
+    {
+      "step": "resolved-dependencies",
+      "argv": [
+        "/tmp/teaql-school-telemetry-kspoiune/venv/bin/python",
+        "-m",
+        "pip",
+        "freeze"
+      ],
+      "exit_code": 0,
+      "seconds": 0.357,
+      "log_sha256": "bf25659fdfaf262b00aee361109e93c224afcab28bd90e0cb6f2aa2f4375481d"
+    },
+    {
+      "step": "compile",
+      "argv": [
+        "/tmp/teaql-school-telemetry-kspoiune/venv/bin/python",
+        "-m",
+        "py_compile",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_telemetry.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.021,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "collector-start",
+      "argv": [
+        "docker",
+        "run",
+        "-d",
+        "--name",
+        "teaql-video-school-kspoiune",
+        "--label",
+        "teaql.owner=video-production",
+        "--user",
+        "1001:1001",
+        "--memory",
+        "256m",
+        "--cpus",
+        "1",
+        "-p",
+        "127.0.0.1::4318",
+        "-v",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/collector.yaml:/etc/otelcol-contrib/config.yaml:ro",
+        "-v",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/evidence/video-production/telemetry-school-003.evidence/capture:/capture",
+        "otel/opentelemetry-collector-contrib@sha256:1f2c54a30e713fac6b3ae77a1ec84010c2007e29ced8ec666214fc2f6739c1cc"
+      ],
+      "exit_code": 0,
+      "seconds": 0.184,
+      "log_sha256": "c132e88064220f22a03084e3c366811f7737f7ad594b1c623c6a7b68cb56406c"
+    },
+    {
+      "step": "collector-port",
+      "argv": [
+        "docker",
+        "port",
+        "de6f11c4b769fef6a074fb379f3a67070315421a494f6a283a2fea82b9bf3759",
+        "4318/tcp"
+      ],
+      "exit_code": 0,
+      "seconds": 0.01,
+      "log_sha256": "f148027d9069970674ecfb95b1ebb6e0c977ad76ced0c8eed55da9e399f57edb"
+    },
+    {
+      "step": "business-default",
+      "argv": [
+        "/tmp/teaql-school-telemetry-kspoiune/venv/bin/python",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_telemetry.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/evidence/video-production/telemetry-school-003.evidence/default.sqlite"
+      ],
+      "exit_code": 0,
+      "seconds": 0.315,
+      "log_sha256": "0b0e37c5cf7c3e7aa39fe3fc6e40ab2916f115f455179c515ecb5e46654dfc0f"
+    },
+    {
+      "step": "business-explicit-false",
+      "argv": [
+        "/tmp/teaql-school-telemetry-kspoiune/venv/bin/python",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_telemetry.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/evidence/video-production/telemetry-school-003.evidence/explicit-false.sqlite"
+      ],
+      "exit_code": 0,
+      "seconds": 0.32,
+      "log_sha256": "0b0e37c5cf7c3e7aa39fe3fc6e40ab2916f115f455179c515ecb5e46654dfc0f"
+    },
+    {
+      "step": "business-empty-enabled",
+      "argv": [
+        "/tmp/teaql-school-telemetry-kspoiune/venv/bin/python",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_telemetry.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/evidence/video-production/telemetry-school-003.evidence/empty-enabled.sqlite"
+      ],
+      "exit_code": 0,
+      "seconds": 0.31,
+      "log_sha256": "0b0e37c5cf7c3e7aa39fe3fc6e40ab2916f115f455179c515ecb5e46654dfc0f"
+    },
+    {
+      "step": "business-invalid-enable",
+      "argv": [
+        "/tmp/teaql-school-telemetry-kspoiune/venv/bin/python",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_telemetry.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/evidence/video-production/telemetry-school-003.evidence/invalid-enable.sqlite"
+      ],
+      "exit_code": 0,
+      "seconds": 0.309,
+      "log_sha256": "110ffe9ad5e2bb2657dfb5eb2dfbadf000bf07358e4d5474c7d42aa21f87e563"
+    },
+    {
+      "step": "business-invalid-service",
+      "argv": [
+        "/tmp/teaql-school-telemetry-kspoiune/venv/bin/python",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_telemetry.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/evidence/video-production/telemetry-school-003.evidence/invalid-service.sqlite"
+      ],
+      "exit_code": 0,
+      "seconds": 0.305,
+      "log_sha256": "d176c35c786f0a8992911f8231c76a401920507f57ddd3bd508b9618c49f8f4e"
+    },
+    {
+      "step": "business-invalid-endpoint",
+      "argv": [
+        "/tmp/teaql-school-telemetry-kspoiune/venv/bin/python",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_telemetry.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/evidence/video-production/telemetry-school-003.evidence/invalid-endpoint.sqlite"
+      ],
+      "exit_code": 0,
+      "seconds": 0.314,
+      "log_sha256": "443a89547c693899f8b8cfbc15a57440e69a41578f10d362feb7aa6fd5d1ea6b"
+    },
+    {
+      "step": "business-enabled",
+      "argv": [
+        "/tmp/teaql-school-telemetry-kspoiune/venv/bin/python",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_telemetry.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/evidence/video-production/telemetry-school-003.evidence/enabled.sqlite"
+      ],
+      "exit_code": 0,
+      "seconds": 0.429,
+      "log_sha256": "15037a5e4b2e4282dd00e859258e6eba14151cdd571008c887040147bba359c7"
+    },
+    {
+      "step": "business-unreachable",
+      "argv": [
+        "/tmp/teaql-school-telemetry-kspoiune/venv/bin/python",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_telemetry.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/evidence/video-production/telemetry-school-003.evidence/unreachable.sqlite"
+      ],
+      "exit_code": 0,
+      "seconds": 0.449,
+      "log_sha256": "2087fbc777561aa1c1be56a8517ada3aba0c3acb78b7230d1a18a71e85892371"
+    },
+    {
+      "step": "collector-stop",
+      "argv": [
+        "docker",
+        "stop",
+        "--time",
+        "10",
+        "de6f11c4b769fef6a074fb379f3a67070315421a494f6a283a2fea82b9bf3759"
+      ],
+      "exit_code": 0,
+      "seconds": 0.175,
+      "log_sha256": "2d2df16eb116897abf7e223c97135e0c3b38f63c73ad75af321ceba61dc45061"
+    },
+    {
+      "step": "collector-logs",
+      "argv": [
+        "docker",
+        "logs",
+        "de6f11c4b769fef6a074fb379f3a67070315421a494f6a283a2fea82b9bf3759"
+      ],
+      "exit_code": 0,
+      "seconds": 0.011,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "case_id": "002-school-developer-journey",
+  "python": "3.10.12",
+  "model_source_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+  "source_sha256": {
+    "school_app.py": "24feb2c778e613f57346f11d1184aeebdb2872ce31feeee0324eca0ed05d38d8",
+    "school-fixture.json": "0ca01db749c5bedbbbb2a7ec6f2ed1fb2710275f5fb124e25a7d840aa413429c",
+    "test_school.py": "fd54bddf783de0e2edff52448a4a6b87f34fdbccec3c7eb8af226ce8d5929bc9",
+    "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df",
+    "test-dependencies.txt": "3a6488931baac4c0247758de7c01e1dc231b0f43cac39620d86f244c4ec9a777",
+    "model-invalid-constant.xml": "137bbd0b427d0edbea6d5e04a71fe8324cd55170b43f924905e984d3a80c6c01",
+    "verify.py": "e86f78531856194dc2a9fb199bd7198ff7466ab8982a491434e7643423c9d538",
+    "school_telemetry.py": "570cd5ee09bb88819245fcab25f746bdfbbead026a66f26490a5bbeeb90fe710",
+    "verify_telemetry.py": "41e5ad83414abfeb9c2bd34d65106db0b6c532e71f4b46da2f0aab9eb5306e91",
+    "collector.yaml": "2e73d29ca3462fb8b57cad78e82d332ecf6f8d0d2a056b26f1f644c1506c5c47",
+    "inspect_telemetry.py": "9904bcc2ec86aafd5898c181120db3ae28a8b439a98eb54cfefe2bf07ae5b803",
+    "telemetry-source-provenance.json": "cac3dc3f3ea17af6e4d160ec0dd54700aeeef539df87506a05a75ea7400ad699",
+    "telemetry-dependencies.txt": "2b64b166602a032a522f92c2d4e63c6306abbf88ccdadfa9cc65accfac1a4cf7"
+  },
+  "collector_image": "otel/opentelemetry-collector-contrib@sha256:1f2c54a30e713fac6b3ae77a1ec84010c2007e29ced8ec666214fc2f6739c1cc",
+  "deployed_components": "using https://api.teaql.io/latest/version\n\n# TeaQL Component Versions\n\n| Component | Version |\n| --- | --- |\n| **Generator Server** | `20261203.115143` |\n| **teaql-java** | `6.4.0` |\n| **teaql-rs** | `8.3.0` |\n| **teaql-golang** | `v0.7.0` |\n| **teaql-python** | `0.7.0` |\n| **teaql-dotnet** | `0.7.0` |\n| **teaql-ts** | `0.7.0` |\n\n| **teaql-swift** | `0.7.0` |\n\n### Recent Server Commits\n\n```text\nf8e3f230 [2026-12-03 11:51:33] Merge pull request #357 from teaql/codex/cpp-assist-example-style\ne28347a0 [2026-12-03 11:48:31] Align C++ Assist examples with application workflows\ncfc4b187 [2026-12-03 07:15:31] Merge pull request #356 from teaql/codex/align-assist-preview-actions\n2d1f6def [2026-12-03 07:12:51] Align Assist preview rows by action\n3f9f6550 [2026-12-03 07:07:38] Merge pull request #355 from teaql/codex/cpp-assist-before-validation\n```\n\n",
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "evaluated_model_sha256": "78d8c828452bfbd49975287a6343e0ea52bddc7151ecd7f4f5347be63d7162d3",
+  "generated_instructions": {
+    "AGENTS.md": "# school-management-service application instructions\n\n## TeaQL workspace rules\n\n- Work in application-owned files. Keep the generated domain library read-only.\n- Discover API names and signatures through model-aware Assist only.\n  Do not read or search generated library source for API discovery. Use the\n  original evaluated KSML file or directory and its exact entity and field names.\n- Ask for the current entity and action first. Request field-level query help\n  only for the fields you use. If Assist lacks the operation, report\n  `MISSING_ASSIST` with the entity, action, and relevant field or diagnostic.\n\n```text\ncargo teaql --input [model] python-assist-[action]/[entity]\ncargo teaql --input [model] python-assist-query/[entity].[field]\ncargo teaql --input [model] python-assist-write/[entity]\n```\n\nReplace the bracketed values with the actual model path, action, entity, and\nfield. Actions include `query`, `list-page`, `write`, and `expression`.\nUse `write` for creation, updates, and soft deletion. Validate API usage by\ncompiling and testing the application.\n\n- Use the trusted `UserContext` as the only runtime argument for generated query\n  execution and saves. Resolve tenant, actor, authorization, and provider\n  resources from trusted application setup.\n- Keep queries bounded and provide a non-empty purpose and comment. Supply a\n  non-empty audit reason for writes through the API shown by Assist.\n\n## Model entities\n\n| entity-name | display-name |\n|-------------|--------------|\n| platform | Platform |\n| school_type | School Type |\n| school | School |\n\n\n## Application entry and context\n\nStart in `app/main.py`. Use `create_context()` to install the generated\nRuntime Module and configure the provider before calling `context.ensure_schema()`.\n\nEvery query is bounded and has non-blank comment and purpose. Use generated Q\nfor loading and E for loaded traversal. Load all scalar fields before mutation;\nmark_for_deletion() and save(context) the composed graph with a non-blank audit_as\nreason. Child reasons remain local; unannotated children inherit their parent.\nPublic execution accepts only UserContext. Schema changes are explicit through\ncontext.ensure_schema(), with generated bootstrap intact.\n\nVerify twice on one SQLite file without database cleanup. Use unique test labels,\nkeep generated library hashes unchanged, and retain commands, exit statuses and\nskipped/unverified checks. Local source tests do not prove a published artifact.\n\n## Optional standard telemetry\n\nSee [STANDARD_TELEMETRY.md](STANDARD_TELEMETRY.md) for the selected runtime's optional module, trusted activation variables and safe startup diagnostics.\n",
+    "README.md": "# school-management-service Python console\n\nRun `python -m app.main`. Installing the generated Runtime Module is passive;\nschema reconciliation remains an explicit application action.\nThe console main() explicitly awaits `context.ensure_schema()` after `create_context()`\nand before reporting readiness. Importing the console or calling `create_context()`\ndoes not reconcile schema.\n\n\n## Optional standard telemetry\n\nSee [STANDARD_TELEMETRY.md](STANDARD_TELEMETRY.md) for the selected runtime's optional module, trusted activation variables and safe startup diagnostics.\n",
+    "STANDARD_TELEMETRY.md": "## Standard OpenTelemetry module\n\nUse the optional standard module supplied by the selected TeaQL runtime. Match\nits version to the runtime dependency selected by the model and workspace;\nkeep local source or internal Registry overrides during development. Do not\nupgrade to an unrelated public release just to enable telemetry. A runtime\nwithout this module reports `module_unavailable`; package installation alone\ndoes not enable export.\n\nOn a supported backend, configure these trusted process variables before startup, never\nthrough a query, JSON or TFP payload:\n\n```bash\nexport TEAQL_TELEMETRY_ENABLED=true\nexport TEAQL_TELEMETRY_SERVICE_NAME=payment-service\nexport TEAQL_TELEMETRY_OTLP_ENDPOINT=http://localhost:4318\n```\n\nWithout enablement, startup reports `disabled` and all three activation variables;\nno SDK export resources are created. Enabled startup reports safe effective\nsettings, full recording and masking. Invalid settings produce a fixed safe\ndiagnostic, not a claim of successful export. Never print credentials or raw\nconfiguration values.\n\nThe module automatically records supported Q, graph mutation and physical SQL\noperations as traces, logs and metrics. SQL is expanded with masked parameters;\nplaintext debugging never authorizes plaintext telemetry export. Full recording\ndoes not promise lossless delivery when bounded queues or exporters fail.\nDo not add per-method spans or replace the customer's global SDK providers.\n\nKeep schema reconciliation explicit. Run the generated ensure-schema and seed\nflow through the same configured runtime to observe startup settings and audited,\nidempotent seeding. Telemetry setup must not run ensure-schema implicitly.\nFlush and shut down the owned pipeline at application shutdown, not per query.\nExporter failures do not change business results; durable business audit remains\nan independent path.\n\n\n### Python assembly\n\nSelect the `telemetry` extra on the application's existing `teaql` dependency\n(`teaql[telemetry]`), retaining the version and source or Registry selected by the\nworkspace. UserContext startup loads the module only when enabled. No application\nSDK initialization or per-method spans are required; set the three variables\nbefore starting the process.\n"
+  },
+  "resolved_dependencies": [
+    "aiomysql==0.3.2",
+    "aiosqlite==0.22.1",
+    "annotated-types==0.8.0",
+    "anyio==4.16.0",
+    "async-timeout==5.0.1",
+    "asyncpg==0.32.0",
+    "certifi==2026.11.20",
+    "cffi==2.1.1",
+    "charset-normalizer==3.5.3",
+    "cryptography==51.0.1",
+    "exceptiongroup==1.3.2",
+    "googleapis-common-protos==1.76.0",
+    "h11==0.16.0",
+    "httpcore==1.0.9",
+    "httpx==0.29.0",
+    "idna==3.21",
+    "opentelemetry-api==1.44.0",
+    "opentelemetry-exporter-otlp-proto-common==1.44.0",
+    "opentelemetry-exporter-otlp-proto-http==1.44.0",
+    "opentelemetry-instrumentation==0.65b0",
+    "opentelemetry-instrumentation-logging==0.65b0",
+    "opentelemetry-proto==1.44.0",
+    "opentelemetry-sdk==1.44.0",
+    "opentelemetry-semantic-conventions==0.65b0",
+    "packaging==26.4",
+    "protobuf==7.36.2",
+    "pycparser==3.11",
+    "pydantic==2.14.4",
+    "pydantic_core==2.50.5",
+    "PyMySQL==1.2.4",
+    "requests==2.34.2",
+    "school-management-service-lib @ file:///tmp/teaql-school-telemetry-kspoiune/python-app-console",
+    "teaql==0.7.0",
+    "typing-inspection==0.4.5",
+    "typing_extensions==4.16.0",
+    "urllib3==2.8.0",
+    "wrapt==2.5.2"
+  ],
+  "collector_id": "de6f11c4b769fef6a074fb379f3a67070315421a494f6a283a2fea82b9bf3759",
+  "cases": [
+    {
+      "name": "default",
+      "business": {
+        "committed_audits": 4,
+        "ordinary_sql_logs": 0,
+        "reads": 2,
+        "repeat_seed_audits": 0,
+        "school": {
+          "address": "12 River Road, Springfield",
+          "id": 1,
+          "name": "Riverside Primary School",
+          "student_capacity": 800
+        },
+        "sdk_loaded": false,
+        "seed_audits": 3,
+        "status": "PASS",
+        "telemetry": "NoopRuntimeTelemetry"
+      },
+      "independent_sql": [
+        [
+          "Riverside Primary School",
+          "12 River Road, Springfield",
+          800,
+          1
+        ]
+      ],
+      "database_sha256": "dbd72809383db2073de2fe17eb0fa2ce9219f97eed2565879a99d72f188e9551"
+    },
+    {
+      "name": "explicit-false",
+      "business": {
+        "committed_audits": 4,
+        "ordinary_sql_logs": 0,
+        "reads": 2,
+        "repeat_seed_audits": 0,
+        "school": {
+          "address": "12 River Road, Springfield",
+          "id": 1,
+          "name": "Riverside Primary School",
+          "student_capacity": 800
+        },
+        "sdk_loaded": false,
+        "seed_audits": 3,
+        "status": "PASS",
+        "telemetry": "NoopRuntimeTelemetry"
+      },
+      "independent_sql": [
+        [
+          "Riverside Primary School",
+          "12 River Road, Springfield",
+          800,
+          1
+        ]
+      ],
+      "database_sha256": "d723a43cb4dcd3b14359df3cddb670af09197ae1b49c3fbc3271e344683e592f"
+    },
+    {
+      "name": "empty-enabled",
+      "business": {
+        "committed_audits": 4,
+        "ordinary_sql_logs": 0,
+        "reads": 2,
+        "repeat_seed_audits": 0,
+        "school": {
+          "address": "12 River Road, Springfield",
+          "id": 1,
+          "name": "Riverside Primary School",
+          "student_capacity": 800
+        },
+        "sdk_loaded": false,
+        "seed_audits": 3,
+        "status": "PASS",
+        "telemetry": "NoopRuntimeTelemetry"
+      },
+      "independent_sql": [
+        [
+          "Riverside Primary School",
+          "12 River Road, Springfield",
+          800,
+          1
+        ]
+      ],
+      "database_sha256": "bdd0eb6ab9cc8b09c6a623a20274a5509c3fa5089a7ad690b09f1a2bba4e4629"
+    },
+    {
+      "name": "invalid-enable",
+      "business": {
+        "committed_audits": 4,
+        "ordinary_sql_logs": 0,
+        "reads": 2,
+        "repeat_seed_audits": 0,
+        "school": {
+          "address": "12 River Road, Springfield",
+          "id": 1,
+          "name": "Riverside Primary School",
+          "student_capacity": 800
+        },
+        "sdk_loaded": false,
+        "seed_audits": 3,
+        "status": "PASS",
+        "telemetry": "NoopRuntimeTelemetry"
+      },
+      "independent_sql": [
+        [
+          "Riverside Primary School",
+          "12 River Road, Springfield",
+          800,
+          1
+        ]
+      ],
+      "database_sha256": "dcc20f080a8e16341a49db3469021cb0cab4bf9b8acdf65f1ecdd9faff9742ed"
+    },
+    {
+      "name": "invalid-service",
+      "business": {
+        "committed_audits": 4,
+        "ordinary_sql_logs": 0,
+        "reads": 2,
+        "repeat_seed_audits": 0,
+        "school": {
+          "address": "12 River Road, Springfield",
+          "id": 1,
+          "name": "Riverside Primary School",
+          "student_capacity": 800
+        },
+        "sdk_loaded": false,
+        "seed_audits": 3,
+        "status": "PASS",
+        "telemetry": "NoopRuntimeTelemetry"
+      },
+      "independent_sql": [
+        [
+          "Riverside Primary School",
+          "12 River Road, Springfield",
+          800,
+          1
+        ]
+      ],
+      "database_sha256": "aa5e2790ed59b2c50e804ef13371aa54dbf5eb03f114e5a9a09e8b2c7832c4c3"
+    },
+    {
+      "name": "invalid-endpoint",
+      "business": {
+        "committed_audits": 4,
+        "ordinary_sql_logs": 0,
+        "reads": 2,
+        "repeat_seed_audits": 0,
+        "school": {
+          "address": "12 River Road, Springfield",
+          "id": 1,
+          "name": "Riverside Primary School",
+          "student_capacity": 800
+        },
+        "sdk_loaded": false,
+        "seed_audits": 3,
+        "status": "PASS",
+        "telemetry": "NoopRuntimeTelemetry"
+      },
+      "independent_sql": [
+        [
+          "Riverside Primary School",
+          "12 River Road, Springfield",
+          800,
+          1
+        ]
+      ],
+      "database_sha256": "61a01593f884bb9397992464b4ea72b48ddd822a0496d12ffc0792583d76bb91"
+    },
+    {
+      "name": "enabled",
+      "business": {
+        "committed_audits": 4,
+        "export_health": {
+          "failed_records": {
+            "logs": 0,
+            "metrics": 0,
+            "traces": 0
+          },
+          "loss_reasons": {
+            "logs": {
+              "export_failure": 0,
+              "handoff_failure": 0,
+              "queue_overflow": 0,
+              "shutdown": 0
+            },
+            "metrics": {
+              "export_failure": 0,
+              "handoff_failure": 0,
+              "queue_overflow": 0,
+              "shutdown": 0
+            },
+            "traces": {
+              "export_failure": 0,
+              "handoff_failure": 0,
+              "queue_overflow": 0,
+              "shutdown": 0
+            }
+          },
+          "queues": {
+            "logs": {
+              "admitted": 55,
+              "completed": 55,
+              "exporting": 0,
+              "handoff_failed": 0,
+              "offered": 55,
+              "outstanding": 0,
+              "overflow": 0,
+              "post_shutdown": 0,
+              "retired": 0
+            },
+            "traces": {
+              "admitted": 38,
+              "completed": 38,
+              "exporting": 0,
+              "handoff_failed": 0,
+              "offered": 38,
+              "outstanding": 0,
+              "overflow": 0,
+              "post_shutdown": 0,
+              "retired": 0
+            }
+          },
+          "responses": {
+            "logs": {
+              "invalid_response": 0,
+              "partial_success": 0,
+              "rejected": 0,
+              "warning": 0
+            },
+            "metrics": {
+              "invalid_response": 0,
+              "partial_success": 0,
+              "rejected": 0,
+              "warning": 0
+            },
+            "traces": {
+              "invalid_response": 0,
+              "partial_success": 0,
+              "rejected": 0,
+              "warning": 0
+            }
+          }
+        },
+        "ordinary_sql_logs": 0,
+        "reads": 2,
+        "repeat_seed_audits": 0,
+        "school": {
+          "address": "12 River Road, Springfield",
+          "id": 1,
+          "name": "Riverside Primary School",
+          "student_capacity": 800
+        },
+        "sdk_loaded": true,
+        "seed_audits": 3,
+        "status": "PASS",
+        "telemetry": "StandardTelemetry"
+      },
+      "independent_sql": [
+        [
+          "Riverside Primary School",
+          "12 River Road, Springfield",
+          800,
+          1
+        ]
+      ],
+      "database_sha256": "5a3ad64325477d1667640ce6a83c52b64d679900416fbbeedff5a3b11b60de4b"
+    },
+    {
+      "name": "unreachable",
+      "business": {
+        "committed_audits": 4,
+        "export_health": {
+          "failed_records": {
+            "logs": 55,
+            "metrics": 10,
+            "traces": 38
+          },
+          "loss_reasons": {
+            "logs": {
+              "export_failure": 55,
+              "handoff_failure": 0,
+              "queue_overflow": 0,
+              "shutdown": 0
+            },
+            "metrics": {
+              "export_failure": 10,
+              "handoff_failure": 0,
+              "queue_overflow": 0,
+              "shutdown": 0
+            },
+            "traces": {
+              "export_failure": 38,
+              "handoff_failure": 0,
+              "queue_overflow": 0,
+              "shutdown": 0
+            }
+          },
+          "queues": {
+            "logs": {
+              "admitted": 55,
+              "completed": 55,
+              "exporting": 0,
+              "handoff_failed": 0,
+              "offered": 55,
+              "outstanding": 0,
+              "overflow": 0,
+              "post_shutdown": 0,
+              "retired": 0
+            },
+            "traces": {
+              "admitted": 38,
+              "completed": 38,
+              "exporting": 0,
+              "handoff_failed": 0,
+              "offered": 38,
+              "outstanding": 0,
+              "overflow": 0,
+              "post_shutdown": 0,
+              "retired": 0
+            }
+          },
+          "responses": {
+            "logs": {
+              "invalid_response": 0,
+              "partial_success": 0,
+              "rejected": 0,
+              "warning": 0
+            },
+            "metrics": {
+              "invalid_response": 0,
+              "partial_success": 0,
+              "rejected": 0,
+              "warning": 0
+            },
+            "traces": {
+              "invalid_response": 0,
+              "partial_success": 0,
+              "rejected": 0,
+              "warning": 0
+            }
+          }
+        },
+        "ordinary_sql_logs": 0,
+        "reads": 2,
+        "repeat_seed_audits": 0,
+        "school": {
+          "address": "12 River Road, Springfield",
+          "id": 1,
+          "name": "Riverside Primary School",
+          "student_capacity": 800
+        },
+        "sdk_loaded": true,
+        "seed_audits": 3,
+        "status": "PASS",
+        "telemetry": "StandardTelemetry"
+      },
+      "independent_sql": [
+        [
+          "Riverside Primary School",
+          "12 River Road, Springfield",
+          800,
+          1
+        ]
+      ],
+      "database_sha256": "3b309f9c3ede3dfa10fd40257dbe04fd5e2a057311c78f06f646ac01e40bad92"
+    }
+  ],
+  "received": {
+    "status": "PASS",
+    "service": "teaql-case-002-video",
+    "spans": 38,
+    "logs": 55,
+    "sql_logs": 17,
+    "metric_names_count": 5,
+    "metric_names": [
+      "teaql.runtime.operation.count",
+      "teaql.runtime.operation.duration",
+      "teaql.telemetry.export.lost",
+      "teaql.telemetry.export.rejected",
+      "teaql.telemetry.export.response"
+    ],
+    "span_families": {
+      "teaql.provider": 17,
+      "teaql.query": 9,
+      "teaql.mutation": 8,
+      "teaql.audit": 4
+    },
+    "all_sql_logs_have_received_spans": true,
+    "sample": {
+      "traceId": "41c1e9b8f1ff2e989505a5f27e2aa7f8",
+      "spanId": "eaf767191fd01545",
+      "sql": "-- TeaQL MASKED; NOT REPLAYABLE\nSELECT id, version, name, address, student_capacity FROM school_data WHERE ((version >= 1) AND (name = 'Riverside Primary School')) ORDER BY id ASC LIMIT 2",
+      "comment": "Read the school saved by this quick start",
+      "purpose": "Verify the selected school fields and persisted result"
+    }
+  },
+  "capture_sha256": {
+    "logs.jsonl": "606378dc6ce814db503801f157f11884cbaa8360993b3667abf55a4d735c1239",
+    "metrics.jsonl": "fbf0712e855f8fde77f9f57499d9084cf7df30e230fdeed768ce60dbca3ed3e1",
+    "traces.jsonl": "9415b4201c6f905b65bd7736685a371cdba04922a44ab13af08e98b29774e5e5"
+  },
+  "generated_files_unchanged": 22,
+  "owned_collector_removed": true,
+  "scratch_bytes_before_cleanup": 88660989,
+  "scratch_removed": true
+}

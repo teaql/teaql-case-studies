@@ -16,11 +16,14 @@
       "profile": "Proposed initial Python + SQLite on Linux; other native profiles need separate runs.",
       "tutorial_documents": [
         "README.md",
-        "quick-start.md"
+        "quick-start.md",
+        "opentelemetry.md"
       ],
       "tutorial_status": "verified-first-task",
       "verified_scope": "TeaQL Python 0.7.0 / Python 3.10.12 / Linux x86_64 / file SQLite; first School create/read task; 7 tests",
-      "verification_receipt": "002-school-developer-journey/verification-2026-12-09.json"
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-09.json",
+      "telemetry_scope": "Python 0.7.0 with optional standard extra / Python 3.10.12 / Linux / SQLite / local Collector 0.159.0; 8 cases",
+      "telemetry_receipt": "002-school-developer-journey/verification-2026-12-09.telemetry.json"
     },
     {
       "id": "003",
@@ -423,9 +426,10 @@
     {
       "episode_id": "TF-053",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/opentelemetry.md",
+      "tutorial_status": "verified-profile",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-09.telemetry.json"
     },
     {
       "episode_id": "TF-054",

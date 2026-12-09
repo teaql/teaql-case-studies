@@ -211,3 +211,7 @@ The tutorial and source are maintained together in Case Studies 002. Video
 scripts and TA-001 visuals live in the Conformance campaign; website articles
 link this case. The video target is about eight edited minutes, not a claim
 that cold setup completes within eight minutes.
+
+The [OpenTelemetry continuation](opentelemetry.md) now has its own executed
+Python/SQLite/Collector profile and separate receipt. It adds optional startup
+configuration while reusing this same application-owned School task.

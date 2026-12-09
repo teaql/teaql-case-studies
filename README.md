@@ -6,7 +6,7 @@ checks, and recorded results. Start with the case closest to your problem.
 | ID | Case | Question | Verified scope |
 | --- | --- | --- | --- |
 | 001 | [Parent-confirmed school RSVP](001-parent-confirmed-rsvp/) | How can an agent import a school event while leaving attendance confirmation to a parent? | TeaQL Python 0.7.0 + SQLite; 10/10 scenarios on 2026-12-07; [results](001-parent-confirmed-rsvp/README.md#verification-results) |
-| 002 | [School developer journey](002-school-developer-journey/) | How do I generate a School app, save a record and query it back in a new process? | TeaQL Python 0.7.0 + SQLite on Linux/Python 3.10.12; 7/7 scenarios on 2026-12-09; [tutorial](002-school-developer-journey/quick-start.md) · [receipt](002-school-developer-journey/verification-2026-12-09.json) |
+| 002 | [School developer journey](002-school-developer-journey/) | How do I generate a School app, save a record and query it back in a new process? | TeaQL Python 0.7.0 + SQLite on Linux/Python 3.10.12; 7/7 core scenarios plus 8 telemetry configuration/business cases on 2026-12-09; [tutorial](002-school-developer-journey/quick-start.md) · [receipt](002-school-developer-journey/verification-2026-12-09.json) |
 
 ## Planned video companion projects
 
