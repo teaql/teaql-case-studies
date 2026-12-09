@@ -58,7 +58,7 @@ def verify(options,report,evidence):
         p['status']='PASS'
     finally:
         if '_scratch'in p:p['scratch_removed']=not Path(p.pop('_scratch')).exists()
-    report.update(status='PASS',native_parent_processes=4,native_child_processes=1,native_processes=5,independent_oracle_processes=4,scope='Published Python0.7.0 immutable wheel / Linux / original School model / SQLite. Actual audited800->900 update, stale process-memory view, explicit invalidation/refill, positive and unset/nonpositive TTL, native same-process lock contention/ownership/lease/timeout, actual child cache miss and same-name local lock acquisition while parent still holds it. Source-rendered undeployed Assist candidate only, not deployed public help. No remote cache/lock, distributed exclusion/fencing, authentication, other runtime/provider/host or migration qualification.')
+    report.update(status='PASS',native_parent_processes=4,native_child_processes=1,native_processes=5,independent_oracle_processes=4,scope='Published Python0.7.0 immutable wheel / Linux / original School model / SQLite. Trusted-context scoped cache keys/five input or setup rejections versus raw ungoverned process cache; actual audited800->900 update, stale process-memory view, explicit invalidation/refill, positive and unset/nonpositive TTL, native same-process lock contention/ownership/lease/timeout, actual child cache miss and same-name local lock acquisition while parent still holds it. Source-rendered undeployed Assist candidate only, not deployed public help. No remote cache/lock, distributed exclusion/fencing, authentication, other runtime/provider/host or migration qualification.')
 
 
 def main():
