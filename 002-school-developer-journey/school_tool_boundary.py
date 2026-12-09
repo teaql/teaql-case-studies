@@ -163,7 +163,7 @@ async def run(options):
                             require(audit.count == 0, 'The planned application failure follows read-only business work')
                             raise BoundaryProbeFailure('Planned application error after awaited SQL and HTTP')
                         acknowledgement = await (tools.get(HTTP_TOOL).post(origin+'/registration-checks',
-                            {'school_id':str(school['id']),'status':registry['status']})
+                            {'school_name':school['name'],'status':registry['status']})
                             .audit_as('Record the synthetic School registration check').execute())
                         require(isinstance(acknowledgement,str) and json.loads(acknowledgement)=={'status':'accepted'},
                             'Actual POST returns its native str response')

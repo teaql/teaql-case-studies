@@ -43,7 +43,7 @@ def verify(options,report,evidence):
                     require(result['outcome']=='confirmed' and result['registry_status']=='registered'
                         and result['native_http_result_type']==result['post_result_type']=='str'
                         and calls==[{'method':'GET','path':'/school','body':None},
-                            {'method':'POST','path':'/registration-checks','body':{'school_id':'1','status':'registered'}}],
+                            {'method':'POST','path':'/registration-checks','body':{'school_name':'Riverside Primary School','status':'registered'}}],
                         'Native GET/POST response and actual compact JSON body')
                 elif phase=='guards':
                     require(result['outcome']=='guards-rejected' and len(result['rejections'])==11
