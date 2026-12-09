@@ -189,7 +189,9 @@ not certify every accepted input or wire boundary.
 
 ## Read the evidence and limits
 
-The current receipt and literal-reader rerun are linked from the case README.
+The [current receipt](verification-2026-12-09.value-states.json) and
+[literal tutorial execution](reader-value-states-2026-12-09.json) describe the same
+final run, without counting it twice.
 They retain exact model/application hashes, public runtime origin, current
 Assist commands, generated-file integrity, seven native phases, full independent
 stored snapshots and the damaged-website oracle rejection. The corrupted

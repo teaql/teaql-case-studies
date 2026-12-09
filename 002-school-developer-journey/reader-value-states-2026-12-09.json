@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "scope": "The literal value-states guide command; this is the SAME execution as the primary value-states receipt, not an additional counted native run",
+  "command": "python3 verify_value_states.py --report .case-runs/value-states-first.json",
+  "primary_receipt": "verification-2026-12-09.value-states.json",
+  "primary_receipt_sha256": "325eeec8b9192bd1b95a8ebee8779baaf0b2d0003da0aa9eb3f061645f523f5e",
+  "executed_guide_sha256": "47dfb38c0d42c3ef10e639bff229e247bdcf81e9c8969865491b44bed9c7e5fa",
+  "phases": [
+    "empty",
+    "create",
+    "inspect",
+    "empty-string",
+    "clear",
+    "required",
+    "restart"
+  ],
+  "runtime": {
+    "version": "0.7.0",
+    "direct_url": null
+  },
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "model_source_sha256": "b4f1956d12c0d0d79a4ccc359368d5f525721df338c4d825e19f894c09bab70f",
+  "generated_files_unchanged": 22,
+  "scratch_removed": true,
+  "scratch_logical_bytes_removed": 80772906,
+  "database_sha256": "9aff18bf459d085091536a7474a953d106f23bd5c30652cb8599ba85b409a958",
+  "independent_snapshot_phases": [
+    "empty",
+    "create",
+    "inspect",
+    "empty-string",
+    "clear",
+    "required",
+    "restart"
+  ],
+  "negative_oracle": {
+    "status": "PASS",
+    "rejected": "Independent School scalar/relationship mismatch",
+    "database_sha256": "9d8a9aa7f6debe3bfadbf3707669e8482d1f5a57cd907ab3785b27ac85476b30"
+  }
+}

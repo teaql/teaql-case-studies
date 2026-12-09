@@ -17,6 +17,8 @@ same School operation's traces, logs and metrics with the optional module.
 same rerun application and independently inspected SQLite state.
 [Normalize and validate a School](rules.md), then use structured field errors
 in English and Chinese.
+[Load relationships and preserve nullable/exact values](value-states.md) with
+the additive model on its own fresh database.
 
 ## Design
 
@@ -100,6 +102,17 @@ are unchanged. The public Assist registration gap and Chinese field-label
 fallback remain explicit in [the tutorial](rules.md). Cross-field rules are not
 qualified by this run. The [literal tutorial rerun](reader-rules-2026-12-09.json)
 separately verifies its command against another fresh consumer and full SQL state.
+
+The [separate value-state receipt](verification-2026-12-09.value-states.json)
+and [literal tutorial run](reader-value-states-2026-12-09.json) describe the same
+final execution: seven native processes on a fresh additive School model. They
+verify unloaded versus selected empty/populated relationships with no implicit
+expression SQL, optional NULL versus empty string, required-name rejection
+before writes, exact Decimal/calendar-date/UTC-instant storage, and separate
+allocated identity/business label. Full three-table snapshots, a damaged-value
+negative oracle and all 22 unchanged generated files pass; the owned 80.8 MB
+logical consumer files are removed. This does not migrate existing databases,
+enforce business-label uniqueness or qualify another runtime/provider.
 
 ## Scope and limitations
 
