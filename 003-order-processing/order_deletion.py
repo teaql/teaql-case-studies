@@ -51,7 +51,8 @@ async def exercise(context, audit):
     try:
         await pending.audit_as(" ").save(context)
     except RequestIntentError as error:
-        blank = {"type":type(error).__name__, "code":error.code}
+        require(str(error).startswith("REQUEST_COMMENT_REQUIRED:"), "Require the precise missing-audit rejection")
+        blank = {"type":type(error).__name__, "diagnostic":str(error)}
         require(not context.sql_logs() and audit.count == count, "Blank audit must reject before SQL")
     else:
         raise RuntimeError("Blank deletion audit was accepted")
@@ -59,6 +60,7 @@ async def exercise(context, audit):
     require(audit.count == count + 1, "One successful deletion must emit one actual committed audit")
     successful_sql = safe_mutations(context)
     require(len(updates(successful_sql, "customer_order_data", 1)) == 1, "Deletion must update the current versioned row")
+    require(all(not entry["sql"].lstrip().upper().startswith("DELETE") for entry in successful_sql), "Never issue physical-delete SQL")
     require(await lookup(context) is None, "Normal queries must hide the tombstone")
     tombstone = describe(await lookup(context, deleted=True))
     require(tombstone is not None and tombstone["id"] == before["id"] and tombstone["version"] < 0,
