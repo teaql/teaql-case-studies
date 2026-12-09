@@ -108,6 +108,13 @@ async def run(options):
             chain = json.dumps([e['trace_chain'] for e in projected])
             for intent in [ROOT_COMMENT, CHILD_COMMENT, TYPE_COMMENT, PURPOSE]:
                 require(intent in chain, 'Native business ancestry must retain '+intent)
+            leaf = projected[-1]['trace_chain']
+            require([(n['kind'], n['name'], n['comment']) for n in leaf] == [
+                ('purpose','Platform',PURPOSE), ('comment','Platform',ROOT_COMMENT),
+                ('comment','Platform','select_school_list_with(...)'),
+                ('comment','School',CHILD_COMMENT),
+                ('comment','School','select_school_type_with(...)'),
+                ('comment','SchoolType',TYPE_COMMENT)], 'Preserve actual ordered leaf request ancestry')
             require(all(any(n['kind'] == 'provider' and n['name'] == 'sqlite'
                 for n in e['trace_path']) for e in projected), 'Separate native SQLite provider paths')
             require(not audit.events, 'Selected graph is read-only')

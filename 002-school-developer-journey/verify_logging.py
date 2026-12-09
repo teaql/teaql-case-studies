@@ -36,10 +36,16 @@ def verify(options, report, evidence):
                 output = run(name, [*clean, *[k+'='+v for k,v in (settings or {}).items()], python, '-O',
                     CASE/'school_logging.py', '--database', database, '--log-root', root, *args],
                     allowed=(1,) if expected_error else (0,))
+                # consumer.run returns stdout; parser failures and stderr sinks
+                # are retained in its combined log, so inspect that actual log.
+                output = (evidence/('logging-'+name+'.log')).read_text()
                 require(all(v not in output for v in [private['address'],private['updated_address']]), 'Captured stream has no private canary')
                 require(inspect(database) == baseline, 'Logging configuration/read must not alter stored state')
                 if expected_error:
                     require('RuntimeLoggingError: '+expected_error in output, 'Precise startup parser rejection')
+                    failures = [json.loads(s) for s in output.splitlines() if s.startswith('{')]
+                    require(len(failures) == 1 and failures[0]['event'] == 'logging.failure'
+                        and failures[0]['error_code'] == expected_error, 'Exact fixed value-free logging failure event')
                     current['rejected'].append({'case': name, 'exit_code': 1, 'error': expected_error})
                     return None, root
                 values = [json.loads(s.removeprefix('LOGGING_RESULT ')) for s in output.splitlines() if s.startswith('LOGGING_RESULT ')]
