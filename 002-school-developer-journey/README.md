@@ -96,7 +96,8 @@ field/rule identities across English and Chinese presentation. Independent SQL
 retains the normalized School at capacity 800/version 1; all 22 generated files
 are unchanged. The public Assist registration gap and Chinese field-label
 fallback remain explicit in [the tutorial](rules.md). Cross-field rules are not
-qualified by this run.
+qualified by this run. The [literal tutorial rerun](reader-rules-2026-12-09.json)
+separately verifies its command against another fresh consumer and full SQL state.
 
 ## Scope and limitations
 
