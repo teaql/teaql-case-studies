@@ -30,7 +30,7 @@ def verify(options,report,evidence,kind):
     lock_name='cpp_'+kind+'_source.json';lock=json.loads((CASE/lock_name).read_text())
     model_source=CASE/lock['source_model'];original=ET.parse(model_source).getroot()
     require(original.get('model_uuid')and len(list(original))>=3,'Complete existing committed model required before any TeaQL command')
-    source_names=set(lock['sha256'])|{lock_name,'cpp_release_consumer.py',Path(sys.argv[0]).name}
+    source_names=set(lock['sha256'])|{lock_name,'cpp_release_consumer.py',Path(sys.argv[0]).name,'cpp-attachments.md' if kind=='attachment' else 'cpp-documents.md'}
     sources={name:sha(CASE/name)for name in source_names}
     for name,expected in lock['sha256'].items():require(sources[name]==expected,'Origin source/fixture byte drift: '+name)
     skill=Path(options.skill_dir or os.environ.get('TEAQL_SKILL_DIR','')).resolve()
