@@ -1,0 +1,10 @@
+{
+  "scope": "Additive School learning profile on fresh SQLite only; same project UUID, version 1.0.2; no existing-database migration",
+  "parent_model": "model.xml",
+  "parent_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+  "fields": {
+    "school.website": "Optional concrete string; SQL NULL and empty string are separate values",
+    "school.annual_budget": "Exact Decimal rather than float",
+    "school.campus_code": "Application business label, not an authorization token or an enforced uniqueness claim"
+  }
+}
