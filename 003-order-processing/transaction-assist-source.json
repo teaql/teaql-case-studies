@@ -1,0 +1,11 @@
+{
+  "status": "source-rendered-candidate-not-deployed",
+  "producer_repository": "https://github.com/teaql/teaql-code-gen",
+  "producer_base": "f8e3f23020e054a72c116a4d485223589afe69eb",
+  "producer_commit": "1ffc332fd3a9fdcdf81036f1cab0359bdcdd555a",
+  "template": "generator/src/main/resources/generator/python-assist-write/update.md.stg",
+  "rendered_customer_order_sha256": "798f4bac1f6f4f9b3431ffd253e7c6015efd28af34501a167cd6806b690daef0",
+  "runtime": "Published Python0.7.0, no source override",
+  "runtime_wheel_sha256": "64dfa07435b5412ab1261a118af12b3f34c675660cf49298037230e4f4e9d3e5",
+  "scope": "Classifies completion outcomes; not a universal retry policy. Native rollback/retained intent/unknown fences/committed failure require separate execution; no deployment/publication."
+}

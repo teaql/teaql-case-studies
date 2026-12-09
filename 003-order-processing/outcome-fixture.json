@@ -1,0 +1,6 @@
+{
+  "confirmed_note": "Retry validated note intent after confirmed rollback",
+  "unknown_before_note": "Attempt with acknowledgement loss before delegate commit",
+  "unknown_after_note": "Attempt with acknowledgement loss after delegate commit",
+  "delivery_note": "Committed Order note while App Audit delivery is unavailable"
+}

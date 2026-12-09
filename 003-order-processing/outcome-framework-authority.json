@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "scope": "Published framework protocol authority, not generated domain-library source",
+  "wheel_url": "https://files.pythonhosted.org/packages/2a/0c/b7ba66bf9b2f58e3b2b897d4b085d88bcdfb9da6ffb004602c548f2da787/teaql-0.7.0-py3-none-any.whl",
+  "wheel_sha256": "64dfa07435b5412ab1261a118af12b3f34c675660cf49298037230e4f4e9d3e5",
+  "release_revision": "97fef1f0a703f462cf0aa530e55baac1a537d323",
+  "files": {
+    "teaql/runtime/__init__.py": "f273a84abaff1df90670f444bf505938189862bc6649fef6aa8f2caa7249f1f1",
+    "teaql/runtime/context.py": "11c4d69025dee0334067c022677e75f68101f67e42c5e17dc4bcec15202034b6",
+    "teaql/runtime/context_transaction.py": "41e248b6129404b7f3d7e3c6755c1fdb91eaa74edf11e4aab130c4cc0bc34f36",
+    "teaql/runtime/graph_session.py": "b4269f6fba6d69cb31a60ac49d0334221f0019176708543034aacefa4ab3e180",
+    "teaql/data_service/__init__.py": "cfe8b1b95ce5798fd36788a05502cd855d374d6dbf38d35166c794a7e11aaa4f",
+    "teaql/sql/executor.py": "468386dbf6c09222a87fa6f01d19cc4e36b593b6f9a4542d76c52ae066c943e0",
+    "teaql/provider/sqlite/transport.py": "27c0878af926ccd44e8237b9050174a20a39e2a446752d4848ae72b89070a29c"
+  },
+  "owned_scratch": "/home/philip/workspace/align-teaql-cpp/.alignment/outcomes-framework-jp7fr02_",
+  "scratch_removed": true
+}
