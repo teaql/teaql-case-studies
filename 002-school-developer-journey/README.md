@@ -19,7 +19,8 @@ same rerun application and independently inspected SQLite state.
 in English and Chinese.
 [Load relationships and preserve nullable/exact values](value-states.md) with
 the additive model on its own fresh database.
-[Build a typed bounded directory](directory.md), then inspect filters, projection,
+[Compose filters with explicit parentheses](boolean-groups.md),
+[build a typed bounded directory](directory.md), then inspect filters, projection,
 filtered totals and live offset-page changes.
 [Own the awaited Python task](async-ownership.md) through normal work and an
 explicit application-error cleanup path.
@@ -154,3 +155,16 @@ TF-092 and TF-095 remain design-only tutorial notes, with no implemented feature
 promised. Future model, fixture, code, tutorial and receipt changes stay together
 under this stable case number. The video target is about eight edited minutes,
 not cold installation time. Video production lives in the Conformance campaign.
+
+The [Boolean-group receipt](verification-2026-12-10.boolean-groups.json) and
+[literal tutorial record](reader-boolean-groups-2026-12-10.json) identify the same
+four-process execution on the additive model. Real SQL returns ID 3 for
+`(A OR B) AND C` and IDs 2, 3 for `A OR (B AND C)`; filtered counts, copied
+branches, invalid operator and controlled tombstone exclusion pass. Independent
+three-table snapshots and corrupted-value rejection pass, 22 generated files
+remain unchanged and the owned consumer is removed. The application uses the
+unchanged public SDK and published Python 0.7.0 runtime, with a retained
+[source-rendered Assist recipe](boolean-assist-school.md). The producer fix is
+an undeployed source candidate (PR359); the public Assist omission recorded
+above remains explicit. This is no permission, migration, TFP or other-runtime
+qualification.
