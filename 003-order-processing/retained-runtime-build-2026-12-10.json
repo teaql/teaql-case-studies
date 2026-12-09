@@ -1,0 +1,132 @@
+{
+  "status": "PASS",
+  "scope": "Local source candidate only; not a published runtime",
+  "authority": {
+    "status": "source-candidate-not-published",
+    "repository": "https://github.com/teaql/teaql-python",
+    "revision": "82d7162750856e7fa17b1090293765049439c2ea",
+    "base_release_tag": "v0.7.0",
+    "base_release_commit": "97fef1f0a703f462cf0aa530e55baac1a537d323",
+    "runtime_version": "0.7.0",
+    "wheel_sha256": "16527ba8a15c77f2e6d673175cc1f8ca3c72789f02a44f54a196adf8a17009b0",
+    "wheel_name": "teaql-0.7.0-py3-none-any.whl",
+    "source_date_epoch": "1796838461",
+    "build_tools": {
+      "setuptools": "80.9.0",
+      "wheel": "0.45.1"
+    },
+    "critical_package_files": {
+      "teaql/runtime/query_list.py": "ddb2a08ef4e342fd0017abffc9c69bcc7aeabe2b15c428832f7594e9f3e08539",
+      "teaql/sql/executor.py": "468386dbf6c09222a87fa6f01d19cc4e36b593b6f9a4542d76c52ae066c943e0",
+      "teaql/runtime/context.py": "11c4d69025dee0334067c022677e75f68101f67e42c5e17dc4bcec15202034b6"
+    },
+    "public_release_failure": "Capacity fallback followed by exact COUNT overwrites row-plan/count-accuracy; public FAIL preserved separately",
+    "source_change": "Preserve row ID-set observation around independent COUNT in finally; retain original error behavior and all assertions",
+    "scope": "Local source build only; no runtime publication/deployment or historical receipt relabeling"
+  },
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "commands": [
+    {
+      "step": "git-init",
+      "argv": [
+        "git",
+        "init",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/retained-runtime-first/retained-source-build-6alurohm/runtime"
+      ],
+      "exit_code": 0,
+      "log_sha256": "c0d1997c72883331746d1a6c6a49b072b3b2252fb10fdbfef0156f5e1db0eb41"
+    },
+    {
+      "step": "git-remote",
+      "argv": [
+        "git",
+        "remote",
+        "add",
+        "origin",
+        "https://github.com/teaql/teaql-python"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "git-fetch",
+      "argv": [
+        "git",
+        "fetch",
+        "--depth=1",
+        "origin",
+        "82d7162750856e7fa17b1090293765049439c2ea"
+      ],
+      "exit_code": 0,
+      "log_sha256": "3c9dba5b4995110902ef41968262974641dbf356d0a1a95ec36bac6c5ee30569"
+    },
+    {
+      "step": "git-checkout",
+      "argv": [
+        "git",
+        "checkout",
+        "--detach",
+        "FETCH_HEAD"
+      ],
+      "exit_code": 0,
+      "log_sha256": "31118b7a1b92add05913912eea3ed25a3c60d531f2969fa5076cc001b2324455"
+    },
+    {
+      "step": "source-identity",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit_code": 0,
+      "log_sha256": "6c9b3e087880777b8309268b5d3f54a3dfa1ea1465bd86377470d31820f0fd06"
+    },
+    {
+      "step": "venv",
+      "argv": [
+        "/usr/bin/python3",
+        "-m",
+        "venv",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/retained-runtime-first/retained-source-build-6alurohm/venv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "build-tools",
+      "argv": [
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/retained-runtime-first/retained-source-build-6alurohm/venv/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "--disable-pip-version-check",
+        "setuptools==80.9.0",
+        "wheel==0.45.1"
+      ],
+      "exit_code": 0,
+      "log_sha256": "77de178a5edf5b7daec422a1cd69905ffcc0fb4f2738a74d83c4871f71dc3b07"
+    },
+    {
+      "step": "wheel",
+      "argv": [
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/retained-runtime-first/retained-source-build-6alurohm/venv/bin/python",
+        "-m",
+        "pip",
+        "wheel",
+        "--no-deps",
+        "--no-build-isolation",
+        "--wheel-dir",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/retained-runtime-first",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/retained-runtime-first/retained-source-build-6alurohm/runtime"
+      ],
+      "exit_code": 0,
+      "log_sha256": "0fa9998fadb5ff5fb0e123ea465af12197746b0e6f6875947c8a65efe30e2583"
+    }
+  ],
+  "owned_scratch": "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/retained-runtime-first/retained-source-build-6alurohm",
+  "wheel": "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/retained-runtime-first/teaql-0.7.0-py3-none-any.whl",
+  "wheel_sha256": "16527ba8a15c77f2e6d673175cc1f8ca3c72789f02a44f54a196adf8a17009b0",
+  "wheel_bytes": 222290,
+  "original_exit": 0,
+  "scratch_removed": true
+}

@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "scope": "Literal source-qualified guide commands, SAME final source execution as primary receipt, not an extra run; public failure explicitly retained",
+  "commands": [
+    "python3 build_retained_runtime.py --output .case-runs/retained-runtime-first",
+    "python3 verify_retained_pages.py --runtime-wheel .case-runs/retained-runtime-first/teaql-0.7.0-py3-none-any.whl --report .case-runs/order-retained-source-first.json",
+    "python3 verify_retained_pages.py --report .case-runs/order-retained-public-first.json"
+  ],
+  "original_exit_codes": [
+    0,
+    0,
+    1
+  ],
+  "primary_receipt": "verification-2026-12-10.retained-source.json",
+  "primary_receipt_sha256": "d9838924c60d58f48256545668031965ab223ed316122740925dfcf4e86f024b",
+  "public_receipt": "verification-2026-12-10.retained-public.json",
+  "public_receipt_sha256": "cb5977f5277136c7bfdf433f12c2b4a0bf6502f5f76433c4d20647b8a1992321",
+  "executed_guide_sha256": "29fe8a8a53ac50d5501c6b3a18ab0a66be934d650a7bd16e89b9ded9ca49dc2f",
+  "build_receipt": "retained-runtime-build-2026-12-10.json",
+  "build_receipt_sha256": "a43812054aa86853ca2414246733a9d91c4096c797447d1a716d1b8c3e8052d6",
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "runtime_mode": "source-candidate",
+  "runtime_source": {
+    "status": "source-candidate-not-published",
+    "repository": "https://github.com/teaql/teaql-python",
+    "revision": "82d7162750856e7fa17b1090293765049439c2ea",
+    "base_release_tag": "v0.7.0",
+    "base_release_commit": "97fef1f0a703f462cf0aa530e55baac1a537d323",
+    "runtime_version": "0.7.0",
+    "wheel_sha256": "16527ba8a15c77f2e6d673175cc1f8ca3c72789f02a44f54a196adf8a17009b0",
+    "wheel_name": "teaql-0.7.0-py3-none-any.whl",
+    "source_date_epoch": "1796838461",
+    "build_tools": {
+      "setuptools": "80.9.0",
+      "wheel": "0.45.1"
+    },
+    "critical_package_files": {
+      "teaql/runtime/query_list.py": "ddb2a08ef4e342fd0017abffc9c69bcc7aeabe2b15c428832f7594e9f3e08539",
+      "teaql/sql/executor.py": "468386dbf6c09222a87fa6f01d19cc4e36b593b6f9a4542d76c52ae066c943e0",
+      "teaql/runtime/context.py": "11c4d69025dee0334067c022677e75f68101f67e42c5e17dc4bcec15202034b6"
+    },
+    "public_release_failure": "Capacity fallback followed by exact COUNT overwrites row-plan/count-accuracy; public FAIL preserved separately",
+    "source_change": "Preserve row ID-set observation around independent COUNT in finally; retain original error behavior and all assertions",
+    "scope": "Local source build only; no runtime publication/deployment or historical receipt relabeling"
+  },
+  "native_processes_attempted": 9,
+  "sdk_fingerprints_equal_to_public": true,
+  "generated_files_unchanged": 24,
+  "generated_files_changed": [],
+  "scratch_removed": true,
+  "negative_oracle": {
+    "status": "PASS",
+    "diagnostic": "Retained updated note mismatch",
+    "database_sha256": "8dfe1bc81a9f02c913e4f14d6ea341e8ec3205008e23ee3265d558ed57bc4883"
+  }
+}

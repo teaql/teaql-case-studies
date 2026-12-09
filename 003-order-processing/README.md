@@ -130,3 +130,18 @@ undeployed. The current public Assist gap stays explicit. The
 original default-probe assumption and native-shape failures with their source
 commits/SQL; no assertion was dropped. These tasks grant no retained-ID paging,
 TFP, production authorization, other-provider or other-runtime qualification.
+
+## Retained-ID page browsing — TF-032
+
+[Jump between Order pages](retained-pages.md) using a bounded in-memory ID store,
+trusted actor and explicit namespace/TTL/capacity. The original model, fresh graph
+fixture and real mutations prove page jumps, expiry, separate actor/predicate
+keys, empty results, changing row values, insertion, invalidation and restart.
+The strict [public Python 0.7.0 receipt](verification-2026-12-10.retained-public.json)
+**fails** its capacity-observation assertion even though returned rows/total are
+correct. The separately pinned **unpublished runtime source candidate**
+[passes all phases](verification-2026-12-10.retained-source.json), independent
+four-table checks and a corruption control with 24 unchanged SDK files. The
+[reader record](reader-retained-2026-12-10.json) reproduces the exact remote source
+build and both dependency modes. Assist is an undeployed source-rendered recipe.
+This does not qualify a row snapshot, distributed cache or authorization policy.

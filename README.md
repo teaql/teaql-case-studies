@@ -93,3 +93,8 @@ Public questions motivate some cases. Example data is synthetic; a link to a
 discussion does not establish that its author has adopted or endorsed TeaQL.
 
 Run repository source checks locally with `python3 check_repository.py`. It checks every current dated profile against its own model and source identities; older receipts retain their original revisions. Hosted Actions is not required.
+
+Case 003 also contains [retained-ID paging](003-order-processing/retained-pages.md):
+public Python 0.7.0 has a retained capacity-observation failure; a locked,
+unpublished source runtime passes the complete Linux/SQLite lifecycle. The
+source build, tutorial, application, fixtures and both receipts stay in the case.
