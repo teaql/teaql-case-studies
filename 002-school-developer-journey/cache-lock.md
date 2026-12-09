@@ -15,7 +15,7 @@ current [TeaQL Agent Kit](https://github.com/teaql/teaql-agent-kit). Set
 case directory, choose a new report path:
 
 ```sh
-python3 verify_cache_lock.py --report .case-runs/cache-lock-first.json
+python3 verify_cache_lock.py --report .case-runs/cache-lock-final.json
 ```
 
 The runner evaluates the complete unchanged [model.xml](model.xml), generates
