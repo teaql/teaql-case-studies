@@ -178,6 +178,6 @@ The fixture is synthetic, and this exercise approves no production policy.
 
 TF-019 grouped AND/OR composition is a separate task. Current entity/field
 Assist discloses these individual predicates but lacks its grouping recipe;
-that `MISSING_ASSIST` is retained. This guide does not guess a grouping API,
+that [exact `MISSING_ASSIST`](missing-assist-directory-2026-12-09.json) is retained. This guide does not guess a grouping API,
 search generated implementation or promote chained filters into a grouped-OR
 qualification. Other languages, hosts and providers require independent runs.
