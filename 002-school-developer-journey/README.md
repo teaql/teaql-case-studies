@@ -21,6 +21,11 @@ TF-000 is the full quick start. TF-001–024, TF-041–088 and TF-096 are planne
 feature views of this case. Native variants keep separate package/provider/host
 identities; C++ retains its separate experimental SQLite qualification.
 
+The [quick-start tutorial and follow-along outline](quick-start.md) are maintained
+here, with the future application. This README owns the other case tutorial
+sections until the implementation needs separate documents. TF-092 and TF-095
+are design-only tutorial notes assigned here, with no runnable feature promised.
+
 ## Run
 
 **Not runnable yet.** The first proposed profile is Python + SQLite on Linux.

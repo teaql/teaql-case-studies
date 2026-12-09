@@ -16,7 +16,10 @@
 - Video companion applications also belong here. Reuse a numbered business case
   across episodes, keep the delivery register and root index aligned, and label
   reservations as planned until their implementation and receipts satisfy the
-  completion rule. Video scripts/visuals do not substitute for case source.
+  completion rule. The tutorial text itself is part of the case, maintained
+  beside its model, code and receipts. Design-only tutorial notes also have a
+  numbered case owner without claiming a working implementation. Conformance
+  retains video-production planning and visuals; site articles link the case.
 - Follow the current TeaQL Agent Kit when building or changing a TeaQL application.
   Preserve model identity during migration. Do not edit generated domain code or
   discover generated APIs by searching its implementation; use current Assist.

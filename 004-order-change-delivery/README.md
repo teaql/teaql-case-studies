@@ -16,6 +16,10 @@ capture, ordered dispatch/Inbox handling and snapshot plus tail recovery. The
 case must identify the actual transaction boundary, durable state and receiver
 application semantics before claiming reliability.
 
+This README owns the tutorial text alongside the future producer/consumer
+implementation and receipts. TF-093 adds a design-only governed projection
+discussion without promising a runnable implementation.
+
 ## Run
 
 **Not runnable yet.** Review the public Java 6.4.0 and Rust 8.3.1 SQLite source

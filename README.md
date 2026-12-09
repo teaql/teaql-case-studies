@@ -12,8 +12,10 @@ checks, and recorded results. Start with the case closest to your problem.
 All runnable projects delivered with the developer video series belong in this
 repository. Reuse a business case across lessons: model, editable application,
 fixtures, pinned dependencies, runner and receipts stay with that case. Video
-planning and visual production remain in TeaQL Conformance; the website explains
-and links the cases. Do not copy a separate application into each video folder.
+planning and visual production remain in TeaQL Conformance. **The tutorial text
+itself also belongs to the case**, alongside its code; the website explains and
+links that canonical tutorial. Do not keep a second authoritative tutorial or
+application in a video folder.
 
 The [delivery register](video-series-deliverables.json) assigns all 97 planned
 videos. Four design-only subjects promise no runnable application. These new
@@ -24,6 +26,11 @@ directories are **planning briefs, not completed or runnable cases**:
 | 002 | [School developer journey](002-school-developer-journey/) | Full quick start, then model/query/rules/integration/diagnostic lessons | Planned; no implementation or execution receipt |
 | 003 | [Order processing](003-order-processing/) | Graph reads, summaries, audited edits and transactions | Planned; no implementation or execution receipt |
 | 004 | [Order change delivery](004-order-change-delivery/) | Durable capture, delivery retries and snapshot/tail recovery | Planned; no implementation or execution receipt |
+
+The [TF-000 quick-start tutorial outline](002-school-developer-journey/quick-start.md)
+is now maintained in case 002. The other tutorial bodies will grow with their
+case implementations; currently their case READMEs are planning briefs.
+Design-only subjects also have numbered tutorial owners in the register.
 
 For each actual video handoff, select the exact case revision already included
 in main, run the affected scenario locally and supply public source/receipt
