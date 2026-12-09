@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "scope": "Read-only independent SQL/model inspection of the fresh seven-test modeling run; not additional runtime/provider qualification",
+  "receipt": "verification-2026-12-09.modeling.json",
+  "model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+  "database_sha256": "64192d4af404f793ae8a526394e33185d917c6d59537bf49091608a17b2e1cab",
+  "platform": [
+    [
+      1,
+      "Campus Learning Platform",
+      "https://campus.example.com",
+      1
+    ]
+  ],
+  "school_types": [
+    [
+      1,
+      1001,
+      "Primary",
+      "PRIMARY",
+      "1",
+      1
+    ],
+    [
+      1,
+      1002,
+      "Secondary",
+      "SECONDARY",
+      "2",
+      1
+    ]
+  ],
+  "schools": [
+    [
+      1,
+      1,
+      1001,
+      1
+    ]
+  ],
+  "modules": {
+    "platform": {
+      "name": "Organization",
+      "key": "organization"
+    },
+    "school_type": {
+      "name": "Academics",
+      "key": "academics"
+    },
+    "school": {
+      "name": "Academics",
+      "key": "academics"
+    }
+  },
+  "negative_constant": {
+    "errors": 1,
+    "warnings": 1,
+    "suggestions": 0,
+    "expected_rejection": "KSML-CONSTANT-008"
+  },
+  "repeated_readiness": {
+    "native_test": "test_repeated_startup_does_not_duplicate_seed",
+    "status": "PASS"
+  },
+  "owned_consumer_removed": true,
+  "cleanup_logical_bytes": 90020857
+}

@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "scope": "Two literal modeling guide command blocks; first native report retained outside disposable consumer, second independent read-only SQL command",
+  "commands": [
+    {
+      "command": "python3 verify.py --report .case-runs/modeling-first.json",
+      "status": "PASS",
+      "native_report_sha256": "71c5b9950fe65ba348c853568dea1679751be1aee840a4c099d6a1640d80294b",
+      "tests": {
+        "passed": 7,
+        "failed": 0,
+        "skipped": 0,
+        "names": [
+          "test_audited_create_and_new_process_readback",
+          "test_required_intent_rejections_preserve_stored_state[blank-purpose]",
+          "test_required_intent_rejections_preserve_stored_state[blank-comment]",
+          "test_required_intent_rejections_preserve_stored_state[blank-audit]",
+          "test_repeated_startup_does_not_duplicate_seed",
+          "test_independent_sqlite_business_values",
+          "test_corrupt_capacity_is_rejected_with_python_optimization"
+        ]
+      },
+      "runtime": {
+        "version": "0.7.0",
+        "direct_url": null
+      },
+      "evaluation": {
+        "errors": 0,
+        "warnings": 0,
+        "suggestions": 0
+      }
+    },
+    {
+      "command": "python3 - <<'PY'\nimport sqlite3\nfrom pathlib import Path\np = Path('.case-runs/modeling-first.evidence/school.sqlite').resolve()\nwith sqlite3.connect(f'file:{p}?mode=ro', uri=True) as db:\n    print('Platform:', db.execute('SELECT id,name,version FROM platform_data').fetchall())\n    print('Types:', db.execute('SELECT id,code,display_order,version FROM school_type_data ORDER BY id').fetchall())\n    print('School:', db.execute('SELECT id,platform,school_type,version FROM school_data ORDER BY id').fetchall())\nPY",
+      "exit_code": 0,
+      "stdout": "Platform: [(1, 'Campus Learning Platform', 1)]\nTypes: [(1001, 'PRIMARY', '1', 1), (1002, 'SECONDARY', '2', 1)]\nSchool: [(1, 1, 1001, 1)]\n",
+      "stderr": ""
+    }
+  ],
+  "model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+  "generated_files_unchanged": 22,
+  "scratch_removed": true,
+  "scratch_logical_bytes_removed": 90020830,
+  "guide_sha256": "aad35f6afbc5edfde637b4c4235fa7332a6edb01c6f9861eb1d932efb862b8ff",
+  "independent_sql": [
+    [
+      1,
+      1,
+      1001,
+      "Riverside Primary School",
+      "12 River Road, Springfield",
+      "1995-09-01",
+      800,
+      1,
+      1
+    ]
+  ],
+  "database_sha256": {
+    "school.sqlite": "55ce6bebe43705b3484a4a626c108d8cbe42f0e7900d457d5218d4bb3781906b",
+    "corrupted-school.sqlite": "9b1d9a0906013c07eb3055ca5a0c477f90c5b55f40ae075d16b81d20f904aac0"
+  }
+}
