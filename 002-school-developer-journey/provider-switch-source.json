@@ -1,0 +1,12 @@
+{
+  "runtime_version": "0.7.0",
+  "public_wheel": "https://files.pythonhosted.org/packages/2a/0c/b7ba66bf9b2f58e3b2b897d4b085d88bcdfb9da6ffb004602c548f2da787/teaql-0.7.0-py3-none-any.whl",
+  "wheel_sha256": "64dfa07435b5412ab1261a118af12b3f34c675660cf49298037230e4f4e9d3e5",
+  "source_commit": "97fef1f0a703f462cf0aa530e55baac1a537d323",
+  "provider_configuration_entrypoints": {
+    "teaql/provider/postgres/__init__.py": "31886916d60a700e2b315e278d34dc136e788ac916a063cef9f9f2e9cedc2c2c",
+    "teaql/provider/postgres/transport.py": "b2a52d333844e442f527ae732ea42acf102845cb7f7c9c35b1ed5f30d2a3dc9d",
+    "teaql/provider/postgres/dialect.py": "c97a62ebf21bd7697e4f64c306ed16ec0900ab7ffb0702fe70443c99933917ac"
+  },
+  "scope": "Public runtime provider configuration/transport/dialect authority matched to the immutable wheel. Domain Q/E/update APIs come from current model-aware Assist; generated domain source is never read for API discovery or edited. This source record is not runtime behavior proof."
+}

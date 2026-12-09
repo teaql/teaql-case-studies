@@ -1,0 +1,14 @@
+{
+  "source": "Actual native third-run retained PostgreSQL to_json timestamp; public synthetic School fixture only",
+  "observed_short_fraction": "2026-12-09T21:23:33.49+00:00",
+  "accepted": [
+    "2026-12-09T21:23:33.49+00:00",
+    "2026-12-09T21:23:33.490+00:00",
+    "2026-12-09T21:23:33+00:00"
+  ],
+  "rejected": [
+    "2026-12-09T21:23:33.490001+00:00",
+    "2026-12-09T21:23:33.490+01:00",
+    "2026-12-09T21:23:33.4900001+00:00"
+  ]
+}

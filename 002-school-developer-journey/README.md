@@ -233,3 +233,31 @@ Both profiles use the immutable public Python 0.7.0 wheel and Linux/SQLite; each
 retains all 22 generated files unchanged and removes its disposable consumer.
 Other runtimes/providers/hosts, existing schema migration, private-profile OTel
 export, plaintext debugging and durable message delivery remain unqualified here.
+
+## Trusted execution and an independent provider task
+
+[Compose trusted context and HTTP tools](tool-boundary.md) while accepting only
+a public School label as business JSON. The [native receipt](verification-2026-12-10.tool-boundary.json)
+and [literal reader](reader-tool-boundary-2026-12-10.json) describe five business
+processes plus one real driver negative control: successful GET/POST, trusted
+query-policy rejection, eleven input/tool guards, and actual awaited resource
+cleanup on normal and planned-error paths. Delegated SQLite instrumentation
+proves zero connections/statements for rejected queries and JSON inputs. An
+actual repeated readiness call triggers five DDL statements and is rejected by
+the same strict gate. Two corrupted database copies retain oracle exit1.
+The [development record](development-tool-boundary-2026-12-10.json) keeps earlier
+core-only runs separate from the final driver-level qualification. This is
+application input separation, not authentication or tenant/role/row isolation.
+
+[Qualify PostgreSQL](provider-switch.md) with model1.0.6, preserving every domain
+field and the exact existing School business functions. The [native receipt](verification-2026-12-10.provider-postgres.json),
+[literal reader](reader-provider-postgres-2026-12-10.json) and [peer comparison](provider-peer-2026-12-10.json)
+cover actual passive/startup/create/fresh-read behavior on public Python0.7.0 /
+Linux / PostgreSQL16.15. Independent native schema and complete stored state
+remain unchanged by reads; three real corrupted databases retain oracle exit1.
+Provider-specific TIMESTAMPTZ precision is checked without coercing it to SQLite
+storage. The [development record](development-provider-postgres-2026-12-10.json)
+retains the fixture race and two oracle representation failures. Credential-free
+loopback trust/TLS-disabled fixture settings are not production configuration.
+Neither profile qualifies another runtime/host, migrations, general provider
+parity, TFP endpoints, exporters or durable delivery.

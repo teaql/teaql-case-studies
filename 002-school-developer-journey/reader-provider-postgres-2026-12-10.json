@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "command": "python3 verify_provider_switch.py --report .case-runs/provider-postgres-first.json",
+  "source_commit": "9c4650d46f0b0deecfcfdb61bba32e946f61a5d4",
+  "executed_guide_sha256": "528d7004648512af32ec41e57f2f59d0aa841d3be1165410a862059c3c6ab0aa",
+  "primary_receipt_sha256": "77d3622a0f51da49d75dce0c11088694871e283e95712a446745c8f60d225fdb",
+  "primary_and_reader_same_execution": true,
+  "native_business_processes": 3,
+  "startup_choice_guard_processes": 1,
+  "independent_oracle_processes": 4,
+  "modeled_operations": 12,
+  "actor": {
+    "agent": "codex",
+    "agent_version": "0.172.0",
+    "llm_provider": "openai",
+    "llm_model": "gpt-6.1-sol",
+    "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+  },
+  "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+  "scope": "Public Python0.7.0 / Linux / immutable PostgreSQL16 image / fresh model1.0.6 database. Same School business functions; passive assembly, audited create, new-process bounded read. Loopback trust-auth fixture, no TLS/production authentication, provider parity, migration, other runtime, exporter or deployment qualification."
+}
