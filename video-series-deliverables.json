@@ -24,7 +24,8 @@
         "modeling.md",
         "value-states.md",
         "directory.md",
-        "async-ownership.md"
+        "async-ownership.md",
+        "boolean-groups.md"
       ],
       "tutorial_status": "verified-first-task",
       "verified_scope": "TeaQL Python 0.7.0 / Python 3.10.12 / Linux x86_64 / file SQLite; first School create/read task; 7 tests",
@@ -42,7 +43,9 @@
       "directory_receipt": "002-school-developer-journey/verification-2026-12-09.directory.json",
       "directory_scope": "Public Python 0.7.0 / Linux / SQLite; fresh additive model, typed filters/application allowlist/projection/stable bounds/filtered count/live offset movement; 4 native processes, base generated checkers; no grouped OR, snapshot, TFP, migration or other-runtime qualification",
       "async_owned_receipt": "002-school-developer-journey/verification-2026-12-09.async-owned.json",
-      "async_owned_scope": "Public Python 0.7.0 / Linux / SQLite original School model, three real processes; actual awaited work, provider-close and telemetry-shutdown calls in normal and planned application-error paths; no mocks, cancellation/web-host/exporter or other-runtime qualification"
+      "async_owned_scope": "Public Python 0.7.0 / Linux / SQLite original School model, three real processes; actual awaited work, provider-close and telemetry-shutdown calls in normal and planned application-error paths; no mocks, cancellation/web-host/exporter or other-runtime qualification",
+      "boolean_groups_receipt": "002-school-developer-journey/verification-2026-12-10.boolean-groups.json",
+      "boolean_groups_scope": "Published Python 0.7.0 / Linux / SQLite; public generated additive School SDK plus source-rendered Assist recipe; grouping, count, branch-copy and live-row controls; no public Assist deployment, policy/permission, other runtime or provider qualification"
     },
     {
       "id": "003",
@@ -236,9 +239,10 @@
     {
       "episode_id": "TF-019",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/boolean-groups.md",
+      "tutorial_status": "verified-example",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-10.boolean-groups.json"
     },
     {
       "episode_id": "TF-020",

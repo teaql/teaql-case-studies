@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "scope": "Literal Boolean group guide command; SAME execution as primary boolean-groups receipt, not an additional counted native run",
+  "command": "python3 verify_boolean_groups.py --report .case-runs/python-boolean-first.json",
+  "primary_receipt": "verification-2026-12-10.boolean-groups.json",
+  "primary_receipt_sha256": "95633c7c61bc51d32970ac5bcf23f5b8d170eb8d655664f13c1b79944ffa659a",
+  "executed_guide_sha256": "e4f974d6b76fe18ea7f376ed2e7e9c2e0d188a43f2c19e9265d08f83c0281742",
+  "runtime": {
+    "version": "0.7.0",
+    "direct_url": null
+  },
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "phases": [
+    "seed",
+    "grouped",
+    "restart",
+    "tombstone-control"
+  ],
+  "model_source_sha256": "b4f1956d12c0d0d79a4ccc359368d5f525721df338c4d825e19f894c09bab70f",
+  "generated_files_unchanged": 22,
+  "scratch_removed": true,
+  "scratch_logical_bytes_removed": 80804392,
+  "database_sha256": "779d446aa094775e84dadd887cf5cf1821b44c86052d4bee4eb98b5fba074d11",
+  "negative_oracle": {
+    "status": "PASS",
+    "rejected": "Independent directory row mismatch: 2",
+    "database_sha256": "7061d298a8dd02ef7016dd3c1825f66fcd8ea35a606b07ea0ed03af55f94f423"
+  },
+  "assist_delivery": "Source-rendered candidate 9e8985a5; public f8e3f230 Assist omission remains"
+}
