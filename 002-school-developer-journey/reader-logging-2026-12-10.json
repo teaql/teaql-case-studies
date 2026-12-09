@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "command": "python3 verify_logging.py --report .case-runs/logging-first.json",
+  "source_commit": "eba62b861aa55df154cf50b787b710e16bff849b",
+  "executed_guide_sha256": "b7948158f5550a28834255ba5148da4e59cf7b384cbcddca05e63e2f5df78a31",
+  "primary_receipt_sha256": "28eed1ed0e7606540f65f3c4f08ef966e437fc1f35f584690a1e707b8092208a",
+  "primary_and_reader_same_execution": true,
+  "native_business_processes": 10,
+  "invalid_startup_processes": 14,
+  "rotation_probes": 2,
+  "actor": {
+    "agent": "codex",
+    "agent_version": "0.172.0",
+    "llm_provider": "openai",
+    "llm_model": "gpt-6.1-sol"
+  },
+  "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+  "scope": "Literal final command once; primary and reader refer to the same actual public Python0.7.0 / Linux / SQLite execution, not two runs"
+}

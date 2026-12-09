@@ -125,3 +125,10 @@ real old/new API behavior and fresh caller provenance on published Python0.7.0/
 SQLite. Both original application files stay unchanged; the new field is also
 actually saved and read in a fresh process. Existing-database migration remains
 outside this profile.
+
+Case 002 now includes [native diagnostics](002-school-developer-journey/diagnostics.md)
+and [runtime logging](002-school-developer-journey/logging.md), with actual
+private-field School tasks, ordered request/provider evidence, distinct empty
+and failure outcomes, JSON/human sinks and rotation. Public Python0.7.0/SQLite
+receipts and literal-reader identities accompany both; earlier failures remain
+visible. These are additional scoped profiles, not seven-runtime qualification.
