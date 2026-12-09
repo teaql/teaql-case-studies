@@ -16,7 +16,8 @@ PROFILE_SOURCES=[*SOURCES,'native_consumer.py','graph_consumer.py','graph-fixtur
     'order_graph_queries.py','order_aggregate_projection.py','retained_consumer.py','retained_setup.py',
     'retained_store.py','order_retained_pages.py','check_retained_database.py','verify_retained_pages.py',
     'retained-change-fixture.json','retained-assist-customer-order.md','retained-assist-source.json',
-    'missing-assist-retained-2026-12-10.json','retained_source_consumer.py','retained-runtime-source.json']
+    'missing-assist-retained-2026-12-10.json','retained_source_consumer.py','retained-runtime-source.json',
+    'build_retained_runtime.py']
 
 
 def verify(options,report,evidence):
