@@ -110,3 +110,10 @@ contains the complete cross-field/partial-update and trusted-reviewer applicatio
 additive model, fixtures, helper recipe, runner and independent receipts. It
 verifies public Python0.7.0/SQLite and a real concurrent version guard; its
 application-bound validation view is not runtime-supplied update identity.
+
+
+Case 002's [readiness tutorial](002-school-developer-journey/readiness.md)
+executes explicit startup, unchanged-model constant bootstrap, healthy empty
+reads and native failures on public Python0.7.0/SQLite. It distinguishes ordinary
+read zero-DDL behavior from internal allocator guards during business creation,
+and keeps the real implicit-health-DDL rejection and development failures.

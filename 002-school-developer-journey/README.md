@@ -187,3 +187,16 @@ Model1.0.3 is an additive fresh-database profile with the original UUID, not a
 migration. Detailed Assist is an undeployed bundled source candidate. This is
 single-School validation and attribution, not row authorization, generic graph
 validation or another runtime/provider's qualification.
+
+
+## Explicit readiness and unchanged-model bootstrap — TF-046/047
+
+[Own startup readiness](readiness.md) with the original model and published
+Python0.7.0/SQLite. Nine real processes distinguish native cold-read failure
+from healthy emptiness, explicit/repeated bootstrap, stored constants/audits,
+ordinary read intervals, business ID allocator guards and actual startup failure.
+A deliberately wrong health check executes real DDL and is rejected by the same
+read-only gate. [The receipt](verification-2026-12-10.readiness.json) retains full
+schema/allocator/three-domain-table snapshots, two corruption controls, 22
+unchanged generated files and real awaited cleanup. No HTTP host, changed-model
+migration or other provider/runtime qualification follows.
