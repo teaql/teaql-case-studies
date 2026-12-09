@@ -10,7 +10,8 @@ TeaQL Python 0.7.0, Python 3.10.12, Linux and SQLite. Seven native tests pass,
 including repeated readiness and new-process business readback. The separate
 [read-only SQL inspection](modeling-inspection-2026-12-09.json) checks every
 modeled constant and the actual stored relationships. Other runtimes and
-providers need their own runs.
+providers need their own runs. The [literal reader rerun](reader-modeling-2026-12-09.json)
+separately repeats both commands below against another fresh consumer.
 
 ## Reproduce the task
 
