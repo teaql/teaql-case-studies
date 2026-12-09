@@ -11,6 +11,8 @@ Start with the **[complete quick-start tutorial](quick-start.md)**. Its model,
 application and checks are maintained here, not in a website/video source copy.
 Then follow [the real local OpenTelemetry path](opentelemetry.md) to receive the
 same School operation's traces, logs and metrics with the optional module.
+[Correct its address and regenerate](growth.md), then explore the
+[focused first-task lessons](fundamentals.md).
 
 ## Design
 
@@ -28,7 +30,7 @@ independent stored-state checks and rejected operations. The malformed constant
 
 The case's later lessons are assigned in the [delivery register](../video-series-deliverables.json).
 The first Python/SQLite task and the separately recorded Python standard-telemetry
-path are executed. Other native, regeneration, authorization and design topics
+path are executed. Other native, authorization and design topics
 do not inherit these passes.
 
 ## Run
@@ -76,6 +78,14 @@ logs and five metric names, with matching span partners for the actual School
 query. Default/empty/invalid activation remains passive; exporter failure leaves
 the independently checked business values unchanged. This is a fresh run,
 separate from the migrated helper source and any older seven-runtime receipts.
+
+The [separate growth receipt](verification-2026-12-09.growth.json) runs audited
+address edits and additive optional-field regeneration with two fresh consumers.
+Ten real process tasks and independent SQL pass; both model evaluations have
+zero diagnostics and both libraries retain 22 unchanged original files. The
+same application hashes work before and after generation. This does not test
+an existing database migration. Required-field and generic-model failures remain
+in their separate development report.
 
 ## Scope and limitations
 

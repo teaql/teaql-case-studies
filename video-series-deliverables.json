@@ -13,17 +13,21 @@
       "title": "School developer journey",
       "status": "verified-first-task",
       "scope": "Create and query a School application; evolve its model, rules, runtime assembly and diagnostics.",
-      "profile": "Proposed initial Python + SQLite on Linux; other native profiles need separate runs.",
+      "profile": "Executed first-task/growth Python 0.7.0 + SQLite on Linux/Python 3.10.12; other native profiles need separate runs.",
       "tutorial_documents": [
         "README.md",
         "quick-start.md",
-        "opentelemetry.md"
+        "opentelemetry.md",
+        "growth.md",
+        "fundamentals.md"
       ],
       "tutorial_status": "verified-first-task",
       "verified_scope": "TeaQL Python 0.7.0 / Python 3.10.12 / Linux x86_64 / file SQLite; first School create/read task; 7 tests",
       "verification_receipt": "002-school-developer-journey/verification-2026-12-09.json",
       "telemetry_scope": "Python 0.7.0 with optional standard extra / Python 3.10.12 / Linux / SQLite / local Collector 0.159.0; 8 cases",
-      "telemetry_receipt": "002-school-developer-journey/verification-2026-12-09.telemetry.json"
+      "telemetry_receipt": "002-school-developer-journey/verification-2026-12-09.telemetry.json",
+      "growth_scope": "Two fresh consumers; audited existing-row edit, blank-audit/not-found controls, unchanged application across optional-field model regeneration; 10 real business process tasks; no existing-database migration",
+      "growth_receipt": "002-school-developer-journey/verification-2026-12-09.growth.json"
     },
     {
       "id": "003",
@@ -62,16 +66,18 @@
     {
       "episode_id": "TF-001",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/fundamentals.md",
+      "tutorial_status": "verified-example",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-09.json"
     },
     {
       "episode_id": "TF-002",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/fundamentals.md",
+      "tutorial_status": "verified-example",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-09.json"
     },
     {
       "episode_id": "TF-003",
@@ -83,16 +89,18 @@
     {
       "episode_id": "TF-004",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/fundamentals.md",
+      "tutorial_status": "verified-example",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-09.json"
     },
     {
       "episode_id": "TF-005",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/fundamentals.md",
+      "tutorial_status": "verified-example",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-09.json"
     },
     {
       "episode_id": "TF-006",
@@ -104,16 +112,18 @@
     {
       "episode_id": "TF-007",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/growth.md",
+      "tutorial_status": "verified-example",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-09.growth.json"
     },
     {
       "episode_id": "TF-008",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/growth.md",
+      "tutorial_status": "verified-example",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-09.growth.json"
     },
     {
       "episode_id": "TF-009",
@@ -174,9 +184,10 @@
     {
       "episode_id": "TF-017",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/fundamentals.md",
+      "tutorial_status": "verified-example",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-09.json"
     },
     {
       "episode_id": "TF-018",
@@ -518,37 +529,42 @@
     {
       "episode_id": "TF-066",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/fundamentals.md",
+      "tutorial_status": "verified-example",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-09.json"
     },
     {
       "episode_id": "TF-067",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/fundamentals.md",
+      "tutorial_status": "verified-example",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-09.json"
     },
     {
       "episode_id": "TF-068",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/fundamentals.md",
+      "tutorial_status": "verified-example",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-09.json"
     },
     {
       "episode_id": "TF-069",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/fundamentals.md",
+      "tutorial_status": "verified-example",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-09.json"
     },
     {
       "episode_id": "TF-070",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/fundamentals.md",
+      "tutorial_status": "verified-example",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-09.json"
     },
     {
       "episode_id": "TF-071",
@@ -560,9 +576,10 @@
     {
       "episode_id": "TF-072",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/fundamentals.md",
+      "tutorial_status": "verified-example",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-09.json"
     },
     {
       "episode_id": "TF-073",
@@ -651,9 +668,10 @@
     {
       "episode_id": "TF-085",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/fundamentals.md",
+      "tutorial_status": "verified-example",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-09.json"
     },
     {
       "episode_id": "TF-086",
@@ -732,9 +750,10 @@
     {
       "episode_id": "TF-096",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/fundamentals.md",
+      "tutorial_status": "verified-example",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-09.json"
     }
   ],
   "ownershipRule": "Every companion tutorial text and its model, editable application, fixtures, dependencies, runner and receipts belong together in the numbered case. Conformance owns video production planning/visuals; the website links the case. Design-only text has a case owner but promises no runnable implementation."
