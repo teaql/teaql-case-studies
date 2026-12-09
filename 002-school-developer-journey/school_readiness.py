@@ -25,6 +25,11 @@ async def prepare_application(context):
     await context.ensure_schema()
 
 
+def require_read_only(trace, start=0):
+    require(trace.kinds(start)['ddl'] == 0 and trace.kinds(start)['selects'] >= 1,
+            'Observe actual ordinary reads without DDL')
+
+
 class SQLiteTrace:
     """Instrumentation delegates every connection/statement to the real driver."""
     def __init__(self):
@@ -89,16 +94,23 @@ async def run(options):
                     raise RuntimeError('Startup must propagate the real provider failure')
                 require(audit.count == 0, 'Failed startup cannot emit committed seed audits')
             else:
+                read_start = 0
                 if options.phase == 'create-business':
                     await create_school(context, fixture)
                     require(audit.count == 1, 'Business save has one committed audit, no startup reseed')
+                    guards = [s for s in trace.sql if s.startswith('CREATE ')]
+                    require(len(guards) == trace.kinds()['ddl'] == 2 and all(s.startswith(
+                        'CREATE TABLE IF NOT EXISTS teaql_id_space (') for s in guards),
+                        'Only the two observed internal allocator guards may occur during this write')
+                    result['writeAllocatorGuards'] = guards
+                    read_start = len(trace.sql)
                     result['school'] = await read_school(context, fixture)
                 else:
                     require(audit.count == 0, 'Ordinary reads cannot deliver bootstrap audits')
                     if options.phase == 'restart': result['school'] = await read_school(context, fixture)
                 result.update(outcome='ready', visibleSchools=await storage_read(context))
-                require(trace.kinds()['ddl'] == 0 and trace.kinds()['selects'] >= 1,
-                        'Observe actual ordinary reads without DDL')
+                require_read_only(trace, read_start)
+                result['ordinaryReadKinds'] = trace.kinds(read_start)
                 if options.phase != 'create-business':
                     require(trace.kinds()['mutations'] == 0, 'Ordinary read must not mutate persistence')
         except Exception as error:

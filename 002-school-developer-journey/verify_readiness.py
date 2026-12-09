@@ -2,6 +2,7 @@
 """Fresh published-package readiness consumer with eight actual process phases."""
 import argparse
 from datetime import datetime, timezone
+from decimal import Decimal
 import json
 from pathlib import Path
 import sqlite3
@@ -12,7 +13,7 @@ from verify import CASE, require, sha
 
 SOURCES = ['model.xml', 'school_app.py', 'school-fixture.json', 'dependencies.txt',
     'verify.py', 'async_consumer.py', 'school_readiness.py', 'check_readiness_database.py',
-    'check_admissions_database.py', 'verify_readiness.py']
+    'check_admissions_database.py', 'verify_readiness.py', 'probe_bad_health.py']
 PHASES = ['cold-read', 'bootstrap', 'warm-read', 'repeat-bootstrap',
           'create-business', 'restart', 'restart-bootstrap', 'startup-error']
 
@@ -46,6 +47,9 @@ def verify(options, report, evidence):
                 require(actual['schema'] == seed['schema'], 'Business create changed schema')
                 for table in ['platform_data', 'school_type_data']:
                     require(actual['domain'][table] == seed['domain'][table], 'Business create changed an existing seed value')
+                require(actual['allocator']['teaql_id_space'] == sorted(seed['allocator']['teaql_id_space']+[['School', 1]])
+                    and actual['allocator']['teaql_business_id_space'] == seed['allocator']['teaql_business_id_space'],
+                    'Business create may add only the actual School allocator floor')
             else:
                 require(actual == created, 'Restart or failed startup changed the complete prepared database')
             before = actual
@@ -55,6 +59,12 @@ def verify(options, report, evidence):
                 require(c['connectionsOpened'] >= 1 and c['kinds']['selects'] >= 1
                     and c['kinds']['ddl'] == c['kinds']['mutations'] == c['committedAudits'] == 0,
                     'Real driver trace must observe ordinary reads without DDL/mutations/audits')
+        output = run('bad-health-control', [python, '-O', CASE/'probe_bad_health.py', '--database', database])
+        control = [json.loads(line.removeprefix('BAD_HEALTH_CONTROL_RESULT ')) for line in output.splitlines()
+            if line.startswith('BAD_HEALTH_CONTROL_RESULT ')]
+        require(len(control) == 1 and control[0]['status'] == 'PASS' and inspect(database) == created,
+            'Real implicit-readiness control must reject without changing the prepared database')
+        report['bad_health_control'] = control[0]
         run('oracle-optimized', [sys.executable, '-O', CASE/'check_readiness_database.py', database, '--has-school'])
         report['negative_oracles'] = []
         for label, statement, expected in [
@@ -65,7 +75,7 @@ def verify(options, report, evidence):
                 source.backup(target)
             with sqlite3.connect(damaged) as target:
                 target.create_collation('TEAQL_DECIMAL', lambda a,b: (a>b)-(a<b))
-                target.create_function('teaql_decimal_valid', 1, lambda value: 1, deterministic=True)
+                target.create_function('teaql_decimal_valid', 1, lambda value: int(Decimal(str(value)).is_finite()), deterministic=True)
                 target.execute(statement)
             try: verify_values(inspect(damaged), fixture, True)
             except RuntimeError as error:
@@ -73,7 +83,7 @@ def verify(options, report, evidence):
                 report['negative_oracles'].append({'status': 'PASS', 'diagnostic': str(error), 'database_sha256': sha(damaged)})
             else: raise RuntimeError('Oracle accepted damaged readiness data')
         require(all(sha(CASE/n) == v for n,v in report['source_sha256'].items()), 'Readiness source changed during execution')
-        report.update(native_processes=8, database_sha256={f.name: sha(f) for f in evidence.glob('*.sqlite')},
+        report.update(native_processes=9, database_sha256={f.name: sha(f) for f in evidence.glob('*.sqlite')},
             trace_scope='Real sqlite3.connect delegation plus set_trace_callback; strings replaced with placeholders, synthetic inputs only. Failed preparation is not a successful trace statement. No SDK/runtime source modifications.',
             policy_boundary='Original School1.0.0 / published Python0.7.0 / Linux / SQLite only; no HTTP host, schema migration, changed constants, production policy or other-provider/runtime qualification')
 
