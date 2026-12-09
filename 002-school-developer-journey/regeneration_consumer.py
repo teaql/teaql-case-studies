@@ -54,14 +54,20 @@ def consumer(options, profile, model_name, report, evidence, sources):
             print('PASS '+profile+'-'+label, flush=True); return stdout
         evaluated_actor = None
         def stamp(label):
+            capture = json.loads(run('capture-'+label,
+                [sys.executable, Path(skill)/'scripts/model_provenance.py', 'capture']))
             run('stamp-'+label, [sys.executable, Path(skill)/'scripts/model_provenance.py', 'stamp', '--input', model])
             current = ET.parse(model).getroot()
             require(current.get('model_uuid') == root.get('model_uuid')
                 and current.get('parent_model_uuid') == root.get('parent_model_uuid'), 'Stamping must preserve model lineage')
             actor = {key: current.get(key) for key in ACTOR_FIELDS}
             require(all(isinstance(v, str) and v for v in actor.values()), 'Use actual discovered values or explicit unknown')
+            require(capture['actor'] == {key: actor[key] for key in ACTOR_FIELDS if key != 'skill_version'},
+                'The stamped actor must match fresh actual-host discovery')
+            if env.get('CODEX_THREAD_ID'):
+                require(capture['session_id'] == env['CODEX_THREAD_ID'], 'Use this exact active session, never another recent log')
             report['stamp_records'].append({'operation': label, 'actor': actor,
-                'model_uuid': current.get('model_uuid'), 'model_sha256': sha(model)})
+                'model_uuid': current.get('model_uuid'), 'model_sha256': sha(model), 'discovery': capture})
             return actor
         def teaql(label, action, extra=()):
             nonlocal evaluated_actor
