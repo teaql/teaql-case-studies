@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "scope": "Two independent fresh databases and native receipts; selected business values and unchanged shared function source, not all-feature provider parity or database migration.",
+  "receipts": {
+    "verification-2026-12-10.tool-boundary.json": "0971690365d03ee010647984f4f8ce084e585b862d88cfb7d2e10bc8ff3a4649",
+    "verification-2026-12-10.provider-postgres.json": "77d3622a0f51da49d75dce0c11088694871e283e95712a446745c8f60d225fdb"
+  },
+  "shared_school_business_sha256": "24feb2c778e613f57346f11d1184aeebdb2872ce31feeee0324eca0ed05d38d8",
+  "same_business_source": true,
+  "same_published_runtime": true,
+  "selected_school": {
+    "address": "12 River Road, Springfield",
+    "id": 1,
+    "name": "Riverside Primary School",
+    "student_capacity": 800
+  },
+  "model_root_changes": [
+    {
+      "attribute": "data_service",
+      "sqlite": "sqlite",
+      "postgres": "postgres"
+    },
+    {
+      "attribute": "version",
+      "sqlite": "1.0.0",
+      "postgres": "1.0.6"
+    }
+  ],
+  "all_other_model_bytes_structurally_identical": true,
+  "postgres_server": "16.15",
+  "postgres_timezone": "UTC",
+  "schema_and_all_rows_unchanged_after_read": true
+}

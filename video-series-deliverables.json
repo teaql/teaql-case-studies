@@ -30,7 +30,9 @@
         "readiness.md",
         "regeneration-review.md",
         "diagnostics.md",
-        "logging.md"
+        "logging.md",
+        "tool-boundary.md",
+        "provider-switch.md"
       ],
       "tutorial_status": "verified-first-task",
       "verified_scope": "TeaQL Python 0.7.0 / Python 3.10.12 / Linux x86_64 / file SQLite; first School create/read task; 7 tests",
@@ -56,7 +58,11 @@
       "diagnostics_receipt": "002-school-developer-journey/verification-2026-12-10.diagnostics.json",
       "diagnostics_scope": "Public Python0.7.0 / Linux / SQLite fresh private-field model; five real business processes, ordered request/provider traces, bounded SQL and safe audit fields, masking versus raw storage, native failure versus empty; three optimized oracle processes/two damaged copies and one separate synthetic protocol control. No schema migration, private-profile exporter or other runtime qualification.",
       "logging_receipt": "002-school-developer-journey/verification-2026-12-10.logging.json",
-      "logging_scope": "Public Python0.7.0 / Linux / SQLite; one audited save plus nine same-School query processes, 14 exact invalid startup rejections, real JSON/human/file/stream output and zero/two archive size/day probes; no concurrent-writer, plaintext-debug, browser or other runtime qualification."
+      "logging_scope": "Public Python0.7.0 / Linux / SQLite; one audited save plus nine same-School query processes, 14 exact invalid startup rejections, real JSON/human/file/stream output and zero/two archive size/day probes; no concurrent-writer, plaintext-debug, browser or other runtime qualification.",
+      "tool_boundary_receipt": "002-school-developer-journey/verification-2026-12-10.tool-boundary.json",
+      "tool_boundary_scope": "Immutable public Python0.7.0 wheel / Linux / original School model / file SQLite / real owned loopback HTTP. Application startup owns context, provider, global query policy and tool policy. No authentication, role/row/tenant authorization, other provider/host/runtime, real remote service or durable message delivery qualification.",
+      "provider_postgres_receipt": "002-school-developer-journey/verification-2026-12-10.provider-postgres.json",
+      "provider_postgres_scope": "Public Python0.7.0 / Linux / immutable PostgreSQL16 image / fresh model1.0.6 database. Same School business functions; passive assembly, audited create, new-process bounded read. Loopback trust-auth fixture, no TLS/production authentication, provider parity, migration, other runtime, exporter or deployment qualification."
     },
     {
       "id": "003",

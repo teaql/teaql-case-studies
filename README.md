@@ -132,3 +132,11 @@ private-field School tasks, ordered request/provider evidence, distinct empty
 and failure outcomes, JSON/human sinks and rotation. Public Python0.7.0/SQLite
 receipts and literal-reader identities accompany both; earlier failures remain
 visible. These are additional scoped profiles, not seven-runtime qualification.
+
+Case 002 now independently qualifies the same School business functions on
+[PostgreSQL](002-school-developer-journey/provider-switch.md) (public Python0.7.0,
+Linux, PostgreSQL16.15) and the [trusted tool boundary](002-school-developer-journey/tool-boundary.md)
+(SQLite plus owned real HTTP). Fresh-model, provider-specific schema, actual
+no-SQL boundary counters, tool default-deny and awaited cleanup each have their
+own native receipts. This is scoped task evidence, not general provider parity
+or authentication/tenant/row authorization.

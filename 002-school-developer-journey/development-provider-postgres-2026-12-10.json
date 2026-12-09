@@ -1,0 +1,75 @@
+{
+  "runs": [
+    {
+      "run": "provider-postgres-native-first",
+      "source_commit": "9f045735ec4121e7e1b0d0b6e941a3a2d058855c",
+      "status": "FAIL",
+      "original_exit_code": 1,
+      "receipt_sha256": "73cf44b281aef37d688338a901869381659605a5aaef107f272b6089381f5cfd",
+      "classification": "Fixture readiness race; no School process executed",
+      "original_error": "Independent psql failed: psql: error: connection to server on socket \"/var/run/postgresql/.s.PGSQL.5432\" failed: FATAL:  database \"teaql_case002\" does not exist\n",
+      "generated_files_unchanged": 22,
+      "scratch_removed": true,
+      "removed_consumer_logical_bytes": 80821257,
+      "owned_container_removed": true,
+      "database_directory_retained": true
+    },
+    {
+      "run": "provider-postgres-native-second",
+      "source_commit": "f21f876e0c192881009000fa5225e8699fc9460a",
+      "status": "FAIL",
+      "original_exit_code": 1,
+      "receipt_sha256": "e8b040a5e41c64b2eec4063b36b68869b1d84ae6af76ee72bc9f434e244fe3f3",
+      "classification": "Oracle incorrectly required SQLite integer timestamp representation; native passive/create completed",
+      "original_error": "PostgreSQL millisecond instants",
+      "generated_files_unchanged": 22,
+      "scratch_removed": true,
+      "removed_consumer_logical_bytes": 80834055,
+      "owned_container_removed": true,
+      "database_directory_retained": true
+    },
+    {
+      "run": "provider-postgres-native-third",
+      "source_commit": "bd4405058a4d124bbfe8d2ec30d3f56975fbeab8",
+      "status": "FAIL",
+      "original_exit_code": 1,
+      "receipt_sha256": "86e3c0d04d6a92e55fa0c647fae1838449ef30163d5096576ee0b55c1f38967d",
+      "classification": "Python3.10 oracle could not parse native JSON trimmed two-digit fractions; native passive/create completed",
+      "original_error": "Invalid isoformat string: '2026-12-09T21:23:33.49+00:00'",
+      "generated_files_unchanged": 22,
+      "scratch_removed": true,
+      "removed_consumer_logical_bytes": 80834055,
+      "owned_container_removed": true,
+      "database_directory_retained": true
+    },
+    {
+      "run": "provider-postgres-native-fourth",
+      "source_commit": "5c823febd72220ebf04d2ea152cd33c12d09db94",
+      "status": "PASS",
+      "original_exit_code": 0,
+      "receipt_sha256": "0884adc6c4661ad1a0b30bdbf54527ba99fc1c48a42a75f5683669422f3a662f",
+      "classification": "Full native/oracle PASS",
+      "original_error": null,
+      "generated_files_unchanged": 22,
+      "scratch_removed": true,
+      "removed_consumer_logical_bytes": 80835951,
+      "owned_container_removed": true,
+      "database_directory_retained": true
+    },
+    {
+      "run": "provider-postgres-reader",
+      "source_commit": "9c4650d46f0b0deecfcfdb61bba32e946f61a5d4",
+      "status": "PASS",
+      "original_exit_code": 0,
+      "receipt_sha256": "77d3622a0f51da49d75dce0c11088694871e283e95712a446745c8f60d225fdb",
+      "classification": "Final literal guide execution; same execution as primary receipt",
+      "original_error": null,
+      "generated_files_unchanged": 22,
+      "scratch_removed": true,
+      "removed_consumer_logical_bytes": 80835951,
+      "owned_container_removed": true,
+      "database_directory_retained": true
+    }
+  ],
+  "scope": "Retain the original failures and diagnostics. Fixture and independent oracle repairs do not change generated SDK or runtime; no old FAIL is relabeled. All retained PostgreSQL data directories include original/corrupted databases; no shared database/image/cache was removed."
+}
