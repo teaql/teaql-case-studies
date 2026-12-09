@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "scope": "Literal async ownership guide command; SAME execution as primary async-owned receipt, not an additional counted native run",
+  "command": "python3 verify_async_owned.py --report .case-runs/python-async-first.json",
+  "primary_receipt": "verification-2026-12-09.async-owned.json",
+  "primary_receipt_sha256": "1e333119149791b69bc7e7be587f2ed499adfda6040d84a161ca8b80256a25d0",
+  "executed_guide_sha256": "35ae496d7df30c5addf72cb571dfc6dbb11451c085351ece2dac7f5adb3d1c25",
+  "runtime": {
+    "version": "0.7.0",
+    "direct_url": null
+  },
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "phases": [
+    "create",
+    "read",
+    "fail"
+  ],
+  "model_source_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+  "generated_files_unchanged": 22,
+  "scratch_removed": true,
+  "scratch_logical_bytes_removed": 80595080,
+  "database_sha256": "a900c1edefbd0b066c82d7d500a914b72c2db7cd5c07c3efee5b1ef83c6abd37",
+  "negative_oracle": {
+    "status": "PASS",
+    "rejected": "Independent School business values differ",
+    "database_sha256": "4e7619def0a380107aa06738350fc2bcf7d6d3ac55fee5d79f27df453bb76661"
+  }
+}

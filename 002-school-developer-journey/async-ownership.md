@@ -139,7 +139,9 @@ oracle rather than being accepted as a good result.
 
 ## Read the scope correctly
 
-The receipt records three native process results, actual cleanup event order,
+The [primary receipt](verification-2026-12-09.async-owned.json) and
+[literal tutorial execution](reader-async-owned-2026-12-09.json) identify the same
+final run. The receipt records three native process results, actual cleanup event order,
 exact source/model/dependency identities, all unchanged original generated
 files and exit cleanup of the disposable consumer. The literal tutorial run
 is identified separately from earlier development runs without double-counting

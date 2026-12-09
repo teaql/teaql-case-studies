@@ -21,6 +21,8 @@ in English and Chinese.
 the additive model on its own fresh database.
 [Build a typed bounded directory](directory.md), then inspect filters, projection,
 filtered totals and live offset-page changes.
+[Own the awaited Python task](async-ownership.md) through normal work and an
+explicit application-error cleanup path.
 
 ## Design
 
@@ -128,6 +130,16 @@ consumer is removed. It uses the base generated Checker registry; the custom
 1000-capacity rule is a separate registration profile. Grouped AND/OR Assist
 remains an [explicit gap](missing-assist-directory-2026-12-09.json), without
 blocking the six independently verified query lessons.
+
+The [async-ownership receipt](verification-2026-12-09.async-owned.json) and
+[literal tutorial record](reader-async-owned-2026-12-09.json) identify the same
+three-process final execution on the original model. Real School creation,
+new-process read and an explicit post-read application-error control each await
+one actual provider close and telemetry shutdown in order. No resource operation
+is mocked; unexpected cleanup/runtime errors propagate. All three stored tables
+stay equal after read/failure, a corrupted copy rejects, 22 generated files are
+unchanged and the temporary consumer is removed. This is no task-cancellation,
+web-host, exporter or other-runtime qualification.
 
 ## Scope and limitations
 
