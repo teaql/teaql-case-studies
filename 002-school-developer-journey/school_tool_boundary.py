@@ -7,11 +7,14 @@ import json
 from pathlib import Path
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
+from unittest.mock import patch
+import sqlite3
 from Q import Q
 from teaql.runtime import (ContextTools, HTTP_TOOL, HttpToolProvider,
     ToolDeniedError, ToolError, ToolPolicy, ToolUnavailableError)
 from school_app import create_context, create_school, read_school, require
 from tool_boundary_server import registry_server
+from school_readiness import SQLiteTrace
 
 GOVERNANCE_KEYS = frozenset({'tenant','trusted_tenant','provider','schema_provider',
     'data_service','request_policy','audit_sink','app_audit_sink','hard_limit','continuous_page'})
@@ -90,7 +93,12 @@ def allowed_tools(context, transport):
         .provider(HttpToolProvider(transport)).build())
 
 
-async def run(options):
+def require_no_sql(trace):
+    require(trace.connections==0 and not trace.sql,
+        'Boundary must stop before any SQLite connection or SQL')
+
+
+async def run(options, sqlite_trace):
     fixture = json.loads(Path(__file__).with_name('school-fixture.json').read_text())
     result = {'phase':options.phase}; cleanup={}; server_state={}; observations=[]
     with registry_server(fixture,server_state) as (origin,calls):
@@ -104,7 +112,16 @@ async def run(options):
                     result.update(outcome='created',school=await read_school(context,fixture))
                 else:
                     context.enable_all_sql_log()
-                    if options.phase == 'policy-deny':
+                    if options.phase == 'driver-control':
+                        await context.ensure_schema()
+                        try:require_no_sql(sqlite_trace)
+                        except RuntimeError as error:
+                            require(str(error)=='Boundary must stop before any SQLite connection or SQL'
+                                and sqlite_trace.connections>0 and sqlite_trace.kinds()['ddl']>0,
+                                'Reject the actual repeated-readiness SQL with the same strict boundary gate')
+                            result.update(outcome='bad-readiness-detected',boundary_error=str(error))
+                        else:raise RuntimeError('The boundary gate accepted actual readiness SQL')
+                    elif options.phase == 'policy-deny':
                         decisions=[]
                         def deny(query):
                             decisions.append('denied-by-trusted-startup-policy')
@@ -116,6 +133,7 @@ async def run(options):
                                 'Configured native query policy must reject before SQL and external I/O')
                             result.update(outcome='policy-denied',policy_decisions=decisions)
                         else: raise RuntimeError('The configured request policy was bypassed')
+                        require_no_sql(sqlite_trace)
                     elif options.phase == 'guards':
                         failures=[]
                         for label,payload in [
@@ -148,6 +166,7 @@ async def run(options):
                             require(str(error) == 'HTTP tool failed: 503', 'Preserve precise native non-2xx tool failure')
                             failures.append({'case':'non-2xx','type':type(error).__name__,'diagnostic':str(error)})
                         else: raise RuntimeError('HTTP503 must not become an empty success')
+                        require_no_sql(sqlite_trace)
                         result.update(outcome='guards-rejected',rejections=failures)
                     else:
                         school=await load_school(context,fixture,{'school_name':fixture['name']})
@@ -176,10 +195,14 @@ async def run(options):
             require(options.phase == 'fail','Only the planned application failure is handled')
             result.update(outcome='expected-application-error',error_type=type(error).__name__,committed_audits=0)
     result.update(status='PASS',cleanup=cleanup,server=server_state,transport_observations=observations)
+    result.update(driver_connections=sqlite_trace.connections,driver_statement_count=len(sqlite_trace.sql),
+        driver_sql_kinds=sqlite_trace.kinds())
     print('TOOL_BOUNDARY_RESULT '+json.dumps(result,sort_keys=True))
 
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--database',type=Path,required=True)
-    parser.add_argument('--phase',choices=['create','positive','policy-deny','guards','fail'],required=True)
-    asyncio.run(run(parser.parse_args()))
+    parser.add_argument('--phase',choices=['create','positive','policy-deny','guards','fail','driver-control'],required=True)
+    trace=SQLiteTrace()
+    with patch('sqlite3.connect',trace.connect):
+        asyncio.run(run(parser.parse_args(),trace))

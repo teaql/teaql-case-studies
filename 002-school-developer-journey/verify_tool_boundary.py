@@ -14,8 +14,8 @@ from verify import CASE,require,sha
 SOURCES=['model.xml','school_app.py','school-fixture.json','dependencies.txt','framework-rules-source.json',
     'verify.py','regeneration_consumer.py','check_readiness_database.py','check_admissions_database.py',
     'tool_boundary_server.py','school_tool_boundary.py','tool_boundary_assist.py',
-    'check_tool_boundary_database.py','verify_tool_boundary.py']
-PHASES=['create','positive','policy-deny','guards','fail']
+    'check_tool_boundary_database.py','verify_tool_boundary.py','school_readiness.py']
+PHASES=['create','positive','policy-deny','guards','fail','driver-control']
 
 
 def verify(options,report,evidence):
@@ -37,7 +37,7 @@ def verify(options,report,evidence):
                     and result['server']['owned_server_closed'],'Actual awaited owner cleanup and joined HTTP fixture')
                 require(result['committed_audits']==(4 if phase=='create' else 0),'Exact database mutation audit boundary')
                 calls=result['server']['calls'];observations=result['transport_observations']
-                require(len(calls)==len(observations)=={'create':0,'positive':2,'policy-deny':0,'guards':1,'fail':1}[phase],
+                require(len(calls)==len(observations)=={'create':0,'positive':2,'policy-deny':0,'guards':1,'fail':1,'driver-control':0}[phase],
                     'Actual network I/O counts, not a fake transport')
                 if phase=='positive':
                     require(result['outcome']=='confirmed' and result['registry_status']=='registered'
@@ -51,6 +51,14 @@ def verify(options,report,evidence):
                         and result['native_sql_entries']==0,'Eleven guards, no SQL and only intentional HTTP503 call')
                 elif phase=='policy-deny':require(result['outcome']=='policy-denied' and result['native_sql_entries']==0,'Real native request-policy rejection before SQL')
                 elif phase=='fail':require(result['outcome']=='expected-application-error' and result['error_type']=='BoundaryProbeFailure','Only planned application error is handled')
+                elif phase=='driver-control':require(result['outcome']=='bad-readiness-detected'
+                    and result['driver_connections']>0 and result['driver_sql_kinds']['ddl']>0,'Same strict gate rejects actual readiness SQL')
+                if phase in ['policy-deny','guards']:
+                    require(result['driver_connections']==result['driver_statement_count']==0,
+                        'Zero SQL means zero actual delegated-driver connections/statements, not only empty retention')
+                elif phase in ['positive','fail']:
+                    require(result['driver_sql_kinds']['ddl']==result['driver_sql_kinds']['mutations']==0
+                        and result['driver_sql_kinds']['selects']>=1,'Actual ordinary driver reads without DDL/mutations')
                 actual=check(database)
                 if phase=='create':baseline=actual
                 else:require(actual==baseline,'Tool/read/policy/input/failure phase changed complete stored state')
@@ -71,7 +79,7 @@ def verify(options,report,evidence):
         current['status']='PASS'
     finally:
         if '_scratch' in current:current['scratch_removed']=not Path(current.pop('_scratch')).exists()
-    report.update(status='PASS',native_business_processes=5,independent_oracle_processes=3,
+    report.update(status='PASS',native_business_processes=5,native_driver_negative_controls=1,independent_oracle_processes=3,
         scope='Immutable public Python0.7.0 wheel / Linux / original School model / file SQLite / real owned loopback HTTP. Application startup owns context, provider, global query policy and tool policy. No authentication, role/row/tenant authorization, other provider/host/runtime, real remote service or durable message delivery qualification.')
 
 

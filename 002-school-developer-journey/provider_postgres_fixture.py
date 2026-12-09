@@ -51,7 +51,10 @@ def postgres(run,profile,evidence,scratch):
         port=int(run('postgres-port',['docker','port',container,'5432/tcp']).strip().rsplit(':',1)[1])
         for attempt in range(60):
             run('postgres-ready-'+str(attempt),['docker','exec',container,'pg_isready','-U',USER,'-d',DATABASE],allowed=(0,1,2))
-            if profile['commands'][-1]['exit_code']==0:break
+            if profile['commands'][-1]['exit_code']==0:
+                probe=run('postgres-ready-query-'+str(attempt),['docker','exec',container,'psql',
+                    '--no-psqlrc','-U',USER,'-d',DATABASE,'-A','-t','-v','ON_ERROR_STOP=1','-c','SELECT 1'],allowed=(0,1,2))
+                if profile['commands'][-1]['exit_code']==0 and probe.strip()=='1':break
             time.sleep(.2)
         else:raise RuntimeError('Owned PostgreSQL did not become ready')
         profile['postgres_server_version']=query(container,DATABASE,'SHOW server_version')
