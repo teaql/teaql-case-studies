@@ -77,7 +77,9 @@ async def run(options):
         elif options.phase == 'create':
             await context.ensure_schema(); seed_count = len(audit.events)
             await context.ensure_schema()
-            require(len(audit.events) == seed_count == 3, 'Exactly three startup seed events')
+            require(len(audit.events) == seed_count == 3,
+                'Exactly three startup seed events: '+json.dumps({'first': seed_count,
+                    'after_repeat': len(audit.events), 'kinds': [e['kind'] for e in audit.events]}))
             context.enable_all_sql_log()
             await create_school(context, fixture)
             require(len(audit.events) == 4, 'Committed School save has one additional safe audit')
