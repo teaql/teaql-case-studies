@@ -1,0 +1,2035 @@
+{
+  "status": "PASS",
+  "observed_at": "2026-12-09T19:21:41.686386+00:00",
+  "commands": [
+    {
+      "step": "client",
+      "argv": [
+        "cargo-teaql",
+        "--version"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "6c3907288560e18263c4c3ecd19e193f622b41aa37492c666e3f21f5f0cbf7f2"
+    },
+    {
+      "step": "deployed-components",
+      "argv": [
+        "cargo-teaql",
+        "version"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "8f9e41affb8e4df3381b5471363f7ca938dd8e0f1b08c30a25e55a45f2190394"
+    },
+    {
+      "step": "stamp-evaluate",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-async-v552zeoz/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "e2b5aced3b2c52f5dac8f64a340915b607bccc9e1136258b7a072b44ddf9343b"
+    },
+    {
+      "step": "evaluate",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-async-v552zeoz/model.xml",
+        "evaluate"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "64cd4754afb457ddcedbe3f25aa1ec9eb2ca49cff9f8fea6edfa468276064211"
+    },
+    {
+      "step": "stamp-generate",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-async-v552zeoz/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "b85fe882b71675f2cc4706eefd56747ba8061243273baad207b798cde2726ab9"
+    },
+    {
+      "step": "generate",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-async-v552zeoz/model.xml",
+        "python-app-console",
+        "--output",
+        "/tmp/teaql-school-async-v552zeoz/python-app-console"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "0b9a9ff017f833595ac54ace9975600e269c693b53dab551e8ae4fbf91aa16b6"
+    },
+    {
+      "step": "stamp-assist-ensure-schema",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-async-v552zeoz/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "b85fe882b71675f2cc4706eefd56747ba8061243273baad207b798cde2726ab9"
+    },
+    {
+      "step": "assist-ensure-schema",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-async-v552zeoz/model.xml",
+        "python-assist-ensure-schema"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "daab64024bc45829094ad30b34f24043f05569be29e9a09c505845509b141779"
+    },
+    {
+      "step": "stamp-assist-write-school",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-async-v552zeoz/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "b85fe882b71675f2cc4706eefd56747ba8061243273baad207b798cde2726ab9"
+    },
+    {
+      "step": "assist-write-school",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-async-v552zeoz/model.xml",
+        "python-assist-write/school"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "d535511d33dd46f29af5415d8f8970501b4a9875eb52476b3d2e83d1583a0efa"
+    },
+    {
+      "step": "stamp-assist-query-school",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-async-v552zeoz/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "b85fe882b71675f2cc4706eefd56747ba8061243273baad207b798cde2726ab9"
+    },
+    {
+      "step": "assist-query-school",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-async-v552zeoz/model.xml",
+        "python-assist-query/school"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "371e99ee6c54fb1650cf517b1eaad8dadb85892fe32bd7b005bf018d0a841188"
+    },
+    {
+      "step": "stamp-assist-expression-school",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-async-v552zeoz/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "b85fe882b71675f2cc4706eefd56747ba8061243273baad207b798cde2726ab9"
+    },
+    {
+      "step": "assist-expression-school",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-async-v552zeoz/model.xml",
+        "python-assist-expression/school"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "4fed5ace2c48b5a8c29a0f0b276a6a3f3dceec42725c5b3a97cd57e995088375"
+    },
+    {
+      "step": "stamp-assist-query-platform",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-async-v552zeoz/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "b85fe882b71675f2cc4706eefd56747ba8061243273baad207b798cde2726ab9"
+    },
+    {
+      "step": "assist-query-platform",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-async-v552zeoz/model.xml",
+        "python-assist-query/platform"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "cc53288bee44861944eeb6e84ae628f65e917501b057d40fa65dbcb3e3b65136"
+    },
+    {
+      "step": "stamp-assist-query-platform-id",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-async-v552zeoz/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "b85fe882b71675f2cc4706eefd56747ba8061243273baad207b798cde2726ab9"
+    },
+    {
+      "step": "assist-query-platform-id",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-async-v552zeoz/model.xml",
+        "python-assist-query/platform.id"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "5d2a80a1153cddb42478b02a785e27e07dcc0406ec046ea1107e7411f586a8df"
+    },
+    {
+      "step": "stamp-assist-query-school-name",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-async-v552zeoz/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "b85fe882b71675f2cc4706eefd56747ba8061243273baad207b798cde2726ab9"
+    },
+    {
+      "step": "assist-query-school-name",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-async-v552zeoz/model.xml",
+        "python-assist-query/school.name"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dba9b538b1a0204204dd6b051209ebb90e992703b4b9b02a3a1556fb50717d15"
+    },
+    {
+      "step": "stamp-assist-query-school-address",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-async-v552zeoz/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "b85fe882b71675f2cc4706eefd56747ba8061243273baad207b798cde2726ab9"
+    },
+    {
+      "step": "assist-query-school-address",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-async-v552zeoz/model.xml",
+        "python-assist-query/school.address"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "090a9b3b4583d1aaf3211c9a5f2d8d030bd3aad124168902140b951762eba0cb"
+    },
+    {
+      "step": "stamp-assist-query-school-student_capacity",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-school-async-v552zeoz/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "b85fe882b71675f2cc4706eefd56747ba8061243273baad207b798cde2726ab9"
+    },
+    {
+      "step": "assist-query-school-student_capacity",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-school-async-v552zeoz/model.xml",
+        "python-assist-query/school.student_capacity"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "10afc93bbf4d18bbd53553b946e97d27f54598d9b8b89ea29a258b381c0270ed"
+    },
+    {
+      "step": "venv",
+      "argv": [
+        "/usr/bin/python3",
+        "-m",
+        "venv",
+        "/tmp/teaql-school-async-v552zeoz/venv"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "install",
+      "argv": [
+        "/tmp/teaql-school-async-v552zeoz/venv/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "--disable-pip-version-check",
+        "--index-url",
+        "https://pypi.org/simple",
+        "-c",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/dependencies.txt",
+        "/tmp/teaql-school-async-v552zeoz/python-app-console"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "93f2c7831ac4fa58cea4b484db58817e5051f9e0091aa19e4d75c31ae008b70b"
+    },
+    {
+      "step": "resolved-dependencies",
+      "argv": [
+        "/tmp/teaql-school-async-v552zeoz/venv/bin/python",
+        "-m",
+        "pip",
+        "freeze"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "6232655b7dd0d859833082bd6138cfd609265784da061333a5be6b245a180002"
+    },
+    {
+      "step": "runtime-origin",
+      "argv": [
+        "/tmp/teaql-school-async-v552zeoz/venv/bin/python",
+        "-c",
+        "import importlib.metadata as m,json;d=m.distribution('teaql');print(json.dumps({'version':d.version,'direct_url':d.read_text('direct_url.json')}))"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "67973c6ccaf218ec36a35891656fb99a16be19c237f34ff3158215f86f0cdbb2"
+    },
+    {
+      "step": "compile",
+      "argv": [
+        "/tmp/teaql-school-async-v552zeoz/venv/bin/python",
+        "-m",
+        "py_compile",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_readiness.py",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/check_readiness_database.py"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "cold-read",
+      "argv": [
+        "/tmp/teaql-school-async-v552zeoz/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_readiness.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/readiness-first.evidence/readiness.sqlite",
+        "--phase",
+        "cold-read"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "191f7d60f0012ef7e67673be0b4453f00af0974794210c2f9f70bd1b8411ab9c"
+    },
+    {
+      "step": "bootstrap",
+      "argv": [
+        "/tmp/teaql-school-async-v552zeoz/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_readiness.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/readiness-first.evidence/readiness.sqlite",
+        "--phase",
+        "bootstrap"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "352e6138b6793dc193a561b356d72dd73284ccfc2ed84eca8cba2dc775a40c19"
+    },
+    {
+      "step": "warm-read",
+      "argv": [
+        "/tmp/teaql-school-async-v552zeoz/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_readiness.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/readiness-first.evidence/readiness.sqlite",
+        "--phase",
+        "warm-read"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "6de22378bbd789932015bd25db567805ec9ee5aca2719ec12a32138b0c534d74"
+    },
+    {
+      "step": "repeat-bootstrap",
+      "argv": [
+        "/tmp/teaql-school-async-v552zeoz/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_readiness.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/readiness-first.evidence/readiness.sqlite",
+        "--phase",
+        "repeat-bootstrap"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "f73c3b8bd0c0853fd485ed4ca86b68e050708ae70fac299dc5bb83858de30a95"
+    },
+    {
+      "step": "create-business",
+      "argv": [
+        "/tmp/teaql-school-async-v552zeoz/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_readiness.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/readiness-first.evidence/readiness.sqlite",
+        "--phase",
+        "create-business"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "3b6fc04fd0adcbaf9523c13d09df75258874e22cf0d5b51c5743090a2f294395"
+    },
+    {
+      "step": "restart",
+      "argv": [
+        "/tmp/teaql-school-async-v552zeoz/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_readiness.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/readiness-first.evidence/readiness.sqlite",
+        "--phase",
+        "restart"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "c09a817160d4afc4a669be7cb06729f09167572444a48c6484ac37850c5d0363"
+    },
+    {
+      "step": "restart-bootstrap",
+      "argv": [
+        "/tmp/teaql-school-async-v552zeoz/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_readiness.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/readiness-first.evidence/readiness.sqlite",
+        "--phase",
+        "restart-bootstrap"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "5f8b39e4f06026f801f0b2fa47dfbcf57f020d19e7dcd341c6803a8c1d56edf0"
+    },
+    {
+      "step": "startup-error",
+      "argv": [
+        "/tmp/teaql-school-async-v552zeoz/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_readiness.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/readiness-first.evidence",
+        "--phase",
+        "startup-error"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "8d824e86a9c7527ba171aec9867d145f59c8a69bb9eb5b1eaf0cfc7194fe7180"
+    },
+    {
+      "step": "bad-health-control",
+      "argv": [
+        "/tmp/teaql-school-async-v552zeoz/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/probe_bad_health.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/readiness-first.evidence/readiness.sqlite"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "6ce63e5efa7e242ffc882c523a2d1a26918de78f3bfbb9bcb546c12c89ba88f6"
+    },
+    {
+      "step": "oracle-optimized",
+      "argv": [
+        "/usr/bin/python3",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/check_readiness_database.py",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/readiness-first.evidence/readiness.sqlite",
+        "--has-school"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "d6779b321b23b878349ba4978e0469ebbcaae2c8d38e2ef4986b8b6d774b4bff"
+    }
+  ],
+  "scope": "Eight real School Python0.7.0 SQLite processes: passive install, failed cold read, explicit bootstrap twice, ordinary warm query, new-process bootstrap, audited business create, restart, and actual invalid-path startup failure. Full independent schema/allocator/domain snapshots and unchanged generated SDK.",
+  "source_sha256": {
+    "model.xml": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+    "school_app.py": "24feb2c778e613f57346f11d1184aeebdb2872ce31feeee0324eca0ed05d38d8",
+    "school-fixture.json": "0ca01db749c5bedbbbb2a7ec6f2ed1fb2710275f5fb124e25a7d840aa413429c",
+    "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df",
+    "verify.py": "e86f78531856194dc2a9fb199bd7198ff7466ab8982a491434e7643423c9d538",
+    "async_consumer.py": "aedae63ac21573dfbc0db4d7121eb8cae723bc537dd7d8024f98b968223ded11",
+    "school_readiness.py": "b69e2d8a986719ec92449c3f6dfad5532eea9fb033fc7ff11c36466329bf01b7",
+    "check_readiness_database.py": "d85c86fdaf0e6b5a6d6998078cd1b1049a7e9ebad14b12780478fd76328023c3",
+    "check_admissions_database.py": "66f5a479b1d2238a6e2eb4291b4201676b5222ebc50c3f8fe6f1b659ad537347",
+    "verify_readiness.py": "413e634c7633a52bb72fa1eb79c98ecf0a83555f05db66733d6940f8ad29bafa",
+    "probe_bad_health.py": "f41c10f98b76e33fb1b3c9931c6ef6fefdd11ace94024cc0313405e41d137d2a"
+  },
+  "model_source_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+  "profile_model": "model.xml",
+  "python": "3.10.12",
+  "deployed_components": "using https://api.teaql.io/latest/version\n\n# TeaQL Component Versions\n\n| Component | Version |\n| --- | --- |\n| **Generator Server** | `20261203.115143` |\n| **teaql-java** | `6.4.0` |\n| **teaql-rs** | `8.3.0` |\n| **teaql-golang** | `v0.7.0` |\n| **teaql-python** | `0.7.0` |\n| **teaql-dotnet** | `0.7.0` |\n| **teaql-ts** | `0.7.0` |\n\n| **teaql-swift** | `0.7.0` |\n\n### Recent Server Commits\n\n```text\nf8e3f230 [2026-12-03 11:51:33] Merge pull request #357 from teaql/codex/cpp-assist-example-style\ne28347a0 [2026-12-03 11:48:31] Align C++ Assist examples with application workflows\ncfc4b187 [2026-12-03 07:15:31] Merge pull request #356 from teaql/codex/align-assist-preview-actions\n2d1f6def [2026-12-03 07:12:51] Align Assist preview rows by action\n3f9f6550 [2026-12-03 07:07:38] Merge pull request #355 from teaql/codex/cpp-assist-before-validation\n```\n\n",
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "generated_instructions": {
+    "AGENTS.md": "# school-management-service application instructions\n\n## TeaQL workspace rules\n\n- Work in application-owned files. Keep the generated domain library read-only.\n- Discover API names and signatures through model-aware Assist only.\n  Do not read or search generated library source for API discovery. Use the\n  original evaluated KSML file or directory and its exact entity and field names.\n- Ask for the current entity and action first. Request field-level query help\n  only for the fields you use. If Assist lacks the operation, report\n  `MISSING_ASSIST` with the entity, action, and relevant field or diagnostic.\n\n```text\ncargo teaql --input [model] python-assist-[action]/[entity]\ncargo teaql --input [model] python-assist-query/[entity].[field]\ncargo teaql --input [model] python-assist-write/[entity]\n```\n\nReplace the bracketed values with the actual model path, action, entity, and\nfield. Actions include `query`, `list-page`, `write`, and `expression`.\nUse `write` for creation, updates, and soft deletion. Validate API usage by\ncompiling and testing the application.\n\n- Use the trusted `UserContext` as the only runtime argument for generated query\n  execution and saves. Resolve tenant, actor, authorization, and provider\n  resources from trusted application setup.\n- Keep queries bounded and provide a non-empty purpose and comment. Supply a\n  non-empty audit reason for writes through the API shown by Assist.\n\n## Model entities\n\n| entity-name | display-name |\n|-------------|--------------|\n| platform | Platform |\n| school_type | School Type |\n| school | School |\n\n\n## Application entry and context\n\nStart in `app/main.py`. Use `create_context()` to install the generated\nRuntime Module and configure the provider before calling `context.ensure_schema()`.\n\nEvery query is bounded and has non-blank comment and purpose. Use generated Q\nfor loading and E for loaded traversal. Load all scalar fields before mutation;\nmark_for_deletion() and save(context) the composed graph with a non-blank audit_as\nreason. Child reasons remain local; unannotated children inherit their parent.\nPublic execution accepts only UserContext. Schema changes are explicit through\ncontext.ensure_schema(), with generated bootstrap intact.\n\nVerify twice on one SQLite file without database cleanup. Use unique test labels,\nkeep generated library hashes unchanged, and retain commands, exit statuses and\nskipped/unverified checks. Local source tests do not prove a published artifact.\n\n## Optional standard telemetry\n\nSee [STANDARD_TELEMETRY.md](STANDARD_TELEMETRY.md) for the selected runtime's optional module, trusted activation variables and safe startup diagnostics.\n",
+    "README.md": "# school-management-service Python console\n\nRun `python -m app.main`. Installing the generated Runtime Module is passive;\nschema reconciliation remains an explicit application action.\nThe console main() explicitly awaits `context.ensure_schema()` after `create_context()`\nand before reporting readiness. Importing the console or calling `create_context()`\ndoes not reconcile schema.\n\n\n## Optional standard telemetry\n\nSee [STANDARD_TELEMETRY.md](STANDARD_TELEMETRY.md) for the selected runtime's optional module, trusted activation variables and safe startup diagnostics.\n",
+    "pyproject.toml": "[project]\nname = \"school-management-service-lib\"\nversion = \"1.0.0\"\ndescription = \"Generated python library\"\ndependencies = [\"teaql==0.7.0\", \"aiosqlite>=0.22.1\"]\n\n[tool.setuptools]\npy-modules = [\"Q\", \"E\", \"runtime_module\", \"generated_search_models\"]\n\n[tool.setuptools.packages.find]\nwhere = [\".\"]\ninclude = [\"models*\", \"requests*\"]\n\n[build-system]\nrequires = [\"setuptools>=42\"]\nbuild-backend = \"setuptools.build_meta\""
+  },
+  "resolved_dependencies": [
+    "aiomysql==0.3.2",
+    "aiosqlite==0.22.1",
+    "annotated-types==0.8.0",
+    "anyio==4.16.0",
+    "async-timeout==5.0.1",
+    "asyncpg==0.32.0",
+    "certifi==2026.11.20",
+    "cffi==2.1.1",
+    "cryptography==51.0.1",
+    "exceptiongroup==1.3.2",
+    "h11==0.16.0",
+    "httpcore==1.0.9",
+    "httpx==0.29.0",
+    "idna==3.21",
+    "pycparser==3.11",
+    "pydantic==2.14.4",
+    "pydantic_core==2.50.5",
+    "PyMySQL==1.2.4",
+    "school-management-service-lib @ file:///tmp/teaql-school-async-v552zeoz/python-app-console",
+    "teaql==0.7.0",
+    "typing-inspection==0.4.5",
+    "typing_extensions==4.16.0"
+  ],
+  "runtime": {
+    "version": "0.7.0",
+    "direct_url": null
+  },
+  "cases": [
+    {
+      "cleanupAwaited": true,
+      "cleanupEvents": [
+        "provider-close-start",
+        "provider-close-finished",
+        "telemetry-shutdown-start",
+        "telemetry-shutdown-finished"
+      ],
+      "committedAudits": 0,
+      "connectionsOpened": 1,
+      "diagnostic": "Transport error: no such table: school_data",
+      "errorModule": "teaql.sql.executor",
+      "errorType": "TransportError",
+      "kinds": {
+        "ddl": 0,
+        "mutations": 0,
+        "selects": 0
+      },
+      "outcome": "unready",
+      "passiveAssemblyConnections": 0,
+      "phase": "cold-read",
+      "sql": [],
+      "status": "PASS"
+    },
+    {
+      "cleanupAwaited": true,
+      "cleanupEvents": [
+        "provider-close-start",
+        "provider-close-finished",
+        "telemetry-shutdown-start",
+        "telemetry-shutdown-finished"
+      ],
+      "committedAudits": 3,
+      "connectionsOpened": 83,
+      "firstAudits": 3,
+      "kinds": {
+        "ddl": 16,
+        "mutations": 7,
+        "selects": 18
+      },
+      "outcome": "ready",
+      "passiveAssemblyConnections": 0,
+      "phase": "bootstrap",
+      "repeat": {
+        "audits": 0,
+        "kinds": {
+          "ddl": 5,
+          "mutations": 0,
+          "selects": 4
+        },
+        "sql": [
+          "CREATE TABLE IF NOT EXISTS platform_data (id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, base_url VARCHAR(255) NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)",
+          "PRAGMA table_info(\"platform_data\")",
+          "CREATE TABLE IF NOT EXISTS school_type_data (platform INTEGER NOT NULL, id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, code VARCHAR(255) NOT NULL, display_order TEAQL_DECIMAL_TEXT COLLATE TEAQL_DECIMAL CHECK (display_order IS NULL OR (typeof(display_order) = ? AND teaql_decimal_valid(display_order))) NOT NULL, version INTEGER NOT NULL)",
+          "PRAGMA table_info(\"school_type_data\")",
+          "SELECT sql FROM sqlite_master WHERE type = ? AND name = ?",
+          "CREATE TABLE IF NOT EXISTS school_data (id INTEGER PRIMARY KEY NOT NULL, platform INTEGER NOT NULL, school_type INTEGER NOT NULL, name VARCHAR(255) NOT NULL, address VARCHAR(255) NOT NULL, established_date TEXT NOT NULL, student_capacity INTEGER NOT NULL, active INTEGER NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)",
+          "PRAGMA table_info(\"school_data\")",
+          "CREATE TABLE IF NOT EXISTS teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)",
+          "CREATE TABLE IF NOT EXISTS teaql_business_id_space (scope_key VARCHAR(512) NOT NULL PRIMARY KEY, current_value BIGINT NOT NULL, version BIGINT NOT NULL, updated_at BIGINT NOT NULL)",
+          "/* what: locate generated bootstrap entity */ SELECT id, name, base_url, create_time, update_time, version FROM platform_data WHERE ((version >= 1) AND (id = 1)) LIMIT 1",
+          "/* what: locate generated bootstrap entity */ SELECT platform, id, name, code, display_order, version FROM school_type_data WHERE ((version >= 1) AND (id = 1001)) LIMIT 1",
+          "/* what: locate generated bootstrap entity */ SELECT platform, id, name, code, display_order, version FROM school_type_data WHERE ((version >= 1) AND (id = 1002)) LIMIT 1"
+        ]
+      },
+      "sql": [
+        "CREATE TABLE IF NOT EXISTS platform_data (id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, base_url VARCHAR(255) NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)",
+        "PRAGMA table_info(\"platform_data\")",
+        "CREATE TABLE IF NOT EXISTS school_type_data (platform INTEGER NOT NULL, id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, code VARCHAR(255) NOT NULL, display_order TEAQL_DECIMAL_TEXT COLLATE TEAQL_DECIMAL CHECK (display_order IS NULL OR (typeof(display_order) = ? AND teaql_decimal_valid(display_order))) NOT NULL, version INTEGER NOT NULL)",
+        "PRAGMA table_info(\"school_type_data\")",
+        "SELECT sql FROM sqlite_master WHERE type = ? AND name = ?",
+        "CREATE TABLE IF NOT EXISTS school_data (id INTEGER PRIMARY KEY NOT NULL, platform INTEGER NOT NULL, school_type INTEGER NOT NULL, name VARCHAR(255) NOT NULL, address VARCHAR(255) NOT NULL, established_date TEXT NOT NULL, student_capacity INTEGER NOT NULL, active INTEGER NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)",
+        "PRAGMA table_info(\"school_data\")",
+        "CREATE TABLE IF NOT EXISTS teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)",
+        "CREATE TABLE IF NOT EXISTS teaql_business_id_space (scope_key VARCHAR(512) NOT NULL PRIMARY KEY, current_value BIGINT NOT NULL, version BIGINT NOT NULL, updated_at BIGINT NOT NULL)",
+        "/* what: locate generated bootstrap entity */ SELECT id, name, base_url, create_time, update_time, version FROM platform_data WHERE ((version >= 1) AND (id = 1)) LIMIT 1",
+        "CREATE TABLE IF NOT EXISTS teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)",
+        "SELECT current_level FROM teaql_id_space WHERE type_name = ?",
+        "BEGIN ",
+        "INSERT INTO teaql_id_space(type_name, current_level) VALUES (?, 1)",
+        "COMMIT",
+        "BEGIN IMMEDIATE",
+        "CREATE TABLE IF NOT EXISTS teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)",
+        "SELECT current_level FROM teaql_id_space WHERE type_name = ?",
+        "INSERT INTO platform_data (id, name, base_url, create_time, update_time, version) VALUES (1, ?, ?, 1796844128759, 1796844128759, 1)",
+        "SELECT id, name, base_url, create_time, update_time, version FROM platform_data WHERE id = 1",
+        "COMMIT",
+        "/* what: locate generated bootstrap entity */ SELECT platform, id, name, code, display_order, version FROM school_type_data WHERE ((version >= 1) AND (id = 1001)) LIMIT 1",
+        "CREATE TABLE IF NOT EXISTS teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)",
+        "SELECT current_level FROM teaql_id_space WHERE type_name = ?",
+        "BEGIN ",
+        "INSERT INTO teaql_id_space(type_name, current_level) VALUES (?, 1)",
+        "COMMIT",
+        "BEGIN IMMEDIATE",
+        "CREATE TABLE IF NOT EXISTS teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)",
+        "SELECT current_level FROM teaql_id_space WHERE type_name = ?",
+        "UPDATE teaql_id_space SET current_level = 1001 WHERE type_name = ? AND current_level = 1",
+        "INSERT INTO school_type_data (platform, id, name, code, display_order, version) VALUES (1, 1001, ?, ?, 1, 1)",
+        "SELECT platform, id, name, code, display_order, version FROM school_type_data WHERE id = 1001",
+        "COMMIT",
+        "/* what: locate generated bootstrap entity */ SELECT platform, id, name, code, display_order, version FROM school_type_data WHERE ((version >= 1) AND (id = 1002)) LIMIT 1",
+        "CREATE TABLE IF NOT EXISTS teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)",
+        "SELECT current_level FROM teaql_id_space WHERE type_name = ?",
+        "BEGIN ",
+        "UPDATE teaql_id_space SET current_level = 1002 WHERE type_name = ? AND current_level = 1001",
+        "COMMIT",
+        "BEGIN IMMEDIATE",
+        "CREATE TABLE IF NOT EXISTS teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)",
+        "SELECT current_level FROM teaql_id_space WHERE type_name = ?",
+        "INSERT INTO school_type_data (platform, id, name, code, display_order, version) VALUES (1, 1002, ?, ?, 2, 1)",
+        "SELECT platform, id, name, code, display_order, version FROM school_type_data WHERE id = 1002",
+        "COMMIT",
+        "CREATE TABLE IF NOT EXISTS platform_data (id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, base_url VARCHAR(255) NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)",
+        "PRAGMA table_info(\"platform_data\")",
+        "CREATE TABLE IF NOT EXISTS school_type_data (platform INTEGER NOT NULL, id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, code VARCHAR(255) NOT NULL, display_order TEAQL_DECIMAL_TEXT COLLATE TEAQL_DECIMAL CHECK (display_order IS NULL OR (typeof(display_order) = ? AND teaql_decimal_valid(display_order))) NOT NULL, version INTEGER NOT NULL)",
+        "PRAGMA table_info(\"school_type_data\")",
+        "SELECT sql FROM sqlite_master WHERE type = ? AND name = ?",
+        "CREATE TABLE IF NOT EXISTS school_data (id INTEGER PRIMARY KEY NOT NULL, platform INTEGER NOT NULL, school_type INTEGER NOT NULL, name VARCHAR(255) NOT NULL, address VARCHAR(255) NOT NULL, established_date TEXT NOT NULL, student_capacity INTEGER NOT NULL, active INTEGER NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)",
+        "PRAGMA table_info(\"school_data\")",
+        "CREATE TABLE IF NOT EXISTS teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)",
+        "CREATE TABLE IF NOT EXISTS teaql_business_id_space (scope_key VARCHAR(512) NOT NULL PRIMARY KEY, current_value BIGINT NOT NULL, version BIGINT NOT NULL, updated_at BIGINT NOT NULL)",
+        "/* what: locate generated bootstrap entity */ SELECT id, name, base_url, create_time, update_time, version FROM platform_data WHERE ((version >= 1) AND (id = 1)) LIMIT 1",
+        "/* what: locate generated bootstrap entity */ SELECT platform, id, name, code, display_order, version FROM school_type_data WHERE ((version >= 1) AND (id = 1001)) LIMIT 1",
+        "/* what: locate generated bootstrap entity */ SELECT platform, id, name, code, display_order, version FROM school_type_data WHERE ((version >= 1) AND (id = 1002)) LIMIT 1",
+        "/* Check bounded School storage without running startup reconciliation */ SELECT id, version FROM school_data WHERE (version >= 1) LIMIT 1"
+      ],
+      "status": "PASS",
+      "visibleSchools": 0
+    },
+    {
+      "cleanupAwaited": true,
+      "cleanupEvents": [
+        "provider-close-start",
+        "provider-close-finished",
+        "telemetry-shutdown-start",
+        "telemetry-shutdown-finished"
+      ],
+      "committedAudits": 0,
+      "connectionsOpened": 1,
+      "kinds": {
+        "ddl": 0,
+        "mutations": 0,
+        "selects": 1
+      },
+      "ordinaryReadKinds": {
+        "ddl": 0,
+        "mutations": 0,
+        "selects": 1
+      },
+      "outcome": "ready",
+      "passiveAssemblyConnections": 0,
+      "phase": "warm-read",
+      "sql": [
+        "/* Check bounded School storage without running startup reconciliation */ SELECT id, version FROM school_data WHERE (version >= 1) LIMIT 1"
+      ],
+      "status": "PASS",
+      "visibleSchools": 0
+    },
+    {
+      "cleanupAwaited": true,
+      "cleanupEvents": [
+        "provider-close-start",
+        "provider-close-finished",
+        "telemetry-shutdown-start",
+        "telemetry-shutdown-finished"
+      ],
+      "committedAudits": 0,
+      "connectionsOpened": 71,
+      "firstAudits": 0,
+      "kinds": {
+        "ddl": 10,
+        "mutations": 0,
+        "selects": 9
+      },
+      "outcome": "ready",
+      "passiveAssemblyConnections": 0,
+      "phase": "repeat-bootstrap",
+      "repeat": {
+        "audits": 0,
+        "kinds": {
+          "ddl": 5,
+          "mutations": 0,
+          "selects": 4
+        },
+        "sql": [
+          "CREATE TABLE IF NOT EXISTS platform_data (id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, base_url VARCHAR(255) NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)",
+          "PRAGMA table_info(\"platform_data\")",
+          "CREATE TABLE IF NOT EXISTS school_type_data (platform INTEGER NOT NULL, id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, code VARCHAR(255) NOT NULL, display_order TEAQL_DECIMAL_TEXT COLLATE TEAQL_DECIMAL CHECK (display_order IS NULL OR (typeof(display_order) = ? AND teaql_decimal_valid(display_order))) NOT NULL, version INTEGER NOT NULL)",
+          "PRAGMA table_info(\"school_type_data\")",
+          "SELECT sql FROM sqlite_master WHERE type = ? AND name = ?",
+          "CREATE TABLE IF NOT EXISTS school_data (id INTEGER PRIMARY KEY NOT NULL, platform INTEGER NOT NULL, school_type INTEGER NOT NULL, name VARCHAR(255) NOT NULL, address VARCHAR(255) NOT NULL, established_date TEXT NOT NULL, student_capacity INTEGER NOT NULL, active INTEGER NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)",
+          "PRAGMA table_info(\"school_data\")",
+          "CREATE TABLE IF NOT EXISTS teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)",
+          "CREATE TABLE IF NOT EXISTS teaql_business_id_space (scope_key VARCHAR(512) NOT NULL PRIMARY KEY, current_value BIGINT NOT NULL, version BIGINT NOT NULL, updated_at BIGINT NOT NULL)",
+          "/* what: locate generated bootstrap entity */ SELECT id, name, base_url, create_time, update_time, version FROM platform_data WHERE ((version >= 1) AND (id = 1)) LIMIT 1",
+          "/* what: locate generated bootstrap entity */ SELECT platform, id, name, code, display_order, version FROM school_type_data WHERE ((version >= 1) AND (id = 1001)) LIMIT 1",
+          "/* what: locate generated bootstrap entity */ SELECT platform, id, name, code, display_order, version FROM school_type_data WHERE ((version >= 1) AND (id = 1002)) LIMIT 1"
+        ]
+      },
+      "sql": [
+        "CREATE TABLE IF NOT EXISTS platform_data (id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, base_url VARCHAR(255) NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)",
+        "PRAGMA table_info(\"platform_data\")",
+        "CREATE TABLE IF NOT EXISTS school_type_data (platform INTEGER NOT NULL, id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, code VARCHAR(255) NOT NULL, display_order TEAQL_DECIMAL_TEXT COLLATE TEAQL_DECIMAL CHECK (display_order IS NULL OR (typeof(display_order) = ? AND teaql_decimal_valid(display_order))) NOT NULL, version INTEGER NOT NULL)",
+        "PRAGMA table_info(\"school_type_data\")",
+        "SELECT sql FROM sqlite_master WHERE type = ? AND name = ?",
+        "CREATE TABLE IF NOT EXISTS school_data (id INTEGER PRIMARY KEY NOT NULL, platform INTEGER NOT NULL, school_type INTEGER NOT NULL, name VARCHAR(255) NOT NULL, address VARCHAR(255) NOT NULL, established_date TEXT NOT NULL, student_capacity INTEGER NOT NULL, active INTEGER NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)",
+        "PRAGMA table_info(\"school_data\")",
+        "CREATE TABLE IF NOT EXISTS teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)",
+        "CREATE TABLE IF NOT EXISTS teaql_business_id_space (scope_key VARCHAR(512) NOT NULL PRIMARY KEY, current_value BIGINT NOT NULL, version BIGINT NOT NULL, updated_at BIGINT NOT NULL)",
+        "/* what: locate generated bootstrap entity */ SELECT id, name, base_url, create_time, update_time, version FROM platform_data WHERE ((version >= 1) AND (id = 1)) LIMIT 1",
+        "/* what: locate generated bootstrap entity */ SELECT platform, id, name, code, display_order, version FROM school_type_data WHERE ((version >= 1) AND (id = 1001)) LIMIT 1",
+        "/* what: locate generated bootstrap entity */ SELECT platform, id, name, code, display_order, version FROM school_type_data WHERE ((version >= 1) AND (id = 1002)) LIMIT 1",
+        "CREATE TABLE IF NOT EXISTS platform_data (id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, base_url VARCHAR(255) NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)",
+        "PRAGMA table_info(\"platform_data\")",
+        "CREATE TABLE IF NOT EXISTS school_type_data (platform INTEGER NOT NULL, id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, code VARCHAR(255) NOT NULL, display_order TEAQL_DECIMAL_TEXT COLLATE TEAQL_DECIMAL CHECK (display_order IS NULL OR (typeof(display_order) = ? AND teaql_decimal_valid(display_order))) NOT NULL, version INTEGER NOT NULL)",
+        "PRAGMA table_info(\"school_type_data\")",
+        "SELECT sql FROM sqlite_master WHERE type = ? AND name = ?",
+        "CREATE TABLE IF NOT EXISTS school_data (id INTEGER PRIMARY KEY NOT NULL, platform INTEGER NOT NULL, school_type INTEGER NOT NULL, name VARCHAR(255) NOT NULL, address VARCHAR(255) NOT NULL, established_date TEXT NOT NULL, student_capacity INTEGER NOT NULL, active INTEGER NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)",
+        "PRAGMA table_info(\"school_data\")",
+        "CREATE TABLE IF NOT EXISTS teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)",
+        "CREATE TABLE IF NOT EXISTS teaql_business_id_space (scope_key VARCHAR(512) NOT NULL PRIMARY KEY, current_value BIGINT NOT NULL, version BIGINT NOT NULL, updated_at BIGINT NOT NULL)",
+        "/* what: locate generated bootstrap entity */ SELECT id, name, base_url, create_time, update_time, version FROM platform_data WHERE ((version >= 1) AND (id = 1)) LIMIT 1",
+        "/* what: locate generated bootstrap entity */ SELECT platform, id, name, code, display_order, version FROM school_type_data WHERE ((version >= 1) AND (id = 1001)) LIMIT 1",
+        "/* what: locate generated bootstrap entity */ SELECT platform, id, name, code, display_order, version FROM school_type_data WHERE ((version >= 1) AND (id = 1002)) LIMIT 1",
+        "/* Check bounded School storage without running startup reconciliation */ SELECT id, version FROM school_data WHERE (version >= 1) LIMIT 1"
+      ],
+      "status": "PASS",
+      "visibleSchools": 0
+    },
+    {
+      "cleanupAwaited": true,
+      "cleanupEvents": [
+        "provider-close-start",
+        "provider-close-finished",
+        "telemetry-shutdown-start",
+        "telemetry-shutdown-finished"
+      ],
+      "committedAudits": 1,
+      "connectionsOpened": 7,
+      "kinds": {
+        "ddl": 2,
+        "mutations": 2,
+        "selects": 6
+      },
+      "ordinaryReadKinds": {
+        "ddl": 0,
+        "mutations": 0,
+        "selects": 2
+      },
+      "outcome": "ready",
+      "passiveAssemblyConnections": 0,
+      "phase": "create-business",
+      "school": {
+        "address": "12 River Road, Springfield",
+        "id": 1,
+        "name": "Riverside Primary School",
+        "student_capacity": 800
+      },
+      "sql": [
+        "/* Load the seeded school platform */ SELECT id, version FROM platform_data WHERE ((version >= 1) AND (id = 1)) LIMIT 1",
+        "CREATE TABLE IF NOT EXISTS teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)",
+        "SELECT current_level FROM teaql_id_space WHERE type_name = ?",
+        "BEGIN ",
+        "INSERT INTO teaql_id_space(type_name, current_level) VALUES (?, 1)",
+        "COMMIT",
+        "BEGIN IMMEDIATE",
+        "CREATE TABLE IF NOT EXISTS teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)",
+        "SELECT current_level FROM teaql_id_space WHERE type_name = ?",
+        "INSERT INTO school_data (id, platform, school_type, name, address, established_date, student_capacity, active, create_time, update_time, version) VALUES (1, 1, 1001, ?, ?, ?, 800, 1, 1796844130688, 1796844130688, 1)",
+        "SELECT id, platform, school_type, name, address, established_date, student_capacity, active, create_time, update_time, version FROM school_data WHERE id = 1",
+        "COMMIT",
+        "/* Read the school saved by this quick start */ SELECT id, version, name, address, student_capacity FROM school_data WHERE ((version >= 1) AND (name = ?)) ORDER BY id ASC LIMIT 2",
+        "/* Check bounded School storage without running startup reconciliation */ SELECT id, version FROM school_data WHERE (version >= 1) LIMIT 1"
+      ],
+      "status": "PASS",
+      "visibleSchools": 1,
+      "writeAllocatorGuards": [
+        "CREATE TABLE IF NOT EXISTS teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)",
+        "CREATE TABLE IF NOT EXISTS teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)"
+      ]
+    },
+    {
+      "cleanupAwaited": true,
+      "cleanupEvents": [
+        "provider-close-start",
+        "provider-close-finished",
+        "telemetry-shutdown-start",
+        "telemetry-shutdown-finished"
+      ],
+      "committedAudits": 0,
+      "connectionsOpened": 2,
+      "kinds": {
+        "ddl": 0,
+        "mutations": 0,
+        "selects": 2
+      },
+      "ordinaryReadKinds": {
+        "ddl": 0,
+        "mutations": 0,
+        "selects": 2
+      },
+      "outcome": "ready",
+      "passiveAssemblyConnections": 0,
+      "phase": "restart",
+      "school": {
+        "address": "12 River Road, Springfield",
+        "id": 1,
+        "name": "Riverside Primary School",
+        "student_capacity": 800
+      },
+      "sql": [
+        "/* Read the school saved by this quick start */ SELECT id, version, name, address, student_capacity FROM school_data WHERE ((version >= 1) AND (name = ?)) ORDER BY id ASC LIMIT 2",
+        "/* Check bounded School storage without running startup reconciliation */ SELECT id, version FROM school_data WHERE (version >= 1) LIMIT 1"
+      ],
+      "status": "PASS",
+      "visibleSchools": 1
+    },
+    {
+      "cleanupAwaited": true,
+      "cleanupEvents": [
+        "provider-close-start",
+        "provider-close-finished",
+        "telemetry-shutdown-start",
+        "telemetry-shutdown-finished"
+      ],
+      "committedAudits": 0,
+      "connectionsOpened": 71,
+      "firstAudits": 0,
+      "kinds": {
+        "ddl": 10,
+        "mutations": 0,
+        "selects": 9
+      },
+      "outcome": "ready",
+      "passiveAssemblyConnections": 0,
+      "phase": "restart-bootstrap",
+      "repeat": {
+        "audits": 0,
+        "kinds": {
+          "ddl": 5,
+          "mutations": 0,
+          "selects": 4
+        },
+        "sql": [
+          "CREATE TABLE IF NOT EXISTS platform_data (id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, base_url VARCHAR(255) NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)",
+          "PRAGMA table_info(\"platform_data\")",
+          "CREATE TABLE IF NOT EXISTS school_type_data (platform INTEGER NOT NULL, id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, code VARCHAR(255) NOT NULL, display_order TEAQL_DECIMAL_TEXT COLLATE TEAQL_DECIMAL CHECK (display_order IS NULL OR (typeof(display_order) = ? AND teaql_decimal_valid(display_order))) NOT NULL, version INTEGER NOT NULL)",
+          "PRAGMA table_info(\"school_type_data\")",
+          "SELECT sql FROM sqlite_master WHERE type = ? AND name = ?",
+          "CREATE TABLE IF NOT EXISTS school_data (id INTEGER PRIMARY KEY NOT NULL, platform INTEGER NOT NULL, school_type INTEGER NOT NULL, name VARCHAR(255) NOT NULL, address VARCHAR(255) NOT NULL, established_date TEXT NOT NULL, student_capacity INTEGER NOT NULL, active INTEGER NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)",
+          "PRAGMA table_info(\"school_data\")",
+          "CREATE TABLE IF NOT EXISTS teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)",
+          "CREATE TABLE IF NOT EXISTS teaql_business_id_space (scope_key VARCHAR(512) NOT NULL PRIMARY KEY, current_value BIGINT NOT NULL, version BIGINT NOT NULL, updated_at BIGINT NOT NULL)",
+          "/* what: locate generated bootstrap entity */ SELECT id, name, base_url, create_time, update_time, version FROM platform_data WHERE ((version >= 1) AND (id = 1)) LIMIT 1",
+          "/* what: locate generated bootstrap entity */ SELECT platform, id, name, code, display_order, version FROM school_type_data WHERE ((version >= 1) AND (id = 1001)) LIMIT 1",
+          "/* what: locate generated bootstrap entity */ SELECT platform, id, name, code, display_order, version FROM school_type_data WHERE ((version >= 1) AND (id = 1002)) LIMIT 1"
+        ]
+      },
+      "sql": [
+        "CREATE TABLE IF NOT EXISTS platform_data (id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, base_url VARCHAR(255) NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)",
+        "PRAGMA table_info(\"platform_data\")",
+        "CREATE TABLE IF NOT EXISTS school_type_data (platform INTEGER NOT NULL, id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, code VARCHAR(255) NOT NULL, display_order TEAQL_DECIMAL_TEXT COLLATE TEAQL_DECIMAL CHECK (display_order IS NULL OR (typeof(display_order) = ? AND teaql_decimal_valid(display_order))) NOT NULL, version INTEGER NOT NULL)",
+        "PRAGMA table_info(\"school_type_data\")",
+        "SELECT sql FROM sqlite_master WHERE type = ? AND name = ?",
+        "CREATE TABLE IF NOT EXISTS school_data (id INTEGER PRIMARY KEY NOT NULL, platform INTEGER NOT NULL, school_type INTEGER NOT NULL, name VARCHAR(255) NOT NULL, address VARCHAR(255) NOT NULL, established_date TEXT NOT NULL, student_capacity INTEGER NOT NULL, active INTEGER NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)",
+        "PRAGMA table_info(\"school_data\")",
+        "CREATE TABLE IF NOT EXISTS teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)",
+        "CREATE TABLE IF NOT EXISTS teaql_business_id_space (scope_key VARCHAR(512) NOT NULL PRIMARY KEY, current_value BIGINT NOT NULL, version BIGINT NOT NULL, updated_at BIGINT NOT NULL)",
+        "/* what: locate generated bootstrap entity */ SELECT id, name, base_url, create_time, update_time, version FROM platform_data WHERE ((version >= 1) AND (id = 1)) LIMIT 1",
+        "/* what: locate generated bootstrap entity */ SELECT platform, id, name, code, display_order, version FROM school_type_data WHERE ((version >= 1) AND (id = 1001)) LIMIT 1",
+        "/* what: locate generated bootstrap entity */ SELECT platform, id, name, code, display_order, version FROM school_type_data WHERE ((version >= 1) AND (id = 1002)) LIMIT 1",
+        "CREATE TABLE IF NOT EXISTS platform_data (id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, base_url VARCHAR(255) NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)",
+        "PRAGMA table_info(\"platform_data\")",
+        "CREATE TABLE IF NOT EXISTS school_type_data (platform INTEGER NOT NULL, id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, code VARCHAR(255) NOT NULL, display_order TEAQL_DECIMAL_TEXT COLLATE TEAQL_DECIMAL CHECK (display_order IS NULL OR (typeof(display_order) = ? AND teaql_decimal_valid(display_order))) NOT NULL, version INTEGER NOT NULL)",
+        "PRAGMA table_info(\"school_type_data\")",
+        "SELECT sql FROM sqlite_master WHERE type = ? AND name = ?",
+        "CREATE TABLE IF NOT EXISTS school_data (id INTEGER PRIMARY KEY NOT NULL, platform INTEGER NOT NULL, school_type INTEGER NOT NULL, name VARCHAR(255) NOT NULL, address VARCHAR(255) NOT NULL, established_date TEXT NOT NULL, student_capacity INTEGER NOT NULL, active INTEGER NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)",
+        "PRAGMA table_info(\"school_data\")",
+        "CREATE TABLE IF NOT EXISTS teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)",
+        "CREATE TABLE IF NOT EXISTS teaql_business_id_space (scope_key VARCHAR(512) NOT NULL PRIMARY KEY, current_value BIGINT NOT NULL, version BIGINT NOT NULL, updated_at BIGINT NOT NULL)",
+        "/* what: locate generated bootstrap entity */ SELECT id, name, base_url, create_time, update_time, version FROM platform_data WHERE ((version >= 1) AND (id = 1)) LIMIT 1",
+        "/* what: locate generated bootstrap entity */ SELECT platform, id, name, code, display_order, version FROM school_type_data WHERE ((version >= 1) AND (id = 1001)) LIMIT 1",
+        "/* what: locate generated bootstrap entity */ SELECT platform, id, name, code, display_order, version FROM school_type_data WHERE ((version >= 1) AND (id = 1002)) LIMIT 1",
+        "/* Check bounded School storage without running startup reconciliation */ SELECT id, version FROM school_data WHERE (version >= 1) LIMIT 1"
+      ],
+      "status": "PASS",
+      "visibleSchools": 1
+    },
+    {
+      "cleanupAwaited": true,
+      "cleanupEvents": [
+        "provider-close-start",
+        "provider-close-finished",
+        "telemetry-shutdown-start",
+        "telemetry-shutdown-finished"
+      ],
+      "committedAudits": 0,
+      "connectionsOpened": 0,
+      "diagnostic": "unable to open database file",
+      "errorModule": "sqlite3",
+      "errorType": "OperationalError",
+      "kinds": {
+        "ddl": 0,
+        "mutations": 0,
+        "selects": 0
+      },
+      "outcome": "startup-failed",
+      "passiveAssemblyConnections": 0,
+      "phase": "startup-error",
+      "sql": [],
+      "status": "PASS"
+    }
+  ],
+  "independent_after": {
+    "bootstrap": {
+      "schema": {
+        "version": 5,
+        "objects": [
+          [
+            "index",
+            "sqlite_autoindex_teaql_business_id_space_1",
+            "teaql_business_id_space",
+            null
+          ],
+          [
+            "index",
+            "sqlite_autoindex_teaql_id_space_1",
+            "teaql_id_space",
+            null
+          ],
+          [
+            "table",
+            "platform_data",
+            "platform_data",
+            "CREATE TABLE platform_data (id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, base_url VARCHAR(255) NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "school_data",
+            "school_data",
+            "CREATE TABLE school_data (id INTEGER PRIMARY KEY NOT NULL, platform INTEGER NOT NULL, school_type INTEGER NOT NULL, name VARCHAR(255) NOT NULL, address VARCHAR(255) NOT NULL, established_date TEXT NOT NULL, student_capacity INTEGER NOT NULL, active INTEGER NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "school_type_data",
+            "school_type_data",
+            "CREATE TABLE school_type_data (platform INTEGER NOT NULL, id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, code VARCHAR(255) NOT NULL, display_order TEAQL_DECIMAL_TEXT COLLATE TEAQL_DECIMAL CHECK (display_order IS NULL OR (typeof(display_order) = 'text' AND teaql_decimal_valid(display_order))) NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "teaql_business_id_space",
+            "teaql_business_id_space",
+            "CREATE TABLE teaql_business_id_space (scope_key VARCHAR(512) NOT NULL PRIMARY KEY, current_value BIGINT NOT NULL, version BIGINT NOT NULL, updated_at BIGINT NOT NULL)"
+          ],
+          [
+            "table",
+            "teaql_id_space",
+            "teaql_id_space",
+            "CREATE TABLE teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)"
+          ]
+        ]
+      },
+      "domain": {
+        "platform_data": {
+          "columns": [
+            "id",
+            "name",
+            "base_url",
+            "create_time",
+            "update_time",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              "Campus Learning Platform",
+              "https://campus.example.com",
+              1796844128759,
+              1796844128759,
+              1
+            ]
+          ]
+        },
+        "school_type_data": {
+          "columns": [
+            "platform",
+            "id",
+            "name",
+            "code",
+            "display_order",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              1001,
+              "Primary",
+              "PRIMARY",
+              "1",
+              1
+            ],
+            [
+              1,
+              1002,
+              "Secondary",
+              "SECONDARY",
+              "2",
+              1
+            ]
+          ]
+        },
+        "school_data": {
+          "columns": [
+            "id",
+            "platform",
+            "school_type",
+            "name",
+            "address",
+            "established_date",
+            "student_capacity",
+            "active",
+            "create_time",
+            "update_time",
+            "version"
+          ],
+          "rows": []
+        }
+      },
+      "allocator": {
+        "teaql_id_space": [
+          [
+            "Platform",
+            1
+          ],
+          [
+            "SchoolType",
+            1002
+          ]
+        ],
+        "teaql_business_id_space": []
+      }
+    },
+    "warm-read": {
+      "schema": {
+        "version": 5,
+        "objects": [
+          [
+            "index",
+            "sqlite_autoindex_teaql_business_id_space_1",
+            "teaql_business_id_space",
+            null
+          ],
+          [
+            "index",
+            "sqlite_autoindex_teaql_id_space_1",
+            "teaql_id_space",
+            null
+          ],
+          [
+            "table",
+            "platform_data",
+            "platform_data",
+            "CREATE TABLE platform_data (id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, base_url VARCHAR(255) NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "school_data",
+            "school_data",
+            "CREATE TABLE school_data (id INTEGER PRIMARY KEY NOT NULL, platform INTEGER NOT NULL, school_type INTEGER NOT NULL, name VARCHAR(255) NOT NULL, address VARCHAR(255) NOT NULL, established_date TEXT NOT NULL, student_capacity INTEGER NOT NULL, active INTEGER NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "school_type_data",
+            "school_type_data",
+            "CREATE TABLE school_type_data (platform INTEGER NOT NULL, id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, code VARCHAR(255) NOT NULL, display_order TEAQL_DECIMAL_TEXT COLLATE TEAQL_DECIMAL CHECK (display_order IS NULL OR (typeof(display_order) = 'text' AND teaql_decimal_valid(display_order))) NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "teaql_business_id_space",
+            "teaql_business_id_space",
+            "CREATE TABLE teaql_business_id_space (scope_key VARCHAR(512) NOT NULL PRIMARY KEY, current_value BIGINT NOT NULL, version BIGINT NOT NULL, updated_at BIGINT NOT NULL)"
+          ],
+          [
+            "table",
+            "teaql_id_space",
+            "teaql_id_space",
+            "CREATE TABLE teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)"
+          ]
+        ]
+      },
+      "domain": {
+        "platform_data": {
+          "columns": [
+            "id",
+            "name",
+            "base_url",
+            "create_time",
+            "update_time",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              "Campus Learning Platform",
+              "https://campus.example.com",
+              1796844128759,
+              1796844128759,
+              1
+            ]
+          ]
+        },
+        "school_type_data": {
+          "columns": [
+            "platform",
+            "id",
+            "name",
+            "code",
+            "display_order",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              1001,
+              "Primary",
+              "PRIMARY",
+              "1",
+              1
+            ],
+            [
+              1,
+              1002,
+              "Secondary",
+              "SECONDARY",
+              "2",
+              1
+            ]
+          ]
+        },
+        "school_data": {
+          "columns": [
+            "id",
+            "platform",
+            "school_type",
+            "name",
+            "address",
+            "established_date",
+            "student_capacity",
+            "active",
+            "create_time",
+            "update_time",
+            "version"
+          ],
+          "rows": []
+        }
+      },
+      "allocator": {
+        "teaql_id_space": [
+          [
+            "Platform",
+            1
+          ],
+          [
+            "SchoolType",
+            1002
+          ]
+        ],
+        "teaql_business_id_space": []
+      }
+    },
+    "repeat-bootstrap": {
+      "schema": {
+        "version": 5,
+        "objects": [
+          [
+            "index",
+            "sqlite_autoindex_teaql_business_id_space_1",
+            "teaql_business_id_space",
+            null
+          ],
+          [
+            "index",
+            "sqlite_autoindex_teaql_id_space_1",
+            "teaql_id_space",
+            null
+          ],
+          [
+            "table",
+            "platform_data",
+            "platform_data",
+            "CREATE TABLE platform_data (id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, base_url VARCHAR(255) NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "school_data",
+            "school_data",
+            "CREATE TABLE school_data (id INTEGER PRIMARY KEY NOT NULL, platform INTEGER NOT NULL, school_type INTEGER NOT NULL, name VARCHAR(255) NOT NULL, address VARCHAR(255) NOT NULL, established_date TEXT NOT NULL, student_capacity INTEGER NOT NULL, active INTEGER NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "school_type_data",
+            "school_type_data",
+            "CREATE TABLE school_type_data (platform INTEGER NOT NULL, id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, code VARCHAR(255) NOT NULL, display_order TEAQL_DECIMAL_TEXT COLLATE TEAQL_DECIMAL CHECK (display_order IS NULL OR (typeof(display_order) = 'text' AND teaql_decimal_valid(display_order))) NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "teaql_business_id_space",
+            "teaql_business_id_space",
+            "CREATE TABLE teaql_business_id_space (scope_key VARCHAR(512) NOT NULL PRIMARY KEY, current_value BIGINT NOT NULL, version BIGINT NOT NULL, updated_at BIGINT NOT NULL)"
+          ],
+          [
+            "table",
+            "teaql_id_space",
+            "teaql_id_space",
+            "CREATE TABLE teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)"
+          ]
+        ]
+      },
+      "domain": {
+        "platform_data": {
+          "columns": [
+            "id",
+            "name",
+            "base_url",
+            "create_time",
+            "update_time",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              "Campus Learning Platform",
+              "https://campus.example.com",
+              1796844128759,
+              1796844128759,
+              1
+            ]
+          ]
+        },
+        "school_type_data": {
+          "columns": [
+            "platform",
+            "id",
+            "name",
+            "code",
+            "display_order",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              1001,
+              "Primary",
+              "PRIMARY",
+              "1",
+              1
+            ],
+            [
+              1,
+              1002,
+              "Secondary",
+              "SECONDARY",
+              "2",
+              1
+            ]
+          ]
+        },
+        "school_data": {
+          "columns": [
+            "id",
+            "platform",
+            "school_type",
+            "name",
+            "address",
+            "established_date",
+            "student_capacity",
+            "active",
+            "create_time",
+            "update_time",
+            "version"
+          ],
+          "rows": []
+        }
+      },
+      "allocator": {
+        "teaql_id_space": [
+          [
+            "Platform",
+            1
+          ],
+          [
+            "SchoolType",
+            1002
+          ]
+        ],
+        "teaql_business_id_space": []
+      }
+    },
+    "create-business": {
+      "schema": {
+        "version": 5,
+        "objects": [
+          [
+            "index",
+            "sqlite_autoindex_teaql_business_id_space_1",
+            "teaql_business_id_space",
+            null
+          ],
+          [
+            "index",
+            "sqlite_autoindex_teaql_id_space_1",
+            "teaql_id_space",
+            null
+          ],
+          [
+            "table",
+            "platform_data",
+            "platform_data",
+            "CREATE TABLE platform_data (id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, base_url VARCHAR(255) NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "school_data",
+            "school_data",
+            "CREATE TABLE school_data (id INTEGER PRIMARY KEY NOT NULL, platform INTEGER NOT NULL, school_type INTEGER NOT NULL, name VARCHAR(255) NOT NULL, address VARCHAR(255) NOT NULL, established_date TEXT NOT NULL, student_capacity INTEGER NOT NULL, active INTEGER NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "school_type_data",
+            "school_type_data",
+            "CREATE TABLE school_type_data (platform INTEGER NOT NULL, id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, code VARCHAR(255) NOT NULL, display_order TEAQL_DECIMAL_TEXT COLLATE TEAQL_DECIMAL CHECK (display_order IS NULL OR (typeof(display_order) = 'text' AND teaql_decimal_valid(display_order))) NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "teaql_business_id_space",
+            "teaql_business_id_space",
+            "CREATE TABLE teaql_business_id_space (scope_key VARCHAR(512) NOT NULL PRIMARY KEY, current_value BIGINT NOT NULL, version BIGINT NOT NULL, updated_at BIGINT NOT NULL)"
+          ],
+          [
+            "table",
+            "teaql_id_space",
+            "teaql_id_space",
+            "CREATE TABLE teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)"
+          ]
+        ]
+      },
+      "domain": {
+        "platform_data": {
+          "columns": [
+            "id",
+            "name",
+            "base_url",
+            "create_time",
+            "update_time",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              "Campus Learning Platform",
+              "https://campus.example.com",
+              1796844128759,
+              1796844128759,
+              1
+            ]
+          ]
+        },
+        "school_type_data": {
+          "columns": [
+            "platform",
+            "id",
+            "name",
+            "code",
+            "display_order",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              1001,
+              "Primary",
+              "PRIMARY",
+              "1",
+              1
+            ],
+            [
+              1,
+              1002,
+              "Secondary",
+              "SECONDARY",
+              "2",
+              1
+            ]
+          ]
+        },
+        "school_data": {
+          "columns": [
+            "id",
+            "platform",
+            "school_type",
+            "name",
+            "address",
+            "established_date",
+            "student_capacity",
+            "active",
+            "create_time",
+            "update_time",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              1,
+              1001,
+              "Riverside Primary School",
+              "12 River Road, Springfield",
+              "1995-09-01",
+              800,
+              1,
+              1796844130688,
+              1796844130688,
+              1
+            ]
+          ]
+        }
+      },
+      "allocator": {
+        "teaql_id_space": [
+          [
+            "Platform",
+            1
+          ],
+          [
+            "School",
+            1
+          ],
+          [
+            "SchoolType",
+            1002
+          ]
+        ],
+        "teaql_business_id_space": []
+      }
+    },
+    "restart": {
+      "schema": {
+        "version": 5,
+        "objects": [
+          [
+            "index",
+            "sqlite_autoindex_teaql_business_id_space_1",
+            "teaql_business_id_space",
+            null
+          ],
+          [
+            "index",
+            "sqlite_autoindex_teaql_id_space_1",
+            "teaql_id_space",
+            null
+          ],
+          [
+            "table",
+            "platform_data",
+            "platform_data",
+            "CREATE TABLE platform_data (id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, base_url VARCHAR(255) NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "school_data",
+            "school_data",
+            "CREATE TABLE school_data (id INTEGER PRIMARY KEY NOT NULL, platform INTEGER NOT NULL, school_type INTEGER NOT NULL, name VARCHAR(255) NOT NULL, address VARCHAR(255) NOT NULL, established_date TEXT NOT NULL, student_capacity INTEGER NOT NULL, active INTEGER NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "school_type_data",
+            "school_type_data",
+            "CREATE TABLE school_type_data (platform INTEGER NOT NULL, id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, code VARCHAR(255) NOT NULL, display_order TEAQL_DECIMAL_TEXT COLLATE TEAQL_DECIMAL CHECK (display_order IS NULL OR (typeof(display_order) = 'text' AND teaql_decimal_valid(display_order))) NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "teaql_business_id_space",
+            "teaql_business_id_space",
+            "CREATE TABLE teaql_business_id_space (scope_key VARCHAR(512) NOT NULL PRIMARY KEY, current_value BIGINT NOT NULL, version BIGINT NOT NULL, updated_at BIGINT NOT NULL)"
+          ],
+          [
+            "table",
+            "teaql_id_space",
+            "teaql_id_space",
+            "CREATE TABLE teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)"
+          ]
+        ]
+      },
+      "domain": {
+        "platform_data": {
+          "columns": [
+            "id",
+            "name",
+            "base_url",
+            "create_time",
+            "update_time",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              "Campus Learning Platform",
+              "https://campus.example.com",
+              1796844128759,
+              1796844128759,
+              1
+            ]
+          ]
+        },
+        "school_type_data": {
+          "columns": [
+            "platform",
+            "id",
+            "name",
+            "code",
+            "display_order",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              1001,
+              "Primary",
+              "PRIMARY",
+              "1",
+              1
+            ],
+            [
+              1,
+              1002,
+              "Secondary",
+              "SECONDARY",
+              "2",
+              1
+            ]
+          ]
+        },
+        "school_data": {
+          "columns": [
+            "id",
+            "platform",
+            "school_type",
+            "name",
+            "address",
+            "established_date",
+            "student_capacity",
+            "active",
+            "create_time",
+            "update_time",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              1,
+              1001,
+              "Riverside Primary School",
+              "12 River Road, Springfield",
+              "1995-09-01",
+              800,
+              1,
+              1796844130688,
+              1796844130688,
+              1
+            ]
+          ]
+        }
+      },
+      "allocator": {
+        "teaql_id_space": [
+          [
+            "Platform",
+            1
+          ],
+          [
+            "School",
+            1
+          ],
+          [
+            "SchoolType",
+            1002
+          ]
+        ],
+        "teaql_business_id_space": []
+      }
+    },
+    "restart-bootstrap": {
+      "schema": {
+        "version": 5,
+        "objects": [
+          [
+            "index",
+            "sqlite_autoindex_teaql_business_id_space_1",
+            "teaql_business_id_space",
+            null
+          ],
+          [
+            "index",
+            "sqlite_autoindex_teaql_id_space_1",
+            "teaql_id_space",
+            null
+          ],
+          [
+            "table",
+            "platform_data",
+            "platform_data",
+            "CREATE TABLE platform_data (id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, base_url VARCHAR(255) NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "school_data",
+            "school_data",
+            "CREATE TABLE school_data (id INTEGER PRIMARY KEY NOT NULL, platform INTEGER NOT NULL, school_type INTEGER NOT NULL, name VARCHAR(255) NOT NULL, address VARCHAR(255) NOT NULL, established_date TEXT NOT NULL, student_capacity INTEGER NOT NULL, active INTEGER NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "school_type_data",
+            "school_type_data",
+            "CREATE TABLE school_type_data (platform INTEGER NOT NULL, id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, code VARCHAR(255) NOT NULL, display_order TEAQL_DECIMAL_TEXT COLLATE TEAQL_DECIMAL CHECK (display_order IS NULL OR (typeof(display_order) = 'text' AND teaql_decimal_valid(display_order))) NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "teaql_business_id_space",
+            "teaql_business_id_space",
+            "CREATE TABLE teaql_business_id_space (scope_key VARCHAR(512) NOT NULL PRIMARY KEY, current_value BIGINT NOT NULL, version BIGINT NOT NULL, updated_at BIGINT NOT NULL)"
+          ],
+          [
+            "table",
+            "teaql_id_space",
+            "teaql_id_space",
+            "CREATE TABLE teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)"
+          ]
+        ]
+      },
+      "domain": {
+        "platform_data": {
+          "columns": [
+            "id",
+            "name",
+            "base_url",
+            "create_time",
+            "update_time",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              "Campus Learning Platform",
+              "https://campus.example.com",
+              1796844128759,
+              1796844128759,
+              1
+            ]
+          ]
+        },
+        "school_type_data": {
+          "columns": [
+            "platform",
+            "id",
+            "name",
+            "code",
+            "display_order",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              1001,
+              "Primary",
+              "PRIMARY",
+              "1",
+              1
+            ],
+            [
+              1,
+              1002,
+              "Secondary",
+              "SECONDARY",
+              "2",
+              1
+            ]
+          ]
+        },
+        "school_data": {
+          "columns": [
+            "id",
+            "platform",
+            "school_type",
+            "name",
+            "address",
+            "established_date",
+            "student_capacity",
+            "active",
+            "create_time",
+            "update_time",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              1,
+              1001,
+              "Riverside Primary School",
+              "12 River Road, Springfield",
+              "1995-09-01",
+              800,
+              1,
+              1796844130688,
+              1796844130688,
+              1
+            ]
+          ]
+        }
+      },
+      "allocator": {
+        "teaql_id_space": [
+          [
+            "Platform",
+            1
+          ],
+          [
+            "School",
+            1
+          ],
+          [
+            "SchoolType",
+            1002
+          ]
+        ],
+        "teaql_business_id_space": []
+      }
+    },
+    "startup-error": {
+      "schema": {
+        "version": 5,
+        "objects": [
+          [
+            "index",
+            "sqlite_autoindex_teaql_business_id_space_1",
+            "teaql_business_id_space",
+            null
+          ],
+          [
+            "index",
+            "sqlite_autoindex_teaql_id_space_1",
+            "teaql_id_space",
+            null
+          ],
+          [
+            "table",
+            "platform_data",
+            "platform_data",
+            "CREATE TABLE platform_data (id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, base_url VARCHAR(255) NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "school_data",
+            "school_data",
+            "CREATE TABLE school_data (id INTEGER PRIMARY KEY NOT NULL, platform INTEGER NOT NULL, school_type INTEGER NOT NULL, name VARCHAR(255) NOT NULL, address VARCHAR(255) NOT NULL, established_date TEXT NOT NULL, student_capacity INTEGER NOT NULL, active INTEGER NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "school_type_data",
+            "school_type_data",
+            "CREATE TABLE school_type_data (platform INTEGER NOT NULL, id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, code VARCHAR(255) NOT NULL, display_order TEAQL_DECIMAL_TEXT COLLATE TEAQL_DECIMAL CHECK (display_order IS NULL OR (typeof(display_order) = 'text' AND teaql_decimal_valid(display_order))) NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "teaql_business_id_space",
+            "teaql_business_id_space",
+            "CREATE TABLE teaql_business_id_space (scope_key VARCHAR(512) NOT NULL PRIMARY KEY, current_value BIGINT NOT NULL, version BIGINT NOT NULL, updated_at BIGINT NOT NULL)"
+          ],
+          [
+            "table",
+            "teaql_id_space",
+            "teaql_id_space",
+            "CREATE TABLE teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)"
+          ]
+        ]
+      },
+      "domain": {
+        "platform_data": {
+          "columns": [
+            "id",
+            "name",
+            "base_url",
+            "create_time",
+            "update_time",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              "Campus Learning Platform",
+              "https://campus.example.com",
+              1796844128759,
+              1796844128759,
+              1
+            ]
+          ]
+        },
+        "school_type_data": {
+          "columns": [
+            "platform",
+            "id",
+            "name",
+            "code",
+            "display_order",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              1001,
+              "Primary",
+              "PRIMARY",
+              "1",
+              1
+            ],
+            [
+              1,
+              1002,
+              "Secondary",
+              "SECONDARY",
+              "2",
+              1
+            ]
+          ]
+        },
+        "school_data": {
+          "columns": [
+            "id",
+            "platform",
+            "school_type",
+            "name",
+            "address",
+            "established_date",
+            "student_capacity",
+            "active",
+            "create_time",
+            "update_time",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              1,
+              1001,
+              "Riverside Primary School",
+              "12 River Road, Springfield",
+              "1995-09-01",
+              800,
+              1,
+              1796844130688,
+              1796844130688,
+              1
+            ]
+          ]
+        }
+      },
+      "allocator": {
+        "teaql_id_space": [
+          [
+            "Platform",
+            1
+          ],
+          [
+            "School",
+            1
+          ],
+          [
+            "SchoolType",
+            1002
+          ]
+        ],
+        "teaql_business_id_space": []
+      }
+    }
+  },
+  "cold_schema": {
+    "objects": 0,
+    "version": 0,
+    "audits": 0
+  },
+  "bad_health_control": {
+    "cleanupEvents": [
+      "provider-closed",
+      "telemetry-stopped"
+    ],
+    "committedAudits": 0,
+    "kinds": {
+      "ddl": 5,
+      "mutations": 0,
+      "selects": 5
+    },
+    "rejected": "Observe actual ordinary reads without DDL",
+    "sql": [
+      "CREATE TABLE IF NOT EXISTS platform_data (id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, base_url VARCHAR(255) NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)",
+      "PRAGMA table_info(\"platform_data\")",
+      "CREATE TABLE IF NOT EXISTS school_type_data (platform INTEGER NOT NULL, id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, code VARCHAR(255) NOT NULL, display_order TEAQL_DECIMAL_TEXT COLLATE TEAQL_DECIMAL CHECK (display_order IS NULL OR (typeof(display_order) = ? AND teaql_decimal_valid(display_order))) NOT NULL, version INTEGER NOT NULL)",
+      "PRAGMA table_info(\"school_type_data\")",
+      "SELECT sql FROM sqlite_master WHERE type = ? AND name = ?",
+      "CREATE TABLE IF NOT EXISTS school_data (id INTEGER PRIMARY KEY NOT NULL, platform INTEGER NOT NULL, school_type INTEGER NOT NULL, name VARCHAR(255) NOT NULL, address VARCHAR(255) NOT NULL, established_date TEXT NOT NULL, student_capacity INTEGER NOT NULL, active INTEGER NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)",
+      "PRAGMA table_info(\"school_data\")",
+      "CREATE TABLE IF NOT EXISTS teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)",
+      "CREATE TABLE IF NOT EXISTS teaql_business_id_space (scope_key VARCHAR(512) NOT NULL PRIMARY KEY, current_value BIGINT NOT NULL, version BIGINT NOT NULL, updated_at BIGINT NOT NULL)",
+      "/* what: locate generated bootstrap entity */ SELECT id, name, base_url, create_time, update_time, version FROM platform_data WHERE ((version >= 1) AND (id = 1)) LIMIT 1",
+      "/* what: locate generated bootstrap entity */ SELECT platform, id, name, code, display_order, version FROM school_type_data WHERE ((version >= 1) AND (id = 1001)) LIMIT 1",
+      "/* what: locate generated bootstrap entity */ SELECT platform, id, name, code, display_order, version FROM school_type_data WHERE ((version >= 1) AND (id = 1002)) LIMIT 1",
+      "/* Check bounded School storage without running startup reconciliation */ SELECT id, version FROM school_data WHERE (version >= 1) LIMIT 1"
+    ],
+    "status": "PASS"
+  },
+  "negative_oracles": [
+    {
+      "status": "PASS",
+      "diagnostic": "Readiness constant values",
+      "database_sha256": "e50287f5fdfedc9b326b339c3388c99f6d126626fa5379503a49777076143535"
+    },
+    {
+      "status": "PASS",
+      "diagnostic": "Readiness business field: student_capacity",
+      "database_sha256": "f78396b63e2428db429c63ab983d5728b5039eed0ad03c2999443e39739fec42"
+    }
+  ],
+  "native_processes": 9,
+  "database_sha256": {
+    "corrupted-constant.sqlite": "e50287f5fdfedc9b326b339c3388c99f6d126626fa5379503a49777076143535",
+    "readiness.sqlite": "e4a56282f76d1498559afe6d280a6781de2c4658ae1e026911a5b4d694db2d45",
+    "corrupted-school.sqlite": "f78396b63e2428db429c63ab983d5728b5039eed0ad03c2999443e39739fec42"
+  },
+  "trace_scope": "Real sqlite3.connect delegation plus set_trace_callback; strings replaced with placeholders, synthetic inputs only. Failed preparation is not a successful trace statement. No SDK/runtime source modifications.",
+  "policy_boundary": "Original School1.0.0 / published Python0.7.0 / Linux / SQLite only; no HTTP host, schema migration, changed constants, production policy or other-provider/runtime qualification",
+  "generated_files_unchanged": 22,
+  "generated_files_changed": [],
+  "scratch_logical_bytes_before_cleanup": 80612515,
+  "scratch_removed": true
+}
