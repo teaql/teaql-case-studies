@@ -1,0 +1,9 @@
+{
+  "release": "0.7.0",
+  "publicWheel": "https://files.pythonhosted.org/packages/2a/0c/b7ba66bf9b2f58e3b2b897d4b085d88bcdfb9da6ffb004602c548f2da787/teaql-0.7.0-py3-none-any.whl",
+  "wheelSha256": "64dfa07435b5412ab1261a118af12b3f34c675660cf49298037230e4f4e9d3e5",
+  "files": {
+    "teaql/runtime/telemetry_startup.py": "7d8030eb98ce1079c7cb4c2985a408fc04ff5c5b63d74a393607d9e7be9ba25c",
+    "teaql/runtime/standard_telemetry.py": "9c916d667e3c729680dde23f8652c24bc0985a3546bd4ac811105c8a55182956"
+  }
+}

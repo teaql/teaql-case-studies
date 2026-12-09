@@ -1,0 +1,22 @@
+{
+  "scope": "Source migration for a fresh Case 002 telemetry run",
+  "sources": {
+    "collector.yaml": {
+      "repository": "teaql/teaql-documentation-examples-and-evidence",
+      "revision": "44e53eb6ccb8c8f430164e07fa031bc4dcba6311",
+      "path": "static/examples/observability/standard-module-v1/collector.yaml",
+      "meaning": "Handwritten source migration only; no old captures or receipts relabeled as new execution",
+      "originSha256": "2e73d29ca3462fb8b57cad78e82d332ecf6f8d0d2a056b26f1f644c1506c5c47",
+      "caseSha256": "2e73d29ca3462fb8b57cad78e82d332ecf6f8d0d2a056b26f1f644c1506c5c47"
+    },
+    "inspect_telemetry.py": {
+      "repository": "teaql/teaql-documentation-examples-and-evidence",
+      "revision": "44e53eb6ccb8c8f430164e07fa031bc4dcba6311",
+      "path": "static/examples/observability/standard-module-v1/inspect_capture.py",
+      "meaning": "Handwritten source migration only; no old captures or receipts relabeled as new execution",
+      "originSha256": "baefeb3e71539c63dca0491f1f4251df010a184fd09d02736f0b76e610e1e5c4",
+      "caseSha256": "9904bcc2ec86aafd5898c181120db3ae28a8b439a98eb54cfefe2bf07ae5b803"
+    }
+  },
+  "caseAdaptation": "Require a received SQL/span partner for the actual School business query, rather than falling back to bootstrap SQL"
+}
