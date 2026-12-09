@@ -200,3 +200,16 @@ read-only gate. [The receipt](verification-2026-12-10.readiness.json) retains fu
 schema/allocator/three-domain-table snapshots, two corruption controls, 22
 unchanged generated files and real awaited cleanup. No HTTP host, changed-model
 migration or other provider/runtime qualification follows.
+
+
+## Regeneration review and current caller provenance — TF-048/065
+
+[Review the regenerated library](regeneration-review.md) with two evaluated
+committed models, public Python0.7.0/SQLite, generated file fingerprints and
+unchanged original School application sources. Twelve actual business processes
+also execute the new website NULL/read/update/restart path. Full independent
+schema/allocator/domain snapshots and optimized corruption controls complement
+25 fresh current-host provenance capture/stamp pairs. The
+[receipt](verification-2026-12-10.regeneration.json) preserves exact sources and
+both22-file SDK identities. These are fresh databases; no migration or
+provider-attested caller identity is inferred.

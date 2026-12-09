@@ -117,3 +117,11 @@ executes explicit startup, unchanged-model constant bootstrap, healthy empty
 reads and native failures on public Python0.7.0/SQLite. It distinguishes ordinary
 read zero-DDL behavior from internal allocator guards during business creation,
 and keeps the real implicit-health-DDL rejection and development failures.
+
+
+Case 002's [regeneration review](002-school-developer-journey/regeneration-review.md)
+compares the declared optional-field model change, generated output fingerprints,
+real old/new API behavior and fresh caller provenance on published Python0.7.0/
+SQLite. Both original application files stay unchanged; the new field is also
+actually saved and read in a fresh process. Existing-database migration remains
+outside this profile.
