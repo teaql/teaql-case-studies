@@ -1,0 +1,17 @@
+{
+  "status": "MISSING_ASSIST",
+  "language": "python",
+  "entity": "customer_order",
+  "action": "write / query",
+  "fields": [
+    "id",
+    "version",
+    "order_number"
+  ],
+  "missingOperation": "Recover a retained soft-deleted CustomerOrder through the supported tombstone lookup and audited recovery intent",
+  "actualDiagnostic": "Current public write Assist gives mark_for_deletion and mentions deleted_rows_only, but supplies no recovery intent API or complete recovery recipe. Query and expression Assist do not fill that gap. No invented generated method or compiler probe was attempted.",
+  "assistSha256": "baaa9d21364b93e23874fe7161a4fe717461f988a162113e192116b908e11398",
+  "sourceDirectory": "order-deletion-discovery-001",
+  "generatedDomainSourceRead": false,
+  "next": "Qualify deletion independently; keep TF-037 queued. Resolve recovery guidance through applicable published runtime interfaces or a separately identified producer Assist fix before attempting recovery."
+}

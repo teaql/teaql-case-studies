@@ -74,3 +74,7 @@ network endpoints. Those episode assignments require their own affected runs.
 TF-094 is a design-only incremental-aggregation discussion. A successful composed
 graph save here does not prove every transaction or delivery mode. See the
 [series delivery register](../video-series-deliverables.json).
+
+## Audited soft deletion
+
+[Delete a loaded Order by saving intent](deletion.md). The [separate native receipt](verification-2026-12-09.deletion.json) verifies live/tombstone visibility, mark-only and blank-audit controls, a stale live-copy zero-row UPDATE, new-process readback, all physical rows retained and 24 original generated files unchanged. Public Python 0.7.0 / Linux / SQLite only; recovery remains unverified because current public Assist lacks its recipe.
