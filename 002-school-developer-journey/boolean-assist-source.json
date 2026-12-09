@@ -1,0 +1,14 @@
+{
+  "status": "source-rendered-candidate-not-deployed",
+  "producer_repository": "https://github.com/teaql/teaql-code-gen",
+  "producer_commit": "9e8985a50b1484284089a3c7c9ea41b9b74ab867",
+  "producer_base": "f8e3f23020e054a72c116a4d485223589afe69eb",
+  "template": "generator/src/main/resources/generator/python-assist-query/prompt.md.stg",
+  "rendered_school_sha256": "5b5e46f838550ba81b2f1f39a56eea849d2bd938a07c69c81a7d77fdc8bbc112",
+  "runtime": "Published PyPI teaql 0.7.0; no source override",
+  "runtime_wheel_sha256": "64dfa07435b5412ab1261a118af12b3f34c675660cf49298037230e4f4e9d3e5",
+  "public_generator": "20261203.115143 / f8e3f230",
+  "public_gap": "missing-assist-directory-2026-12-09.json",
+  "protocol": "Published runtime Expr.new_and/new_or and SelectQuery.and_filter; producer template discloses the wrapper bridge. No generated SDK source discovery or editing.",
+  "qualification": "Native execution must independently verify this recipe with the unchanged public generated SDK. No deployment or public Assist fix is claimed."
+}
