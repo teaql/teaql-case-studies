@@ -13,6 +13,8 @@ Then follow [the real local OpenTelemetry path](opentelemetry.md) to receive the
 same School operation's traces, logs and metrics with the optional module.
 [Correct its address and regenerate](growth.md), then explore the
 [focused first-task lessons](fundamentals.md).
+[Choose the root, module responsibilities and constants](modeling.md) using the
+same rerun application and independently inspected SQLite state.
 [Normalize and validate a School](rules.md), then use structured field errors
 in English and Chinese.
 
