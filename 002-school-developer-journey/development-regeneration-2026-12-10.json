@@ -1,0 +1,121 @@
+{
+  "status": "retained-development-history",
+  "runs": [
+    {
+      "report": ".alignment/evidence/video-production/school-regeneration-first.json",
+      "sha256": "9895e0f4995053f6521acb727bc20f2db12d8aa400f0e31c44080aa127e0963c",
+      "source_commit": "a33fa08962042c1c29e8e75861658fb8ba5a2281",
+      "original_status": "PASS",
+      "qualification_scope": "Ten old business processes PASS; detached launcher lacked actual session handoff, caller fields unknown; not current-host provenance qualification",
+      "source_sha256": {
+        "model.xml": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+        "model-growth.xml": "587349c78aa3cffd6ed934c011799a13cb5ac51c1e36889aa3b4b4052939cd3a",
+        "school_app.py": "24feb2c778e613f57346f11d1184aeebdb2872ce31feeee0324eca0ed05d38d8",
+        "school_edit.py": "5d2fb70d2b8044804257661823590a8b4cbed8df1a233c66095874852fd02943",
+        "school-fixture.json": "0ca01db749c5bedbbbb2a7ec6f2ed1fb2710275f5fb124e25a7d840aa413429c",
+        "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df",
+        "framework-rules-source.json": "43b2e6b9e5eb7aecb8b0b3127a4b1e0961bf6547b910c11d6fba20771564a7b6",
+        "verify.py": "e86f78531856194dc2a9fb199bd7198ff7466ab8982a491434e7643423c9d538",
+        "regeneration_consumer.py": "3cff3ce7937f34a23036a96d889cbc3d9af63a088c4d0cf3800d4ee691b23f63",
+        "check_admissions_database.py": "66f5a479b1d2238a6e2eb4291b4201676b5222ebc50c3f8fe6f1b659ad537347",
+        "check_readiness_database.py": "d85c86fdaf0e6b5a6d6998078cd1b1049a7e9ebad14b12780478fd76328023c3",
+        "check_regeneration_database.py": "97e59d80eada11fe365b57c2c8365976afad49fd6b42cd9f227922e307caa676",
+        "verify_regeneration.py": "4750a25588870569ecba9906985f9c44140f98f7df7c941437dde470784ebf6b"
+      },
+      "native_business_processes": 10,
+      "independent_oracle_processes": 6,
+      "submitted_actor": {
+        "agent": "unknown",
+        "agent_version": "unknown",
+        "llm_provider": "unknown",
+        "llm_model": "unknown",
+        "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+      },
+      "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+      "generated_files_unchanged": [
+        22,
+        22
+      ],
+      "scratch_removed": true
+    },
+    {
+      "report": ".alignment/evidence/video-production/school-regeneration-second.json",
+      "sha256": "d8e557dbf4e14c57c5b6aa35d74bc6089079c0324e3ab6fcce989516e0355c8b",
+      "source_commit": "1661e3d5553e6bb8ab1f3751b1bef355c958ad40",
+      "original_status": "PASS",
+      "qualification_scope": "Ten old business processes and25 fresh current-host captures PASS; new field round trip not yet included",
+      "source_sha256": {
+        "model.xml": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+        "model-growth.xml": "587349c78aa3cffd6ed934c011799a13cb5ac51c1e36889aa3b4b4052939cd3a",
+        "school_app.py": "24feb2c778e613f57346f11d1184aeebdb2872ce31feeee0324eca0ed05d38d8",
+        "school_edit.py": "5d2fb70d2b8044804257661823590a8b4cbed8df1a233c66095874852fd02943",
+        "school-fixture.json": "0ca01db749c5bedbbbb2a7ec6f2ed1fb2710275f5fb124e25a7d840aa413429c",
+        "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df",
+        "framework-rules-source.json": "43b2e6b9e5eb7aecb8b0b3127a4b1e0961bf6547b910c11d6fba20771564a7b6",
+        "verify.py": "e86f78531856194dc2a9fb199bd7198ff7466ab8982a491434e7643423c9d538",
+        "regeneration_consumer.py": "1f6f5db0320a6f312c5cff76d45c3f43d9266d6ccc25e777cef2559da768307c",
+        "check_admissions_database.py": "66f5a479b1d2238a6e2eb4291b4201676b5222ebc50c3f8fe6f1b659ad537347",
+        "check_readiness_database.py": "d85c86fdaf0e6b5a6d6998078cd1b1049a7e9ebad14b12780478fd76328023c3",
+        "check_regeneration_database.py": "97e59d80eada11fe365b57c2c8365976afad49fd6b42cd9f227922e307caa676",
+        "verify_regeneration.py": "4750a25588870569ecba9906985f9c44140f98f7df7c941437dde470784ebf6b"
+      },
+      "native_business_processes": 10,
+      "independent_oracle_processes": 6,
+      "submitted_actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol",
+        "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+      },
+      "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+      "generated_files_unchanged": [
+        22,
+        22
+      ],
+      "scratch_removed": true
+    },
+    {
+      "report": ".alignment/evidence/video-production/school-regeneration-third.json",
+      "sha256": "20218d4ce942bbdbad4a11839e8ccf0023125c3110b0a7f65d8cbe4d744d52db",
+      "source_commit": "0293b0d2cc9e098dd8f4b7a9a3c5865f94cc3dba",
+      "original_status": "PASS",
+      "qualification_scope": "Complete twelve-business-process native pilot, new field guarded mutation/restart, seven oracle processes,25 fresh provenance records PASS",
+      "source_sha256": {
+        "model.xml": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+        "model-growth.xml": "587349c78aa3cffd6ed934c011799a13cb5ac51c1e36889aa3b4b4052939cd3a",
+        "school_app.py": "24feb2c778e613f57346f11d1184aeebdb2872ce31feeee0324eca0ed05d38d8",
+        "school_edit.py": "5d2fb70d2b8044804257661823590a8b4cbed8df1a233c66095874852fd02943",
+        "school-fixture.json": "0ca01db749c5bedbbbb2a7ec6f2ed1fb2710275f5fb124e25a7d840aa413429c",
+        "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df",
+        "framework-rules-source.json": "43b2e6b9e5eb7aecb8b0b3127a4b1e0961bf6547b910c11d6fba20771564a7b6",
+        "verify.py": "e86f78531856194dc2a9fb199bd7198ff7466ab8982a491434e7643423c9d538",
+        "regeneration_consumer.py": "1f6f5db0320a6f312c5cff76d45c3f43d9266d6ccc25e777cef2559da768307c",
+        "check_admissions_database.py": "66f5a479b1d2238a6e2eb4291b4201676b5222ebc50c3f8fe6f1b659ad537347",
+        "check_readiness_database.py": "d85c86fdaf0e6b5a6d6998078cd1b1049a7e9ebad14b12780478fd76328023c3",
+        "check_regeneration_database.py": "2f643e0ff658c480b8aee0a52f32ddac40a486406abd6b5cdc5a4b9f4d5abec5",
+        "verify_regeneration.py": "9055d0f70294efd8354079ab0d532f338d3b37c49d7c7dfa068baf426dd1d3f7",
+        "regeneration-fixture.json": "5aef2c50f6a955b107789c98869df11846d597b9f921631bffe246d7d8971ea7",
+        "school_regeneration_probe.py": "a2f302204b4be49237efee5fe41e83d92005562c37be22131d0b45bc1297d9bd"
+      },
+      "native_business_processes": 12,
+      "independent_oracle_processes": 7,
+      "submitted_actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol",
+        "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+      },
+      "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+      "generated_files_unchanged": [
+        22,
+        22
+      ],
+      "scratch_removed": true
+    }
+  ],
+  "handoff_repair": "The actual Agent-host environment exposes the current Codex session. The owned detached launcher now forwards only the current CODEX_THREAD_ID/CODEX_TURN_ID/CODEX_HOME values present there. Official capture and stamp run before every modeled operation, and their actual values must match. No identity guessed or copied from old model metadata. Original unknown pilot is preserved.",
+  "scope_expansion": "New website select/update/E/restart APIs were requested from actual current Assist, then exercised through two additional native processes; original school_app.py and school_edit.py remained byte-identical. All old business/rejection/oracle assertions retained.",
+  "final_reader": "Separate literal final execution; its primary and reader receipt refer to one run."
+}

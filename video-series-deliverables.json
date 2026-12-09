@@ -497,9 +497,11 @@
     {
       "episode_id": "TF-048",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/regeneration-review.md",
+      "tutorial_status": "verified-public-package",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-10.regeneration.json",
+      "qualification": "Public Python0.7.0 immutable wheel64dfa074/all92 framework modules / Linux / file SQLite. Two evaluated committed models1.0.0/1.0.1, same UUID, nine generated output fingerprints changed, two original application files unchanged, twelve actual business processes including new website NULL/audited guarded update/restart. Seven optimized SQL oracle processes include four original exit1 corruption controls. Twenty-five fresh actual-host capture/stamp pairs preserve model lineage. Fresh databases; no existing-data migration, provider-attested caller identity, other-runtime/provider/host/exporter qualification."
     },
     {
       "episode_id": "TF-049",
@@ -617,9 +619,11 @@
     {
       "episode_id": "TF-065",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/regeneration-review.md",
+      "tutorial_status": "verified-public-package",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-10.regeneration.json",
+      "qualification": "Public Python0.7.0 immutable wheel64dfa074/all92 framework modules / Linux / file SQLite. Two evaluated committed models1.0.0/1.0.1, same UUID, nine generated output fingerprints changed, two original application files unchanged, twelve actual business processes including new website NULL/audited guarded update/restart. Seven optimized SQL oracle processes include four original exit1 corruption controls. Twenty-five fresh actual-host capture/stamp pairs preserve model lineage. Fresh databases; no existing-data migration, provider-attested caller identity, other-runtime/provider/host/exporter qualification."
     },
     {
       "episode_id": "TF-066",

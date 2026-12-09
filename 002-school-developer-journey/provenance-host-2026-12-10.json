@@ -1,0 +1,18 @@
+{
+  "schema": "teaql.runtime-actor/v1",
+  "captured_at": "2026-12-09T19:50:49.127238+00:00",
+  "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+  "turn_id": "01a25c4b-e299-7882-8ca2-98eccd263588",
+  "actor": {
+    "agent": "codex",
+    "agent_version": "0.172.0",
+    "llm_provider": "openai",
+    "llm_model": "gpt-6.1-sol"
+  },
+  "sources": {
+    "agent": "CODEX_THREAD_ID",
+    "agent_version": "codex.session_meta.cli_version",
+    "llm_provider": "codex.session_meta.model_provider",
+    "llm_model": "codex.turn_context.model"
+  }
+}

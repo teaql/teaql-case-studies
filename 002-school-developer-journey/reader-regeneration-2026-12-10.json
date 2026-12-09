@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "scope": "Literal regeneration review command, SAME final execution as primary receipt, not an additional counted run",
+  "command": "python3 verify_regeneration.py --report .case-runs/regeneration-first.json",
+  "primary_receipt": "verification-2026-12-10.regeneration.json",
+  "primary_receipt_sha256": "b54053dbbd9be92c4a7376864a52840a4f470486f29f34b5ffcfe85844019140",
+  "executed_guide_sha256": "251477474c37601589c58960e55ddcaac8662d29f77360509c210c06ed276241",
+  "host_capture_sha256": "d2df469e584b886aecd60a5cce6074e2f9ace1e370e59bd7a3cd0b36a3a5743a",
+  "runtime": {
+    "version": "0.7.0",
+    "direct_url": null
+  },
+  "native_business_processes": 12,
+  "independent_oracle_processes": 7,
+  "fresh_consumers": 2,
+  "generated_files_unchanged_per_consumer": [
+    22,
+    22
+  ],
+  "generated_files_changed_per_consumer": [
+    [],
+    []
+  ],
+  "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+  "model_delta": {
+    "root/school[2]/@website": [
+      null,
+      "https://school.example.org?"
+    ],
+    "root/@version": [
+      "1.0.0",
+      "1.0.1"
+    ]
+  },
+  "provenance_operations": 25,
+  "submitted_actor": {
+    "agent": "codex",
+    "agent_version": "0.172.0",
+    "llm_provider": "openai",
+    "llm_model": "gpt-6.1-sol",
+    "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+  },
+  "published_wheel_sha256": "64dfa07435b5412ab1261a118af12b3f34c675660cf49298037230e4f4e9d3e5",
+  "framework_modules_matched_per_consumer": [
+    92,
+    92
+  ],
+  "scratch_removed": true,
+  "new_field_outcome": "Loaded SQL NULL, actual audited website UPDATE affects1 under id/version guard, fresh-process selected E read returns URL/version3, full independent state unchanged on restart",
+  "boundary": "Fresh databases; caller-declared provenance, not provider authentication or existing-database migration"
+}
