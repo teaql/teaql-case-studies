@@ -14,6 +14,7 @@ import io.teaql.runtime.DefaultUserContext;
 import io.teaql.runtime.TeaQLRuntime;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.time.ZoneOffset;
 
 /** First real public-package Order producer; delivery/recovery is added separately. */
 public final class CommittedOrderApp {
@@ -104,11 +105,14 @@ public final class CommittedOrderApp {
             var sql = new JdbcSqlExecutor(pool);
             // Explicit bootstrap precedes capture: keep startup seeds out of this stream.
             try (var bootstrap = runtime(pool, sql, null)) {
-                new DefaultUserContext(bootstrap).ensureSchema();
+                var bootstrapContext = new DefaultUserContext(bootstrap);
+                bootstrapContext.putAttribute("teaql.business.zone", ZoneOffset.UTC);
+                bootstrapContext.ensureSchema();
             }
             var recorder = new SqliteCommittedMutationRecorder(sql, SOURCE, args[3]);
             try (var runtime = runtime(pool, sql, recorder)) {
                 var context = new DefaultUserContext(runtime);
+                context.putAttribute("teaql.business.zone", ZoneOffset.UTC);
                 context.ensureSchema();
                 context.putAttribute(GeneratedSchemaBootstrap.AUDIT_ACTOR_ATTRIBUTE, "case004-reviewer");
                 seed(context, fixture);

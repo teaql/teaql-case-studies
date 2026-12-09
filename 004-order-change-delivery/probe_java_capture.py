@@ -28,7 +28,7 @@ def semantic(element):
 
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--discovery',type=Path,required=True);p.add_argument('--report',type=Path,required=True);p.add_argument('--maven',type=Path,required=True);p.add_argument('--cache',type=Path,required=True);p.add_argument('--java-home',type=Path,required=True);o=p.parse_args();o.report=o.report.resolve();e=o.report.with_suffix('.evidence')
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--discovery',type=Path,required=True);p.add_argument('--report',type=Path,required=True);p.add_argument('--maven',type=Path,required=True);p.add_argument('--cache',type=Path,required=True);p.add_argument('--java-home',type=Path,required=True);p.add_argument('--runtime-profile',choices=['release','source'],default='release');p.add_argument('--source-build',type=Path);p.add_argument('--runtime-config',type=Path);p.add_argument('--kit',type=Path);o=p.parse_args();o.report=o.report.resolve();e=o.report.with_suffix('.evidence')
     if o.report.exists()or e.exists():p.error('Preserve prior native evidence; choose a new report')
     e.mkdir(mode=0o700,parents=True);report=dict(status='FAIL',scope='Development actual audited source capture only. Publisher/receiver/restart/duplicate/snapshot/tail/rollback are NOT qualified by this probe.',commands=[],source_sha256={n:sha(CASE/n)for n in ['model.xml','order-fixture.json','CommittedOrderApp.java','WorkspaceTeaQLDatabase.java','probe_java_capture.py']})
     try:
@@ -39,6 +39,18 @@ def main():
         archive=d/'generated-workspace.tar.gz';require(sha(archive)==proof['generated_archive_sha256'],'Exact generated source fixture archive')
         require(shutil.disk_usage(e).free>8*1024**3,'Need8GiB before native build')
         report.update(model_uuid=original.get('model_uuid'),model_source_sha256=sha(CASE/'model.xml'),submitted_model_sha256=proof['submitted_model_sha256'],discovery_receipt_sha256=sha(d/'result.json'),runtime_version='6.4.0',maven_cache=str(o.cache.resolve()))
+        profile={'profile':'java-sqlite-explicit-utc-localdatetime-millis-v1','business_zone':'UTC','submitted_model_sha256':proof['submitted_model_sha256']}
+        accepted_hash=hashlib.sha256(json.dumps(profile,sort_keys=True,separators=(',',':')).encode()).hexdigest()
+        report.update(runtime_origin=o.runtime_profile,accepted_semantic_profile=profile,accepted_model_hash='sha256:'+accepted_hash)
+        if o.runtime_profile=='source':
+            require(o.source_build and o.runtime_config and o.kit,'Source profile needs exact build receipt/config/current Kit')
+            built=json.loads(o.source_build.read_text());require(built['status']=='PASS'and built['profile']=='SOURCE-CANDIDATE-NOT-PUBLISHED','Verified source build, never public-package relabel')
+            require(Path(built['source_maven_cache']).resolve()==o.cache.resolve(),'Exact isolated source dependency store')
+            commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=built['source_checkout'],text=True).strip()
+            require(commit==built['source_commit']and not subprocess.check_output(['git','status','--porcelain'],cwd=built['source_checkout']),'Clean exact committed source candidate')
+            for name,h in built['source_artifacts'].items():require(sha(o.cache/name)==h,'Selected source jar drift: '+name)
+            report.update(source_commit=commit,source_build_receipt_sha256=sha(o.source_build),source_artifacts=built['source_artifacts'])
+
         env={**os.environ,'JAVA_HOME':str(o.java_home.resolve()),'MAVEN_SKIP_RC':'true','TEAQL_TELEMETRY_ENABLED':'false','PYTHONDONTWRITEBYTECODE':'1'}
         for key in ['MAVEN_ARGS','MAVEN_OPTS','JAVA_TOOL_OPTIONS','JDK_JAVA_OPTIONS']:env.pop(key,None)
         with tempfile.TemporaryDirectory(prefix='teaql-case004-java-capture-')as owned:
@@ -68,10 +80,15 @@ def main():
                     scratch_logical_bytes_before_cleanup=sum(x.stat().st_size for x in own.rglob('*')if x.is_file()))
                 require(sdk==latest,'Generated library source drift during '+label)
                 require(not timeout and child.returncode==0,label+' failed; exact compiler/native diagnostics retained privately');print('PASS '+label,flush=True);return a.decode()
+            if o.runtime_profile=='source':
+                shutil.copyfile(o.runtime_config,workspace/'teaql-workspace.yaml')
+                report['kit_runtime_source']=json.loads(run('runtime-source-verify',[sys.executable,o.kit/'tools/teaql_workspace.py','verify','--config',workspace/'teaql-workspace.yaml','--workspace',workspace]))
+                require(report['kit_runtime_source']['runtimes']['java']['commit']==report['source_commit'],'Kit-selected exact Java source candidate')
+                report['kit_scope']='Other six declarations are resolver metadata only, not executed runtimes or qualification.'
             report['java_version']=run('java-version',[o.java_home/'bin/java','--version']);run('maven-version',[o.maven,'--version'])
             common=[o.maven,'-B','-ntp','-o','-s',settings,'-gs',global_settings,'-Dmaven.repo.local='+str(o.cache.resolve())]
             run('core-build',[*common,'-f',workspace/'lib/pom.xml','install']);run('application-build',[*common,'-f',workspace/'pom.xml','package'])
-            result=run('seed-capture',[o.java_home/'bin/java','-Djava.io.tmpdir='+str(native),'-cp',workspace/'target/order-change-delivery-service-0.0.1-SNAPSHOT.jar','com.example.orderchangedeliveryservice.CommittedOrderApp','seed',e/'source.sqlite',CASE/'order-fixture.json','sha256:'+proof['submitted_model_sha256']])
+            result=run('seed-capture',[o.java_home/'bin/java','-Djava.io.tmpdir='+str(native),'-cp',workspace/'target/order-change-delivery-service-0.0.1-SNAPSHOT.jar','com.example.orderchangedeliveryservice.CommittedOrderApp','seed',e/'source.sqlite',CASE/'order-fixture.json','sha256:'+accepted_hash])
             require('CASE004_REAL_AUDITED_CAPTURE_PASS orders=3 lines=6 outbox=3; DELIVERY_AND_RECOVERY_STILL_REQUIRED'in result,'Full three-Order capture result required')
             after={str(x.relative_to(workspace)):sha(x)for x in(workspace/'lib').rglob('*')if x.is_file()and not x.is_relative_to(workspace/'lib/target')};require(sdk==after,'Generated library unchanged during native execution')
             report.update(status='PASS',native_source_processes=1,orders=3,lines=6,outbox=3,generated_library_after=after,generated_library_unchanged=True,scratch_logical_bytes_removed=sum(x.stat().st_size for x in own.rglob('*')if x.is_file()))
