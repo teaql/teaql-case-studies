@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "command": "python3 verify_tool_boundary.py --report .case-runs/tool-boundary-final.json",
+  "source_commit": "bd4405058a4d124bbfe8d2ec30d3f56975fbeab8",
+  "executed_guide_sha256": "86011649fbd6aac7b67fa7ba654fa661cbe813e0807f9e84994db3cf1bf6e245",
+  "primary_receipt_sha256": "0971690365d03ee010647984f4f8ce084e585b862d88cfb7d2e10bc8ff3a4649",
+  "primary_and_reader_same_execution": true,
+  "native_business_processes": 5,
+  "native_driver_negative_controls": 1,
+  "native_processes": 6,
+  "independent_oracle_processes": 3,
+  "modeled_operations": 15,
+  "actor": {
+    "agent": "codex",
+    "agent_version": "0.172.0",
+    "llm_provider": "openai",
+    "llm_model": "gpt-6.1-sol"
+  },
+  "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+  "scope": "One literal final native execution, public Python0.7.0/SQLite/owned real HTTP; exact delegated driver zero-SQL gate and real readiness-DDL negative control; no authentication, tenant/role/row, TFP, browser or other-provider/runtime qualification"
+}

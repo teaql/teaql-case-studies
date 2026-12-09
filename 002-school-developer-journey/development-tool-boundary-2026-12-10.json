@@ -1,0 +1,65 @@
+{
+  "runs": [
+    {
+      "run": "tool-boundary-native-first",
+      "source_commit": "6d5220a91a6e8e66817cc9a3d1e47d871b9b951c",
+      "status": "PASS",
+      "original_exit_code": 0,
+      "receipt_sha256": "9187cd2bcd091503999935776baf346457e8569bf01e63fcba06782fc4a373e6",
+      "native_case_records": 5,
+      "driver_instrumented": false,
+      "scratch_removed": true,
+      "generated_files_unchanged": 22,
+      "removed_consumer_logical_bytes": 80846812
+    },
+    {
+      "run": "tool-boundary-native-second",
+      "source_commit": "71d48285c5425bcb5cb1b9eadf965dcc5d5c16ef",
+      "status": "PASS",
+      "original_exit_code": 0,
+      "receipt_sha256": "462e63a5f73f467a30376137bdc52e5a025fb1f6ab8592de8cfb6f4d5336bd44",
+      "native_case_records": 5,
+      "driver_instrumented": false,
+      "scratch_removed": true,
+      "generated_files_unchanged": 22,
+      "removed_consumer_logical_bytes": 80846797
+    },
+    {
+      "run": "tool-boundary-reader",
+      "source_commit": "bfb8d859a1f2385e58fc6415138d0f15247fed99",
+      "status": "PASS",
+      "original_exit_code": 0,
+      "receipt_sha256": "645db78b9be0fb4203187eef865f11eed1bfcf6058f74b3b77770cb82a9995a2",
+      "native_case_records": 5,
+      "driver_instrumented": false,
+      "scratch_removed": true,
+      "generated_files_unchanged": 22,
+      "removed_consumer_logical_bytes": 80846812
+    },
+    {
+      "run": "tool-boundary-native-driver",
+      "source_commit": "f21f876e0c192881009000fa5225e8699fc9460a",
+      "status": "PASS",
+      "original_exit_code": 0,
+      "receipt_sha256": "1b0bb3e7631bc342c84e4391761ef946ff7f147c3937047393cde661db1ea5c1",
+      "native_case_records": 6,
+      "driver_instrumented": true,
+      "scratch_removed": true,
+      "generated_files_unchanged": 22,
+      "removed_consumer_logical_bytes": 80852946
+    },
+    {
+      "run": "tool-boundary-reader-driver",
+      "source_commit": "bd4405058a4d124bbfe8d2ec30d3f56975fbeab8",
+      "status": "PASS",
+      "original_exit_code": 0,
+      "receipt_sha256": "0971690365d03ee010647984f4f8ce084e585b862d88cfb7d2e10bc8ff3a4649",
+      "native_case_records": 6,
+      "driver_instrumented": true,
+      "scratch_removed": true,
+      "generated_files_unchanged": 22,
+      "removed_consumer_logical_bytes": 80852959
+    }
+  ],
+  "scope": "All original pilot PASS records remain scoped. First pilot POST used a synthetic technical ID; later pilots/final use the public School label. First three runs prove the core task and empty retained SQL logs, not the strengthened driver-level zero-SQL qualification. Final two runs add actual SQLite connections/statements and a real repeat-readiness negative control; all business/SDK/all-state/oracle gates preserved. Metadata source candidate PR364 is undeployed; actual runtime remains public0.7.0 and public inventory0.2.9 is retained honestly."
+}
