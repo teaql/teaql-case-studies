@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<root name="order-change-delivery" version="1.0.0" org="example" data_service="sqlite" _module_key="root" cfg_mask_china_mobile="false" model_uuid="2692e970-3f8e-43de-be82-a86cc9d50d4a" agent="unknown" agent_version="unknown" llm_provider="unknown" llm_model="unknown" skill_version="unknown" parent_model_uuid="c685b667-db2a-4424-bab4-d50ed5a4bd77">
+<root name="order-change-delivery-service" version="1.0.0" org="example" data_service="sqlite" _module_key="root" cfg_mask_china_mobile="false" model_uuid="2692e970-3f8e-43de-be82-a86cc9d50d4a" agent="unknown" agent_version="unknown" llm_provider="unknown" llm_model="unknown" skill_version="unknown" parent_model_uuid="c685b667-db2a-4424-bab4-d50ed5a4bd77">
   <commerce_platform _name="Commerce Platform" _module="Order Management" _module_key="order-management" name="Example Order Platform" create_time="createTime()" update_time="updateTime()" />
   <order_status _name="Order Status" _module="Order Management" _module_key="order-management" commerce_platform="commerce_platform()" id="id()" name="string()" code="string()" display_order="number()" _constant="true" _identifier="code" color="string()" progress="number()">
     <_value id="1001" name="Draft" code="DRAFT" display_order="1" color="#9CA3AF" progress="0" />
