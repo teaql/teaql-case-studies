@@ -1,0 +1,2693 @@
+{
+  "status": "PASS",
+  "observed_at": "2026-12-09T16:52:30.131790+00:00",
+  "scope": "Published Python 0.7.0 / Linux / SQLite; original Order model with a fresh five-parent/seven-item graph fixture; bounded deep graph, SQLite per-parent TopN, application-loop versus native forward selection, relation COUNT/SUM, grouped rows and Facets; no server window-plan, retained-ID pagination, TFP, permissions or other-runtime qualification",
+  "commands": [
+    {
+      "step": "client",
+      "argv": [
+        "cargo-teaql",
+        "--version"
+      ],
+      "exit_code": 0,
+      "log_sha256": "6c3907288560e18263c4c3ecd19e193f622b41aa37492c666e3f21f5f0cbf7f2"
+    },
+    {
+      "step": "deployed-components",
+      "argv": [
+        "cargo-teaql",
+        "version"
+      ],
+      "exit_code": 0,
+      "log_sha256": "8f9e41affb8e4df3381b5471363f7ca938dd8e0f1b08c30a25e55a45f2190394"
+    },
+    {
+      "step": "stamp-evaluate",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e30bb56d5f7f4294a474f315eb29fce13bbb6b0e00e75d224fb17b770acae875"
+    },
+    {
+      "step": "evaluate",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "evaluate"
+      ],
+      "exit_code": 0,
+      "log_sha256": "4730d310852564874d68d872deeb3235351383fb02d305173d14eee6e0b4d44b"
+    },
+    {
+      "step": "stamp-generate",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "generate",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-app-console",
+        "--output",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/python-app-console"
+      ],
+      "exit_code": 0,
+      "log_sha256": "134e0c66ff6f2350d9a059a5ec2ab1559d2e8e4f4c41ef835a5dcaeca60c563c"
+    },
+    {
+      "step": "stamp-assist-ensure-schema",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-ensure-schema",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-ensure-schema"
+      ],
+      "exit_code": 0,
+      "log_sha256": "0eb6dc75adb7355d890e8791fc646102978fb02a9a0f1c661236416f0f1728f7"
+    },
+    {
+      "step": "stamp-assist-query-commerce_platform",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-query-commerce_platform",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-query/commerce_platform"
+      ],
+      "exit_code": 0,
+      "log_sha256": "2dcd2b0c6cfaa6f2163bc6e6466999d09197d224c97dc0d7ed54e4b6d01dbd91"
+    },
+    {
+      "step": "stamp-assist-write-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-write-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-write/customer_order"
+      ],
+      "exit_code": 0,
+      "log_sha256": "159680fb0a792ad122431970140ea47af5d9be93ca6de24ade714ca69b5db1e9"
+    },
+    {
+      "step": "stamp-assist-query-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-query-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-query/customer_order"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e0e1df3d17a01e4fb3f03c1747cd3b42bf0db4bc15ecb6c9143df7a33349b02e"
+    },
+    {
+      "step": "stamp-assist-expression-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-expression-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-expression/customer_order"
+      ],
+      "exit_code": 0,
+      "log_sha256": "c69499d5f717fd2a923fb9a92f7801d49c1fb20de2b9e8085831f48a05ee8ad3"
+    },
+    {
+      "step": "stamp-assist-write-order_item",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-write-order_item",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-write/order_item"
+      ],
+      "exit_code": 0,
+      "log_sha256": "751ab7e70b1a42eb90bd9dc98591b49663b55687835a962fb378586672bb08a8"
+    },
+    {
+      "step": "stamp-assist-query-order_item",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-query-order_item",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-query/order_item"
+      ],
+      "exit_code": 0,
+      "log_sha256": "6cb63b3815c58109d57871b286767e38d017bcac34eb989e15ad07ad43fce987"
+    },
+    {
+      "step": "stamp-assist-expression-order_item",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-expression-order_item",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-expression/order_item"
+      ],
+      "exit_code": 0,
+      "log_sha256": "9ee9c76c62ef37e9723c309785c78fe3babc43281562931e0b35e45965b6a3f9"
+    },
+    {
+      "step": "stamp-assist-debug-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-debug-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-debug/customer_order"
+      ],
+      "exit_code": 0,
+      "log_sha256": "594268d90493229d7aca811f032ad567a9fbd7e914b0b5802f93f7f6b8e119e5"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-order_item_list",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-query-customer_order-order_item_list",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-query/customer_order.order_item_list"
+      ],
+      "exit_code": 0,
+      "log_sha256": "8b16becb2d5fedfd8b187fbd305b45a0bda782f88f37d6a7cbd9fc56d675c2d5"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-order_note",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-query-customer_order-order_note",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-query/customer_order.order_note"
+      ],
+      "exit_code": 0,
+      "log_sha256": "7a1ac2c4733182ba15d456963064a332b4a5c852b5d35d1a59b87e8ff711f3ff"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-order_number",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-query-customer_order-order_number",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-query/customer_order.order_number"
+      ],
+      "exit_code": 0,
+      "log_sha256": "f35804e39e5604b711537a2154cb40da80b148f28b6b5702acc1d33e5ab45ffe"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-order_status",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-query-customer_order-order_status",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-query/customer_order.order_status"
+      ],
+      "exit_code": 0,
+      "log_sha256": "026443e47a60c62932b718b0d18ca1e0be95c03080b50e3d59256f44219e7383"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-currency_code",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-query-customer_order-currency_code",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-query/customer_order.currency_code"
+      ],
+      "exit_code": 0,
+      "log_sha256": "06312b0bffecfa0b6572931362a98d167bb468609aa170be4aa8d45e9a843ee7"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-total_minor",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-query-customer_order-total_minor",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-query/customer_order.total_minor"
+      ],
+      "exit_code": 0,
+      "log_sha256": "6eb71ec563d1c8a5edf7d36811b4690b130fe4f3b1aba054f47b938795dd5660"
+    },
+    {
+      "step": "stamp-assist-query-order_item-sku_code",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-query-order_item-sku_code",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-query/order_item.sku_code"
+      ],
+      "exit_code": 0,
+      "log_sha256": "55ba04408d53e25e29e62dc803307a357c75522ff19be0d078dfb45ce0b626b3"
+    },
+    {
+      "step": "stamp-assist-query-order_item-product_name",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-query-order_item-product_name",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-query/order_item.product_name"
+      ],
+      "exit_code": 0,
+      "log_sha256": "0494f155d49508e31d949104e922589dbaf47073f0a0b401c23295f079c29106"
+    },
+    {
+      "step": "stamp-assist-query-order_item-quantity",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-query-order_item-quantity",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-query/order_item.quantity"
+      ],
+      "exit_code": 0,
+      "log_sha256": "afd9df82c44efa2b86ba52f37d47ce2aeded96b8cb22c363829768aaaa61a54f"
+    },
+    {
+      "step": "stamp-assist-query-order_item-unit_price_minor",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-query-order_item-unit_price_minor",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-query/order_item.unit_price_minor"
+      ],
+      "exit_code": 0,
+      "log_sha256": "32928f9072866f1c9c1d18df870a22ec7028a9e93568e632c93753e155890b2f"
+    },
+    {
+      "step": "stamp-assist-query-order_item-line_total_minor",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-query-order_item-line_total_minor",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-query/order_item.line_total_minor"
+      ],
+      "exit_code": 0,
+      "log_sha256": "2a32c791bcb48ecf14925fb469f9e9eb728fce8b30fd2569dd60d88ea18bf69d"
+    },
+    {
+      "step": "venv",
+      "argv": [
+        "/usr/bin/python3",
+        "-m",
+        "venv",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/venv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "install",
+      "argv": [
+        "/tmp/teaql-order-public-consumer-6hz0urvu/venv/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "--disable-pip-version-check",
+        "--index-url",
+        "https://pypi.org/simple",
+        "-c",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/dependencies.txt",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/python-app-console"
+      ],
+      "exit_code": 0,
+      "log_sha256": "2ce3b215518a5b3bc27bb85f47e21e7a6e695f7470d08372d0def4bc678010f0"
+    },
+    {
+      "step": "resolved-dependencies",
+      "argv": [
+        "/tmp/teaql-order-public-consumer-6hz0urvu/venv/bin/python",
+        "-m",
+        "pip",
+        "freeze"
+      ],
+      "exit_code": 0,
+      "log_sha256": "215122dce606610f9f72f38075aa198ae5319baf237de77d50966d58ac29f8de"
+    },
+    {
+      "step": "runtime-origin",
+      "argv": [
+        "/tmp/teaql-order-public-consumer-6hz0urvu/venv/bin/python",
+        "-c",
+        "import importlib.metadata as m,json;d=m.distribution('teaql');print(json.dumps({'version':d.version,'direct_url':d.read_text('direct_url.json')}))"
+      ],
+      "exit_code": 0,
+      "log_sha256": "67973c6ccaf218ec36a35891656fb99a16be19c237f34ff3158215f86f0cdbb2"
+    },
+    {
+      "step": "stamp-assist-query-commerce_platform-customer_order_list",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-query-commerce_platform-customer_order_list",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-query/commerce_platform.customer_order_list"
+      ],
+      "exit_code": 0,
+      "log_sha256": "c5b7b544bbee96a13e1b653e1b1472ca916da534e6bee49db98ce0f51d161af5"
+    },
+    {
+      "step": "stamp-assist-expression-commerce_platform",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-expression-commerce_platform",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-expression/commerce_platform"
+      ],
+      "exit_code": 0,
+      "log_sha256": "90c442ebe712231bb892d303f4b98d9a1987ce57bf25064617aa52a0e3cb23aa"
+    },
+    {
+      "step": "stamp-assist-query-order_item-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-query-order_item-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-query/order_item.customer_order"
+      ],
+      "exit_code": 0,
+      "log_sha256": "dd806f2bcfc9c6576e59392b5a9120e8d963134e08c809e49ecf6c0b3a658bb0"
+    },
+    {
+      "step": "stamp-assist-query-order_status",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-query-order_status",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-query/order_status"
+      ],
+      "exit_code": 0,
+      "log_sha256": "114f5f62fb2cc8c008aa9bd15bd47cb5f211c42f6bce0f531ea5a97a762ef18c"
+    },
+    {
+      "step": "stamp-assist-expression-order_status",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-expression-order_status",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-expression/order_status"
+      ],
+      "exit_code": 0,
+      "log_sha256": "2a2ec4ac747295b2a4b3ad85010f316d95370eac1bad5ea622e468e715c47cd6"
+    },
+    {
+      "step": "stamp-assist-query-order_status-name",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-query-order_status-name",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-query/order_status.name"
+      ],
+      "exit_code": 0,
+      "log_sha256": "70e3b2095eb92b6c3d78d7f1f2d19b37022c59d95dd516562b82003d1d2701f9"
+    },
+    {
+      "step": "stamp-assist-query-order_status-code",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-query-order_status-code",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-query/order_status.code"
+      ],
+      "exit_code": 0,
+      "log_sha256": "2e248e9dc612c0e2002c0da226303fccf6e0cf7abeb941245cf8de88a17cc0a7"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-buyer_reference",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-query-customer_order-buyer_reference",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-query/customer_order.buyer_reference"
+      ],
+      "exit_code": 0,
+      "log_sha256": "816eee408629c45e2bfe39fbd433eb092f44f7dee54060ccab54e591982e09a6"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-commerce_platform",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-query-customer_order-commerce_platform",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-query/customer_order.commerce_platform"
+      ],
+      "exit_code": 0,
+      "log_sha256": "ef38494ea49620a9c6e3f6bf5bbcbdd6537be564068ad14a24c206478ff8c7b4"
+    },
+    {
+      "step": "stamp-assist-list-page-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "45e27a72e225b94e8906b60b9a90f2b83f10494a3d356f61a4eaf81558472585"
+    },
+    {
+      "step": "assist-list-page-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-6hz0urvu/model.xml",
+        "python-assist-list-page/customer_order"
+      ],
+      "exit_code": 0,
+      "log_sha256": "70c738190f74408a175bb80675716bcfc54eb4826836f8bcf470251b4366b277"
+    },
+    {
+      "step": "compile",
+      "argv": [
+        "/tmp/teaql-order-public-consumer-6hz0urvu/venv/bin/python",
+        "-m",
+        "py_compile",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_graph_queries.py"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "seed",
+      "argv": [
+        "/tmp/teaql-order-public-consumer-6hz0urvu/venv/bin/python",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_app.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/python-graph-first.evidence/order.sqlite",
+        "--fixture",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/graph-fixture.json",
+        "--phase",
+        "seed"
+      ],
+      "exit_code": 0,
+      "log_sha256": "f883fccb9533c7a8e8405407707392f4219979291bb300a8bcd7b8b80678419f"
+    },
+    {
+      "step": "deep",
+      "argv": [
+        "/tmp/teaql-order-public-consumer-6hz0urvu/venv/bin/python",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_graph_queries.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/python-graph-first.evidence/order.sqlite",
+        "--phase",
+        "deep"
+      ],
+      "exit_code": 0,
+      "log_sha256": "4e11d1b7fec1a312d47782ec67d01336ea3acf600c6d31329750dcf84612439c"
+    },
+    {
+      "step": "top",
+      "argv": [
+        "/tmp/teaql-order-public-consumer-6hz0urvu/venv/bin/python",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_graph_queries.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/python-graph-first.evidence/order.sqlite",
+        "--phase",
+        "top"
+      ],
+      "exit_code": 0,
+      "log_sha256": "988e7d71b70a332c8ff020665f50fb31109bb5941b9bb338f08eaada735df020"
+    },
+    {
+      "step": "n-plus-one",
+      "argv": [
+        "/tmp/teaql-order-public-consumer-6hz0urvu/venv/bin/python",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_graph_queries.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/python-graph-first.evidence/order.sqlite",
+        "--phase",
+        "n-plus-one"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e515016b094670063edd641b486ba6997115ae6ade1cd3adbc8f61400d202515"
+    },
+    {
+      "step": "statistics",
+      "argv": [
+        "/tmp/teaql-order-public-consumer-6hz0urvu/venv/bin/python",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_graph_queries.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/python-graph-first.evidence/order.sqlite",
+        "--phase",
+        "statistics"
+      ],
+      "exit_code": 0,
+      "log_sha256": "641b19e2e0e384679209d45a7971c62e44110efe03760922cbbdb531c37341ca"
+    },
+    {
+      "step": "grouped",
+      "argv": [
+        "/tmp/teaql-order-public-consumer-6hz0urvu/venv/bin/python",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_graph_queries.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/python-graph-first.evidence/order.sqlite",
+        "--phase",
+        "grouped"
+      ],
+      "exit_code": 0,
+      "log_sha256": "1ba75b941f9712a18841a21e19b4d20f42c219ef0ab9e8b80057d8dfdaf7dc84"
+    },
+    {
+      "step": "facets",
+      "argv": [
+        "/tmp/teaql-order-public-consumer-6hz0urvu/venv/bin/python",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_graph_queries.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/python-graph-first.evidence/order.sqlite",
+        "--phase",
+        "facets"
+      ],
+      "exit_code": 0,
+      "log_sha256": "de708cd38646a241a15358fb71cffc8557ddbaeeb0151ecd85a9c490b2d0bab4"
+    },
+    {
+      "step": "deep-restart",
+      "argv": [
+        "/tmp/teaql-order-public-consumer-6hz0urvu/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_graph_queries.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/python-graph-first.evidence/order.sqlite",
+        "--phase",
+        "deep"
+      ],
+      "exit_code": 0,
+      "log_sha256": "4e11d1b7fec1a312d47782ec67d01336ea3acf600c6d31329750dcf84612439c"
+    },
+    {
+      "step": "query-guards",
+      "argv": [
+        "/tmp/teaql-order-public-consumer-6hz0urvu/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_query_guards.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/python-graph-first.evidence/order.sqlite"
+      ],
+      "exit_code": 0,
+      "log_sha256": "62afdc303f0bb84857933c1eeacf98bc3755b6956081a1853361bfafcde2a77c"
+    }
+  ],
+  "aggregate_assist_authority": {
+    "status": "source-rendered-candidate-not-deployed",
+    "producer_repository": "https://github.com/teaql/teaql-code-gen",
+    "producer_commit": "ec6031cf80a61659ab43ea6fc0dddbe8ab47359a",
+    "producer_base": "f8e3f23020e054a72c116a4d485223589afe69eb",
+    "template": "generator/src/main/resources/generator/python-assist-query/prompt.md.stg",
+    "rendered_customer_order_sha256": "70ad119bff94637bd4615515dd1dc89474ad14ec2c1479f018c3c8d98f94aaab",
+    "runtime": "Published PyPI teaql 0.7.0, no source override",
+    "runtime_wheel_sha256": "64dfa07435b5412ab1261a118af12b3f34c675660cf49298037230e4f4e9d3e5",
+    "public_generator": "20261203.115143 / f8e3f230",
+    "public_gap": "missing-assist-aggregate-2026-12-10.json",
+    "protocol": "Published SelectQuery.projection/group_by_items/aggregates; clear only auto/plain entity projection after configuring canonical group/aggregate methods, before purpose. Canonical group keys and aggregate aliases remain. No SDK source discovery or editing.",
+    "qualification": "Exact published SDK/runtime must execute the retained recipe; no public Assist deployment is claimed."
+  },
+  "source_sha256": {
+    "order_app.py": "86b25ff22e05d942f81e4f3c444df0ee6d48b2e715bd5835b7f97098209721f2",
+    "check_database.py": "de79f76bc0ddb3518e0a37158447437a9597d07ae41d39489fa47ebc20621b62",
+    "verify.py": "a7d7be85e8daee1609003f48ed618de39d1bf2c8b9cbc3011b0bcae5579f7a80",
+    "fixture.json": "b0180ff77b66ad175309c4b02e18f4b84227ed624dd952b5edd0058eaf7ecf32",
+    "expectations.json": "178cbb90fe28f013c976dab49a4d180e13e9adea72693c25f5dd77ccf638e461",
+    "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df",
+    "native_consumer.py": "2c38a21c88f3559bec52a6da94b1f8d0261b847785222aae945f2321f8af440c",
+    "graph_consumer.py": "c34cae8dd163fe5e1ceb3dd888ab5d0d22f7350fb1ce402aeb617bd59be385c6",
+    "graph-fixture.json": "bf62c4c6c4a7ae0a48e1a01a3c265a657863f1f6bfcc86135901dd09cce0c5e6",
+    "order_graph_queries.py": "d4cd7207d1593b91aa9f9cf138ddf67f9b894a8aa2826cf0bdda4754b80450a1",
+    "verify_graph_queries.py": "1ba8572c76724dfb8289ef8a3da01f3e2353c4f6e6e556b788e88b7198f2235d",
+    "order_query_guards.py": "c0a14a02e777cf5da49bcc1ab229be4221d978c43ec637adb9c12e75794462f8",
+    "order_aggregate_projection.py": "79fce8666fc0909d0843a18a35b30413a29685d8ce604d7ea4361b86ab81e4ae",
+    "aggregate-assist-customer-order.md": "70ad119bff94637bd4615515dd1dc89474ad14ec2c1479f018c3c8d98f94aaab",
+    "aggregate-assist-source.json": "ed813587d336e0f965d40f514619b27a118013c0291140626c9ed675499a7034",
+    "missing-assist-aggregate-2026-12-10.json": "bd814617f40f9f47822346c94d0e874b94b869b056a8ce46dc64bacd8dc8ddf7"
+  },
+  "model_source_sha256": "ef6c555b51e27de076892c6a88252d309342f8ef9090122f8cf0ef8a925dee5a",
+  "python": "3.10.12",
+  "deployed_components": "using https://api.teaql.io/latest/version\n\n# TeaQL Component Versions\n\n| Component | Version |\n| --- | --- |\n| **Generator Server** | `20261203.115143` |\n| **teaql-java** | `6.4.0` |\n| **teaql-rs** | `8.3.0` |\n| **teaql-golang** | `v0.7.0` |\n| **teaql-python** | `0.7.0` |\n| **teaql-dotnet** | `0.7.0` |\n| **teaql-ts** | `0.7.0` |\n\n| **teaql-swift** | `0.7.0` |\n\n### Recent Server Commits\n\n```text\nf8e3f230 [2026-12-03 11:51:33] Merge pull request #357 from teaql/codex/cpp-assist-example-style\ne28347a0 [2026-12-03 11:48:31] Align C++ Assist examples with application workflows\ncfc4b187 [2026-12-03 07:15:31] Merge pull request #356 from teaql/codex/align-assist-preview-actions\n2d1f6def [2026-12-03 07:12:51] Align Assist preview rows by action\n3f9f6550 [2026-12-03 07:07:38] Merge pull request #355 from teaql/codex/cpp-assist-before-validation\n```\n\n",
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "generated_instructions": {
+    "AGENTS.md": "# order-processing-service application instructions\n\n## TeaQL workspace rules\n\n- Work in application-owned files. Keep the generated domain library read-only.\n- Discover API names and signatures through model-aware Assist only.\n  Do not read or search generated library source for API discovery. Use the\n  original evaluated KSML file or directory and its exact entity and field names.\n- Ask for the current entity and action first. Request field-level query help\n  only for the fields you use. If Assist lacks the operation, report\n  `MISSING_ASSIST` with the entity, action, and relevant field or diagnostic.\n\n```text\ncargo teaql --input [model] python-assist-[action]/[entity]\ncargo teaql --input [model] python-assist-query/[entity].[field]\ncargo teaql --input [model] python-assist-write/[entity]\n```\n\nReplace the bracketed values with the actual model path, action, entity, and\nfield. Actions include `query`, `list-page`, `write`, and `expression`.\nUse `write` for creation, updates, and soft deletion. Validate API usage by\ncompiling and testing the application.\n\n- Use the trusted `UserContext` as the only runtime argument for generated query\n  execution and saves. Resolve tenant, actor, authorization, and provider\n  resources from trusted application setup.\n- Keep queries bounded and provide a non-empty purpose and comment. Supply a\n  non-empty audit reason for writes through the API shown by Assist.\n\n## Model entities\n\n| entity-name | display-name |\n|-------------|--------------|\n| commerce_platform | Commerce Platform |\n| order_status | Order Status |\n| customer_order | Customer Order |\n| order_item | Order Item |\n\n\n## Application entry and context\n\nStart in `app/main.py`. Use `create_context()` to install the generated\nRuntime Module and configure the provider before calling `context.ensure_schema()`.\n\nEvery query is bounded and has non-blank comment and purpose. Use generated Q\nfor loading and E for loaded traversal. Load all scalar fields before mutation;\nmark_for_deletion() and save(context) the composed graph with a non-blank audit_as\nreason. Child reasons remain local; unannotated children inherit their parent.\nPublic execution accepts only UserContext. Schema changes are explicit through\ncontext.ensure_schema(), with generated bootstrap intact.\n\nVerify twice on one SQLite file without database cleanup. Use unique test labels,\nkeep generated library hashes unchanged, and retain commands, exit statuses and\nskipped/unverified checks. Local source tests do not prove a published artifact.\n\n## Optional standard telemetry\n\nSee [STANDARD_TELEMETRY.md](STANDARD_TELEMETRY.md) for the selected runtime's optional module, trusted activation variables and safe startup diagnostics.\n",
+    "README.md": "# order-processing-service Python console\n\nRun `python -m app.main`. Installing the generated Runtime Module is passive;\nschema reconciliation remains an explicit application action.\nThe console main() explicitly awaits `context.ensure_schema()` after `create_context()`\nand before reporting readiness. Importing the console or calling `create_context()`\ndoes not reconcile schema.\n\n\n## Optional standard telemetry\n\nSee [STANDARD_TELEMETRY.md](STANDARD_TELEMETRY.md) for the selected runtime's optional module, trusted activation variables and safe startup diagnostics.\n",
+    "pyproject.toml": "[project]\nname = \"order-processing-service-lib\"\nversion = \"1.0.0\"\ndescription = \"Generated python library\"\ndependencies = [\"teaql==0.7.0\", \"aiosqlite>=0.22.1\"]\n\n[tool.setuptools]\npy-modules = [\"Q\", \"E\", \"runtime_module\", \"generated_search_models\"]\n\n[tool.setuptools.packages.find]\nwhere = [\".\"]\ninclude = [\"models*\", \"requests*\"]\n\n[build-system]\nrequires = [\"setuptools>=42\"]\nbuild-backend = \"setuptools.build_meta\""
+  },
+  "resolved_dependencies": [
+    "aiomysql==0.3.2",
+    "aiosqlite==0.22.1",
+    "annotated-types==0.8.0",
+    "anyio==4.16.0",
+    "async-timeout==5.0.1",
+    "asyncpg==0.32.0",
+    "certifi==2026.11.20",
+    "cffi==2.1.1",
+    "cryptography==51.0.1",
+    "exceptiongroup==1.3.2",
+    "h11==0.16.0",
+    "httpcore==1.0.9",
+    "httpx==0.29.0",
+    "idna==3.21",
+    "order-processing-service-lib @ file:///tmp/teaql-order-public-consumer-6hz0urvu/python-app-console",
+    "pycparser==3.11",
+    "pydantic==2.14.4",
+    "pydantic_core==2.50.5",
+    "PyMySQL==1.2.4",
+    "teaql==0.7.0",
+    "typing-inspection==0.4.5",
+    "typing_extensions==4.16.0"
+  ],
+  "runtime": {
+    "version": "0.7.0",
+    "direct_url": null
+  },
+  "cases": [
+    {
+      "phase": "deep",
+      "status": "PASS",
+      "value": {
+        "orders": [
+          {
+            "id": 1,
+            "items": [
+              {
+                "amount": 2500,
+                "id": 1,
+                "quantity": 2,
+                "sku": "SKU-NOTEBOOK"
+              },
+              {
+                "amount": 1350,
+                "id": 2,
+                "quantity": 3,
+                "sku": "SKU-PEN"
+              }
+            ],
+            "number": "ORD-2026-1001",
+            "total": 3850
+          },
+          {
+            "id": 2,
+            "items": [
+              {
+                "amount": 2500,
+                "id": 3,
+                "quantity": 2,
+                "sku": "SKU-NOTEBOOK"
+              },
+              {
+                "amount": 1350,
+                "id": 4,
+                "quantity": 3,
+                "sku": "SKU-PEN"
+              }
+            ],
+            "number": "ORD-2026-1002",
+            "total": 3850
+          },
+          {
+            "id": 3,
+            "items": [
+              {
+                "amount": 2500,
+                "id": 5,
+                "quantity": 2,
+                "sku": "SKU-NOTEBOOK"
+              },
+              {
+                "amount": 1350,
+                "id": 6,
+                "quantity": 3,
+                "sku": "SKU-PEN"
+              }
+            ],
+            "number": "ORD-2026-1003",
+            "total": 3850
+          },
+          {
+            "id": 4,
+            "items": [],
+            "number": "ORD-2026-1004",
+            "total": 0
+          },
+          {
+            "id": 5,
+            "items": [
+              {
+                "amount": 0,
+                "id": 7,
+                "quantity": 1,
+                "sku": "SKU-ZERO"
+              }
+            ],
+            "number": "ORD-2026-1005",
+            "total": 0
+          }
+        ],
+        "platform": "Example Order Platform",
+        "sql": [
+          {
+            "comment": "Read Commerce Platform with two explicitly selected relation levels",
+            "parameterCount": 2,
+            "purpose": "Render the small Order graph without guessed or implicit relation loads",
+            "resultCount": 1,
+            "sql": "SELECT id, version, name FROM commerce_platform_data WHERE ((version >= ?) AND (id = ?)) LIMIT 1",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Render the small Order graph without guessed or implicit relation loads', kind='purpose', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read Commerce Platform with two explicitly selected relation levels', kind='comment', name='CommercePlatform')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          },
+          {
+            "comment": "Read Commerce Platform with two explicitly selected relation levels",
+            "parameterCount": 2,
+            "purpose": "Render the small Order graph without guessed or implicit relation loads",
+            "resultCount": 5,
+            "sql": "SELECT id, version, order_number, total_minor, commerce_platform FROM customer_order_data WHERE ((version >= ?) AND (commerce_platform = ?)) ORDER BY id ASC LIMIT 6",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Render the small Order graph without guessed or implicit relation loads', kind='purpose', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read Commerce Platform with two explicitly selected relation levels', kind='comment', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='select_customer_order_list_with(...)', kind='comment', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='Load the bounded Orders under the installation root', kind='comment', name='CustomerOrder')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='CommercePlatform.customer_order_list', kind='relation', name='customer_order_list')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          },
+          {
+            "comment": "Read Commerce Platform with two explicitly selected relation levels",
+            "parameterCount": 2,
+            "purpose": "Render the small Order graph without guessed or implicit relation loads",
+            "resultCount": 2,
+            "sql": "SELECT id, version, sku_code, quantity, line_total_minor, customer_order FROM order_item_data WHERE ((version >= ?) AND (customer_order = ?)) ORDER BY line_total_minor DESC, id ASC LIMIT 3",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Render the small Order graph without guessed or implicit relation loads', kind='purpose', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read Commerce Platform with two explicitly selected relation levels', kind='comment', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='select_customer_order_list_with(...)', kind='comment', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='Load the bounded Orders under the installation root', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='select_order_item_list_with(...)', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='Select bounded Order items by amount with an identity tie-breaker', kind='comment', name='OrderItem')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='CommercePlatform.customer_order_list', kind='relation', name='customer_order_list')",
+              "TraceNode(entity_type='', entity_id=None, comment='CustomerOrder.order_item_list', kind='relation', name='order_item_list')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          },
+          {
+            "comment": "Read Commerce Platform with two explicitly selected relation levels",
+            "parameterCount": 2,
+            "purpose": "Render the small Order graph without guessed or implicit relation loads",
+            "resultCount": 2,
+            "sql": "SELECT id, version, sku_code, quantity, line_total_minor, customer_order FROM order_item_data WHERE ((version >= ?) AND (customer_order = ?)) ORDER BY line_total_minor DESC, id ASC LIMIT 3",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Render the small Order graph without guessed or implicit relation loads', kind='purpose', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read Commerce Platform with two explicitly selected relation levels', kind='comment', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='select_customer_order_list_with(...)', kind='comment', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='Load the bounded Orders under the installation root', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='select_order_item_list_with(...)', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='Select bounded Order items by amount with an identity tie-breaker', kind='comment', name='OrderItem')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='CommercePlatform.customer_order_list', kind='relation', name='customer_order_list')",
+              "TraceNode(entity_type='', entity_id=None, comment='CustomerOrder.order_item_list', kind='relation', name='order_item_list')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          },
+          {
+            "comment": "Read Commerce Platform with two explicitly selected relation levels",
+            "parameterCount": 2,
+            "purpose": "Render the small Order graph without guessed or implicit relation loads",
+            "resultCount": 2,
+            "sql": "SELECT id, version, sku_code, quantity, line_total_minor, customer_order FROM order_item_data WHERE ((version >= ?) AND (customer_order = ?)) ORDER BY line_total_minor DESC, id ASC LIMIT 3",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Render the small Order graph without guessed or implicit relation loads', kind='purpose', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read Commerce Platform with two explicitly selected relation levels', kind='comment', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='select_customer_order_list_with(...)', kind='comment', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='Load the bounded Orders under the installation root', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='select_order_item_list_with(...)', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='Select bounded Order items by amount with an identity tie-breaker', kind='comment', name='OrderItem')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='CommercePlatform.customer_order_list', kind='relation', name='customer_order_list')",
+              "TraceNode(entity_type='', entity_id=None, comment='CustomerOrder.order_item_list', kind='relation', name='order_item_list')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          },
+          {
+            "comment": "Read Commerce Platform with two explicitly selected relation levels",
+            "parameterCount": 2,
+            "purpose": "Render the small Order graph without guessed or implicit relation loads",
+            "resultCount": 0,
+            "sql": "SELECT id, version, sku_code, quantity, line_total_minor, customer_order FROM order_item_data WHERE ((version >= ?) AND (customer_order = ?)) ORDER BY line_total_minor DESC, id ASC LIMIT 3",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Render the small Order graph without guessed or implicit relation loads', kind='purpose', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read Commerce Platform with two explicitly selected relation levels', kind='comment', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='select_customer_order_list_with(...)', kind='comment', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='Load the bounded Orders under the installation root', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='select_order_item_list_with(...)', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='Select bounded Order items by amount with an identity tie-breaker', kind='comment', name='OrderItem')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='CommercePlatform.customer_order_list', kind='relation', name='customer_order_list')",
+              "TraceNode(entity_type='', entity_id=None, comment='CustomerOrder.order_item_list', kind='relation', name='order_item_list')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          },
+          {
+            "comment": "Read Commerce Platform with two explicitly selected relation levels",
+            "parameterCount": 2,
+            "purpose": "Render the small Order graph without guessed or implicit relation loads",
+            "resultCount": 1,
+            "sql": "SELECT id, version, sku_code, quantity, line_total_minor, customer_order FROM order_item_data WHERE ((version >= ?) AND (customer_order = ?)) ORDER BY line_total_minor DESC, id ASC LIMIT 3",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Render the small Order graph without guessed or implicit relation loads', kind='purpose', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read Commerce Platform with two explicitly selected relation levels', kind='comment', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='select_customer_order_list_with(...)', kind='comment', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='Load the bounded Orders under the installation root', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='select_order_item_list_with(...)', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='Select bounded Order items by amount with an identity tie-breaker', kind='comment', name='OrderItem')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='CommercePlatform.customer_order_list', kind='relation', name='customer_order_list')",
+              "TraceNode(entity_type='', entity_id=None, comment='CustomerOrder.order_item_list', kind='relation', name='order_item_list')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          }
+        ],
+        "traversalAdditionalSql": 0
+      }
+    },
+    {
+      "phase": "top",
+      "status": "PASS",
+      "value": {
+        "globalIds": [
+          1
+        ],
+        "globalSql": [
+          {
+            "comment": "Read only one item across the whole fixture",
+            "parameterCount": 1,
+            "purpose": "Show that a global limit is a different business population",
+            "resultCount": 1,
+            "sql": "SELECT id, version, sku_code, quantity, line_total_minor FROM order_item_data WHERE (version >= ?) ORDER BY line_total_minor DESC, id ASC LIMIT 1",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Show that a global limit is a different business population', kind='purpose', name='OrderItem')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read only one item across the whole fixture', kind='comment', name='OrderItem')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='OrderItem')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='OrderItem')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          }
+        ],
+        "perParent": [
+          {
+            "items": [
+              {
+                "amount": 2500,
+                "id": 1,
+                "quantity": 2,
+                "sku": "SKU-NOTEBOOK"
+              }
+            ],
+            "orderId": 1
+          },
+          {
+            "items": [
+              {
+                "amount": 2500,
+                "id": 3,
+                "quantity": 2,
+                "sku": "SKU-NOTEBOOK"
+              }
+            ],
+            "orderId": 2
+          },
+          {
+            "items": [
+              {
+                "amount": 2500,
+                "id": 5,
+                "quantity": 2,
+                "sku": "SKU-NOTEBOOK"
+              }
+            ],
+            "orderId": 3
+          },
+          {
+            "items": [],
+            "orderId": 4
+          },
+          {
+            "items": [
+              {
+                "amount": 0,
+                "id": 7,
+                "quantity": 1,
+                "sku": "SKU-ZERO"
+              }
+            ],
+            "orderId": 5
+          }
+        ],
+        "perParentSql": [
+          {
+            "comment": "Read one highest-value item for each bounded fixture Order",
+            "parameterCount": 1,
+            "purpose": "Compare a per-parent preview with a single global item limit",
+            "resultCount": 5,
+            "sql": "SELECT id, version, order_number FROM customer_order_data WHERE (version >= ?) ORDER BY id ASC LIMIT 6",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Compare a per-parent preview with a single global item limit', kind='purpose', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read one highest-value item for each bounded fixture Order', kind='comment', name='CustomerOrder')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          },
+          {
+            "comment": "Read one highest-value item for each bounded fixture Order",
+            "parameterCount": 6,
+            "purpose": "Compare a per-parent preview with a single global item limit",
+            "resultCount": 4,
+            "sql": "SELECT * FROM (SELECT id, version, sku_code, quantity, line_total_minor, customer_order, ROW_NUMBER() OVER (PARTITION BY customer_order ORDER BY line_total_minor DESC, id ASC) AS __teaql_partition_rank FROM order_item_data WHERE ((version >= ?) AND (customer_order IN (?, ?, ?, ?, ?)))) AS __teaql_partitioned WHERE __teaql_partition_rank > 0 AND __teaql_partition_rank <= 1 ORDER BY __teaql_partition_rank",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Compare a per-parent preview with a single global item limit', kind='purpose', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read one highest-value item for each bounded fixture Order', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='select_order_item_list_with(...)', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='Select bounded Order items by amount with an identity tie-breaker', kind='comment', name='OrderItem')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='CustomerOrder.order_item_list', kind='relation', name='order_item_list')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          }
+        ],
+        "scope": "Explicit threshold zero: actual SQLite partition/window SQL; no other-provider strategy qualification"
+      }
+    },
+    {
+      "phase": "n-plus-one",
+      "status": "PASS",
+      "value": {
+        "applicationLoopSql": [
+          {
+            "comment": "Read fixture Orders before the deliberate application lookup loop",
+            "parameterCount": 1,
+            "purpose": "Observe a repeated status lookup pattern for one screen",
+            "resultCount": 5,
+            "sql": "SELECT id, commerce_platform, order_status, order_number, buyer_reference, currency_code, total_minor, order_note, create_time, update_time, version FROM customer_order_data WHERE (version >= ?) ORDER BY id ASC LIMIT 6",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Observe a repeated status lookup pattern for one screen', kind='purpose', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read fixture Orders before the deliberate application lookup loop', kind='comment', name='CustomerOrder')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          },
+          {
+            "comment": "Load status again inside the deliberate per-Order application loop",
+            "parameterCount": 2,
+            "purpose": "Retain a concrete N plus one diagnostic control",
+            "resultCount": 1,
+            "sql": "SELECT id, version, name FROM order_status_data WHERE ((version >= ?) AND (id = ?)) LIMIT 1",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Retain a concrete N plus one diagnostic control', kind='purpose', name='OrderStatus')",
+              "TraceNode(entity_type='', entity_id=None, comment='Load status again inside the deliberate per-Order application loop', kind='comment', name='OrderStatus')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='OrderStatus')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='OrderStatus')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          },
+          {
+            "comment": "Load status again inside the deliberate per-Order application loop",
+            "parameterCount": 2,
+            "purpose": "Retain a concrete N plus one diagnostic control",
+            "resultCount": 1,
+            "sql": "SELECT id, version, name FROM order_status_data WHERE ((version >= ?) AND (id = ?)) LIMIT 1",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Retain a concrete N plus one diagnostic control', kind='purpose', name='OrderStatus')",
+              "TraceNode(entity_type='', entity_id=None, comment='Load status again inside the deliberate per-Order application loop', kind='comment', name='OrderStatus')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='OrderStatus')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='OrderStatus')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          },
+          {
+            "comment": "Load status again inside the deliberate per-Order application loop",
+            "parameterCount": 2,
+            "purpose": "Retain a concrete N plus one diagnostic control",
+            "resultCount": 1,
+            "sql": "SELECT id, version, name FROM order_status_data WHERE ((version >= ?) AND (id = ?)) LIMIT 1",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Retain a concrete N plus one diagnostic control', kind='purpose', name='OrderStatus')",
+              "TraceNode(entity_type='', entity_id=None, comment='Load status again inside the deliberate per-Order application loop', kind='comment', name='OrderStatus')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='OrderStatus')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='OrderStatus')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          },
+          {
+            "comment": "Load status again inside the deliberate per-Order application loop",
+            "parameterCount": 2,
+            "purpose": "Retain a concrete N plus one diagnostic control",
+            "resultCount": 1,
+            "sql": "SELECT id, version, name FROM order_status_data WHERE ((version >= ?) AND (id = ?)) LIMIT 1",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Retain a concrete N plus one diagnostic control', kind='purpose', name='OrderStatus')",
+              "TraceNode(entity_type='', entity_id=None, comment='Load status again inside the deliberate per-Order application loop', kind='comment', name='OrderStatus')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='OrderStatus')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='OrderStatus')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          },
+          {
+            "comment": "Load status again inside the deliberate per-Order application loop",
+            "parameterCount": 2,
+            "purpose": "Retain a concrete N plus one diagnostic control",
+            "resultCount": 1,
+            "sql": "SELECT id, version, name FROM order_status_data WHERE ((version >= ?) AND (id = ?)) LIMIT 1",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Retain a concrete N plus one diagnostic control', kind='purpose', name='OrderStatus')",
+              "TraceNode(entity_type='', entity_id=None, comment='Load status again inside the deliberate per-Order application loop', kind='comment', name='OrderStatus')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='OrderStatus')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='OrderStatus')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          }
+        ],
+        "applicationLoopTargetSelects": 5,
+        "generatedBatchSql": [
+          {
+            "comment": "Read the same screen with generated relation selection",
+            "parameterCount": 1,
+            "purpose": "Keep repeated related lookups inside the runtime relation plan",
+            "resultCount": 5,
+            "sql": "SELECT id, version, order_number, order_status FROM customer_order_data WHERE (version >= ?) ORDER BY id ASC LIMIT 6",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Keep repeated related lookups inside the runtime relation plan', kind='purpose', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read the same screen with generated relation selection', kind='comment', name='CustomerOrder')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          },
+          {
+            "comment": "Read the same screen with generated relation selection",
+            "parameterCount": 6,
+            "purpose": "Keep repeated related lookups inside the runtime relation plan",
+            "resultCount": 1,
+            "sql": "SELECT * FROM (SELECT id, version, name, ROW_NUMBER() OVER (PARTITION BY id ORDER BY id ASC) AS __teaql_partition_rank FROM order_status_data WHERE ((version >= ?) AND (id IN (?, ?, ?, ?, ?)))) AS __teaql_partitioned WHERE __teaql_partition_rank > 0 AND __teaql_partition_rank <= 3 ORDER BY __teaql_partition_rank",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Keep repeated related lookups inside the runtime relation plan', kind='purpose', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read the same screen with generated relation selection', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='select_order_status_with(...)', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='Select distinct related status details for the bounded screen', kind='comment', name='OrderStatus')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='CustomerOrder.order_status', kind='relation', name='order_status')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          }
+        ],
+        "generatedBatchTargetSelects": 1,
+        "scope": "Application-owned repeated forward lookups; not runtime-managed SQLite per-parent TopN probes",
+        "statusNames": [
+          "Draft",
+          "Draft",
+          "Draft",
+          "Draft",
+          "Draft"
+        ]
+      }
+    },
+    {
+      "phase": "statistics",
+      "status": "PASS",
+      "value": {
+        "aliasContract": "Known selected aliases come from the request; None alone cannot distinguish absent alias from selected-null SUM",
+        "childrenSelected": false,
+        "orders": [
+          {
+            "large_quantity_count": 1,
+            "large_quantity_sum": 1350,
+            "line_count": 2,
+            "line_sum": 3850,
+            "not_selected": null,
+            "orderId": 1
+          },
+          {
+            "large_quantity_count": 1,
+            "large_quantity_sum": 1350,
+            "line_count": 2,
+            "line_sum": 3850,
+            "not_selected": null,
+            "orderId": 2
+          },
+          {
+            "large_quantity_count": 1,
+            "large_quantity_sum": 1350,
+            "line_count": 2,
+            "line_sum": 3850,
+            "not_selected": null,
+            "orderId": 3
+          },
+          {
+            "large_quantity_count": 0,
+            "large_quantity_sum": null,
+            "line_count": 0,
+            "line_sum": null,
+            "not_selected": null,
+            "orderId": 4
+          },
+          {
+            "large_quantity_count": 0,
+            "large_quantity_sum": null,
+            "line_count": 1,
+            "line_sum": 0,
+            "not_selected": null,
+            "orderId": 5
+          }
+        ],
+        "projectionAdditionalSql": 0,
+        "sql": [
+          {
+            "comment": "Read related counts and sums without selecting item details",
+            "parameterCount": 1,
+            "purpose": "Show complete related populations with empty and genuine zero controls",
+            "resultCount": 5,
+            "sql": "SELECT id, version, order_number FROM customer_order_data WHERE (version >= ?) ORDER BY id ASC LIMIT 6",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Show complete related populations with empty and genuine zero controls', kind='purpose', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read related counts and sums without selecting item details', kind='comment', name='CustomerOrder')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          },
+          {
+            "comment": "Read related counts and sums without selecting item details",
+            "parameterCount": 6,
+            "purpose": "Show complete related populations with empty and genuine zero controls",
+            "resultCount": 4,
+            "sql": "SELECT customer_order, COUNT(id) AS line_count FROM order_item_data WHERE ((version >= ?) AND (customer_order IN (?, ?, ?, ?, ?))) GROUP BY customer_order",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Show complete related populations with empty and genuine zero controls', kind='purpose', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read related counts and sums without selecting item details', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment=\"count_order_items_as('line_count')\", kind='comment', name='OrderItem')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='CustomerOrder.order_item_list', kind='relation', name='order_item_list')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          },
+          {
+            "comment": "Read related counts and sums without selecting item details",
+            "parameterCount": 7,
+            "purpose": "Show complete related populations with empty and genuine zero controls",
+            "resultCount": 3,
+            "sql": "SELECT customer_order, COUNT(id) AS large_quantity_count FROM order_item_data WHERE (((version >= ?) AND (quantity >= ?)) AND (customer_order IN (?, ?, ?, ?, ?))) GROUP BY customer_order",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Show complete related populations with empty and genuine zero controls', kind='purpose', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read related counts and sums without selecting item details', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment=\"count_order_items_with('large_quantity_count')\", kind='comment', name='OrderItem')",
+              "TraceNode(entity_type='', entity_id=None, comment='Count items with quantity at least three', kind='comment', name='OrderItem')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='CustomerOrder.order_item_list', kind='relation', name='order_item_list')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          },
+          {
+            "comment": "Read related counts and sums without selecting item details",
+            "parameterCount": 6,
+            "purpose": "Show complete related populations with empty and genuine zero controls",
+            "resultCount": 4,
+            "sql": "SELECT customer_order, SUM(line_total_minor) AS line_sum FROM order_item_data WHERE ((version >= ?) AND (customer_order IN (?, ?, ?, ?, ?))) GROUP BY customer_order",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Show complete related populations with empty and genuine zero controls', kind='purpose', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read related counts and sums without selecting item details', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment=\"sum_line_total_minor_of_order_items_as('line_sum')\", kind='comment', name='OrderItem')",
+              "TraceNode(entity_type='', entity_id=None, comment='Sum all persisted line amounts', kind='comment', name='OrderItem')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='CustomerOrder.order_item_list', kind='relation', name='order_item_list')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          },
+          {
+            "comment": "Read related counts and sums without selecting item details",
+            "parameterCount": 7,
+            "purpose": "Show complete related populations with empty and genuine zero controls",
+            "resultCount": 3,
+            "sql": "SELECT customer_order, SUM(line_total_minor) AS large_quantity_sum FROM order_item_data WHERE (((version >= ?) AND (quantity >= ?)) AND (customer_order IN (?, ?, ?, ?, ?))) GROUP BY customer_order",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Show complete related populations with empty and genuine zero controls', kind='purpose', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read related counts and sums without selecting item details', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment=\"sum_line_total_minor_of_order_items_as('large_quantity_sum')\", kind='comment', name='OrderItem')",
+              "TraceNode(entity_type='', entity_id=None, comment='Sum only quantity-qualified lines', kind='comment', name='OrderItem')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='CustomerOrder.order_item_list', kind='relation', name='order_item_list')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "phase": "grouped",
+      "status": "PASS",
+      "value": {
+        "currency": "USD",
+        "nativeRows": [
+          {
+            "amount": 7700,
+            "buyer_reference": "BUYER-A",
+            "orders": 2
+          },
+          {
+            "amount": 3850,
+            "buyer_reference": "BUYER-B",
+            "orders": 2
+          },
+          {
+            "amount": 0,
+            "buyer_reference": "BUYER-C",
+            "orders": 1
+          }
+        ],
+        "rows": [
+          {
+            "amount": 7700,
+            "buyer": "BUYER-A",
+            "orders": 2
+          },
+          {
+            "amount": 3850,
+            "buyer": "BUYER-B",
+            "orders": 2
+          },
+          {
+            "amount": 0,
+            "buyer": "BUYER-C",
+            "orders": 1
+          }
+        ],
+        "sql": [
+          {
+            "comment": "Group the USD fixture Orders by buyer before computing SUM and count",
+            "parameterCount": 2,
+            "purpose": "Summarize a declared currency population without mixing monetary units",
+            "resultCount": 3,
+            "sql": "SELECT buyer_reference, SUM(total_minor) AS amount, COUNT(id) AS orders FROM customer_order_data WHERE ((version >= ?) AND (currency_code = ?)) GROUP BY buyer_reference ORDER BY buyer_reference ASC LIMIT 10",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Summarize a declared currency population without mixing monetary units', kind='purpose', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='Group the USD fixture Orders by buyer before computing SUM and count', kind='comment', name='CustomerOrder')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "phase": "facets",
+      "status": "PASS",
+      "value": {
+        "controls": [
+          {
+            "buckets": [
+              {
+                "code": "DRAFT",
+                "id": 1001,
+                "name": "Draft",
+                "orders": 2,
+                "version": 1
+              }
+            ],
+            "buyer": "BUYER-A",
+            "includeAll": false,
+            "sql": [
+              {
+                "comment": "Read a one-Order page and its whole-population status Facet",
+                "parameterCount": 2,
+                "purpose": "Distinguish visible page size from Facet membership and zero candidates",
+                "resultCount": 1,
+                "sql": "SELECT COUNT(id) AS count FROM customer_order_data WHERE ((version >= ?) AND (buyer_reference = ?))",
+                "traceChain": [
+                  "TraceNode(entity_type='', entity_id=None, comment='Distinguish visible page size from Facet membership and zero candidates', kind='purpose', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Read a one-Order page and its whole-population status Facet', kind='comment', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='count()', kind='comment', name='CustomerOrder')"
+                ],
+                "tracePath": [
+                  "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                ]
+              },
+              {
+                "comment": "Read a one-Order page and its whole-population status Facet",
+                "parameterCount": 2,
+                "purpose": "Distinguish visible page size from Facet membership and zero candidates",
+                "resultCount": 1,
+                "sql": "SELECT id, version, order_number FROM customer_order_data WHERE ((version >= ?) AND (buyer_reference = ?)) ORDER BY id ASC LIMIT 1",
+                "traceChain": [
+                  "TraceNode(entity_type='', entity_id=None, comment='Distinguish visible page size from Facet membership and zero candidates', kind='purpose', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Read a one-Order page and its whole-population status Facet', kind='comment', name='CustomerOrder')"
+                ],
+                "tracePath": [
+                  "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                ]
+              },
+              {
+                "comment": "Read a one-Order page and its whole-population status Facet",
+                "parameterCount": 2,
+                "purpose": "Distinguish visible page size from Facet membership and zero candidates",
+                "resultCount": 1,
+                "sql": "SELECT order_status, COUNT(id) AS orders FROM customer_order_data WHERE ((version >= ?) AND (buyer_reference = ?)) GROUP BY order_status",
+                "traceChain": [
+                  "TraceNode(entity_type='', entity_id=None, comment='Distinguish visible page size from Facet membership and zero candidates', kind='purpose', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Read a one-Order page and its whole-population status Facet', kind='comment', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment=\"facet_by_order_status_as('statuses')\", kind='comment', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='aggregate order_status', kind='comment', name='CustomerOrder')"
+                ],
+                "tracePath": [
+                  "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                ]
+              },
+              {
+                "comment": "Read a one-Order page and its whole-population status Facet",
+                "parameterCount": 2,
+                "purpose": "Distinguish visible page size from Facet membership and zero candidates",
+                "resultCount": 1,
+                "sql": "SELECT id, version, name, code FROM order_status_data WHERE ((version >= ?) AND (id IN (?))) ORDER BY id ASC LIMIT 3",
+                "traceChain": [
+                  "TraceNode(entity_type='', entity_id=None, comment='Distinguish visible page size from Facet membership and zero candidates', kind='purpose', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Read a one-Order page and its whole-population status Facet', kind='comment', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment=\"facet_by_order_status_as('statuses')\", kind='comment', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Count outer Order membership for each status candidate', kind='comment', name='OrderStatus')"
+                ],
+                "tracePath": [
+                  "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='CustomerOrder.order_status', kind='relation', name='order_status')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                ]
+              }
+            ],
+            "total": 2,
+            "visibleOrderIds": [
+              1
+            ]
+          },
+          {
+            "buckets": [
+              {
+                "code": "DRAFT",
+                "id": 1001,
+                "name": "Draft",
+                "orders": 2,
+                "version": 1
+              },
+              {
+                "code": "CONFIRMED",
+                "id": 1002,
+                "name": "Confirmed",
+                "orders": 0,
+                "version": 1
+              },
+              {
+                "code": "CANCELLED",
+                "id": 1003,
+                "name": "Cancelled",
+                "orders": 0,
+                "version": 1
+              }
+            ],
+            "buyer": "BUYER-A",
+            "includeAll": true,
+            "sql": [
+              {
+                "comment": "Read a one-Order page and its whole-population status Facet",
+                "parameterCount": 2,
+                "purpose": "Distinguish visible page size from Facet membership and zero candidates",
+                "resultCount": 1,
+                "sql": "SELECT COUNT(id) AS count FROM customer_order_data WHERE ((version >= ?) AND (buyer_reference = ?))",
+                "traceChain": [
+                  "TraceNode(entity_type='', entity_id=None, comment='Distinguish visible page size from Facet membership and zero candidates', kind='purpose', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Read a one-Order page and its whole-population status Facet', kind='comment', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='count()', kind='comment', name='CustomerOrder')"
+                ],
+                "tracePath": [
+                  "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                ]
+              },
+              {
+                "comment": "Read a one-Order page and its whole-population status Facet",
+                "parameterCount": 2,
+                "purpose": "Distinguish visible page size from Facet membership and zero candidates",
+                "resultCount": 1,
+                "sql": "SELECT id, version, order_number FROM customer_order_data WHERE ((version >= ?) AND (buyer_reference = ?)) ORDER BY id ASC LIMIT 1",
+                "traceChain": [
+                  "TraceNode(entity_type='', entity_id=None, comment='Distinguish visible page size from Facet membership and zero candidates', kind='purpose', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Read a one-Order page and its whole-population status Facet', kind='comment', name='CustomerOrder')"
+                ],
+                "tracePath": [
+                  "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                ]
+              },
+              {
+                "comment": "Read a one-Order page and its whole-population status Facet",
+                "parameterCount": 2,
+                "purpose": "Distinguish visible page size from Facet membership and zero candidates",
+                "resultCount": 1,
+                "sql": "SELECT order_status, COUNT(id) AS orders FROM customer_order_data WHERE ((version >= ?) AND (buyer_reference = ?)) GROUP BY order_status",
+                "traceChain": [
+                  "TraceNode(entity_type='', entity_id=None, comment='Distinguish visible page size from Facet membership and zero candidates', kind='purpose', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Read a one-Order page and its whole-population status Facet', kind='comment', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment=\"facet_by_order_status_as('statuses')\", kind='comment', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='aggregate order_status', kind='comment', name='CustomerOrder')"
+                ],
+                "tracePath": [
+                  "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                ]
+              },
+              {
+                "comment": "Read a one-Order page and its whole-population status Facet",
+                "parameterCount": 1,
+                "purpose": "Distinguish visible page size from Facet membership and zero candidates",
+                "resultCount": 3,
+                "sql": "SELECT id, version, name, code FROM order_status_data WHERE (version >= ?) ORDER BY id ASC LIMIT 3",
+                "traceChain": [
+                  "TraceNode(entity_type='', entity_id=None, comment='Distinguish visible page size from Facet membership and zero candidates', kind='purpose', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Read a one-Order page and its whole-population status Facet', kind='comment', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment=\"facet_by_order_status_as('statuses')\", kind='comment', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Count outer Order membership for each status candidate', kind='comment', name='OrderStatus')"
+                ],
+                "tracePath": [
+                  "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='CustomerOrder.order_status', kind='relation', name='order_status')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                ]
+              }
+            ],
+            "total": 2,
+            "visibleOrderIds": [
+              1
+            ]
+          },
+          {
+            "buckets": [],
+            "buyer": "NO-SUCH-BUYER",
+            "includeAll": false,
+            "sql": [
+              {
+                "comment": "Read a one-Order page and its whole-population status Facet",
+                "parameterCount": 2,
+                "purpose": "Distinguish visible page size from Facet membership and zero candidates",
+                "resultCount": 1,
+                "sql": "SELECT COUNT(id) AS count FROM customer_order_data WHERE ((version >= ?) AND (buyer_reference = ?))",
+                "traceChain": [
+                  "TraceNode(entity_type='', entity_id=None, comment='Distinguish visible page size from Facet membership and zero candidates', kind='purpose', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Read a one-Order page and its whole-population status Facet', kind='comment', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='count()', kind='comment', name='CustomerOrder')"
+                ],
+                "tracePath": [
+                  "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                ]
+              },
+              {
+                "comment": "Read a one-Order page and its whole-population status Facet",
+                "parameterCount": 2,
+                "purpose": "Distinguish visible page size from Facet membership and zero candidates",
+                "resultCount": 0,
+                "sql": "SELECT id, version, order_number FROM customer_order_data WHERE ((version >= ?) AND (buyer_reference = ?)) ORDER BY id ASC LIMIT 1",
+                "traceChain": [
+                  "TraceNode(entity_type='', entity_id=None, comment='Distinguish visible page size from Facet membership and zero candidates', kind='purpose', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Read a one-Order page and its whole-population status Facet', kind='comment', name='CustomerOrder')"
+                ],
+                "tracePath": [
+                  "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                ]
+              },
+              {
+                "comment": "Read a one-Order page and its whole-population status Facet",
+                "parameterCount": 2,
+                "purpose": "Distinguish visible page size from Facet membership and zero candidates",
+                "resultCount": 0,
+                "sql": "SELECT order_status, COUNT(id) AS orders FROM customer_order_data WHERE ((version >= ?) AND (buyer_reference = ?)) GROUP BY order_status",
+                "traceChain": [
+                  "TraceNode(entity_type='', entity_id=None, comment='Distinguish visible page size from Facet membership and zero candidates', kind='purpose', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Read a one-Order page and its whole-population status Facet', kind='comment', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment=\"facet_by_order_status_as('statuses')\", kind='comment', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='aggregate order_status', kind='comment', name='CustomerOrder')"
+                ],
+                "tracePath": [
+                  "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                ]
+              },
+              {
+                "comment": "Read a one-Order page and its whole-population status Facet",
+                "parameterCount": 2,
+                "purpose": "Distinguish visible page size from Facet membership and zero candidates",
+                "resultCount": 0,
+                "sql": "SELECT id, version, name, code FROM order_status_data WHERE ((version >= ?) AND ?) ORDER BY id ASC LIMIT 3",
+                "traceChain": [
+                  "TraceNode(entity_type='', entity_id=None, comment='Distinguish visible page size from Facet membership and zero candidates', kind='purpose', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Read a one-Order page and its whole-population status Facet', kind='comment', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment=\"facet_by_order_status_as('statuses')\", kind='comment', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Count outer Order membership for each status candidate', kind='comment', name='OrderStatus')"
+                ],
+                "tracePath": [
+                  "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='CustomerOrder.order_status', kind='relation', name='order_status')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                ]
+              }
+            ],
+            "total": 0,
+            "visibleOrderIds": []
+          },
+          {
+            "buckets": [
+              {
+                "code": "DRAFT",
+                "id": 1001,
+                "name": "Draft",
+                "orders": 0,
+                "version": 1
+              },
+              {
+                "code": "CONFIRMED",
+                "id": 1002,
+                "name": "Confirmed",
+                "orders": 0,
+                "version": 1
+              },
+              {
+                "code": "CANCELLED",
+                "id": 1003,
+                "name": "Cancelled",
+                "orders": 0,
+                "version": 1
+              }
+            ],
+            "buyer": "NO-SUCH-BUYER",
+            "includeAll": true,
+            "sql": [
+              {
+                "comment": "Read a one-Order page and its whole-population status Facet",
+                "parameterCount": 2,
+                "purpose": "Distinguish visible page size from Facet membership and zero candidates",
+                "resultCount": 1,
+                "sql": "SELECT COUNT(id) AS count FROM customer_order_data WHERE ((version >= ?) AND (buyer_reference = ?))",
+                "traceChain": [
+                  "TraceNode(entity_type='', entity_id=None, comment='Distinguish visible page size from Facet membership and zero candidates', kind='purpose', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Read a one-Order page and its whole-population status Facet', kind='comment', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='count()', kind='comment', name='CustomerOrder')"
+                ],
+                "tracePath": [
+                  "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                ]
+              },
+              {
+                "comment": "Read a one-Order page and its whole-population status Facet",
+                "parameterCount": 2,
+                "purpose": "Distinguish visible page size from Facet membership and zero candidates",
+                "resultCount": 0,
+                "sql": "SELECT id, version, order_number FROM customer_order_data WHERE ((version >= ?) AND (buyer_reference = ?)) ORDER BY id ASC LIMIT 1",
+                "traceChain": [
+                  "TraceNode(entity_type='', entity_id=None, comment='Distinguish visible page size from Facet membership and zero candidates', kind='purpose', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Read a one-Order page and its whole-population status Facet', kind='comment', name='CustomerOrder')"
+                ],
+                "tracePath": [
+                  "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                ]
+              },
+              {
+                "comment": "Read a one-Order page and its whole-population status Facet",
+                "parameterCount": 2,
+                "purpose": "Distinguish visible page size from Facet membership and zero candidates",
+                "resultCount": 0,
+                "sql": "SELECT order_status, COUNT(id) AS orders FROM customer_order_data WHERE ((version >= ?) AND (buyer_reference = ?)) GROUP BY order_status",
+                "traceChain": [
+                  "TraceNode(entity_type='', entity_id=None, comment='Distinguish visible page size from Facet membership and zero candidates', kind='purpose', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Read a one-Order page and its whole-population status Facet', kind='comment', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment=\"facet_by_order_status_as('statuses')\", kind='comment', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='aggregate order_status', kind='comment', name='CustomerOrder')"
+                ],
+                "tracePath": [
+                  "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                ]
+              },
+              {
+                "comment": "Read a one-Order page and its whole-population status Facet",
+                "parameterCount": 1,
+                "purpose": "Distinguish visible page size from Facet membership and zero candidates",
+                "resultCount": 3,
+                "sql": "SELECT id, version, name, code FROM order_status_data WHERE (version >= ?) ORDER BY id ASC LIMIT 3",
+                "traceChain": [
+                  "TraceNode(entity_type='', entity_id=None, comment='Distinguish visible page size from Facet membership and zero candidates', kind='purpose', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Read a one-Order page and its whole-population status Facet', kind='comment', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment=\"facet_by_order_status_as('statuses')\", kind='comment', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Count outer Order membership for each status candidate', kind='comment', name='OrderStatus')"
+                ],
+                "tracePath": [
+                  "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='CustomerOrder.order_status', kind='relation', name='order_status')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                ]
+              }
+            ],
+            "total": 0,
+            "visibleOrderIds": []
+          }
+        ]
+      }
+    },
+    {
+      "phase": "deep-restart",
+      "status": "PASS",
+      "value": {
+        "orders": [
+          {
+            "id": 1,
+            "items": [
+              {
+                "amount": 2500,
+                "id": 1,
+                "quantity": 2,
+                "sku": "SKU-NOTEBOOK"
+              },
+              {
+                "amount": 1350,
+                "id": 2,
+                "quantity": 3,
+                "sku": "SKU-PEN"
+              }
+            ],
+            "number": "ORD-2026-1001",
+            "total": 3850
+          },
+          {
+            "id": 2,
+            "items": [
+              {
+                "amount": 2500,
+                "id": 3,
+                "quantity": 2,
+                "sku": "SKU-NOTEBOOK"
+              },
+              {
+                "amount": 1350,
+                "id": 4,
+                "quantity": 3,
+                "sku": "SKU-PEN"
+              }
+            ],
+            "number": "ORD-2026-1002",
+            "total": 3850
+          },
+          {
+            "id": 3,
+            "items": [
+              {
+                "amount": 2500,
+                "id": 5,
+                "quantity": 2,
+                "sku": "SKU-NOTEBOOK"
+              },
+              {
+                "amount": 1350,
+                "id": 6,
+                "quantity": 3,
+                "sku": "SKU-PEN"
+              }
+            ],
+            "number": "ORD-2026-1003",
+            "total": 3850
+          },
+          {
+            "id": 4,
+            "items": [],
+            "number": "ORD-2026-1004",
+            "total": 0
+          },
+          {
+            "id": 5,
+            "items": [
+              {
+                "amount": 0,
+                "id": 7,
+                "quantity": 1,
+                "sku": "SKU-ZERO"
+              }
+            ],
+            "number": "ORD-2026-1005",
+            "total": 0
+          }
+        ],
+        "platform": "Example Order Platform",
+        "sql": [
+          {
+            "comment": "Read Commerce Platform with two explicitly selected relation levels",
+            "parameterCount": 2,
+            "purpose": "Render the small Order graph without guessed or implicit relation loads",
+            "resultCount": 1,
+            "sql": "SELECT id, version, name FROM commerce_platform_data WHERE ((version >= ?) AND (id = ?)) LIMIT 1",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Render the small Order graph without guessed or implicit relation loads', kind='purpose', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read Commerce Platform with two explicitly selected relation levels', kind='comment', name='CommercePlatform')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          },
+          {
+            "comment": "Read Commerce Platform with two explicitly selected relation levels",
+            "parameterCount": 2,
+            "purpose": "Render the small Order graph without guessed or implicit relation loads",
+            "resultCount": 5,
+            "sql": "SELECT id, version, order_number, total_minor, commerce_platform FROM customer_order_data WHERE ((version >= ?) AND (commerce_platform = ?)) ORDER BY id ASC LIMIT 6",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Render the small Order graph without guessed or implicit relation loads', kind='purpose', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read Commerce Platform with two explicitly selected relation levels', kind='comment', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='select_customer_order_list_with(...)', kind='comment', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='Load the bounded Orders under the installation root', kind='comment', name='CustomerOrder')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='CommercePlatform.customer_order_list', kind='relation', name='customer_order_list')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          },
+          {
+            "comment": "Read Commerce Platform with two explicitly selected relation levels",
+            "parameterCount": 2,
+            "purpose": "Render the small Order graph without guessed or implicit relation loads",
+            "resultCount": 2,
+            "sql": "SELECT id, version, sku_code, quantity, line_total_minor, customer_order FROM order_item_data WHERE ((version >= ?) AND (customer_order = ?)) ORDER BY line_total_minor DESC, id ASC LIMIT 3",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Render the small Order graph without guessed or implicit relation loads', kind='purpose', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read Commerce Platform with two explicitly selected relation levels', kind='comment', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='select_customer_order_list_with(...)', kind='comment', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='Load the bounded Orders under the installation root', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='select_order_item_list_with(...)', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='Select bounded Order items by amount with an identity tie-breaker', kind='comment', name='OrderItem')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='CommercePlatform.customer_order_list', kind='relation', name='customer_order_list')",
+              "TraceNode(entity_type='', entity_id=None, comment='CustomerOrder.order_item_list', kind='relation', name='order_item_list')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          },
+          {
+            "comment": "Read Commerce Platform with two explicitly selected relation levels",
+            "parameterCount": 2,
+            "purpose": "Render the small Order graph without guessed or implicit relation loads",
+            "resultCount": 2,
+            "sql": "SELECT id, version, sku_code, quantity, line_total_minor, customer_order FROM order_item_data WHERE ((version >= ?) AND (customer_order = ?)) ORDER BY line_total_minor DESC, id ASC LIMIT 3",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Render the small Order graph without guessed or implicit relation loads', kind='purpose', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read Commerce Platform with two explicitly selected relation levels', kind='comment', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='select_customer_order_list_with(...)', kind='comment', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='Load the bounded Orders under the installation root', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='select_order_item_list_with(...)', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='Select bounded Order items by amount with an identity tie-breaker', kind='comment', name='OrderItem')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='CommercePlatform.customer_order_list', kind='relation', name='customer_order_list')",
+              "TraceNode(entity_type='', entity_id=None, comment='CustomerOrder.order_item_list', kind='relation', name='order_item_list')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          },
+          {
+            "comment": "Read Commerce Platform with two explicitly selected relation levels",
+            "parameterCount": 2,
+            "purpose": "Render the small Order graph without guessed or implicit relation loads",
+            "resultCount": 2,
+            "sql": "SELECT id, version, sku_code, quantity, line_total_minor, customer_order FROM order_item_data WHERE ((version >= ?) AND (customer_order = ?)) ORDER BY line_total_minor DESC, id ASC LIMIT 3",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Render the small Order graph without guessed or implicit relation loads', kind='purpose', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read Commerce Platform with two explicitly selected relation levels', kind='comment', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='select_customer_order_list_with(...)', kind='comment', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='Load the bounded Orders under the installation root', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='select_order_item_list_with(...)', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='Select bounded Order items by amount with an identity tie-breaker', kind='comment', name='OrderItem')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='CommercePlatform.customer_order_list', kind='relation', name='customer_order_list')",
+              "TraceNode(entity_type='', entity_id=None, comment='CustomerOrder.order_item_list', kind='relation', name='order_item_list')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          },
+          {
+            "comment": "Read Commerce Platform with two explicitly selected relation levels",
+            "parameterCount": 2,
+            "purpose": "Render the small Order graph without guessed or implicit relation loads",
+            "resultCount": 0,
+            "sql": "SELECT id, version, sku_code, quantity, line_total_minor, customer_order FROM order_item_data WHERE ((version >= ?) AND (customer_order = ?)) ORDER BY line_total_minor DESC, id ASC LIMIT 3",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Render the small Order graph without guessed or implicit relation loads', kind='purpose', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read Commerce Platform with two explicitly selected relation levels', kind='comment', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='select_customer_order_list_with(...)', kind='comment', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='Load the bounded Orders under the installation root', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='select_order_item_list_with(...)', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='Select bounded Order items by amount with an identity tie-breaker', kind='comment', name='OrderItem')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='CommercePlatform.customer_order_list', kind='relation', name='customer_order_list')",
+              "TraceNode(entity_type='', entity_id=None, comment='CustomerOrder.order_item_list', kind='relation', name='order_item_list')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          },
+          {
+            "comment": "Read Commerce Platform with two explicitly selected relation levels",
+            "parameterCount": 2,
+            "purpose": "Render the small Order graph without guessed or implicit relation loads",
+            "resultCount": 1,
+            "sql": "SELECT id, version, sku_code, quantity, line_total_minor, customer_order FROM order_item_data WHERE ((version >= ?) AND (customer_order = ?)) ORDER BY line_total_minor DESC, id ASC LIMIT 3",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Render the small Order graph without guessed or implicit relation loads', kind='purpose', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read Commerce Platform with two explicitly selected relation levels', kind='comment', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='select_customer_order_list_with(...)', kind='comment', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='Load the bounded Orders under the installation root', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='select_order_item_list_with(...)', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='Select bounded Order items by amount with an identity tie-breaker', kind='comment', name='OrderItem')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CommercePlatform')",
+              "TraceNode(entity_type='', entity_id=None, comment='CommercePlatform.customer_order_list', kind='relation', name='customer_order_list')",
+              "TraceNode(entity_type='', entity_id=None, comment='CustomerOrder.order_item_list', kind='relation', name='order_item_list')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          }
+        ],
+        "traversalAdditionalSql": 0
+      }
+    }
+  ],
+  "query_guards": [
+    {
+      "case": "blank-comment",
+      "diagnostic": "REQUEST_COMMENT_REQUIRED: query request requires non-blank comment; supply comment at the request entry point",
+      "selects": 0,
+      "type": "RequestIntentError"
+    },
+    {
+      "case": "blank-purpose",
+      "diagnostic": "QUERY_PURPOSE_REQUIRED: query request requires non-blank purpose; supply purpose at the request entry point",
+      "selects": 0,
+      "type": "RequestIntentError"
+    },
+    {
+      "case": "premature-execute",
+      "diagnostic": "'CustomerOrderRequest' object has no attribute 'execute_for_list'",
+      "selects": 0,
+      "type": "AttributeError"
+    },
+    {
+      "case": "extra-execution-argument",
+      "diagnostic": "ExecutableCustomerOrderRequest.execute_for_list() takes 2 positional arguments but 3 were given",
+      "selects": 0,
+      "type": "TypeError"
+    }
+  ],
+  "native_processes": 9,
+  "negative_oracle": {
+    "status": "PASS",
+    "diagnostic": "Item quantity",
+    "database_sha256": "6c0a0df93ea4970ebfe7bf276380beb9c397c4320da30d83ab7c266c00be190d"
+  },
+  "independent_snapshot": {
+    "roots": [
+      {
+        "id": 1,
+        "name": "Example Order Platform",
+        "create_time": 1796835196857,
+        "update_time": 1796835196857,
+        "version": 1
+      }
+    ],
+    "statuses": [
+      {
+        "commerce_platform": 1,
+        "id": 1001,
+        "name": "Draft",
+        "code": "DRAFT",
+        "display_order": "1",
+        "color": "#9CA3AF",
+        "progress": "0",
+        "version": 1
+      },
+      {
+        "commerce_platform": 1,
+        "id": 1002,
+        "name": "Confirmed",
+        "code": "CONFIRMED",
+        "display_order": "2",
+        "color": "#398DE8",
+        "progress": "100",
+        "version": 1
+      },
+      {
+        "commerce_platform": 1,
+        "id": 1003,
+        "name": "Cancelled",
+        "code": "CANCELLED",
+        "display_order": "3",
+        "color": "#DC2626",
+        "progress": "0",
+        "version": 1
+      }
+    ],
+    "orders": [
+      {
+        "id": 1,
+        "commerce_platform": 1,
+        "order_status": 1001,
+        "order_number": "ORD-2026-1001",
+        "buyer_reference": "BUYER-A",
+        "currency_code": "USD",
+        "total_minor": 3850,
+        "order_note": "Leave at reception",
+        "create_time": 1796835196970,
+        "update_time": 1796835196970,
+        "version": 1
+      },
+      {
+        "id": 2,
+        "commerce_platform": 1,
+        "order_status": 1001,
+        "order_number": "ORD-2026-1002",
+        "buyer_reference": "BUYER-A",
+        "currency_code": "USD",
+        "total_minor": 3850,
+        "order_note": null,
+        "create_time": 1796835197007,
+        "update_time": 1796835197007,
+        "version": 1
+      },
+      {
+        "id": 3,
+        "commerce_platform": 1,
+        "order_status": 1001,
+        "order_number": "ORD-2026-1003",
+        "buyer_reference": "BUYER-B",
+        "currency_code": "USD",
+        "total_minor": 3850,
+        "order_note": "",
+        "create_time": 1796835197046,
+        "update_time": 1796835197046,
+        "version": 1
+      },
+      {
+        "id": 4,
+        "commerce_platform": 1,
+        "order_status": 1001,
+        "order_number": "ORD-2026-1004",
+        "buyer_reference": "BUYER-B",
+        "currency_code": "USD",
+        "total_minor": 0,
+        "order_note": null,
+        "create_time": 1796835197076,
+        "update_time": 1796835197076,
+        "version": 1
+      },
+      {
+        "id": 5,
+        "commerce_platform": 1,
+        "order_status": 1001,
+        "order_number": "ORD-2026-1005",
+        "buyer_reference": "BUYER-C",
+        "currency_code": "USD",
+        "total_minor": 0,
+        "order_note": null,
+        "create_time": 1796835197095,
+        "update_time": 1796835197095,
+        "version": 1
+      }
+    ],
+    "items": [
+      {
+        "id": 1,
+        "customer_order": 1,
+        "sku_code": "SKU-NOTEBOOK",
+        "product_name": "Notebook",
+        "quantity": 2,
+        "unit_price_minor": 1250,
+        "line_total_minor": 2500,
+        "create_time": 1796835196970,
+        "update_time": 1796835196970,
+        "version": 1
+      },
+      {
+        "id": 2,
+        "customer_order": 1,
+        "sku_code": "SKU-PEN",
+        "product_name": "Pen",
+        "quantity": 3,
+        "unit_price_minor": 450,
+        "line_total_minor": 1350,
+        "create_time": 1796835196970,
+        "update_time": 1796835196970,
+        "version": 1
+      },
+      {
+        "id": 3,
+        "customer_order": 2,
+        "sku_code": "SKU-NOTEBOOK",
+        "product_name": "Notebook",
+        "quantity": 2,
+        "unit_price_minor": 1250,
+        "line_total_minor": 2500,
+        "create_time": 1796835197007,
+        "update_time": 1796835197007,
+        "version": 1
+      },
+      {
+        "id": 4,
+        "customer_order": 2,
+        "sku_code": "SKU-PEN",
+        "product_name": "Pen",
+        "quantity": 3,
+        "unit_price_minor": 450,
+        "line_total_minor": 1350,
+        "create_time": 1796835197007,
+        "update_time": 1796835197007,
+        "version": 1
+      },
+      {
+        "id": 5,
+        "customer_order": 3,
+        "sku_code": "SKU-NOTEBOOK",
+        "product_name": "Notebook",
+        "quantity": 2,
+        "unit_price_minor": 1250,
+        "line_total_minor": 2500,
+        "create_time": 1796835197046,
+        "update_time": 1796835197046,
+        "version": 1
+      },
+      {
+        "id": 6,
+        "customer_order": 3,
+        "sku_code": "SKU-PEN",
+        "product_name": "Pen",
+        "quantity": 3,
+        "unit_price_minor": 450,
+        "line_total_minor": 1350,
+        "create_time": 1796835197046,
+        "update_time": 1796835197046,
+        "version": 1
+      },
+      {
+        "id": 7,
+        "customer_order": 5,
+        "sku_code": "SKU-ZERO",
+        "product_name": "Complimentary sample",
+        "quantity": 1,
+        "unit_price_minor": 0,
+        "line_total_minor": 0,
+        "create_time": 1796835197095,
+        "update_time": 1796835197095,
+        "version": 1
+      }
+    ]
+  },
+  "independent_grouped_rows": [
+    {
+      "buyer": "BUYER-A",
+      "amount": 7700,
+      "orders": 2
+    },
+    {
+      "buyer": "BUYER-B",
+      "amount": 3850,
+      "orders": 2
+    },
+    {
+      "buyer": "BUYER-C",
+      "amount": 0,
+      "orders": 1
+    }
+  ],
+  "database_sha256": "b17839f15c95d82e67f91992cec4ee6dbe8be8abe5ca023edb1bf2d804a6d3d0",
+  "generated_files_unchanged": 24,
+  "generated_files_changed": [],
+  "scratch_bytes_before_cleanup": 81354488,
+  "scratch_removed": true
+}

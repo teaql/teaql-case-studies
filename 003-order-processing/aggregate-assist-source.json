@@ -1,0 +1,14 @@
+{
+  "status": "source-rendered-candidate-not-deployed",
+  "producer_repository": "https://github.com/teaql/teaql-code-gen",
+  "producer_commit": "ec6031cf80a61659ab43ea6fc0dddbe8ab47359a",
+  "producer_base": "f8e3f23020e054a72c116a4d485223589afe69eb",
+  "template": "generator/src/main/resources/generator/python-assist-query/prompt.md.stg",
+  "rendered_customer_order_sha256": "70ad119bff94637bd4615515dd1dc89474ad14ec2c1479f018c3c8d98f94aaab",
+  "runtime": "Published PyPI teaql 0.7.0, no source override",
+  "runtime_wheel_sha256": "64dfa07435b5412ab1261a118af12b3f34c675660cf49298037230e4f4e9d3e5",
+  "public_generator": "20261203.115143 / f8e3f230",
+  "public_gap": "missing-assist-aggregate-2026-12-10.json",
+  "protocol": "Published SelectQuery.projection/group_by_items/aggregates; clear only auto/plain entity projection after configuring canonical group/aggregate methods, before purpose. Canonical group keys and aggregate aliases remain. No SDK source discovery or editing.",
+  "qualification": "Exact published SDK/runtime must execute the retained recipe; no public Assist deployment is claimed."
+}

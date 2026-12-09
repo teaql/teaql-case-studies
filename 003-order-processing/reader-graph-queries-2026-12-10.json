@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "scope": "Literal graph/analytics tutorial command; SAME final execution as primary receipt, not an extra counted acceptance run",
+  "command": "python3 verify_graph_queries.py --report .case-runs/python-graph-first.json",
+  "primary_receipt": "verification-2026-12-10.graph-queries.json",
+  "primary_receipt_sha256": "dd026f0961c26d2ac7528be2cacf0bdcfdcaf230f1352f1f350e2b8fda02ad38",
+  "executed_guide_sha256": "cb4b8c8f69cef40987e248fa66bc74a6ec255de37679972e4f12000ee12b8e63",
+  "runtime": {
+    "version": "0.7.0",
+    "direct_url": null
+  },
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "native_processes": 9,
+  "phases": [
+    "deep",
+    "top",
+    "n-plus-one",
+    "statistics",
+    "grouped",
+    "facets",
+    "deep-restart",
+    "query-guards"
+  ],
+  "query_guards": [
+    {
+      "case": "blank-comment",
+      "diagnostic": "REQUEST_COMMENT_REQUIRED: query request requires non-blank comment; supply comment at the request entry point",
+      "selects": 0,
+      "type": "RequestIntentError"
+    },
+    {
+      "case": "blank-purpose",
+      "diagnostic": "QUERY_PURPOSE_REQUIRED: query request requires non-blank purpose; supply purpose at the request entry point",
+      "selects": 0,
+      "type": "RequestIntentError"
+    },
+    {
+      "case": "premature-execute",
+      "diagnostic": "'CustomerOrderRequest' object has no attribute 'execute_for_list'",
+      "selects": 0,
+      "type": "AttributeError"
+    },
+    {
+      "case": "extra-execution-argument",
+      "diagnostic": "ExecutableCustomerOrderRequest.execute_for_list() takes 2 positional arguments but 3 were given",
+      "selects": 0,
+      "type": "TypeError"
+    }
+  ],
+  "model_source_sha256": "ef6c555b51e27de076892c6a88252d309342f8ef9090122f8cf0ef8a925dee5a",
+  "generated_files_unchanged": 24,
+  "scratch_removed": true,
+  "scratch_logical_bytes_removed": 81354488,
+  "database_sha256": "b17839f15c95d82e67f91992cec4ee6dbe8be8abe5ca023edb1bf2d804a6d3d0",
+  "negative_oracle": {
+    "status": "PASS",
+    "diagnostic": "Item quantity",
+    "database_sha256": "6c0a0df93ea4970ebfe7bf276380beb9c397c4320da30d83ab7c266c00be190d"
+  },
+  "aggregate_assist_delivery": "Source-rendered candidate ec6031cf, draft producer PR360; public f8e3f230 aggregate projection omission remains"
+}

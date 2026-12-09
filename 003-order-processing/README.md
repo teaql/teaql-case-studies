@@ -102,3 +102,31 @@ predicate-generation failure and verified source-candidate repair remain
 explicit in the [profile status](rust-recovery-status.md); no service or package
 was deployed. This replaces TF-037's earlier planned status with this exact
 public example, never with the rejected rollback video.
+
+
+## Read graphs and analytic populations
+
+[Read the graph and analytics tutorial](graph-queries.md) using the original
+model and a fresh five-Order/seven-item fixture. Six tasks cover Platform →
+Orders → items, explicit per-parent TopN, a measured application N+1 comparison,
+related COUNT/SUM without child loading, canonical grouped raw rows and four
+Facet controls. Nine native processes include new-process repeat and four
+query-entry rejections under optimized Python.
+
+The [primary receipt](verification-2026-12-10.graph-queries.json) and
+[literal tutorial record](reader-graph-queries-2026-12-10.json) identify the same
+final execution. All four domain tables remain unchanged after reads/rejections,
+a deliberately corrupted quantity fails the independent oracle, 24 generated
+files remain unchanged and the disposable consumer is removed. The related
+empty SUM is `None`, a genuine zero remains zero, and an unselected alias is
+not assumed to be a selected null.
+
+The runtime and generated SDK are published artifacts (Python 0.7.0/Linux/
+SQLite). Aggregate projection preparation uses a retained
+[source-rendered Assist candidate](aggregate-assist-customer-order.md), locked
+by [source identity](aggregate-assist-source.json); draft producer PR360 is
+undeployed. The current public Assist gap stays explicit. The
+[development failures](development-graph-queries-2026-12-10.json) retain the
+original default-probe assumption and native-shape failures with their source
+commits/SQL; no assertion was dropped. These tasks grant no retained-ID paging,
+TFP, production authorization, other-provider or other-runtime qualification.
