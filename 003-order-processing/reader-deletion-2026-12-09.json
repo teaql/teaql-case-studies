@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "scope": "Literal deletion.md command with fresh public consumer, optimized native processes and independent full-table before/after comparison",
+  "guide_sha256": "6d0a51833b5169417620ac4736e5329d2b9ca9798ade5c831a255424d14c23d0",
+  "command": "python3 verify_deletion.py --report .case-runs/deletion-first.json",
+  "observed_at": "2026-12-09T13:37:33.912332+00:00",
+  "runtime": {
+    "version": "0.7.0",
+    "direct_url": null
+  },
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "source_sha256": {
+    "order_app.py": "86b25ff22e05d942f81e4f3c444df0ee6d48b2e715bd5835b7f97098209721f2",
+    "check_database.py": "de79f76bc0ddb3518e0a37158447437a9597d07ae41d39489fa47ebc20621b62",
+    "verify.py": "a7d7be85e8daee1609003f48ed618de39d1bf2c8b9cbc3011b0bcae5579f7a80",
+    "fixture.json": "b0180ff77b66ad175309c4b02e18f4b84227ed624dd952b5edd0058eaf7ecf32",
+    "expectations.json": "178cbb90fe28f013c976dab49a4d180e13e9adea72693c25f5dd77ccf638e461",
+    "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df",
+    "order_deletion.py": "6791f9e7b8582e23e4ab5d933bbe821af0f0676173778258c1fe7cb3824c190b",
+    "verify_deletion.py": "1b70a0a6240e324b818c4308157817b68191cd173c0750ceda19e54304a06af4"
+  },
+  "generated_files_unchanged": 24,
+  "native_phases": [
+    "delete",
+    "restart"
+  ],
+  "tombstone": {
+    "id": 1,
+    "note": "Leave at reception",
+    "number": "ORD-2026-1001",
+    "version": -2
+  },
+  "scratch_removed": true,
+  "scratch_bytes_removed": 81226355
+}
