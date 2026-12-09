@@ -1,0 +1,559 @@
+{
+  "status": "FAIL",
+  "observed_at": "2026-12-09T13:56:33.193736+00:00",
+  "scope": "Public Rust 8.3.0 packages / Linux / SQLite root Order recovery; no Python recovery, child graph or inheritance qualification",
+  "commands": [
+    {
+      "step": "client",
+      "argv": [
+        "cargo-teaql",
+        "--version"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "6c3907288560e18263c4c3ecd19e193f622b41aa37492c666e3f21f5f0cbf7f2"
+    },
+    {
+      "step": "rustc",
+      "argv": [
+        "rustc",
+        "--version"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "4ad84f16acc2f3bdcfbc7b0788f1e74a4e649b962154a585b8f8d0b28eb0dd06"
+    },
+    {
+      "step": "cargo",
+      "argv": [
+        "cargo",
+        "--version"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "1aedaa9cce116919d39b1eb303a58865771582bc24fc259aa8e26cb212e0f59e"
+    },
+    {
+      "step": "deployed-components",
+      "argv": [
+        "cargo-teaql",
+        "version"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "8f9e41affb8e4df3381b5471363f7ca938dd8e0f1b08c30a25e55a45f2190394"
+    },
+    {
+      "step": "stamp-evaluate",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "310cc46597fb046f0a1c59a795cbf4257f03cdcced239c25c11ec0ff483280e0"
+    },
+    {
+      "step": "evaluate",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml",
+        "evaluate"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "db8253af177886a5cb19de24a392fb836afbfda7f4a435201a2cd61cf13a3e43"
+    },
+    {
+      "step": "stamp-generate-library",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9f7c0dee4d3993d76b5b7ddc11005cb44f0660a4ea8c845a08d42db59246edf7"
+    },
+    {
+      "step": "generate-library",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml",
+        "rust-lib-core",
+        "--output",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/rust-lib-core"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "94fecb9d02ee55beef2d479147be406f8b1cc06bde5bea5b851d9e221ac71571"
+    },
+    {
+      "step": "stamp-generate-workspace",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9f7c0dee4d3993d76b5b7ddc11005cb44f0660a4ea8c845a08d42db59246edf7"
+    },
+    {
+      "step": "generate-workspace",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml",
+        "rust-app-console",
+        "--output",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/rust-app-console"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "2f4bb9c9fa3848d590fbc4d5fa44245711b90fa5ceb6f293cdddbb5f7d604aac"
+    },
+    {
+      "step": "stamp-assist-ensure-schema",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9f7c0dee4d3993d76b5b7ddc11005cb44f0660a4ea8c845a08d42db59246edf7"
+    },
+    {
+      "step": "assist-ensure-schema",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml",
+        "rust-assist-ensure-schema"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "7a804e0fa98c6d916462a0dbf95b2edd63d9c4c0c536501ba892af97688af5b8"
+    },
+    {
+      "step": "stamp-assist-runtime-custom-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9f7c0dee4d3993d76b5b7ddc11005cb44f0660a4ea8c845a08d42db59246edf7"
+    },
+    {
+      "step": "assist-runtime-custom-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml",
+        "rust-assist-runtime-custom/customer_order"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "f3d7cfebc3661ddf58402093340b39cb8c22c267fc13b6f9778bf0f7afc78915"
+    },
+    {
+      "step": "stamp-assist-write-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9f7c0dee4d3993d76b5b7ddc11005cb44f0660a4ea8c845a08d42db59246edf7"
+    },
+    {
+      "step": "assist-write-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml",
+        "rust-assist-write/customer_order"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "789afc29423238504aa8214fe4f5602ec298d533b6135c5a8cd01a34fa57369f"
+    },
+    {
+      "step": "stamp-assist-query-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9f7c0dee4d3993d76b5b7ddc11005cb44f0660a4ea8c845a08d42db59246edf7"
+    },
+    {
+      "step": "assist-query-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml",
+        "rust-assist-query/customer_order"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dfa38a9bf0c9f85813d81f175d843eb4fdb9ace8193b9e02373443dbbd36a917"
+    },
+    {
+      "step": "stamp-assist-expression-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9f7c0dee4d3993d76b5b7ddc11005cb44f0660a4ea8c845a08d42db59246edf7"
+    },
+    {
+      "step": "assist-expression-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml",
+        "rust-assist-expression/customer_order"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "c45b7c45044374fa72a827b42ca61a5d99186ef7fb4a73e7061ad40f24d037e0"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-id",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9f7c0dee4d3993d76b5b7ddc11005cb44f0660a4ea8c845a08d42db59246edf7"
+    },
+    {
+      "step": "assist-query-customer_order-id",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml",
+        "rust-assist-query/customer_order.id"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "252dab4ac1f753dc91e8fd1f5731e9c766881337dc36d0ad33a94c6bc2c586ef"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-version",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9f7c0dee4d3993d76b5b7ddc11005cb44f0660a4ea8c845a08d42db59246edf7"
+    },
+    {
+      "step": "assist-query-customer_order-version",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml",
+        "rust-assist-query/customer_order.version"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9a9eb7611c64ea6b85936a48d5e34fe199a831d9af033de597154460465ff7cd"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-order_number",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9f7c0dee4d3993d76b5b7ddc11005cb44f0660a4ea8c845a08d42db59246edf7"
+    },
+    {
+      "step": "assist-query-customer_order-order_number",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml",
+        "rust-assist-query/customer_order.order_number"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "185910a42ea08e233d3e01fd29151a2c38c9dcac832f20e239c323769b2ba836"
+    },
+    {
+      "step": "stamp-assist-query-commerce_platform",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9f7c0dee4d3993d76b5b7ddc11005cb44f0660a4ea8c845a08d42db59246edf7"
+    },
+    {
+      "step": "assist-query-commerce_platform",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml",
+        "rust-assist-query/commerce_platform"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "74d81e5b21563b2335db953f526eea9732b4c950a09caf82f0f4dea8bdfa8bca"
+    },
+    {
+      "step": "stamp-assist-expression-commerce_platform",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9f7c0dee4d3993d76b5b7ddc11005cb44f0660a4ea8c845a08d42db59246edf7"
+    },
+    {
+      "step": "assist-expression-commerce_platform",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml",
+        "rust-assist-expression/commerce_platform"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "a8d01f9ae9913f7f976252fedca51c8d7478f50de8ab5c76577f2ab4bdd6bd9b"
+    },
+    {
+      "step": "stamp-assist-query-commerce_platform-id",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9f7c0dee4d3993d76b5b7ddc11005cb44f0660a4ea8c845a08d42db59246edf7"
+    },
+    {
+      "step": "assist-query-commerce_platform-id",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml",
+        "rust-assist-query/commerce_platform.id"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "dfc86942e7f056813560acb42c21a636f873f7bb09ebd3f269c4092dff657866"
+    },
+    {
+      "step": "stamp-assist-debug-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9f7c0dee4d3993d76b5b7ddc11005cb44f0660a4ea8c845a08d42db59246edf7"
+    },
+    {
+      "step": "assist-debug-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/model.xml",
+        "rust-assist-debug/customer_order"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "5100bbfd74db7b7d07cafba3cdf52e7b6194cc25c74e71ff4f52c558bb49ca89"
+    },
+    {
+      "step": "resolve-lock",
+      "argv": [
+        "cargo",
+        "generate-lockfile",
+        "--manifest-path",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/rust-app-console/Cargo.toml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "6372f85ed0d29c9301af01092c3e8aa46c5561cd958beebdfbe1108c6570c0bc"
+    },
+    {
+      "step": "cargo-metadata",
+      "argv": [
+        "cargo",
+        "metadata",
+        "--format-version",
+        "1",
+        "--locked",
+        "--manifest-path",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/rust-app-console/Cargo.toml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "fb3cd88469ea149b5217c622598b20050c301694826738048448995da637eeb8"
+    },
+    {
+      "step": "build",
+      "argv": [
+        "cargo",
+        "build",
+        "--locked",
+        "--manifest-path",
+        "/tmp/teaql-order-rust-recovery-7e4r1mcb/rust-app-console/Cargo.toml",
+        "--jobs",
+        "2"
+      ],
+      "exit_code": 101,
+      "timed_out": false,
+      "log_sha256": "eaeb58f3e31593c9995ccb0fc43fefedd1562451d98c399ffddffc0d7d1a5475"
+    }
+  ],
+  "source_sha256": {
+    "order_recovery.rs": "fb59a020e4808360f9b7b83fc8d1de9359c696697d8217ebb9a11093fa728c63",
+    "rust-recovery.Cargo.toml": "b89724f7e07bd4b1168d0dbc5cdc3baf6e1bd6ce0476418a59779a9a4bd93098",
+    "verify_rust_recovery.py": "27d1d293fd9333833f84d12737cf33caafc0a809498b01a5b80d1fbf8603d222",
+    "verify.py": "a7d7be85e8daee1609003f48ed618de39d1bf2c8b9cbc3011b0bcae5579f7a80",
+    "verify_deletion.py": "1b70a0a6240e324b818c4308157817b68191cd173c0750ceda19e54304a06af4",
+    "check_database.py": "de79f76bc0ddb3518e0a37158447437a9597d07ae41d39489fa47ebc20621b62"
+  },
+  "model_source_sha256": "ef6c555b51e27de076892c6a88252d309342f8ef9090122f8cf0ef8a925dee5a",
+  "dependency_lock_mode": "initial-resolution-development",
+  "target_directory": "/home/philip/workspace/align-teaql-cpp/.alignment/cache/video-rust-order-8.3.0-debug0",
+  "rustc": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+  "cargo": "cargo 1.97.1 (c980f4866 2026-06-30)",
+  "deployed_components": "using https://api.teaql.io/latest/version\n\n# TeaQL Component Versions\n\n| Component | Version |\n| --- | --- |\n| **Generator Server** | `20261203.115143` |\n| **teaql-java** | `6.4.0` |\n| **teaql-rs** | `8.3.0` |\n| **teaql-golang** | `v0.7.0` |\n| **teaql-python** | `0.7.0` |\n| **teaql-dotnet** | `0.7.0` |\n| **teaql-ts** | `0.7.0` |\n\n| **teaql-swift** | `0.7.0` |\n\n### Recent Server Commits\n\n```text\nf8e3f230 [2026-12-03 11:51:33] Merge pull request #357 from teaql/codex/cpp-assist-example-style\ne28347a0 [2026-12-03 11:48:31] Align C++ Assist examples with application workflows\ncfc4b187 [2026-12-03 07:15:31] Merge pull request #356 from teaql/codex/align-assist-preview-actions\n2d1f6def [2026-12-03 07:12:51] Align Assist preview rows by action\n3f9f6550 [2026-12-03 07:07:38] Merge pull request #355 from teaql/codex/cpp-assist-before-validation\n```\n\n",
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "generated_instructions": {
+    "AGENTS.md": "<!-- DISCARD_BLOCK: phase_modeling -->\n\n# TeaQL Rust Agent Instructions\n\n## TeaQL workspace rules\n\n- Work in application-owned files. Keep the generated domain library read-only.\n- Discover API names and signatures through model-aware Assist only.\n  Do not read or search generated library source for API discovery. Use the\n  original evaluated KSML file or directory and its exact entity and field names.\n- Ask for the current entity and action first. Request field-level query help\n  only for the fields you use. If Assist lacks the operation, report\n  `MISSING_ASSIST` with the entity, action, and relevant field or diagnostic.\n\n```text\ncargo teaql --input [model] rust-assist-[action]/[entity]\ncargo teaql --input [model] rust-assist-query/[entity].[field]\ncargo teaql --input [model] rust-assist-write/[entity]\n```\n\nReplace the bracketed values with the actual model path, action, entity, and\nfield. Actions include `query`, `list-page`, `write`, and `expression`.\nUse `write` for creation, updates, and soft deletion. Validate API usage by\ncompiling and testing the application.\n\n- Use the trusted `UserContext` as the only runtime argument for generated query\n  execution and saves. Resolve tenant, actor, authorization, and provider\n  resources from trusted application setup.\n- Keep queries bounded and provide a non-empty purpose and comment. Supply a\n  non-empty audit reason for writes through the API shown by Assist.\n\n> [!WARNING]\n> **IGNORE GENERIC ORM EXPERIENCE**\n>\n> Do **not** use pre-trained habits from data-access frameworks, ORMs, or database integration libraries.\n>\n> Do **not** use SeaORM, Diesel, SQLx, rbatis, or similar frameworks.\n>\n> Do **not** write raw SQL, DAOs, Repository implementations, or custom persistence layers.\n>\n> Do **not** guess TeaQL method names.\n\n## Model entities\n\n| entity-name | display-name |\n|-------------|--------------|\n| commerce_platform | Commerce Platform |\n| order_status | Order Status |\n| customer_order | Customer Order |\n| order_item | Order Item |\n\n\nCreate each application-owned source file once. After its first compile\nattempt, use the smallest localized patch for each exact diagnostic and\npreserve unrelated compiling code. Do not rewrite a complete file as a repair\nstrategy. Before replacing more than 25% of an existing application file, stop\nand report `LARGE_REWRITE_REQUEST` with the file, diagnostic, reason, and\nestimated scope. Initial creation and model-driven regeneration are exempt.\n\n## Application entry and context\n\nStart in `src/main.rs`. With a configured provider, use the context from\n`service_runtime_from_env()`. For module-only setups, build the context from\n`module_with_behaviors_and_checkers().into_context()`.\n\n## Additional References\n\nRead these only when the task requires them:\n\n* **`RUNTIME_CUSTOM_GUIDE.md`**\n  Runtime setup, framework APIs (UserContext, SmartList, WebResponse, etc.), and debugging.\n\n* **`TOOL_API_GUIDE.md`**\n  Built-in tool integrations (HTTP client, etc.).\n\n## Optional standard telemetry\n\nSee [STANDARD_TELEMETRY.md](STANDARD_TELEMETRY.md) for the selected runtime's optional module, trusted activation variables and safe startup diagnostics.\n",
+    "README.md": "\n#  Service Workspace\n\nGenerated by TeaQL.\n\n## Quick Start\n\n```bash\n# 1. Read AGENTS.md for API usage instructions\n\n# 2. Configure database URL\nexport ORDER_PROCESSING_SERVICE_CORE_DATABASE_URL=\"sqlite://data.db\"\n\n# 3. Run\ncargo run -- --init\n```\n\n## Documentation\n- [Agent Instructions](./AGENTS.md) \u2014 start here\n- [Runtime & Framework API](./RUNTIME_CUSTOM_GUIDE.md)\n- [Tool API](./TOOL_API_GUIDE.md)\n\n## Optional standard telemetry\n\nSee [STANDARD_TELEMETRY.md](STANDARD_TELEMETRY.md) for the selected runtime's optional module, trusted activation variables and safe startup diagnostics.\n",
+    "Cargo.toml": "\n# TEAQL WARNING: This project uses TeaQL. TeaQL was explicitly designed to PREVENT AI hallucinations and random guessing.\n# Do NOT apply traditional ORM logic here. You must strictly follow the generated API.\n[package]\nname = \"order-processing-service-core-workspace\"\nversion = \"0.1.0\"\nedition = \"2021\"\nrust-version = \"1.89\"\ndescription = \"Application workspace for the TeaQL domain crate order-processing-service-core\"\nlicense = \"MIT OR Apache-2.0\"\n\n[dependencies]\norder_processing_service_core = { package = \"order-processing-service-core\", path = \"../rust-lib-core/lib\" }\ntokio = { version = \"1\", features = [\"macros\", \"rt-multi-thread\"] }\nteaql-core = \"8.3.0\"\nchrono = \"0.4\""
+  },
+  "generated_library_cargo": "\n[package]\nname = \"order-processing-service-core\"\nversion = \"1.0.0\"\nedition = \"2021\"\nrust-version = \"1.89\"\ndescription = \"Generated TeaQL service crate for order-processing-service\"\nlicense = \"MIT OR Apache-2.0\"\n\n[dependencies]\nlog = \"0.4\"\nchrono = { version = \"0.4\", features = [\"serde\"] }\nrust_decimal = { version = \"1\", features = [\"serde\"] }\nserde = { version = \"1\", features = [\"derive\"] }\nserde_json = \"1\"\nasync-stream = \"0.3\"\nasync-trait = \"0.1\"\nfutures-util = \"0.3\"\nteaql-core = \"8.3.0\"\nteaql-macros = \"8.3.0\"\nteaql-runtime = \"8.3.0\"\nteaql-sql = \"8.3.0\"\nteaql-data-service = \"8.3.0\"\nteaql-provider-sqlite = \"8.3.0\"\nrusqlite = { version = \"0.41.1\", features = [\"bundled\", \"chrono\", \"column_decltype\"] }\ntokio = { version = \"1\", features = [\"macros\", \"rt-multi-thread\"] }\n",
+  "consumer_lock_sha256": "c6f82c28050cb964f81f90787512d4bb1258a5bba26b21e42caadd89078f38f0",
+  "runtime_packages": [
+    {
+      "name": "teaql-core",
+      "version": "8.3.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index"
+    },
+    {
+      "name": "teaql-data-service",
+      "version": "8.3.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index"
+    },
+    {
+      "name": "teaql-macros",
+      "version": "8.3.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index"
+    },
+    {
+      "name": "teaql-provider-sqlite",
+      "version": "8.3.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index"
+    },
+    {
+      "name": "teaql-runtime",
+      "version": "8.3.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index"
+    },
+    {
+      "name": "teaql-sql",
+      "version": "8.3.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index"
+    }
+  ],
+  "error": "build failed:\n   Compiling proc-macro2 v1.0.107\n   Compiling quote v1.0.47\n   Compiling unicode-ident v1.0.27\n   Compiling libc v0.2.191\n   Compiling version_check v0.9.5\n   Compiling cfg-if v1.0.5\n   Compiling generic-array v0.14.7\n   Compiling syn v3.0.10\n   Compiling typenum v1.20.1\n   Compiling serde_core v1.0.230\n   Compiling getrandom v0.2.17\n   Compiling rand_core v0.6.4\n   Compiling synstructure v0.14.0\n   Compiling stable_deref_trait v1.2.1\n   Compiling serde v1.0.230\n   Compiling zerofrom-derive v0.1.8\n   Compiling yoke-derive v0.8.4\n   Compiling serde_derive v1.0.230\n   Compiling zerofrom v0.1.8\n   Compiling yoke v0.8.4\n   Compiling crypto-common v0.1.7\n   Compiling zerovec-derive v0.11.7\n   Compiling autocfg v1.5.1\n   Compiling num-traits v0.2.19\n   Compiling zerovec v0.11.9\n   Compiling displaydoc v0.2.7\n   Compiling smallvec v1.16.6\n   Compiling subtle v2.6.1\n   Compiling tinystr v0.8.5\n   Compiling writeable v0.6.4\n   Compiling utf_types v1.0.0\n   Compiling litemap v0.8.3\n   Compiling utf8_iter v1.1.0\n   Compiling icu_locale_core v2.4.0\n   Compiling zerotrie v0.2.5\n   Compiling potential_utf v0.1.6\n   Compiling futures-core v0.3.34\n   Compiling icu_properties_data v2.4.0\n   Compiling zmij v1.0.23\n   Compiling icu_normalizer_data v2.4.0\n   Compiling icu_collections v2.4.0\n   Compiling icu_provider v2.4.0\n   Compiling cpufeatures v0.2.17\n   Compiling serde_json v1.0.157\n   Compiling iana-time-zone v0.1.65\n   Compiling pin-project-lite v0.2.19\n   Compiling rust_decimal v1.43.0\n   Compiling chrono v0.4.45\n   Compiling inout v0.1.4\n   Compiling block-buffer v0.10.4\n   Compiling arrayvec v0.7.9\n   Compiling itoa v1.0.19\n   Compiling find-msvc-tools v0.1.17\n   Compiling shlex v2.0.1\n   Compiling bytes v1.12.2\n   Compiling memchr v2.8.4\n   Compiling cc v1.13.0\n   Compiling digest v0.10.7\n   Compiling cipher v0.4.4\n   Compiling icu_normalizer v2.4.0\n   Compiling icu_properties v2.4.0\n   Compiling universal-hash v0.5.1\n   Compiling futures-macro v0.3.34\n   Compiling pkg-config v0.3.34\n   Compiling base64 v0.22.1\n   Compiling vcpkg v0.2.15\n   Compiling opaque-debug v0.3.1\n   Compiling futures-task v0.3.34\n   Compiling getrandom v0.4.4\n   Compiling slab v0.4.12\n   Compiling futures-util v0.3.34\n   Compiling libsqlite3-sys v0.39.1\n   Compiling polyval v0.6.2\n   Compiling teaql-core v8.3.0\n   Compiling idna_adapter v1.2.2\n   Compiling tokio-macros v2.7.2\n   Compiling syn v2.0.119\n   Compiling foldhash v0.2.0\n   Compiling percent-encoding v2.3.2\n   Compiling form_urlencoded v1.2.3\n   Compiling hashbrown v0.17.2\n   Compiling tokio v1.54.1\n   Compiling teaql-data-service v8.3.0\n   Compiling idna v1.1.0\n   Compiling ghash v0.5.1\n   Compiling aes v0.8.4\n   Compiling ctr v0.9.2\n   Compiling hmac v0.12.1\n   Compiling num-integer v0.1.47\n   Compiling aead v0.5.2\n   Compiling futures-sink v0.3.34\n   Compiling tokio-util v0.7.20\n   Compiling aes-gcm v0.10.3\n   Compiling num-bigint v0.4.8\n   Compiling hkdf v0.12.4\n   Compiling uuid v1.29.3\n   Compiling url v2.5.9\n   Compiling teaql-sql v8.3.0\n   Compiling async-stream-impl v0.3.6\n   Compiling hashlink v0.12.3\n   Compiling sha2 v0.10.9\n   Compiling async-trait v0.1.92\n   Compiling fallible-iterator v0.3.0\n   Compiling bitflags v2.13.2\n   Compiling fallible-streaming-iterator v0.1.9\n   Compiling teaql-runtime v8.3.0\n   Compiling rusqlite v0.41.1\n   Compiling async-stream v0.3.6\n   Compiling encoding_rs v0.8.35\n   Compiling teaql-macros v8.3.0\n   Compiling log v0.4.35\n   Compiling teaql-provider-sqlite v8.3.0\n   Compiling order-processing-service-core v1.0.0 (/tmp/teaql-order-rust-recovery-7e4r1mcb/rust-lib-core/lib)\nwarning: unused import: `EntityDescriptor`\n --> /tmp/teaql-order-rust-recovery-7e4r1mcb/rust-lib-core/lib/src/commerce_platform/request.rs:4:48\n  |\n4 | use teaql_core::{Aggregate, AggregateFunction, EntityDescriptor, Expr, SelectQuery, SmartList};\n  |                                                ^^^^^^^^^^^^^^^^\n  |\n  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default\n\nwarning: unused import: `EntityDescriptor`\n --> /tmp/teaql-order-rust-recovery-7e4r1mcb/rust-lib-core/lib/src/order_status/request.rs:4:48\n  |\n4 | use teaql_core::{Aggregate, AggregateFunction, EntityDescriptor, Expr, SelectQuery, SmartList};\n  |                                                ^^^^^^^^^^^^^^^^\n\nwarning: unused import: `EntityDescriptor`\n --> /tmp/teaql-order-rust-recovery-7e4r1mcb/rust-lib-core/lib/src/customer_order/request.rs:4:48\n  |\n4 | use teaql_core::{Aggregate, AggregateFunction, EntityDescriptor, Expr, SelectQuery, SmartList};\n  |                                                ^^^^^^^^^^^^^^^^\n\nwarning: unused import: `EntityDescriptor`\n --> /tmp/teaql-order-rust-recovery-7e4r1mcb/rust-lib-core/lib/src/order_item/request.rs:4:48\n  |\n4 | use teaql_core::{Aggregate, AggregateFunction, EntityDescriptor, Expr, SelectQuery, SmartList};\n  |                                                ^^^^^^^^^^^^^^^^\n\nerror[E0592]: duplicate definitions with name `with_progress_is_value_0`\n    --> /tmp/teaql-order-rust-recovery-7e4r1mcb/rust-lib-core/lib/src/order_status/request.rs:2694:5\n     |\n2672 |     pub fn with_progress_is_value_0(self) -> Self {\n     |     --------------------------------------------- other definition for `with_progress_is_value_0`\n...\n2694 |     pub fn with_progress_is_value_0(self) -> Self {\n     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ duplicate definitions for `with_progress_is_value_0`\n\nerror[E0592]: duplicate definitions with name `with_progress_is_not_value_0`\n    --> /tmp/teaql-order-rust-recovery-7e4r1mcb/rust-lib-core/lib/src/order_status/request.rs:2700:5\n     |\n2678 |     pub fn with_progress_is_not_value_0(self) -> Self {\n     |     ------------------------------------------------- other definition for `with_progress_is_not_value_0`\n...\n2700 |     pub fn with_progress_is_not_value_0(self) -> Self {\n     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ duplicate definitions for `with_progress_is_not_value_0`\n\nwarning: variable does not need to be mutable\n   --> /tmp/teaql-order-rust-recovery-7e4r1mcb/rust-lib-core/lib/src/request_support.rs:555:5\n    |\n555 |     mut selection: QuerySelection,\n    |     ----^^^^^^^^^\n    |     |\n    |     help: remove this `mut`\n    |\n    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default\n\nwarning: variable does not need to be mutable\n    --> /tmp/teaql-order-rust-recovery-7e4r1mcb/rust-lib-core/lib/src/order_status/request.rs:2780:44\n     |\n2780 |     pub fn group_by_commerce_platform_with(mut self, request: impl Into<QuerySelection>) -> Self {\n     |                                            ----^^^^\n     |                                            |\n     |                                            help: remove this `mut`\n\nwarning: variable does not need to be mutable\n    --> /tmp/teaql-order-rust-recovery-7e4r1mcb/rust-lib-core/lib/src/customer_order/request.rs:3054:44\n     |\n3054 |     pub fn group_by_commerce_platform_with(mut self, request: impl Into<QuerySelection>) -> Self {\n     |                                            ----^^^^\n     |                                            |\n     |                                            help: remove this `mut`\n\nwarning: variable does not need to be mutable\n    --> /tmp/teaql-order-rust-recovery-7e4r1mcb/rust-lib-core/lib/src/customer_order/request.rs:3243:39\n     |\n3243 |     pub fn group_by_order_status_with(mut self, request: impl Into<QuerySelection>) -> Self {\n     |                                       ----^^^^\n     |                                       |\n     |                                       help: remove this `mut`\n\nwarning: variable does not need to be mutable\n    --> /tmp/teaql-order-rust-recovery-7e4r1mcb/rust-lib-core/lib/src/order_item/request.rs:3057:41\n     |\n3057 |     pub fn group_by_customer_order_with(mut self, request: impl Into<QuerySelection>) -> Self {\n     |                                         ----^^^^\n     |                                         |\n     |                                         help: remove this `mut`\n\nFor more information about this error, try `rustc --explain E0592`.\nwarning: `order-processing-service-core` (lib) generated 9 warnings\nerror: could not compile `order-processing-service-core` (lib) due to 2 previous errors; 9 warnings emitted\n",
+  "scratch_removed": true,
+  "stable_target_retained_for_compatible_followups": "/home/philip/workspace/align-teaql-cpp/.alignment/cache/video-rust-order-8.3.0-debug0"
+}

@@ -1,0 +1,105 @@
+{
+  "status": "PASS",
+  "scope": "Literal record-recovery.md command; this is the same execution as the final primary receipt, not another counted run",
+  "command": "python3 verify_record_recovery.py --report .case-runs/record-recovery-first.json",
+  "guide_sha256": "13f8bdf62c96eb076f89c47577a05c063f96e3c21e94beb86bf93801f12b0dfb",
+  "primary_receipt_sha256": "0a0074b39ccb2861510feacb827e2eafbe7258e4befc0f04eb7e1e40818c980c",
+  "source_sha256": {
+    "record_recovery.rs": "8a83c24ccc54fbf5053856732753ff700cfd014399b96445dd762f192675181f",
+    "record-recovery.Cargo.toml": "abbdf1c36a145e8dc02d8ffb0f05dc1f22ab94713268f198628deefa68d52178",
+    "model-record-recovery.xml": "be92749ce79b23ad41f18441e83dd4a5f6200ae1f4db0bc2f20a621ca8a3546f",
+    "record-recovery-model-source.json": "8654c4d6d4cf3df1aad5ee0e28fdf4f03c326c9d2bb0d7b034a12ba39d4c4c88",
+    "public_rust_consumer.py": "c4199652fd3bd3a37af57059e968d33fb66dffec57a023a2e068fcaf99248bd0",
+    "verify_record_recovery.py": "d0ab707c3d18a03823e9e4e7b161b6411935fcbd09bcd8987dc3b0a2d2dc4ecf",
+    "verify.py": "a7d7be85e8daee1609003f48ed618de39d1bf2c8b9cbc3011b0bcae5579f7a80",
+    "check_database.py": "de79f76bc0ddb3518e0a37158447437a9597d07ae41d39489fa47ebc20621b62",
+    "record-recovery.Cargo.lock": "237101e7c7602274b5c7c9a7e5ee9627efcfe1a77504ae379e7ce69c1e830965"
+  },
+  "model_source_sha256": "be92749ce79b23ad41f18441e83dd4a5f6200ae1f4db0bc2f20a621ca8a3546f",
+  "profile_model": "model-record-recovery.xml",
+  "observed_at": "2026-12-09T14:36:08.134019+00:00",
+  "generated_files_unchanged": 23,
+  "cases": [
+    {
+      "phase": "seed",
+      "status": "PASS",
+      "value": {
+        "id": "1",
+        "note": "Retain this original Order",
+        "number": "ORD-RECOVERY-1001",
+        "totalMinor": 0,
+        "version": 1
+      }
+    },
+    {
+      "phase": "delete",
+      "status": "PASS",
+      "value": {
+        "id": "1",
+        "note": "Retain this original Order",
+        "number": "ORD-RECOVERY-1001",
+        "totalMinor": 0,
+        "version": -2
+      }
+    },
+    {
+      "phase": "mark-only",
+      "status": "PASS",
+      "value": {
+        "id": "1",
+        "note": "Retain this original Order",
+        "number": "ORD-RECOVERY-1001",
+        "totalMinor": 0,
+        "version": -2
+      }
+    },
+    {
+      "phase": "recover",
+      "status": "PASS",
+      "value": {
+        "committedRecoveryAudits": 1,
+        "liveAndMissingNotRecovered": true,
+        "recovered": {
+          "id": "1",
+          "note": "Recovered original Order",
+          "number": "ORD-RECOVERY-1001",
+          "totalMinor": 0,
+          "version": 3
+        },
+        "recoverySql": [
+          {
+            "affectedRows": 1,
+            "parameterCount": 5,
+            "sql": "UPDATE customer_order_data SET version = ?, order_note = ?, update_time = ? WHERE id = ? AND version = ?"
+          }
+        ],
+        "staleError": "optimistic lock conflict on CustomerOrder(U64(1))",
+        "staleSql": [
+          {
+            "affectedRows": 0,
+            "parameterCount": 4,
+            "sql": "UPDATE customer_order_data SET version = ?, update_time = ? WHERE id = ? AND version = ?"
+          }
+        ]
+      }
+    },
+    {
+      "phase": "restart",
+      "status": "PASS",
+      "value": {
+        "id": "1",
+        "note": "Recovered original Order",
+        "number": "ORD-RECOVERY-1001",
+        "totalMinor": 0,
+        "version": 3
+      }
+    }
+  ],
+  "scratch_removed": true,
+  "owned_package_cleanup": {
+    "status": "PASS",
+    "removed_logical_file_bytes": 85040691,
+    "runtime_dependency_cache_retained_logical_bytes": 321137492,
+    "shared_target_touched": false
+  }
+}

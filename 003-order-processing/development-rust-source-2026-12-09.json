@@ -1,0 +1,1271 @@
+{
+  "status": "PASS",
+  "observed_at": "2026-12-09T14:09:44.857343+00:00",
+  "scope": "Explicit source-generator candidate with public Rust 8.3.0 runtime packages / Linux / SQLite root Order recovery; public generator result remains separately FAIL",
+  "commands": [
+    {
+      "step": "client",
+      "argv": [
+        "cargo-teaql",
+        "--version"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "6c3907288560e18263c4c3ecd19e193f622b41aa37492c666e3f21f5f0cbf7f2"
+    },
+    {
+      "step": "rustc",
+      "argv": [
+        "rustc",
+        "--version"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "4ad84f16acc2f3bdcfbc7b0788f1e74a4e649b962154a585b8f8d0b28eb0dd06"
+    },
+    {
+      "step": "cargo",
+      "argv": [
+        "cargo",
+        "--version"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "1aedaa9cce116919d39b1eb303a58865771582bc24fc259aa8e26cb212e0f59e"
+    },
+    {
+      "step": "deployed-components",
+      "argv": [
+        "cargo-teaql",
+        "version"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "8f9e41affb8e4df3381b5471363f7ca938dd8e0f1b08c30a25e55a45f2190394"
+    },
+    {
+      "step": "stamp-evaluate",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "47fec72ccf7c2556e90fca640e2b347e835ea11a875ec52cf633701240353109"
+    },
+    {
+      "step": "evaluate",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml",
+        "evaluate"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "8ecfd83e54d69df1979e0f2c22c27532557c218144e100a0e1ab37a1e9dcd0fb"
+    },
+    {
+      "step": "generator-dirty",
+      "argv": [
+        "git",
+        "status",
+        "--porcelain"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "generator-commit",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "b8c5976a8468c76aa0bd2a846531fa9ff6ec22866d92a369d95b3d7b754eacda"
+    },
+    {
+      "step": "stamp-generate-workspace",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9b9a62a2371e0550f307ce1d797b9c971e541c6e3419d69599b8d50852458aa4"
+    },
+    {
+      "step": "generate-workspace",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml",
+        "rust-app-console",
+        "--output",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/rust-app-console"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "4999d8fd96ef544508dbc0944f11498ce8456089ca4327059fe22f2585e459e1"
+    },
+    {
+      "step": "stamp-source-generation",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9b9a62a2371e0550f307ce1d797b9c971e541c6e3419d69599b8d50852458aa4"
+    },
+    {
+      "step": "generate-library-source",
+      "argv": [
+        "mvn",
+        "-B",
+        "-pl",
+        "generator",
+        "-am",
+        "-Dtest=RustRepeatedCandidateGenerationTest",
+        "-Dsurefire.failIfNoSpecifiedTests=false",
+        "-Dexec.skip=true",
+        "-Dteaql.video.model=/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml",
+        "-Dteaql.video.library.dir=/tmp/teaql-order-rust-recovery-qb1efxyx/rust-lib-core",
+        "test"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "377e7fdfb0a2a58e1f9da1191836777d7fede425f9f5ae7a198b1980fb3673e8"
+    },
+    {
+      "step": "generator-dirty-after",
+      "argv": [
+        "git",
+        "status",
+        "--porcelain"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "stamp-assist-ensure-schema",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9b9a62a2371e0550f307ce1d797b9c971e541c6e3419d69599b8d50852458aa4"
+    },
+    {
+      "step": "assist-ensure-schema",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml",
+        "rust-assist-ensure-schema"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "31726f44f8ac95854a03a66d5ed0bf0fe5fc0f332ab29a8df800c0d82c508929"
+    },
+    {
+      "step": "stamp-assist-runtime-custom-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9b9a62a2371e0550f307ce1d797b9c971e541c6e3419d69599b8d50852458aa4"
+    },
+    {
+      "step": "assist-runtime-custom-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml",
+        "rust-assist-runtime-custom/customer_order"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "0606e66b8dc4305a7cd34e0dfd93518711babc5eda3f494bd8d3a325fad93455"
+    },
+    {
+      "step": "stamp-assist-write-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9b9a62a2371e0550f307ce1d797b9c971e541c6e3419d69599b8d50852458aa4"
+    },
+    {
+      "step": "assist-write-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml",
+        "rust-assist-write/customer_order"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "200eed1ce179d3b5b66cb968ad7af821255275a16df49a0e56d5c4715db4cc52"
+    },
+    {
+      "step": "stamp-assist-query-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9b9a62a2371e0550f307ce1d797b9c971e541c6e3419d69599b8d50852458aa4"
+    },
+    {
+      "step": "assist-query-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml",
+        "rust-assist-query/customer_order"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "24cbb4905f05325b20020843ee490dad24b15177d676366341768f40a3d499a3"
+    },
+    {
+      "step": "stamp-assist-expression-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9b9a62a2371e0550f307ce1d797b9c971e541c6e3419d69599b8d50852458aa4"
+    },
+    {
+      "step": "assist-expression-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml",
+        "rust-assist-expression/customer_order"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "aacd3dc95bcf87c61b93c20b145d2ddf50ba81f6f8d351aee374c8d7d5127bd3"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-id",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9b9a62a2371e0550f307ce1d797b9c971e541c6e3419d69599b8d50852458aa4"
+    },
+    {
+      "step": "assist-query-customer_order-id",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml",
+        "rust-assist-query/customer_order.id"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "1f1ae536f1c6b235c68e601b185b3ff8392ebeb917732d59e65c14cf88e60a6f"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-version",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9b9a62a2371e0550f307ce1d797b9c971e541c6e3419d69599b8d50852458aa4"
+    },
+    {
+      "step": "assist-query-customer_order-version",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml",
+        "rust-assist-query/customer_order.version"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "97f4ba9e2c857077e78dd3d8fe54c8999c717ea33077a340d363566d26e5def3"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-order_number",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9b9a62a2371e0550f307ce1d797b9c971e541c6e3419d69599b8d50852458aa4"
+    },
+    {
+      "step": "assist-query-customer_order-order_number",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml",
+        "rust-assist-query/customer_order.order_number"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "91d039259a077c7c5faedc69f00aa1c4c37cc0d02751b8ad57a9740bd28eaa42"
+    },
+    {
+      "step": "stamp-assist-query-commerce_platform",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9b9a62a2371e0550f307ce1d797b9c971e541c6e3419d69599b8d50852458aa4"
+    },
+    {
+      "step": "assist-query-commerce_platform",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml",
+        "rust-assist-query/commerce_platform"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "04561e0172465e7ffeba5632e97423856c2191fa46a522016233a1e45bd4d5de"
+    },
+    {
+      "step": "stamp-assist-expression-commerce_platform",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9b9a62a2371e0550f307ce1d797b9c971e541c6e3419d69599b8d50852458aa4"
+    },
+    {
+      "step": "assist-expression-commerce_platform",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml",
+        "rust-assist-expression/commerce_platform"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "ab6254c403c50e4b00f298c780c4a1e2032992ed2f4f51658583d10210191495"
+    },
+    {
+      "step": "stamp-assist-query-commerce_platform-id",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9b9a62a2371e0550f307ce1d797b9c971e541c6e3419d69599b8d50852458aa4"
+    },
+    {
+      "step": "assist-query-commerce_platform-id",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml",
+        "rust-assist-query/commerce_platform.id"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "58df754e09a880d31016861161a0da249f5accaacbabef8dea9e58520985b45a"
+    },
+    {
+      "step": "stamp-assist-debug-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "9b9a62a2371e0550f307ce1d797b9c971e541c6e3419d69599b8d50852458aa4"
+    },
+    {
+      "step": "assist-debug-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/model.xml",
+        "rust-assist-debug/customer_order"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "ec7379a7ec128ed19a48b8634d37eef87df911d07c1d8bd2f9b0d273deccbd5a"
+    },
+    {
+      "step": "cargo-metadata",
+      "argv": [
+        "cargo",
+        "metadata",
+        "--format-version",
+        "1",
+        "--locked",
+        "--manifest-path",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/rust-app-console/Cargo.toml"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "857c0752a8144548063b584f3d81445bda498886ca74429b35ec389dfc99ffb7"
+    },
+    {
+      "step": "build",
+      "argv": [
+        "cargo",
+        "build",
+        "--locked",
+        "--manifest-path",
+        "/tmp/teaql-order-rust-recovery-qb1efxyx/rust-app-console/Cargo.toml",
+        "--jobs",
+        "2"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "4c285d18c151bb206b8d384bed569bc06c8078d9cf48bd8535b9cec8290259db"
+    },
+    {
+      "step": "seed",
+      "argv": [
+        "/home/philip/workspace/align-teaql-cpp/.alignment/cache/video-rust-order-8.3.0-debug0/debug/case003-order-recovery",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/evidence/video-production/order-rust-recovery-source-003.evidence/recovery.sqlite",
+        "seed"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "4c073f3a88cdbf9dd2b07ec0ab20beefdb9621e6f3220dcace38687c0645accb"
+    },
+    {
+      "step": "delete",
+      "argv": [
+        "/home/philip/workspace/align-teaql-cpp/.alignment/cache/video-rust-order-8.3.0-debug0/debug/case003-order-recovery",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/evidence/video-production/order-rust-recovery-source-003.evidence/recovery.sqlite",
+        "delete"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "282df28d29caf5875c603d4d7e8ac3b0ebfc6da2751c13d55728833acb06f6a6"
+    },
+    {
+      "step": "mark-only",
+      "argv": [
+        "/home/philip/workspace/align-teaql-cpp/.alignment/cache/video-rust-order-8.3.0-debug0/debug/case003-order-recovery",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/evidence/video-production/order-rust-recovery-source-003.evidence/recovery.sqlite",
+        "mark-only"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "2020fd89bbeb1bed689927bf9736ca21cebaeb1f869064a2a09a3360e1a33426"
+    },
+    {
+      "step": "recover",
+      "argv": [
+        "/home/philip/workspace/align-teaql-cpp/.alignment/cache/video-rust-order-8.3.0-debug0/debug/case003-order-recovery",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/evidence/video-production/order-rust-recovery-source-003.evidence/recovery.sqlite",
+        "recover"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "04953228053b0ee06215d7f26a9e66b0886a02709cf969f8798f1458425a56e5"
+    },
+    {
+      "step": "restart",
+      "argv": [
+        "/home/philip/workspace/align-teaql-cpp/.alignment/cache/video-rust-order-8.3.0-debug0/debug/case003-order-recovery",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/evidence/video-production/order-rust-recovery-source-003.evidence/recovery.sqlite",
+        "restart"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "log_sha256": "6fe79703eae022c180050797c90edc68909cd197c73d2afe906904b6afe955f3"
+    }
+  ],
+  "source_sha256": {
+    "order_recovery.rs": "4f6695369d94326e9ff173dadb08d30ce0e4907ecc24091ff2016a3d2ac93339",
+    "rust-recovery.Cargo.toml": "b89724f7e07bd4b1168d0dbc5cdc3baf6e1bd6ce0476418a59779a9a4bd93098",
+    "verify_rust_recovery.py": "72c2af06ec8c6af41980c1331b78d883c3582802016b1e7b2b452ca22d65e3b1",
+    "verify.py": "a7d7be85e8daee1609003f48ed618de39d1bf2c8b9cbc3011b0bcae5579f7a80",
+    "verify_deletion.py": "1b70a0a6240e324b818c4308157817b68191cd173c0750ceda19e54304a06af4",
+    "check_database.py": "de79f76bc0ddb3518e0a37158447437a9597d07ae41d39489fa47ebc20621b62",
+    "rust-recovery.Cargo.lock": "c6f82c28050cb964f81f90787512d4bb1258a5bba26b21e42caadd89078f38f0"
+  },
+  "model_source_sha256": "ef6c555b51e27de076892c6a88252d309342f8ef9090122f8cf0ef8a925dee5a",
+  "dependency_lock_mode": "committed-input",
+  "target_directory": "/home/philip/workspace/align-teaql-cpp/.alignment/cache/video-rust-order-8.3.0-debug0",
+  "rustc": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+  "cargo": "cargo 1.97.1 (c980f4866 2026-06-30)",
+  "deployed_components": "using https://api.teaql.io/latest/version\n\n# TeaQL Component Versions\n\n| Component | Version |\n| --- | --- |\n| **Generator Server** | `20261203.115143` |\n| **teaql-java** | `6.4.0` |\n| **teaql-rs** | `8.3.0` |\n| **teaql-golang** | `v0.7.0` |\n| **teaql-python** | `0.7.0` |\n| **teaql-dotnet** | `0.7.0` |\n| **teaql-ts** | `0.7.0` |\n\n| **teaql-swift** | `0.7.0` |\n\n### Recent Server Commits\n\n```text\nf8e3f230 [2026-12-03 11:51:33] Merge pull request #357 from teaql/codex/cpp-assist-example-style\ne28347a0 [2026-12-03 11:48:31] Align C++ Assist examples with application workflows\ncfc4b187 [2026-12-03 07:15:31] Merge pull request #356 from teaql/codex/align-assist-preview-actions\n2d1f6def [2026-12-03 07:12:51] Align Assist preview rows by action\n3f9f6550 [2026-12-03 07:07:38] Merge pull request #355 from teaql/codex/cpp-assist-before-validation\n```\n\n",
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "generator_source_candidate": {
+    "commit": "23c667c29e0fda8c0c81a61b90408ea9af448889",
+    "public_generator_qualified": false,
+    "runtime_override": false
+  },
+  "generated_instructions": {
+    "AGENTS.md": "<!-- DISCARD_BLOCK: phase_modeling -->\n\n# TeaQL Rust Agent Instructions\n\n## TeaQL workspace rules\n\n- Work in application-owned files. Keep the generated domain library read-only.\n- Discover API names and signatures through model-aware Assist only.\n  Do not read or search generated library source for API discovery. Use the\n  original evaluated KSML file or directory and its exact entity and field names.\n- Ask for the current entity and action first. Request field-level query help\n  only for the fields you use. If Assist lacks the operation, report\n  `MISSING_ASSIST` with the entity, action, and relevant field or diagnostic.\n\n```text\ncargo teaql --input [model] rust-assist-[action]/[entity]\ncargo teaql --input [model] rust-assist-query/[entity].[field]\ncargo teaql --input [model] rust-assist-write/[entity]\n```\n\nReplace the bracketed values with the actual model path, action, entity, and\nfield. Actions include `query`, `list-page`, `write`, and `expression`.\nUse `write` for creation, updates, and soft deletion. Validate API usage by\ncompiling and testing the application.\n\n- Use the trusted `UserContext` as the only runtime argument for generated query\n  execution and saves. Resolve tenant, actor, authorization, and provider\n  resources from trusted application setup.\n- Keep queries bounded and provide a non-empty purpose and comment. Supply a\n  non-empty audit reason for writes through the API shown by Assist.\n\n> [!WARNING]\n> **IGNORE GENERIC ORM EXPERIENCE**\n>\n> Do **not** use pre-trained habits from data-access frameworks, ORMs, or database integration libraries.\n>\n> Do **not** use SeaORM, Diesel, SQLx, rbatis, or similar frameworks.\n>\n> Do **not** write raw SQL, DAOs, Repository implementations, or custom persistence layers.\n>\n> Do **not** guess TeaQL method names.\n\n## Model entities\n\n| entity-name | display-name |\n|-------------|--------------|\n| commerce_platform | Commerce Platform |\n| order_status | Order Status |\n| customer_order | Customer Order |\n| order_item | Order Item |\n\n\nCreate each application-owned source file once. After its first compile\nattempt, use the smallest localized patch for each exact diagnostic and\npreserve unrelated compiling code. Do not rewrite a complete file as a repair\nstrategy. Before replacing more than 25% of an existing application file, stop\nand report `LARGE_REWRITE_REQUEST` with the file, diagnostic, reason, and\nestimated scope. Initial creation and model-driven regeneration are exempt.\n\n## Application entry and context\n\nStart in `src/main.rs`. With a configured provider, use the context from\n`service_runtime_from_env()`. For module-only setups, build the context from\n`module_with_behaviors_and_checkers().into_context()`.\n\n## Additional References\n\nRead these only when the task requires them:\n\n* **`RUNTIME_CUSTOM_GUIDE.md`**\n  Runtime setup, framework APIs (UserContext, SmartList, WebResponse, etc.), and debugging.\n\n* **`TOOL_API_GUIDE.md`**\n  Built-in tool integrations (HTTP client, etc.).\n\n## Optional standard telemetry\n\nSee [STANDARD_TELEMETRY.md](STANDARD_TELEMETRY.md) for the selected runtime's optional module, trusted activation variables and safe startup diagnostics.\n",
+    "README.md": "\n#  Service Workspace\n\nGenerated by TeaQL.\n\n## Quick Start\n\n```bash\n# 1. Read AGENTS.md for API usage instructions\n\n# 2. Configure database URL\nexport ORDER_PROCESSING_SERVICE_CORE_DATABASE_URL=\"sqlite://data.db\"\n\n# 3. Run\ncargo run -- --init\n```\n\n## Documentation\n- [Agent Instructions](./AGENTS.md) \u2014 start here\n- [Runtime & Framework API](./RUNTIME_CUSTOM_GUIDE.md)\n- [Tool API](./TOOL_API_GUIDE.md)\n\n## Optional standard telemetry\n\nSee [STANDARD_TELEMETRY.md](STANDARD_TELEMETRY.md) for the selected runtime's optional module, trusted activation variables and safe startup diagnostics.\n",
+    "Cargo.toml": "\n# TEAQL WARNING: This project uses TeaQL. TeaQL was explicitly designed to PREVENT AI hallucinations and random guessing.\n# Do NOT apply traditional ORM logic here. You must strictly follow the generated API.\n[package]\nname = \"order-processing-service-core-workspace\"\nversion = \"0.1.0\"\nedition = \"2021\"\nrust-version = \"1.89\"\ndescription = \"Application workspace for the TeaQL domain crate order-processing-service-core\"\nlicense = \"MIT OR Apache-2.0\"\n\n[dependencies]\norder_processing_service_core = { package = \"order-processing-service-core\", path = \"../rust-lib-core/lib\" }\ntokio = { version = \"1\", features = [\"macros\", \"rt-multi-thread\"] }\nteaql-core = \"8.3.0\"\nchrono = \"0.4\""
+  },
+  "generated_library_cargo": "\n[package]\nname = \"order-processing-service-core\"\nversion = \"1.0.0\"\nedition = \"2021\"\nrust-version = \"1.89\"\ndescription = \"Generated TeaQL service crate for order-processing-service\"\nlicense = \"MIT OR Apache-2.0\"\n\n[dependencies]\nlog = \"0.4\"\nchrono = { version = \"0.4\", features = [\"serde\"] }\nrust_decimal = { version = \"1\", features = [\"serde\"] }\nserde = { version = \"1\", features = [\"derive\"] }\nserde_json = \"1\"\nasync-stream = \"0.3\"\nasync-trait = \"0.1\"\nfutures-util = \"0.3\"\nteaql-core = \"8.3.0\"\nteaql-macros = \"8.3.0\"\nteaql-runtime = \"8.3.0\"\nteaql-sql = \"8.3.0\"\nteaql-data-service = \"8.3.0\"\nteaql-provider-sqlite = \"8.3.0\"\nrusqlite = { version = \"0.41.1\", features = [\"bundled\", \"chrono\", \"column_decltype\"] }\ntokio = { version = \"1\", features = [\"macros\", \"rt-multi-thread\"] }\n",
+  "consumer_lock_sha256": "c6f82c28050cb964f81f90787512d4bb1258a5bba26b21e42caadd89078f38f0",
+  "runtime_packages": [
+    {
+      "name": "teaql-core",
+      "version": "8.3.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index"
+    },
+    {
+      "name": "teaql-data-service",
+      "version": "8.3.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index"
+    },
+    {
+      "name": "teaql-macros",
+      "version": "8.3.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index"
+    },
+    {
+      "name": "teaql-provider-sqlite",
+      "version": "8.3.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index"
+    },
+    {
+      "name": "teaql-runtime",
+      "version": "8.3.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index"
+    },
+    {
+      "name": "teaql-sql",
+      "version": "8.3.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index"
+    }
+  ],
+  "binary_sha256": "5bc968396063f18af4dcb0fd50c9d81ff1f8893ea81be3efcf6c9833996fd433",
+  "cases": [
+    {
+      "phase": "seed",
+      "status": "PASS",
+      "value": {
+        "id": "1",
+        "note": "Retain this original Order",
+        "number": "ORD-RECOVERY-1001",
+        "totalMinor": 0,
+        "version": 1
+      }
+    },
+    {
+      "phase": "delete",
+      "status": "PASS",
+      "value": {
+        "id": "1",
+        "note": "Retain this original Order",
+        "number": "ORD-RECOVERY-1001",
+        "totalMinor": 0,
+        "version": -2
+      }
+    },
+    {
+      "phase": "mark-only",
+      "status": "PASS",
+      "value": {
+        "id": "1",
+        "note": "Retain this original Order",
+        "number": "ORD-RECOVERY-1001",
+        "totalMinor": 0,
+        "version": -2
+      }
+    },
+    {
+      "phase": "recover",
+      "status": "PASS",
+      "value": {
+        "committedRecoveryAudits": 1,
+        "liveAndMissingNotRecovered": true,
+        "recovered": {
+          "id": "1",
+          "note": "Recovered original Order",
+          "number": "ORD-RECOVERY-1001",
+          "totalMinor": 0,
+          "version": 3
+        },
+        "recoverySql": [
+          {
+            "affectedRows": 1,
+            "parameterCount": 5,
+            "sql": "UPDATE customer_order_data SET version = ?, order_note = ?, update_time = ? WHERE id = ? AND version = ?"
+          }
+        ],
+        "staleError": "optimistic lock conflict on CustomerOrder(U64(1))",
+        "staleSql": [
+          {
+            "affectedRows": 0,
+            "parameterCount": 4,
+            "sql": "UPDATE customer_order_data SET version = ?, update_time = ? WHERE id = ? AND version = ?"
+          }
+        ]
+      }
+    },
+    {
+      "phase": "restart",
+      "status": "PASS",
+      "value": {
+        "id": "1",
+        "note": "Recovered original Order",
+        "number": "ORD-RECOVERY-1001",
+        "totalMinor": 0,
+        "version": 3
+      }
+    }
+  ],
+  "independent_snapshots": {
+    "seed": {
+      "commerce_platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Example Order Platform",
+            1796825419229,
+            1796825419229,
+            1
+          ]
+        ]
+      },
+      "order_status_data": {
+        "columns": [
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "color",
+          "progress",
+          "version",
+          "commerce_platform"
+        ],
+        "rows": [
+          [
+            1001,
+            "Draft",
+            "DRAFT",
+            "1",
+            "#9CA3AF",
+            "0",
+            1,
+            1
+          ],
+          [
+            1002,
+            "Confirmed",
+            "CONFIRMED",
+            "2",
+            "#398DE8",
+            "100",
+            1,
+            1
+          ],
+          [
+            1003,
+            "Cancelled",
+            "CANCELLED",
+            "3",
+            "#DC2626",
+            "0",
+            1,
+            1
+          ]
+        ]
+      },
+      "customer_order_data": {
+        "columns": [
+          "id",
+          "order_number",
+          "buyer_reference",
+          "currency_code",
+          "total_minor",
+          "order_note",
+          "create_time",
+          "update_time",
+          "version",
+          "commerce_platform",
+          "order_status"
+        ],
+        "rows": [
+          [
+            1,
+            "ORD-RECOVERY-1001",
+            "BUYER-RECOVERY",
+            "USD",
+            0,
+            "Retain this original Order",
+            1796825419292,
+            1796825419292,
+            1,
+            1,
+            1001
+          ]
+        ]
+      },
+      "order_item_data": {
+        "columns": [
+          "id",
+          "sku_code",
+          "product_name",
+          "quantity",
+          "unit_price_minor",
+          "line_total_minor",
+          "create_time",
+          "update_time",
+          "version",
+          "customer_order"
+        ],
+        "rows": []
+      }
+    },
+    "delete": {
+      "commerce_platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Example Order Platform",
+            1796825419229,
+            1796825419229,
+            1
+          ]
+        ]
+      },
+      "order_status_data": {
+        "columns": [
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "color",
+          "progress",
+          "version",
+          "commerce_platform"
+        ],
+        "rows": [
+          [
+            1001,
+            "Draft",
+            "DRAFT",
+            "1",
+            "#9CA3AF",
+            "0",
+            1,
+            1
+          ],
+          [
+            1002,
+            "Confirmed",
+            "CONFIRMED",
+            "2",
+            "#398DE8",
+            "100",
+            1,
+            1
+          ],
+          [
+            1003,
+            "Cancelled",
+            "CANCELLED",
+            "3",
+            "#DC2626",
+            "0",
+            1,
+            1
+          ]
+        ]
+      },
+      "customer_order_data": {
+        "columns": [
+          "id",
+          "order_number",
+          "buyer_reference",
+          "currency_code",
+          "total_minor",
+          "order_note",
+          "create_time",
+          "update_time",
+          "version",
+          "commerce_platform",
+          "order_status"
+        ],
+        "rows": [
+          [
+            1,
+            "ORD-RECOVERY-1001",
+            "BUYER-RECOVERY",
+            "USD",
+            0,
+            "Retain this original Order",
+            1796825419292,
+            1796825419292,
+            -2,
+            1,
+            1001
+          ]
+        ]
+      },
+      "order_item_data": {
+        "columns": [
+          "id",
+          "sku_code",
+          "product_name",
+          "quantity",
+          "unit_price_minor",
+          "line_total_minor",
+          "create_time",
+          "update_time",
+          "version",
+          "customer_order"
+        ],
+        "rows": []
+      }
+    },
+    "mark-only": {
+      "commerce_platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Example Order Platform",
+            1796825419229,
+            1796825419229,
+            1
+          ]
+        ]
+      },
+      "order_status_data": {
+        "columns": [
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "color",
+          "progress",
+          "version",
+          "commerce_platform"
+        ],
+        "rows": [
+          [
+            1001,
+            "Draft",
+            "DRAFT",
+            "1",
+            "#9CA3AF",
+            "0",
+            1,
+            1
+          ],
+          [
+            1002,
+            "Confirmed",
+            "CONFIRMED",
+            "2",
+            "#398DE8",
+            "100",
+            1,
+            1
+          ],
+          [
+            1003,
+            "Cancelled",
+            "CANCELLED",
+            "3",
+            "#DC2626",
+            "0",
+            1,
+            1
+          ]
+        ]
+      },
+      "customer_order_data": {
+        "columns": [
+          "id",
+          "order_number",
+          "buyer_reference",
+          "currency_code",
+          "total_minor",
+          "order_note",
+          "create_time",
+          "update_time",
+          "version",
+          "commerce_platform",
+          "order_status"
+        ],
+        "rows": [
+          [
+            1,
+            "ORD-RECOVERY-1001",
+            "BUYER-RECOVERY",
+            "USD",
+            0,
+            "Retain this original Order",
+            1796825419292,
+            1796825419292,
+            -2,
+            1,
+            1001
+          ]
+        ]
+      },
+      "order_item_data": {
+        "columns": [
+          "id",
+          "sku_code",
+          "product_name",
+          "quantity",
+          "unit_price_minor",
+          "line_total_minor",
+          "create_time",
+          "update_time",
+          "version",
+          "customer_order"
+        ],
+        "rows": []
+      }
+    },
+    "recover": {
+      "commerce_platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Example Order Platform",
+            1796825419229,
+            1796825419229,
+            1
+          ]
+        ]
+      },
+      "order_status_data": {
+        "columns": [
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "color",
+          "progress",
+          "version",
+          "commerce_platform"
+        ],
+        "rows": [
+          [
+            1001,
+            "Draft",
+            "DRAFT",
+            "1",
+            "#9CA3AF",
+            "0",
+            1,
+            1
+          ],
+          [
+            1002,
+            "Confirmed",
+            "CONFIRMED",
+            "2",
+            "#398DE8",
+            "100",
+            1,
+            1
+          ],
+          [
+            1003,
+            "Cancelled",
+            "CANCELLED",
+            "3",
+            "#DC2626",
+            "0",
+            1,
+            1
+          ]
+        ]
+      },
+      "customer_order_data": {
+        "columns": [
+          "id",
+          "order_number",
+          "buyer_reference",
+          "currency_code",
+          "total_minor",
+          "order_note",
+          "create_time",
+          "update_time",
+          "version",
+          "commerce_platform",
+          "order_status"
+        ],
+        "rows": [
+          [
+            1,
+            "ORD-RECOVERY-1001",
+            "BUYER-RECOVERY",
+            "USD",
+            0,
+            "Recovered original Order",
+            1796825419292,
+            1796825419350,
+            3,
+            1,
+            1001
+          ]
+        ]
+      },
+      "order_item_data": {
+        "columns": [
+          "id",
+          "sku_code",
+          "product_name",
+          "quantity",
+          "unit_price_minor",
+          "line_total_minor",
+          "create_time",
+          "update_time",
+          "version",
+          "customer_order"
+        ],
+        "rows": []
+      }
+    },
+    "restart": {
+      "commerce_platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Example Order Platform",
+            1796825419229,
+            1796825419229,
+            1
+          ]
+        ]
+      },
+      "order_status_data": {
+        "columns": [
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "color",
+          "progress",
+          "version",
+          "commerce_platform"
+        ],
+        "rows": [
+          [
+            1001,
+            "Draft",
+            "DRAFT",
+            "1",
+            "#9CA3AF",
+            "0",
+            1,
+            1
+          ],
+          [
+            1002,
+            "Confirmed",
+            "CONFIRMED",
+            "2",
+            "#398DE8",
+            "100",
+            1,
+            1
+          ],
+          [
+            1003,
+            "Cancelled",
+            "CANCELLED",
+            "3",
+            "#DC2626",
+            "0",
+            1,
+            1
+          ]
+        ]
+      },
+      "customer_order_data": {
+        "columns": [
+          "id",
+          "order_number",
+          "buyer_reference",
+          "currency_code",
+          "total_minor",
+          "order_note",
+          "create_time",
+          "update_time",
+          "version",
+          "commerce_platform",
+          "order_status"
+        ],
+        "rows": [
+          [
+            1,
+            "ORD-RECOVERY-1001",
+            "BUYER-RECOVERY",
+            "USD",
+            0,
+            "Recovered original Order",
+            1796825419292,
+            1796825419350,
+            3,
+            1,
+            1001
+          ]
+        ]
+      },
+      "order_item_data": {
+        "columns": [
+          "id",
+          "sku_code",
+          "product_name",
+          "quantity",
+          "unit_price_minor",
+          "line_total_minor",
+          "create_time",
+          "update_time",
+          "version",
+          "customer_order"
+        ],
+        "rows": []
+      }
+    }
+  },
+  "generated_files_unchanged": 34,
+  "database_sha256": "1613edb5e691c9d4fd08bca5c27156b18792cdc1235de57379c594efba655087",
+  "scratch_bytes_before_cleanup": 1806313,
+  "generated_files_changed": [],
+  "scratch_removed": true,
+  "stable_target_retained_for_compatible_followups": "/home/philip/workspace/align-teaql-cpp/.alignment/cache/video-rust-order-8.3.0-debug0"
+}
