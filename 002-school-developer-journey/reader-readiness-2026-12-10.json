@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "scope": "Literal readiness guide command, SAME final execution as the primary receipt, not an additional counted acceptance run",
+  "command": "python3 verify_readiness.py --report .case-runs/readiness-first.json",
+  "primary_receipt": "verification-2026-12-10.readiness.json",
+  "primary_receipt_sha256": "b0399c7a30d8c5a236efddb1b973238d888a615cbfffdf2ecb0e19f5d31546c1",
+  "executed_guide_sha256": "6771458b5cc29394e4b13fffef290f447895b594b9221aea5f0dd3da10dcaa38",
+  "runtime": {
+    "version": "0.7.0",
+    "direct_url": null
+  },
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "profile_model": "model.xml",
+  "model_source_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+  "application_phases": 8,
+  "native_processes": 9,
+  "generated_files_unchanged": 22,
+  "generated_files_changed": [],
+  "scratch_removed": true,
+  "bad_health_control": {
+    "status": "PASS",
+    "rejected": "Observe actual ordinary reads without DDL",
+    "kinds": {
+      "ddl": 5,
+      "mutations": 0,
+      "selects": 5
+    }
+  },
+  "negative_oracles": [
+    {
+      "status": "PASS",
+      "diagnostic": "Readiness constant values",
+      "database_sha256": "e50287f5fdfedc9b326b339c3388c99f6d126626fa5379503a49777076143535"
+    },
+    {
+      "status": "PASS",
+      "diagnostic": "Readiness business field: student_capacity",
+      "database_sha256": "f78396b63e2428db429c63ab983d5728b5039eed0ad03c2999443e39739fec42"
+    }
+  ],
+  "boundary": "Ordinary reads are zero-DDL. Business create includes two internal allocator guards; entire save is not claimed zero-DDL. No HTTP host/migration/changed-constant/other-provider qualification."
+}

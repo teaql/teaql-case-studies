@@ -479,16 +479,20 @@
     {
       "episode_id": "TF-046",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/readiness.md",
+      "tutorial_status": "verified-public-package",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-10.readiness.json",
+      "qualification": "Public Python0.7.0 / Linux / file SQLite original School1.0.0. Eight application phases plus one real bad-health-DDL rejection; passive module install, native cold failure vs healthy emptiness, explicit/repeated bootstrap with first3/repeat0 audits, stored constants/allocators, business create, restart and real startup provider failure. Ordinary reads zero-DDL; business allocator guards remain explicit. No HTTP host, changed-model migration/constants, concurrency or other-runtime/provider qualification."
     },
     {
       "episode_id": "TF-047",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/readiness.md",
+      "tutorial_status": "verified-public-package",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-10.readiness.json",
+      "qualification": "Public Python0.7.0 / Linux / file SQLite original School1.0.0. Eight application phases plus one real bad-health-DDL rejection; passive module install, native cold failure vs healthy emptiness, explicit/repeated bootstrap with first3/repeat0 audits, stored constants/allocators, business create, restart and real startup provider failure. Ordinary reads zero-DDL; business allocator guards remain explicit. No HTTP host, changed-model migration/constants, concurrency or other-runtime/provider qualification."
     },
     {
       "episode_id": "TF-048",

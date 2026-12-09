@@ -1,0 +1,150 @@
+{
+  "status": "retained-development-history",
+  "runs": [
+    {
+      "report": ".alignment/evidence/video-production/school-readiness-probe-first.json",
+      "sha256": "0dd87824854325c5e82d3440e92d467044f2632cb9ff55ea3b662d7be3917503",
+      "source_commit": "a62f69ca102d04aa48a5bb2de551f09120c9afba",
+      "status": "PASS",
+      "source_sha256": {
+        "model.xml": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+        "school_app.py": "24feb2c778e613f57346f11d1184aeebdb2872ce31feeee0324eca0ed05d38d8",
+        "school-fixture.json": "0ca01db749c5bedbbbb2a7ec6f2ed1fb2710275f5fb124e25a7d840aa413429c",
+        "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df",
+        "verify.py": "e86f78531856194dc2a9fb199bd7198ff7466ab8982a491434e7643423c9d538",
+        "async_consumer.py": "aedae63ac21573dfbc0db4d7121eb8cae723bc537dd7d8024f98b968223ded11",
+        "probe_school_readiness.py": "e24cdb8bc546c3caa6ea49e410fe9f397794e5e9c5fc7a58b9ce0fbf0876cb30",
+        "probe_readiness_profile.py": "641524d9fae89d5867cf73de796d5bc72a69a451642931ac4e4f2379a8127caa"
+      },
+      "error": null,
+      "generated_files_unchanged": 22,
+      "generated_files_changed": [],
+      "scratch_removed": true,
+      "completed_phases": [],
+      "native_processes": null
+    },
+    {
+      "report": ".alignment/evidence/video-production/school-readiness-first.json",
+      "sha256": "0c434b1cd5c807a9e7e3766d750feae8c86e0eb689a1fb9cea5982180c9dedd7",
+      "source_commit": "905dbedbf909a1b1cc603b7debcc2fd136545583",
+      "status": "FAIL",
+      "source_sha256": {
+        "model.xml": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+        "school_app.py": "24feb2c778e613f57346f11d1184aeebdb2872ce31feeee0324eca0ed05d38d8",
+        "school-fixture.json": "0ca01db749c5bedbbbb2a7ec6f2ed1fb2710275f5fb124e25a7d840aa413429c",
+        "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df",
+        "verify.py": "e86f78531856194dc2a9fb199bd7198ff7466ab8982a491434e7643423c9d538",
+        "async_consumer.py": "aedae63ac21573dfbc0db4d7121eb8cae723bc537dd7d8024f98b968223ded11",
+        "school_readiness.py": "739c808a3ff84b024b6c678b29a299854d82cc97d76f78abbf54375b6d78c390",
+        "check_readiness_database.py": "d85c86fdaf0e6b5a6d6998078cd1b1049a7e9ebad14b12780478fd76328023c3",
+        "check_admissions_database.py": "66f5a479b1d2238a6e2eb4291b4201676b5222ebc50c3f8fe6f1b659ad537347",
+        "verify_readiness.py": "289d07a04d0fe3dbdfa802ebf9b21ca7bf49232fda066c7088be3f4800cc62e4"
+      },
+      "error": "create-business failed:\nTeaQL telemetry: supported, disabled. Enable full masked diagnostics with TEAQL_TELEMETRY_ENABLED=true TEAQL_TELEMETRY_SERVICE_NAME=<application-name> TEAQL_TELEMETRY_OTLP_ENDPOINT=<collector-url>\nTeaQL mutation policy warning code=MUTATION-POLICY-001 request_key=School.saveGraph source=generated_default approval=not_applicable\nTraceback (most recent call last):\n  File \"/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_readiness.py\", line 122, in <module>\n    asyncio.run(run(parser.parse_args()))\n  File \"/usr/lib/python3.10/asyncio/runners.py\", line 44, in run\n    return loop.run_until_complete(main)\n  File \"/usr/lib/python3.10/asyncio/base_events.py\", line 649, in run_until_complete\n    return future.result()\n  File \"/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_readiness.py\", line 100, in run\n    require(trace.kinds()['ddl'] == 0 and trace.kinds()['selects'] >= 1,\n  File \"/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_app.py\", line 20, in require\n    raise RuntimeError(message)\nRuntimeError: Observe actual ordinary reads without DDL\n",
+      "generated_files_unchanged": 22,
+      "generated_files_changed": [],
+      "scratch_removed": true,
+      "completed_phases": [
+        "cold-read",
+        "bootstrap",
+        "warm-read",
+        "repeat-bootstrap"
+      ],
+      "native_processes": null
+    },
+    {
+      "report": ".alignment/evidence/video-production/school-readiness-second.json",
+      "sha256": "77c66c7db554992f625f32f94c41b0cb477ddac0ba8b9d0c2248252a957f9f88",
+      "source_commit": "df7607a82425993a4e0e4262cbef9b1e874ae3b8",
+      "status": "FAIL",
+      "source_sha256": {
+        "model.xml": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+        "school_app.py": "24feb2c778e613f57346f11d1184aeebdb2872ce31feeee0324eca0ed05d38d8",
+        "school-fixture.json": "0ca01db749c5bedbbbb2a7ec6f2ed1fb2710275f5fb124e25a7d840aa413429c",
+        "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df",
+        "verify.py": "e86f78531856194dc2a9fb199bd7198ff7466ab8982a491434e7643423c9d538",
+        "async_consumer.py": "aedae63ac21573dfbc0db4d7121eb8cae723bc537dd7d8024f98b968223ded11",
+        "school_readiness.py": "34895052574cd2067e93115088d5fe7704df9137b9c1e96f6ff7e76c28b3a11c",
+        "check_readiness_database.py": "d85c86fdaf0e6b5a6d6998078cd1b1049a7e9ebad14b12780478fd76328023c3",
+        "check_admissions_database.py": "66f5a479b1d2238a6e2eb4291b4201676b5222ebc50c3f8fe6f1b659ad537347",
+        "verify_readiness.py": "289d07a04d0fe3dbdfa802ebf9b21ca7bf49232fda066c7088be3f4800cc62e4"
+      },
+      "error": "create-business failed:\nSCHOOL_READINESS_FAILURE {\"audits\": 1, \"diagnostic\": \"Observe actual ordinary reads without DDL\", \"errorType\": \"RuntimeError\", \"kinds\": {\"ddl\": 2, \"mutations\": 2, \"selects\": 6}, \"phase\": \"create-business\", \"sql\": [\"/* Load the seeded school platform */ SELECT id, version FROM platform_data WHERE ((version >= 1) AND (id = 1)) LIMIT 1\", \"CREATE TABLE IF NOT EXISTS teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)\", \"SELECT current_level FROM teaql_id_space WHERE type_name = ?\", \"BEGIN \", \"INSERT INTO teaql_id_space(type_name, current_level) VALUES (?, 1)\", \"COMMIT\", \"BEGIN IMMEDIATE\", \"CREATE TABLE IF NOT EXISTS teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)\", \"SELECT current_level FROM teaql_id_space WHERE type_name = ?\", \"INSERT INTO school_data (id, platform, school_type, name, address, established_date, student_capacity, active, create_time, update_time, version) VALUES (1, 1, 1001, ?, ?, ?, 800, 1, 1796843935369, 1796843935369, 1)\", \"SELECT id, platform, school_type, name, address, established_date, student_capacity, active, create_time, update_time, version FROM school_data WHERE id = 1\", \"COMMIT\", \"/* Read the school saved by this quick start */ SELECT id, version, name, address, student_capacity FROM school_data WHERE ((version >= 1) AND (name = ?)) ORDER BY id ASC LIMIT 2\", \"/* Check bounded School storage without running startup reconciliation */ SELECT id, version FROM school_data WHERE (version >= 1) LIMIT 1\"]}\nTeaQL telemetry: supported, disabled. Enable full masked diagnostics with TEAQL_TELEMETRY_ENABLED=true TEAQL_TELEMETRY_SERVICE_NAME=<application-name> TEAQL_TELEMETRY_OTLP_ENDPOINT=<collector-url>\nTeaQL mutation policy warning code=MUTATION-POLICY-001 request_key=School.saveGraph source=generated_default approval=not_applicable\nTraceback (most recent call last):\n  File \"/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_readiness.py\", line 127, in <module>\n    asyncio.run(run(parser.parse_args()))\n  File \"/usr/lib/python3.10/asyncio/runners.py\", line 44, in run\n    return loop.run_until_complete(main)\n  File \"/usr/lib/python3.10/asyncio/base_events.py\", line 649, in run_until_complete\n    return future.result()\n  File \"/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_readiness.py\", line 100, in run\n    require(trace.kinds()['ddl'] == 0 and trace.kinds()['selects'] >= 1,\n  File \"/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_app.py\", line 20, in require\n    raise RuntimeError(message)\nRuntimeError: Observe actual ordinary reads without DDL\n",
+      "generated_files_unchanged": 22,
+      "generated_files_changed": [],
+      "scratch_removed": true,
+      "completed_phases": [
+        "cold-read",
+        "bootstrap",
+        "warm-read",
+        "repeat-bootstrap"
+      ],
+      "native_processes": null
+    },
+    {
+      "report": ".alignment/evidence/video-production/school-readiness-third.json",
+      "sha256": "de734f678edc812c950f33a089be71ad36798f5e370216261c3cc7f987ddda60",
+      "source_commit": "9b6f4755cc11c972c4c54722e3542996053e8bcb",
+      "status": "PASS",
+      "source_sha256": {
+        "model.xml": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+        "school_app.py": "24feb2c778e613f57346f11d1184aeebdb2872ce31feeee0324eca0ed05d38d8",
+        "school-fixture.json": "0ca01db749c5bedbbbb2a7ec6f2ed1fb2710275f5fb124e25a7d840aa413429c",
+        "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df",
+        "verify.py": "e86f78531856194dc2a9fb199bd7198ff7466ab8982a491434e7643423c9d538",
+        "async_consumer.py": "aedae63ac21573dfbc0db4d7121eb8cae723bc537dd7d8024f98b968223ded11",
+        "school_readiness.py": "b69e2d8a986719ec92449c3f6dfad5532eea9fb033fc7ff11c36466329bf01b7",
+        "check_readiness_database.py": "d85c86fdaf0e6b5a6d6998078cd1b1049a7e9ebad14b12780478fd76328023c3",
+        "check_admissions_database.py": "66f5a479b1d2238a6e2eb4291b4201676b5222ebc50c3f8fe6f1b659ad537347",
+        "verify_readiness.py": "413e634c7633a52bb72fa1eb79c98ecf0a83555f05db66733d6940f8ad29bafa",
+        "probe_bad_health.py": "f41c10f98b76e33fb1b3c9931c6ef6fefdd11ace94024cc0313405e41d137d2a"
+      },
+      "error": null,
+      "generated_files_unchanged": 22,
+      "generated_files_changed": [],
+      "scratch_removed": true,
+      "completed_phases": [
+        "cold-read",
+        "bootstrap",
+        "warm-read",
+        "repeat-bootstrap",
+        "create-business",
+        "restart",
+        "restart-bootstrap",
+        "startup-error"
+      ],
+      "native_processes": 9
+    }
+  ],
+  "strict_failure_capture": [
+    {
+      "audits": 1,
+      "diagnostic": "Observe actual ordinary reads without DDL",
+      "errorType": "RuntimeError",
+      "kinds": {
+        "ddl": 2,
+        "mutations": 2,
+        "selects": 6
+      },
+      "phase": "create-business",
+      "sql": [
+        "/* Load the seeded school platform */ SELECT id, version FROM platform_data WHERE ((version >= 1) AND (id = 1)) LIMIT 1",
+        "CREATE TABLE IF NOT EXISTS teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)",
+        "SELECT current_level FROM teaql_id_space WHERE type_name = ?",
+        "BEGIN ",
+        "INSERT INTO teaql_id_space(type_name, current_level) VALUES (?, 1)",
+        "COMMIT",
+        "BEGIN IMMEDIATE",
+        "CREATE TABLE IF NOT EXISTS teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)",
+        "SELECT current_level FROM teaql_id_space WHERE type_name = ?",
+        "INSERT INTO school_data (id, platform, school_type, name, address, established_date, student_capacity, active, create_time, update_time, version) VALUES (1, 1, 1001, ?, ?, ?, 800, 1, 1796843935369, 1796843935369, 1)",
+        "SELECT id, platform, school_type, name, address, established_date, student_capacity, active, create_time, update_time, version FROM school_data WHERE id = 1",
+        "COMMIT",
+        "/* Read the school saved by this quick start */ SELECT id, version, name, address, student_capacity FROM school_data WHERE ((version >= 1) AND (name = ?)) ORDER BY id ASC LIMIT 2",
+        "/* Check bounded School storage without running startup reconciliation */ SELECT id, version FROM school_data WHERE (version >= 1) LIMIT 1"
+      ]
+    }
+  ],
+  "repair": "The original ordinary-read zero-DDL assertion was applied to a compound create/read trace. Diagnostic-only replay kept the assertion unchanged and observed two internal teaql_id_space guards. The localized repair measures the actual read interval, retains its zero-DDL requirement, strictly checks both write guards and independent unchanged schema/allocator effects, and adds a real wrong-health-DDL rejection using the same gate. No runtime/SDK edit or source override.",
+  "primary_reader": "Separate final literal reader execution; primary and reader receipt are one execution."
+}
