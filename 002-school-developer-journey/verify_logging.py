@@ -19,6 +19,8 @@ KEYS = ['TEAQL_DOMAIN', 'TEAQL_LOG_ENDPOINT', 'TEAQL_LOG_FORMAT',
 
 def verify(options, report, evidence):
     current = {}; report['profiles'] = [current]
+    report.update(source_sha256={n:sha(CASE/n) for n in SOURCES}, profile_model='model-diagnostics.xml',
+        model_source_sha256=sha(CASE/'model-diagnostics.xml'))
     try:
         with consumer(options, 'logging', 'model-diagnostics.xml', current, evidence, SOURCES) as (python, run):
             private = json.loads((CASE/'diagnostics-fixture.json').read_text())
@@ -34,6 +36,7 @@ def verify(options, report, evidence):
                 output = run(name, [*clean, *[k+'='+v for k,v in (settings or {}).items()], python, '-O',
                     CASE/'school_logging.py', '--database', database, '--log-root', root, *args],
                     allowed=(1,) if expected_error else (0,))
+                require(all(v not in output for v in [private['address'],private['updated_address']]), 'Captured stream has no private canary')
                 require(inspect(database) == baseline, 'Logging configuration/read must not alter stored state')
                 if expected_error:
                     require('RuntimeLoggingError: '+expected_error in output, 'Precise startup parser rejection')
@@ -60,6 +63,11 @@ def verify(options, report, evidence):
             require(override['log_format'] == 'json' and override['log_name'] == 'school-explicit', 'Explicit application name/format precedence')
             empty, _ = one('empty-name-endpoint', {'TEAQL_DOMAIN':'', 'TEAQL_LOG_ENDPOINT':''})
             require(empty['log_name'] == 'school-management-service', 'Empty domain/endpoint fall back')
+            for name, destination in [('explicit-file',str(evidence/'explicit.log')),
+                ('file-uri',(evidence/'file-uri.log').as_uri())]:
+                actual, _ = one(name, {'TEAQL_LOG_ENDPOINT':destination})
+                require(actual['path'] == str(evidence/('explicit.log' if name == 'explicit-file' else 'file-uri.log')),
+                    'Observed configured file endpoint')
             for key, values, error in [
                 ('TEAQL_LOG_FORMAT',['','JSON',' json ','invalid'],'invalid_log_format'),
                 ('TEAQL_LOG_MAX_SIZE',['','0','-1','wrong'],'invalid_log_max_size'),
@@ -81,10 +89,11 @@ def verify(options, report, evidence):
                 require(len(records) == 2 and all(v['active'] and len(v['closed']) == n for v in records), 'Actual size/day/retention behavior')
                 current['rotation'].append({'max_closed_files':n, 'observed':records})
             current['database_sha256'] = sha(database)
+            require(all(sha(CASE/n) == digest for n,digest in report['source_sha256'].items()), 'Source changed during logging verification')
         current['status'] = 'PASS'
     finally:
         if '_scratch' in current: current['scratch_removed'] = not Path(current.pop('_scratch')).exists()
-    report.update(status='PASS', native_business_processes=8,
+    report.update(status='PASS', native_business_processes=10,
         scope='Published Python0.7.0 / Linux / SQLite; real identical Q read, file/stream sinks and parser/size/day retention. No seven-runtime, browser or concurrent-writer qualification')
 
 
