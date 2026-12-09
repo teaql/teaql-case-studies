@@ -61,7 +61,13 @@ def main():
                 for suffix,data in [('stdout',a),('stderr',b)]:
                     path=e/(label+'.'+suffix);fd=os.open(path,os.O_WRONLY|os.O_CREAT|os.O_EXCL,0o600)
                     with os.fdopen(fd,'wb')as stream:stream.write(data)
-                report['commands'].append(dict(step=label,args=list(map(str,args)),original_exit_code=child.returncode,timed_out=timeout,stdout_sha256=sha(e/(label+'.stdout')),stderr_sha256=sha(e/(label+'.stderr'))));require(not timeout and child.returncode==0,label+' failed; exact compiler/native diagnostics retained privately');print('PASS '+label,flush=True);return a.decode()
+                report['commands'].append(dict(step=label,args=list(map(str,args)),original_exit_code=child.returncode,timed_out=timeout,stdout_sha256=sha(e/(label+'.stdout')),stderr_sha256=sha(e/(label+'.stderr'))))
+                # Retain source identity and removable size even when compile/run fails.
+                latest={str(x.relative_to(workspace)):sha(x)for x in(workspace/'lib').rglob('*')if x.is_file()and not x.is_relative_to(workspace/'lib/target')}
+                report.update(generated_library_after=latest,generated_library_unchanged=sdk==latest,
+                    scratch_logical_bytes_before_cleanup=sum(x.stat().st_size for x in own.rglob('*')if x.is_file()))
+                require(sdk==latest,'Generated library source drift during '+label)
+                require(not timeout and child.returncode==0,label+' failed; exact compiler/native diagnostics retained privately');print('PASS '+label,flush=True);return a.decode()
             report['java_version']=run('java-version',[o.java_home/'bin/java','--version']);run('maven-version',[o.maven,'--version'])
             common=[o.maven,'-B','-ntp','-o','-s',settings,'-gs',global_settings,'-Dmaven.repo.local='+str(o.cache.resolve())]
             run('core-build',[*common,'-f',workspace/'lib/pom.xml','install']);run('application-build',[*common,'-f',workspace/'pom.xml','package'])
