@@ -1,0 +1,128 @@
+{
+  "status": "PASS",
+  "scope": "Generator source-rendered Assist and five version regressions only; runtime behavior requires a separate published-package native consumer. No deployed-service claim.",
+  "baseline": "f8e3f23020e054a72c116a4d485223589afe69eb",
+  "candidate_commit": "caf8eb632823f1975dd0c812a0ab5b5df2d64606",
+  "runs": [
+    {
+      "run": "cache-lock-assist-red-001",
+      "original_exit_code": 1,
+      "tests": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "maven_log_sha256": "5db5369c48155016bc72f7fb2a943f9f4be26e0babeaf2505dff2ea429110f25",
+      "suites": [
+        {
+          "suite": "com.skynet.codegenerator.PythonRuntimeCustomAssistConformanceTest",
+          "tests": 1,
+          "failures": 1,
+          "errors": 0,
+          "skipped": 0,
+          "sha256": "8ff860f59e3e1caf8f3873df8ecaa21a2102fb1959d1abadbffb2befbc741774"
+        }
+      ]
+    },
+    {
+      "run": "cache-lock-assist-green-001",
+      "original_exit_code": 0,
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "maven_log_sha256": "d14d3a378cd383a709961f406149eae4a3461dba67fb9ace7060c3af4e63fa23",
+      "suites": [
+        {
+          "suite": "com.skynet.codegenerator.PythonRuntimeCustomAssistConformanceTest",
+          "tests": 1,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "sha256": "86483c0d957dce164d00b732e7b6aaa91bb090581f0db3ec42f84be6383806f4"
+        }
+      ]
+    },
+    {
+      "run": "cache-lock-assist-green-002",
+      "original_exit_code": 0,
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "maven_log_sha256": "429c88286e9610d3187fa8d488828ed6440d2b2f9b3fb574ae35ca3d00fcc65b",
+      "suites": [
+        {
+          "suite": "com.skynet.codegenerator.RuntimeVersionOverrideGenerationTest",
+          "tests": 5,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "sha256": "b4d7c332269a211e2939f042775f7f6b43952e3b3f6887df37037c79ff196515"
+        },
+        {
+          "suite": "com.skynet.codegenerator.PythonRuntimeCustomAssistConformanceTest",
+          "tests": 1,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "sha256": "332114b09dce10428d3cbf1504409edff3827f24e681aa50db867d4014e1b0e3"
+        }
+      ]
+    },
+    {
+      "run": "cache-lock-assist-green-003",
+      "original_exit_code": 0,
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "maven_log_sha256": "3a4cbba7577401a4e1aa62d414f1467a356aa2e0d460d107bd0d67db9764d665",
+      "suites": [
+        {
+          "suite": "com.skynet.codegenerator.RuntimeVersionOverrideGenerationTest",
+          "tests": 5,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "sha256": "9d9e1ff7505dd0f082b7854db2169fb9434a5ac35d3e4329621f1675cdc1ff29"
+        },
+        {
+          "suite": "com.skynet.codegenerator.PythonRuntimeCustomAssistConformanceTest",
+          "tests": 1,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "sha256": "d917f67617cb4c4bafc051db54b84d2c253696682c4bc8170872595024800f1d"
+        }
+      ]
+    }
+  ],
+  "initial_green_selection_limit": "GREEN001 selected a misspelled version-test class and actually executed one new test only; original log/report remain unchanged. GREEN002/003 execute the accurate class plus the new regression:6 tests,0 failures/errors/skips.",
+  "school_render": {
+    "model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+    "assist_sha256": "6866b4659dcc5a442194d3d599509d677335698095ae9c0ea9fb4c3962eefc0b",
+    "caller": {
+      "schema": "teaql.runtime-actor/v1",
+      "captured_at": "2026-12-09T21:58:17.241576+00:00",
+      "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+      "turn_id": "01a25cc9-6ee7-7ee3-a6ed-f884bb0d3f08",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      },
+      "sources": {
+        "agent": "CODEX_THREAD_ID",
+        "agent_version": "codex.session_meta.cli_version",
+        "llm_provider": "codex.session_meta.model_provider",
+        "llm_model": "codex.turn_context.model"
+      }
+    }
+  },
+  "toolchain": {
+    "jdk": "17",
+    "maven": "3.9.16"
+  },
+  "unexecuted_existing_test": "extractedCompositionExecutesTrustedBoundaryAndFailureContracts uses a configurable local-runtime source path. It is excluded from this source-render-only selection and is not evidence of a published runtime consumer."
+}

@@ -140,3 +140,11 @@ Linux, PostgreSQL16.15) and the [trusted tool boundary](002-school-developer-jou
 no-SQL boundary counters, tool default-deny and awaited cleanup each have their
 own native receipts. This is scoped task evidence, not general provider parity
 or authentication/tenant/row authorization.
+
+Case 002's [cache and lock tutorial](002-school-developer-journey/cache-lock.md)
+now verifies trusted-context cache keys versus raw primitive behavior, actual
+stale-view invalidation after a real School update, TTL/type controls and local
+lock ownership/timeout/expiry/process boundaries. The native public Python 0.7.0/
+SQLite task and its five-process reader are separate from undeployed source
+Assist guidance. No authenticated tenant/row policy, remote cache or distributed
+lock support is inferred.

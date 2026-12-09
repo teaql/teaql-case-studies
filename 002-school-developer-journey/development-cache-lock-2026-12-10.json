@@ -1,0 +1,65 @@
+{
+  "runs": [
+    {
+      "run": "cache-lock-native-first",
+      "source_commit": "46ecc82b1f212d1eac13e9e8d398e672411dc0b3",
+      "status": "PASS",
+      "original_exit_code": 0,
+      "receipt_sha256": "9a63555bc8d5d6fb5b13bd363196d015bfd7fba24ed7edba4bcac88513206bb4",
+      "scope": "Original freshness/local-lock task; no trusted key-scope qualification",
+      "native_processes": 5,
+      "generated_files_unchanged": 22,
+      "scratch_removed": true,
+      "removed_consumer_logical_bytes": 80851202
+    },
+    {
+      "run": "cache-lock-reader",
+      "source_commit": "a2147ae3567196af1cd441d2a3a94590944d0a51",
+      "status": "PASS",
+      "original_exit_code": 0,
+      "receipt_sha256": "80739263b10ba2aab3d8cb1be46176b84ab4e60e01bee2c6aa643eba3deeb804",
+      "scope": "Original guide reproduction; no trusted key-scope qualification",
+      "native_processes": 5,
+      "generated_files_unchanged": 22,
+      "scratch_removed": true,
+      "removed_consumer_logical_bytes": 80851202
+    },
+    {
+      "run": "cache-lock-native-scoped",
+      "source_commit": "63a0d0adb016d7930b7150e4219a09e0f984de92",
+      "status": "PASS",
+      "original_exit_code": 0,
+      "receipt_sha256": "2703497bc79c6a4dce2da76cf9f763ce4c65a583bbcf70c17f45fd04be92a928",
+      "scope": "Extended trusted key scope and five input/setup guards, raw primitive cross-scope control",
+      "native_processes": 5,
+      "generated_files_unchanged": 22,
+      "scratch_removed": true,
+      "removed_consumer_logical_bytes": 80853507
+    },
+    {
+      "run": "cache-lock-reader-scoped",
+      "source_commit": "65cec8a2bef35338eecf2a2662918a181000abfa",
+      "status": "PASS",
+      "original_exit_code": 0,
+      "receipt_sha256": "f0e92d8f2e09e3c825f386bf7e1b48b9f98b3f127b1e3651f614c4cde473fb1e",
+      "scope": "Scoped native reproduction with a chosen fresh report path; not the final exact tutorial command",
+      "native_processes": 5,
+      "generated_files_unchanged": 22,
+      "scratch_removed": true,
+      "removed_consumer_logical_bytes": 80853507
+    },
+    {
+      "run": "cache-lock-reader-final",
+      "source_commit": "4df40161b16fcbe878f2d14b274d03cb91d85fee",
+      "status": "PASS",
+      "original_exit_code": 0,
+      "receipt_sha256": "b981fce349ed3672233ca399de9ee4959453e53f24b71984fb646b18a6af9c5f",
+      "scope": "Final exact tutorial command; same execution as primary receipt",
+      "native_processes": 5,
+      "generated_files_unchanged": 22,
+      "scratch_removed": true,
+      "removed_consumer_logical_bytes": 80853507
+    }
+  ],
+  "scope": "Keep all original PASS scopes: first two cover freshness/local primitives; later three add trusted key scope. Final primary/reader are one execution. Original MISSING_ASSIST, producer RED and first GREEN1 versus later GREEN6 remain separate source evidence; never public-service deployment or seven-runtime/remote qualification. Databases and all raw failures/logs retained."
+}
