@@ -67,8 +67,9 @@ all rows and columns in all three tables after every phase.
 School references its Platform and School Type through attributes:
 `platform="platform()"` and `school_type="school_type()"`. The entities stay
 flat in XML. The reverse `Platform.school_list` is model-derived, not a nested
-copy of the School declaration. The original saved row references Platform 1
-and Primary type 1001.
+copy of the School declaration. School has a single required Platform reference; the reverse side is a
+collection of Schools. That collection shape is not a three-School cardinality
+constraint. The original saved row references Platform 1 and Primary type 1001.
 
 Select a reverse relation explicitly. This actual application supplies a
 separately bounded child request with deterministic order, then bounds the
