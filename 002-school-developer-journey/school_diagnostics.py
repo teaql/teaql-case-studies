@@ -6,7 +6,10 @@ import json
 from pathlib import Path
 from E import E
 from Q import Q
-from school_app import create_context, create_school, require
+from runtime_module import GENERATED_RUNTIME_MODULE
+from teaql.provider.sqlite import create_sqlite_service
+from teaql.runtime import UserContext
+from school_app import create_school, require
 from sql_evidence import json_value, public_sql
 
 ROOT_COMMENT = 'Load the campus diagnostic view'
@@ -58,8 +61,11 @@ async def run(options):
     case = Path(__file__).resolve().parent
     private = json.loads((case/'diagnostics-fixture.json').read_text())
     fixture = {**json.loads((case/'school-fixture.json').read_text()), 'address': private['address']}
-    context, service, _ = create_context(options.database)
-    audit = SafeAuditCapture(); context.with_app_audit_event_sink(audit)
+    context = UserContext.new().install(GENERATED_RUNTIME_MODULE)
+    service = create_sqlite_service(str(options.database))
+    audit = SafeAuditCapture()
+    context.insert_resource('dataService', service).with_app_audit_event_sink(audit)
+    context.disable_sql_log()
     telemetry = context.runtime_telemetry(); result = {'phase': options.phase}
     cleanup = {'provider_closed': 0, 'telemetry_shutdown': 0}
     try:
