@@ -23,7 +23,10 @@ class SafeAuditCapture:
     def __init__(self): self.events = []
 
     async def on_safe_event(self, context, event):
-        self.events.append(json_value(asdict(event)))
+        # SafeAuditEvent also carries opaque governance metadata; it is not a
+        # general JSON document. Project only the fields this application uses.
+        self.events.append({'kind': event.kind.value, 'entity': event.entity,
+            'fields': [asdict(field) for field in event.fields]})
 
 
 async def campus_view(context):

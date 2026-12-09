@@ -33,7 +33,8 @@ def safe_sql_evidence(entries: Sequence[SqlLogEntry]):
 def json_value(value):
     def encode(item):
         if isinstance(item, Enum): return item.value
-        raise TypeError('No arbitrary-object string conversion in public evidence')
+        raise TypeError('No arbitrary-object string conversion in public evidence: '
+            +type(item).__module__+'.'+type(item).__name__)
     return json.loads(json.dumps(value, default=encode))
 
 
