@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Run seven real School processes and compare every persisted row independently."""
 import argparse
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 import json
 from pathlib import Path
 import shutil
@@ -59,6 +59,10 @@ def verify(options,report,evidence):
                 row=check_school(state,'' if phase=='empty-string' else None,version)
                 baseline=states['create']['school_data'][0]
                 require(row['create_time']==baseline['create_time'],'Creation instant must stay unchanged')
+                native=value['school'] if 'school' in value else value
+                instant=datetime.fromtimestamp(row['create_time']//1000,timezone.utc)+timedelta(milliseconds=row['create_time']%1000)
+                require(native['createdType']=='datetime' and native['created']==str(instant),
+                        'Native UTC instant must equal independent SQL milliseconds exactly')
                 if phase in ('inspect','required','restart'):
                     prior='create' if phase=='inspect' else 'clear'
                     require(state==states[prior],'Read or rejected write changed any stored row/column')

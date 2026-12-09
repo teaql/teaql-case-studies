@@ -1,7 +1,7 @@
 """Explicit School relations, nullable state, exact values and separate identities."""
 import argparse
 import asyncio
-from datetime import date
+from datetime import date, datetime, timedelta
 from decimal import Decimal
 import json
 from pathlib import Path
@@ -77,7 +77,8 @@ def describe(entity):
     established=view.established_date().eval();created=view.create_time().eval()
     require(isinstance(budget,Decimal) and budget==BUDGET,'Exact Decimal carrier/value required')
     require(type(established) is date and established==date(1995,9,1),'Calendar date must remain a calendar date')
-    require(type(created) is not type(established),'Creation instant must not become a calendar date')
+    require(type(created) is datetime and created.utcoffset()==timedelta(0)
+            and created.microsecond%1000==0,'Creation instant must retain UTC and millisecond precision')
     return {'id':view.id().eval(),'code':view.campus_code().eval(),
             'website':view.website().eval(),'budget':str(budget),
             'budgetType':type(budget).__name__,'establishedDate':established.isoformat(),
