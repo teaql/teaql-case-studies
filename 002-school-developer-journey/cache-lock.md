@@ -45,18 +45,47 @@ modeled startup seeds are explicit. Business reads and saves receive only this
 context, with bounded queries, non-empty comment/purpose and audited mutations.
 Keep keys and TTL policy in trusted application code, outside client JSON.
 
+### Derive the key from trusted context before a hit
+
+The application installs `trusted_tenant` from its startup-owned synthetic
+configuration, never from a request. Its adapter accepts exactly `school_id`.
+`scoped_cache_key` resolves the trusted scope from context and serializes the
+application namespace, scope, entity label and positive integer ID as one JSON
+array, avoiding ambiguous concatenation:
+
+```python
+scope=context.require_resource('trusted_tenant')
+return json.dumps([application,scope,'School',school_id],separators=(',',':'))
+```
+
+These are excerpts from the function, not a standalone top-level program.
+The complete runnable source is in this case. Equal application/scope/School
+identity yields the same key across contexts. A second configured campus scope
+uses a different key and gets a miss, without falling back to SQL. The fixture
+also deliberately reads the first key through the raw cache from the other
+context: it succeeds, proving the primitive itself does not authorize tenants.
+Always use the scoped adapter at this application boundary.
+
+Five real controls reject client-supplied scope, client-supplied raw key,
+Boolean/text IDs and missing trusted startup scope before SQL. School ID is a
+business selector, not an authorization grant. The campus labels in this public
+fixture are application invariants, not authenticated identities or a complete
+row-access policy. Authenticate and authorize the selected work separately;
+a cache hit must preserve the relevant trusted scope rather than bypass it.
+
 [school_cache_lock.py](school_cache_lock.py) reuses the existing `read_school`
 function. The returned dictionary contains selected scalar values: School ID,
 name, address and capacity. Store that plain view under an application namespace:
 
 ```python
 view=await read_school(context,fixture)
+cache_key=scoped_cache_key(context,prefix,view['id'])
 remember_school_view(context,cache_key,view,None)
-hit=cached_school_view(peer,cache_key)
+hit=lookup_cached_school(peer,prefix,{'school_id':view['id']})
 ```
 
 The executed application uses a unique `case002:` namespace. Both contexts are
-inside the same process and see the same cache key. The helper shallow-copies
+inside the same process with the same configured campus scope and see the same cache key. The helper shallow-copies
 this scalar dictionary when storing and returning it; changing the returned
 view does not change the cached School. It does not deep-copy arbitrary graphs,
 cache generated entities or establish an authorization boundary. A requested
@@ -97,7 +126,8 @@ invalidation, crash recovery or durable change delivery.
 | `None`, 0, -1 | No automatic expiry configured; each remains in the tested wait window |
 | Helper default | 30 seconds in the source recipe; this run times the explicit 1-second case |
 | Expected type | Native mismatched type returns `None`; the adapter does not query SQLite |
-| Other context, same process/key | Shares the value; no automatic tenant partition |
+| Same process, same application/scope/ID | Scoped adapter shares the value |
+| Same process, other configured scope | Scoped adapter misses; the raw primitive still has no tenant authorization |
 | Actual child, same key while parent retains value | Cache miss; the child independently reads persisted capacity 900 |
 | Environment | No TeaQL cache/lock environment switch is used; these are trusted method arguments |
 
@@ -169,8 +199,11 @@ The local-lock phase and final new-process read leave the complete updated state
 unchanged. Three actual copied databases corrupt capacity, a constant and the
 optimistic version; each optimized oracle retains exit 1 and its precise error.
 The original database is preserved. The task closes each actual owned provider
-and no-op telemetry, removes/reaps its child and disposable consumer, and retains
+and no-op telemetry, reaps its child and removes its disposable consumer, and retains
 all original/corrupted databases and execution diagnostics.
+
+The [Assist regression record](cache-lock-assist-verification.json) preserves
+source-render evidence separately from native runtime execution.
 
 The [primary receipt](verification-2026-12-10.cache-lock.json),
 [literal reader](reader-cache-lock-2026-12-10.json) and
