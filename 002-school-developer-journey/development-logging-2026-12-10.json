@@ -1,0 +1,51 @@
+{
+  "runs": [
+    {
+      "run": "logging-native-first",
+      "source_commit": "37ce1244d4d18430df4c8bfbf5b5063a2d84701f",
+      "status": "FAIL",
+      "original_exit_code": 1,
+      "receipt_sha256": "4fe7b37ed6df83a3c58db8f940f59be275d8a1891231ad4cde345178c7ffd6ee",
+      "error": "Precise startup parser rejection",
+      "successful_queries": 6,
+      "invalid_startup_cases": 0,
+      "scratch_removed": true,
+      "generated_files_unchanged": 22,
+      "removed_consumer_logical_bytes": 80834830
+    },
+    {
+      "run": "logging-native-second",
+      "source_commit": "fcdb8f6a5e42e1f1656f7e2723999aabe713b941",
+      "status": "PASS",
+      "original_exit_code": 0,
+      "receipt_sha256": "19ee4402f2f0a56022562e877b868850b53c2d17275bd1f9d11dc49e7d9d2b9d",
+      "error": null,
+      "successful_queries": 9,
+      "invalid_startup_cases": 14,
+      "scratch_removed": true,
+      "generated_files_unchanged": 22,
+      "removed_consumer_logical_bytes": 80834857
+    },
+    {
+      "run": "logging-reader",
+      "source_commit": "eba62b861aa55df154cf50b787b710e16bff849b",
+      "status": "PASS",
+      "original_exit_code": 0,
+      "receipt_sha256": "28eed1ed0e7606540f65f3c4f08ef966e437fc1f35f584690a1e707b8092208a",
+      "error": null,
+      "successful_queries": 9,
+      "invalid_startup_cases": 14,
+      "scratch_removed": true,
+      "generated_files_unchanged": 22,
+      "removed_consumer_logical_bytes": 80834845
+    }
+  ],
+  "sample_files": {
+    "source_run": "logging-native-second",
+    "sha256": {
+      "logging-json-2026-12-10.log": "b5801344a310f1c90cf31231608e443fd02d1ccf6d962883c4969d3fb19c181f",
+      "logging-human-2026-12-10.log": "d0f55f69daa8b36d740dd7fd7a84fa91564135f526c08f6ebc1191408dbdee47"
+    }
+  },
+  "scope": "First probe failed its verifier because consumer.run returns stdout while the real safe parser error was on retained stderr. Minimal verifier repair reads the combined retained log and checks exact fixed failure codes; startup gate, application and runtime unchanged. Samples retain their actual earlier execution identity."
+}

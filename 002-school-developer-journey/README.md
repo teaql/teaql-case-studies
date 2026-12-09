@@ -213,3 +213,23 @@ schema/allocator/domain snapshots and optimized corruption controls complement
 [receipt](verification-2026-12-10.regeneration.json) preserves exact sources and
 both22-file SDK identities. These are fresh databases; no migration or
 provider-attested caller identity is inferred.
+
+## Native diagnostics and runtime logging
+
+[Follow the selected School graph](diagnostics.md) with an explicitly private
+address profile: ordered business ancestry and separate SQLite paths, bounded
+SQL evidence, safe audit fields, and native failure versus empty success. The
+[primary diagnostic receipt](verification-2026-12-10.diagnostics.json) and
+[literal reader](reader-diagnostics-2026-12-10.json) describe the same final
+five-process run, plus three optimized oracle processes/two damaged copies and
+one explicitly synthetic opaque-governance control. Earlier failed serializers
+remain in the linked development record. Masking does not encrypt stored data.
+
+[Choose JSON or human runtime logs](logging.md) for the same committed School:
+nine actual query processes, 14 invalid-startup rejections, observed file/stream
+sinks and real size/day archive retention. The [logging receipt](verification-2026-12-10.logging.json)
+and [reader](reader-logging-2026-12-10.json) describe one final execution, not two.
+Both profiles use the immutable public Python 0.7.0 wheel and Linux/SQLite; each
+retains all 22 generated files unchanged and removes its disposable consumer.
+Other runtimes/providers/hosts, existing schema migration, private-profile OTel
+export, plaintext debugging and durable message delivery remain unqualified here.

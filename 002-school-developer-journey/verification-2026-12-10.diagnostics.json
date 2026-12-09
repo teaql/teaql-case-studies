@@ -1,0 +1,3299 @@
+{
+  "status": "PASS",
+  "observed_at": "2026-12-09T20:30:37.092667+00:00",
+  "profiles": [
+    {
+      "profile": "diagnostics",
+      "profile_model": "model-diagnostics.xml",
+      "model_source_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+      "source_sha256": {
+        "model-diagnostics.xml": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+        "diagnostics-fixture.json": "cc9f04f91ecb4eb315d1775ad43f7991b9b4d4c2a9a8d2d7c142c25404af9954",
+        "diagnostics-framework-source.json": "e62f071971a2b654195e2cecc33496de1bfe21fc36ed40ef4665edca771498d6",
+        "school_diagnostics.py": "c94f8bb86c8be865c64c7d4426319bed9dd88721f1358f17bdd909a46776237c",
+        "sql_evidence.py": "beffefbfdf5887a829416c6fff96e215633ced2bc84ed2cc1520b67921314f28",
+        "verify_diagnostics.py": "2518df09e69e14ef102bf75dd8f3ed87530fb739659dbb9b270ae41ba82065ea",
+        "school_app.py": "24feb2c778e613f57346f11d1184aeebdb2872ce31feeee0324eca0ed05d38d8",
+        "school-fixture.json": "0ca01db749c5bedbbbb2a7ec6f2ed1fb2710275f5fb124e25a7d840aa413429c",
+        "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df",
+        "framework-rules-source.json": "43b2e6b9e5eb7aecb8b0b3127a4b1e0961bf6547b910c11d6fba20771564a7b6",
+        "verify.py": "e86f78531856194dc2a9fb199bd7198ff7466ab8982a491434e7643423c9d538",
+        "regeneration_consumer.py": "1f6f5db0320a6f312c5cff76d45c3f43d9266d6ccc25e777cef2559da768307c",
+        "check_readiness_database.py": "d85c86fdaf0e6b5a6d6998078cd1b1049a7e9ebad14b12780478fd76328023c3",
+        "check_admissions_database.py": "66f5a479b1d2238a6e2eb4291b4201676b5222ebc50c3f8fe6f1b659ad537347",
+        "diagnostics_assist.py": "b871b7de2f47bcda419cc4adafc5f2069d23a43ec6b4c3f9303f40e2f4ce9d1c",
+        "check_diagnostics_database.py": "c4387c9241cb8202935102954e1c2f321c81a0f003a3b93da371fe1a840f2c63",
+        "audit_projection_control.py": "2b49b1bbe0f2232b53b3ac72599239bfbbdf6fd69a0f3359190025855726d645"
+      },
+      "commands": [
+        {
+          "step": "client",
+          "argv": [
+            "cargo-teaql",
+            "--version"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "6c3907288560e18263c4c3ecd19e193f622b41aa37492c666e3f21f5f0cbf7f2"
+        },
+        {
+          "step": "deployed-components",
+          "argv": [
+            "cargo-teaql",
+            "version"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "8f9e41affb8e4df3381b5471363f7ca938dd8e0f1b08c30a25e55a45f2190394"
+        },
+        {
+          "step": "services",
+          "argv": [
+            "cargo-teaql",
+            "services"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "f58da9076017131a2554666faaeed4ad670c77c5123377c082132cccceed47cf"
+        },
+        {
+          "step": "capture-evaluate",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "capture"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "34a786134fd4951df4dfce3ed4141342e6c55f6d37a2d3556261054ded88321b"
+        },
+        {
+          "step": "stamp-evaluate",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "stamp",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "fb986a8f4c4194e077e29fee74f86bcfc417ab8a2007f37ef7e7cae8866be1e4"
+        },
+        {
+          "step": "evaluate",
+          "argv": [
+            "cargo-teaql",
+            "--endpoint-prefix",
+            "https://api.teaql.io/latest/",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml",
+            "evaluate"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "749cdd9f1ae550f1f48a02063c77c6b16d3402f6a68d3697ce59dfb197ad00bc"
+        },
+        {
+          "step": "capture-generate",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "capture"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "995278b7e5c91abc74a32b1c1de769dfe8f1312c23f6f3ecb2168c2a2bfebd3b"
+        },
+        {
+          "step": "stamp-generate",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "stamp",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "fb986a8f4c4194e077e29fee74f86bcfc417ab8a2007f37ef7e7cae8866be1e4"
+        },
+        {
+          "step": "generate",
+          "argv": [
+            "cargo-teaql",
+            "--endpoint-prefix",
+            "https://api.teaql.io/latest/",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml",
+            "python-app-console",
+            "--output",
+            "/tmp/teaql-school-regeneration-hal_mfk_/python-app-console"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "1aa6f2e68c1144c7b7c1ce4ce252957bb83acc15e01f57bb407598360c116d96"
+        },
+        {
+          "step": "capture-assist-ensure-schema",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "capture"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "35ee5f2f09a68a7c33e574028632ec8ae4065475c2747d0a01ba55327e249dd1"
+        },
+        {
+          "step": "stamp-assist-ensure-schema",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "stamp",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "fb986a8f4c4194e077e29fee74f86bcfc417ab8a2007f37ef7e7cae8866be1e4"
+        },
+        {
+          "step": "assist-ensure-schema",
+          "argv": [
+            "cargo-teaql",
+            "--endpoint-prefix",
+            "https://api.teaql.io/latest/",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml",
+            "python-assist-ensure-schema"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "c69b473230253a1a79d7ff627287d69d16d791440e03b47d5ee68378db0149e1"
+        },
+        {
+          "step": "capture-assist-write-school",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "capture"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "90815304c6d6df49af737186176740e2f8e9dad8df2a4dce9bab77c2320d3ff5"
+        },
+        {
+          "step": "stamp-assist-write-school",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "stamp",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "fb986a8f4c4194e077e29fee74f86bcfc417ab8a2007f37ef7e7cae8866be1e4"
+        },
+        {
+          "step": "assist-write-school",
+          "argv": [
+            "cargo-teaql",
+            "--endpoint-prefix",
+            "https://api.teaql.io/latest/",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml",
+            "python-assist-write/school"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "b12088f5b45003805c24a86dc7bae3b18890ef3306927754ab5b3d2b2e6f59c7"
+        },
+        {
+          "step": "capture-assist-query-school",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "capture"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "4d6e8e800bc51c9d5e60a38b093d869c699d097855afe9e4a5a67b759b25397a"
+        },
+        {
+          "step": "stamp-assist-query-school",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "stamp",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "fb986a8f4c4194e077e29fee74f86bcfc417ab8a2007f37ef7e7cae8866be1e4"
+        },
+        {
+          "step": "assist-query-school",
+          "argv": [
+            "cargo-teaql",
+            "--endpoint-prefix",
+            "https://api.teaql.io/latest/",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml",
+            "python-assist-query/school"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "df60d2d898a21c1d0c7f03152ea1104d0b8bb5ecc470b27274358fc897b499ae"
+        },
+        {
+          "step": "capture-assist-expression-school",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "capture"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "8b81881c4d89b7b1a1687dc950b271678282b1f31e697e34a9d6ee8e97d068f9"
+        },
+        {
+          "step": "stamp-assist-expression-school",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "stamp",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "fb986a8f4c4194e077e29fee74f86bcfc417ab8a2007f37ef7e7cae8866be1e4"
+        },
+        {
+          "step": "assist-expression-school",
+          "argv": [
+            "cargo-teaql",
+            "--endpoint-prefix",
+            "https://api.teaql.io/latest/",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml",
+            "python-assist-expression/school"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "cc6a7f2ef1f001dd1772c6743ca9c520fdf2557d2fe176097fc8a5a5a6a83b38"
+        },
+        {
+          "step": "capture-assist-query-platform",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "capture"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "7c0386159579c2a415e0ea13a6526e8b5cde2340084dffe994ae4ede13676b66"
+        },
+        {
+          "step": "stamp-assist-query-platform",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "stamp",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "fb986a8f4c4194e077e29fee74f86bcfc417ab8a2007f37ef7e7cae8866be1e4"
+        },
+        {
+          "step": "assist-query-platform",
+          "argv": [
+            "cargo-teaql",
+            "--endpoint-prefix",
+            "https://api.teaql.io/latest/",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml",
+            "python-assist-query/platform"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "eded955e2ab3223f5c94dd1d3ef669191920fbbb107ba313852588b0237b553e"
+        },
+        {
+          "step": "capture-assist-query-platform-id",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "capture"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "6cee58885bbd9e7bc8eb200213a36d4830e0abe51b2aa85925db1f79c81f3adb"
+        },
+        {
+          "step": "stamp-assist-query-platform-id",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "stamp",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "fb986a8f4c4194e077e29fee74f86bcfc417ab8a2007f37ef7e7cae8866be1e4"
+        },
+        {
+          "step": "assist-query-platform-id",
+          "argv": [
+            "cargo-teaql",
+            "--endpoint-prefix",
+            "https://api.teaql.io/latest/",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml",
+            "python-assist-query/platform.id"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "ba011114cde64275f2b95e68b2ed0380b65e4c6b085b65154cfc5318d26b581b"
+        },
+        {
+          "step": "capture-assist-query-school-id",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "capture"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "d61c72febdd466039f79f55ff48ee159186f3883e8f4a253e118a6a16042b3d0"
+        },
+        {
+          "step": "stamp-assist-query-school-id",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "stamp",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "fb986a8f4c4194e077e29fee74f86bcfc417ab8a2007f37ef7e7cae8866be1e4"
+        },
+        {
+          "step": "assist-query-school-id",
+          "argv": [
+            "cargo-teaql",
+            "--endpoint-prefix",
+            "https://api.teaql.io/latest/",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml",
+            "python-assist-query/school.id"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "b4770e0ae4bc58063c9dcd3bb99f0cd9e6df677483f0c9ff37fe3ef09241dd64"
+        },
+        {
+          "step": "capture-assist-query-school-name",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "capture"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "ae1115120afcbc9c054683072e7f30debb24ba8c8f1d0bed57cc55e3c356261f"
+        },
+        {
+          "step": "stamp-assist-query-school-name",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "stamp",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "fb986a8f4c4194e077e29fee74f86bcfc417ab8a2007f37ef7e7cae8866be1e4"
+        },
+        {
+          "step": "assist-query-school-name",
+          "argv": [
+            "cargo-teaql",
+            "--endpoint-prefix",
+            "https://api.teaql.io/latest/",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml",
+            "python-assist-query/school.name"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "5d68f697f4162499698018b4460376b386e3814c3a8838d024c4ae74a0d02617"
+        },
+        {
+          "step": "capture-assist-query-school-address",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "capture"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "92a5a4517341fbe09d807b4ac5a8212e74da3dbbf374ae2ade533ba40855ee0c"
+        },
+        {
+          "step": "stamp-assist-query-school-address",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "stamp",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "fb986a8f4c4194e077e29fee74f86bcfc417ab8a2007f37ef7e7cae8866be1e4"
+        },
+        {
+          "step": "assist-query-school-address",
+          "argv": [
+            "cargo-teaql",
+            "--endpoint-prefix",
+            "https://api.teaql.io/latest/",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml",
+            "python-assist-query/school.address"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "11edba794169ca7825b5dfd554c9d0cd2ab9da2cd46db3d9a14f56b1b7233956"
+        },
+        {
+          "step": "capture-assist-query-school-student_capacity",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "capture"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "8adc0829d58e885bfb8c37e7f9725c3cbc461b897d56eca3d50b36232c011534"
+        },
+        {
+          "step": "stamp-assist-query-school-student_capacity",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "stamp",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "fb986a8f4c4194e077e29fee74f86bcfc417ab8a2007f37ef7e7cae8866be1e4"
+        },
+        {
+          "step": "assist-query-school-student_capacity",
+          "argv": [
+            "cargo-teaql",
+            "--endpoint-prefix",
+            "https://api.teaql.io/latest/",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml",
+            "python-assist-query/school.student_capacity"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "9840b16737cc3e481bea03f384065ab70af60fe5971ca6bb3d5c25830f0b0235"
+        },
+        {
+          "step": "venv",
+          "argv": [
+            "/usr/bin/python3",
+            "-m",
+            "venv",
+            "/tmp/teaql-school-regeneration-hal_mfk_/venv"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "step": "install",
+          "argv": [
+            "/tmp/teaql-school-regeneration-hal_mfk_/venv/bin/python",
+            "-m",
+            "pip",
+            "install",
+            "--disable-pip-version-check",
+            "--index-url",
+            "https://pypi.org/simple",
+            "-c",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/dependencies.txt",
+            "/tmp/teaql-school-regeneration-hal_mfk_/python-app-console"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "0db0777d4f73d178a6989dddbf714fa819fd130af9959506f7425f8001f4a7b3"
+        },
+        {
+          "step": "resolved-dependencies",
+          "argv": [
+            "/tmp/teaql-school-regeneration-hal_mfk_/venv/bin/python",
+            "-m",
+            "pip",
+            "freeze"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "38e44c48e173a5875c8990bae3d1bd7db5bb77434f2bad252f3a894de4831d4f"
+        },
+        {
+          "step": "runtime-origin",
+          "argv": [
+            "/tmp/teaql-school-regeneration-hal_mfk_/venv/bin/python",
+            "-c",
+            "import importlib.metadata as m,json;d=m.distribution('teaql');print(json.dumps({'version':d.version,'direct_url':d.read_text('direct_url.json')}))"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "67973c6ccaf218ec36a35891656fb99a16be19c237f34ff3158215f86f0cdbb2"
+        },
+        {
+          "step": "published-wheel-fingerprints",
+          "argv": [
+            "/tmp/teaql-school-regeneration-hal_mfk_/venv/bin/python",
+            "-c",
+            "import hashlib,importlib.metadata as m,json,urllib.request,zipfile;from pathlib import Path;p=Path('/tmp/teaql-school-regeneration-hal_mfk_/public-runtime.whl');p.write_bytes(urllib.request.urlopen('https://files.pythonhosted.org/packages/2a/0c/b7ba66bf9b2f58e3b2b897d4b085d88bcdfb9da6ffb004602c548f2da787/teaql-0.7.0-py3-none-any.whl',timeout=60).read());d=m.distribution('teaql');z=zipfile.ZipFile(p);names=[n for n in z.namelist() if n.startswith('teaql/') and n.endswith('.py')];changed=[n for n in names if hashlib.sha256(z.read(n)).hexdigest()!=hashlib.sha256(d.locate_file(n).read_bytes()).hexdigest()];print(json.dumps({'wheelSha256':hashlib.sha256(p.read_bytes()).hexdigest(),'frameworkModules':len(names),'changed':changed}))"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "6c33b1dd0cdbb9d6c1352c5ee96502aae2e548f0429d5f58035c2f83410bb39f"
+        },
+        {
+          "step": "capture-additional-debug-school",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "capture"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "da99d01ee591200363979cc0b83b3467103c53b548f8aff1b183ba866af970f7"
+        },
+        {
+          "step": "stamp-additional-debug-school",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "stamp",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "fb986a8f4c4194e077e29fee74f86bcfc417ab8a2007f37ef7e7cae8866be1e4"
+        },
+        {
+          "step": "additional-debug-school",
+          "argv": [
+            "cargo-teaql",
+            "--endpoint-prefix",
+            "https://api.teaql.io/latest/",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml",
+            "python-assist-debug/school"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "a28785513a63f9d432f4c4de9fcbb88842f6c05b7791365207a55b88fcf84606"
+        },
+        {
+          "step": "capture-additional-query-platform-school_list",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "capture"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "de9c5f623452f38844cbf240d11f669f2db51b33fbd9fffb01476e183e4115fb"
+        },
+        {
+          "step": "stamp-additional-query-platform-school_list",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "stamp",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "fb986a8f4c4194e077e29fee74f86bcfc417ab8a2007f37ef7e7cae8866be1e4"
+        },
+        {
+          "step": "additional-query-platform-school_list",
+          "argv": [
+            "cargo-teaql",
+            "--endpoint-prefix",
+            "https://api.teaql.io/latest/",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml",
+            "python-assist-query/platform.school_list"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "87598d4cd3688d5141a839f88cc5e738f3027da47d444fe49310fe32a41f8305"
+        },
+        {
+          "step": "capture-additional-query-platform-name",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "capture"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "19f777badad8b0ca7462c3ddd42c861fcc8f115ad65e4eb05a1e1320f79e1aee"
+        },
+        {
+          "step": "stamp-additional-query-platform-name",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "stamp",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "fb986a8f4c4194e077e29fee74f86bcfc417ab8a2007f37ef7e7cae8866be1e4"
+        },
+        {
+          "step": "additional-query-platform-name",
+          "argv": [
+            "cargo-teaql",
+            "--endpoint-prefix",
+            "https://api.teaql.io/latest/",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml",
+            "python-assist-query/platform.name"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "cee1e1fb5a7f0b0d4a0fd3260930d5a26c85d4e1545ec8983c70c07e66b39515"
+        },
+        {
+          "step": "capture-additional-query-school-school_type",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "capture"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "b4cffc0c1657c3b101a34fdf16b993585bbb7bf6cd7d7181483adc9faa0a9e00"
+        },
+        {
+          "step": "stamp-additional-query-school-school_type",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "stamp",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "fb986a8f4c4194e077e29fee74f86bcfc417ab8a2007f37ef7e7cae8866be1e4"
+        },
+        {
+          "step": "additional-query-school-school_type",
+          "argv": [
+            "cargo-teaql",
+            "--endpoint-prefix",
+            "https://api.teaql.io/latest/",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml",
+            "python-assist-query/school.school_type"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "d5d2a495e345fd0e4d1f45468e6aaae2c50eb2ebe7371f99c1de9590052b9ffb"
+        },
+        {
+          "step": "capture-additional-query-school_type",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "capture"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "f1bf1bbf2b054bfff52999a35fbb1c51a62cd2830a9d20511e138c8b5b9ef4aa"
+        },
+        {
+          "step": "stamp-additional-query-school_type",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "stamp",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "fb986a8f4c4194e077e29fee74f86bcfc417ab8a2007f37ef7e7cae8866be1e4"
+        },
+        {
+          "step": "additional-query-school_type",
+          "argv": [
+            "cargo-teaql",
+            "--endpoint-prefix",
+            "https://api.teaql.io/latest/",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml",
+            "python-assist-query/school_type"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "65d65ed25add133fa158a58704a1c81a816d3981b8ef8cb120db086d7fab7d99"
+        },
+        {
+          "step": "capture-additional-query-school_type-name",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "capture"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "bbe7f6711da165b1d3febd80681f1e506c8214bea9a769fa86b468bb16ffc57b"
+        },
+        {
+          "step": "stamp-additional-query-school_type-name",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "stamp",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "fb986a8f4c4194e077e29fee74f86bcfc417ab8a2007f37ef7e7cae8866be1e4"
+        },
+        {
+          "step": "additional-query-school_type-name",
+          "argv": [
+            "cargo-teaql",
+            "--endpoint-prefix",
+            "https://api.teaql.io/latest/",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml",
+            "python-assist-query/school_type.name"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "fb772ad4536683a7bf5de97bb35f1b2c26d947e97028c3efe03a4cf62a90f059"
+        },
+        {
+          "step": "capture-additional-expression-platform",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "capture"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "4a9f2ada15ce6b600141961b6075dfba7eb13a28c7d8ddba9ccec077775d626a"
+        },
+        {
+          "step": "stamp-additional-expression-platform",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "stamp",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "fb986a8f4c4194e077e29fee74f86bcfc417ab8a2007f37ef7e7cae8866be1e4"
+        },
+        {
+          "step": "additional-expression-platform",
+          "argv": [
+            "cargo-teaql",
+            "--endpoint-prefix",
+            "https://api.teaql.io/latest/",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml",
+            "python-assist-expression/platform"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "9a679b318310f7d467655a9e05cffc29e80832762c3e30e5673adf58f2c7f793"
+        },
+        {
+          "step": "capture-additional-expression-school_type",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "capture"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "05846d916d8dbc15427c7425c644d682323b7647d78630c362ac49f36d992aae"
+        },
+        {
+          "step": "stamp-additional-expression-school_type",
+          "argv": [
+            "/usr/bin/python3",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+            "stamp",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "fb986a8f4c4194e077e29fee74f86bcfc417ab8a2007f37ef7e7cae8866be1e4"
+        },
+        {
+          "step": "additional-expression-school_type",
+          "argv": [
+            "cargo-teaql",
+            "--endpoint-prefix",
+            "https://api.teaql.io/latest/",
+            "--input",
+            "/tmp/teaql-school-regeneration-hal_mfk_/model.xml",
+            "python-assist-expression/school_type"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "446695dc08c67d6eea6bedb11cdc106879e37496a97148606ab2264d89610215"
+        },
+        {
+          "step": "compile",
+          "argv": [
+            "/tmp/teaql-school-regeneration-hal_mfk_/venv/bin/python",
+            "-m",
+            "py_compile",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/sql_evidence.py",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_diagnostics.py"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "step": "cold",
+          "argv": [
+            "/tmp/teaql-school-regeneration-hal_mfk_/venv/bin/python",
+            "-O",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_diagnostics.py",
+            "--database",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/diagnostics-first.evidence/cold.sqlite",
+            "--phase",
+            "cold"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "a728f014675c1c49b6fd76e8761d8ce4e994ec4624e42db80e469f2063202e15"
+        },
+        {
+          "step": "create",
+          "argv": [
+            "/tmp/teaql-school-regeneration-hal_mfk_/venv/bin/python",
+            "-O",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_diagnostics.py",
+            "--database",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/diagnostics-first.evidence/school.sqlite",
+            "--phase",
+            "create"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "d7c9e5b9f3da76cb0347545a119e92986eb46be2cc6fc6719d403d60a03e728c"
+        },
+        {
+          "step": "graph",
+          "argv": [
+            "/tmp/teaql-school-regeneration-hal_mfk_/venv/bin/python",
+            "-O",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_diagnostics.py",
+            "--database",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/diagnostics-first.evidence/school.sqlite",
+            "--phase",
+            "graph"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "b805cb1aa6f14129ab3edbdad422b248b6d7b3fea96e57a74ff321f56f233823"
+        },
+        {
+          "step": "private",
+          "argv": [
+            "/tmp/teaql-school-regeneration-hal_mfk_/venv/bin/python",
+            "-O",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_diagnostics.py",
+            "--database",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/diagnostics-first.evidence/school.sqlite",
+            "--phase",
+            "private"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "6786b28532c4fd70a4c6e2fbec7aa707f3c4450c033edd22ff076e4732133077"
+        },
+        {
+          "step": "empty",
+          "argv": [
+            "/tmp/teaql-school-regeneration-hal_mfk_/venv/bin/python",
+            "-O",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_diagnostics.py",
+            "--database",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/diagnostics-first.evidence/school.sqlite",
+            "--phase",
+            "empty"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "2993833bdf5b32d8de21940af72c3c97549c6824f46244af7cd6af1fa237445a"
+        },
+        {
+          "step": "audit-projection-control",
+          "argv": [
+            "/tmp/teaql-school-regeneration-hal_mfk_/venv/bin/python",
+            "-O",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/audit_projection_control.py"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "c4529755aae22f09a4610c4b1f65ca6496081b6b09eecceea74af093bf91661a"
+        },
+        {
+          "step": "oracle-optimized",
+          "argv": [
+            "/usr/bin/python3",
+            "-O",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/check_diagnostics_database.py",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/diagnostics-first.evidence/school.sqlite"
+          ],
+          "exit_code": 0,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            0
+          ],
+          "log_sha256": "ba03a5d9be1d2fd38a47da1c0c81d53a81aba9a77d7f6a12d345bfaaf5acc6b9"
+        },
+        {
+          "step": "oracle-negative-address",
+          "argv": [
+            "/usr/bin/python3",
+            "-O",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/check_diagnostics_database.py",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/diagnostics-first.evidence/corrupted-address.sqlite"
+          ],
+          "exit_code": 1,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            1
+          ],
+          "log_sha256": "6b7f2c27568e22b49871287c9c7b5d9a9675d48497f2b2b7a08a555970a7381e"
+        },
+        {
+          "step": "oracle-negative-constant",
+          "argv": [
+            "/usr/bin/python3",
+            "-O",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/check_diagnostics_database.py",
+            "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/.case-runs/diagnostics-first.evidence/corrupted-constant.sqlite"
+          ],
+          "exit_code": 1,
+          "timed_out": false,
+          "allowed_exit_codes": [
+            1
+          ],
+          "log_sha256": "2daca5b7cbd78376f3f3c69ebeb5e98113b889160b1f0d3c82374350163d100d"
+        }
+      ],
+      "stamp_records": [
+        {
+          "operation": "evaluate",
+          "actor": {
+            "agent": "codex",
+            "agent_version": "0.172.0",
+            "llm_provider": "openai",
+            "llm_model": "gpt-6.1-sol",
+            "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+          },
+          "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+          "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+          "discovery": {
+            "schema": "teaql.runtime-actor/v1",
+            "captured_at": "2026-12-09T20:30:39.441868+00:00",
+            "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+            "turn_id": "01a25c6f-7446-7863-893f-8cce5aac5f23",
+            "actor": {
+              "agent": "codex",
+              "agent_version": "0.172.0",
+              "llm_provider": "openai",
+              "llm_model": "gpt-6.1-sol"
+            },
+            "sources": {
+              "agent": "CODEX_THREAD_ID",
+              "agent_version": "codex.session_meta.cli_version",
+              "llm_provider": "codex.session_meta.model_provider",
+              "llm_model": "codex.turn_context.model"
+            }
+          }
+        },
+        {
+          "operation": "generate",
+          "actor": {
+            "agent": "codex",
+            "agent_version": "0.172.0",
+            "llm_provider": "openai",
+            "llm_model": "gpt-6.1-sol",
+            "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+          },
+          "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+          "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+          "discovery": {
+            "schema": "teaql.runtime-actor/v1",
+            "captured_at": "2026-12-09T20:30:42.499105+00:00",
+            "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+            "turn_id": "01a25c6f-7446-7863-893f-8cce5aac5f23",
+            "actor": {
+              "agent": "codex",
+              "agent_version": "0.172.0",
+              "llm_provider": "openai",
+              "llm_model": "gpt-6.1-sol"
+            },
+            "sources": {
+              "agent": "CODEX_THREAD_ID",
+              "agent_version": "codex.session_meta.cli_version",
+              "llm_provider": "codex.session_meta.model_provider",
+              "llm_model": "codex.turn_context.model"
+            }
+          }
+        },
+        {
+          "operation": "assist-ensure-schema",
+          "actor": {
+            "agent": "codex",
+            "agent_version": "0.172.0",
+            "llm_provider": "openai",
+            "llm_model": "gpt-6.1-sol",
+            "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+          },
+          "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+          "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+          "discovery": {
+            "schema": "teaql.runtime-actor/v1",
+            "captured_at": "2026-12-09T20:30:45.929965+00:00",
+            "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+            "turn_id": "01a25c6f-7446-7863-893f-8cce5aac5f23",
+            "actor": {
+              "agent": "codex",
+              "agent_version": "0.172.0",
+              "llm_provider": "openai",
+              "llm_model": "gpt-6.1-sol"
+            },
+            "sources": {
+              "agent": "CODEX_THREAD_ID",
+              "agent_version": "codex.session_meta.cli_version",
+              "llm_provider": "codex.session_meta.model_provider",
+              "llm_model": "codex.turn_context.model"
+            }
+          }
+        },
+        {
+          "operation": "assist-write-school",
+          "actor": {
+            "agent": "codex",
+            "agent_version": "0.172.0",
+            "llm_provider": "openai",
+            "llm_model": "gpt-6.1-sol",
+            "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+          },
+          "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+          "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+          "discovery": {
+            "schema": "teaql.runtime-actor/v1",
+            "captured_at": "2026-12-09T20:30:48.913392+00:00",
+            "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+            "turn_id": "01a25c6f-7446-7863-893f-8cce5aac5f23",
+            "actor": {
+              "agent": "codex",
+              "agent_version": "0.172.0",
+              "llm_provider": "openai",
+              "llm_model": "gpt-6.1-sol"
+            },
+            "sources": {
+              "agent": "CODEX_THREAD_ID",
+              "agent_version": "codex.session_meta.cli_version",
+              "llm_provider": "codex.session_meta.model_provider",
+              "llm_model": "codex.turn_context.model"
+            }
+          }
+        },
+        {
+          "operation": "assist-query-school",
+          "actor": {
+            "agent": "codex",
+            "agent_version": "0.172.0",
+            "llm_provider": "openai",
+            "llm_model": "gpt-6.1-sol",
+            "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+          },
+          "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+          "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+          "discovery": {
+            "schema": "teaql.runtime-actor/v1",
+            "captured_at": "2026-12-09T20:30:51.952417+00:00",
+            "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+            "turn_id": "01a25c6f-7446-7863-893f-8cce5aac5f23",
+            "actor": {
+              "agent": "codex",
+              "agent_version": "0.172.0",
+              "llm_provider": "openai",
+              "llm_model": "gpt-6.1-sol"
+            },
+            "sources": {
+              "agent": "CODEX_THREAD_ID",
+              "agent_version": "codex.session_meta.cli_version",
+              "llm_provider": "codex.session_meta.model_provider",
+              "llm_model": "codex.turn_context.model"
+            }
+          }
+        },
+        {
+          "operation": "assist-expression-school",
+          "actor": {
+            "agent": "codex",
+            "agent_version": "0.172.0",
+            "llm_provider": "openai",
+            "llm_model": "gpt-6.1-sol",
+            "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+          },
+          "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+          "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+          "discovery": {
+            "schema": "teaql.runtime-actor/v1",
+            "captured_at": "2026-12-09T20:30:54.934414+00:00",
+            "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+            "turn_id": "01a25c6f-7446-7863-893f-8cce5aac5f23",
+            "actor": {
+              "agent": "codex",
+              "agent_version": "0.172.0",
+              "llm_provider": "openai",
+              "llm_model": "gpt-6.1-sol"
+            },
+            "sources": {
+              "agent": "CODEX_THREAD_ID",
+              "agent_version": "codex.session_meta.cli_version",
+              "llm_provider": "codex.session_meta.model_provider",
+              "llm_model": "codex.turn_context.model"
+            }
+          }
+        },
+        {
+          "operation": "assist-query-platform",
+          "actor": {
+            "agent": "codex",
+            "agent_version": "0.172.0",
+            "llm_provider": "openai",
+            "llm_model": "gpt-6.1-sol",
+            "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+          },
+          "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+          "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+          "discovery": {
+            "schema": "teaql.runtime-actor/v1",
+            "captured_at": "2026-12-09T20:30:57.913221+00:00",
+            "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+            "turn_id": "01a25c6f-7446-7863-893f-8cce5aac5f23",
+            "actor": {
+              "agent": "codex",
+              "agent_version": "0.172.0",
+              "llm_provider": "openai",
+              "llm_model": "gpt-6.1-sol"
+            },
+            "sources": {
+              "agent": "CODEX_THREAD_ID",
+              "agent_version": "codex.session_meta.cli_version",
+              "llm_provider": "codex.session_meta.model_provider",
+              "llm_model": "codex.turn_context.model"
+            }
+          }
+        },
+        {
+          "operation": "assist-query-platform-id",
+          "actor": {
+            "agent": "codex",
+            "agent_version": "0.172.0",
+            "llm_provider": "openai",
+            "llm_model": "gpt-6.1-sol",
+            "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+          },
+          "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+          "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+          "discovery": {
+            "schema": "teaql.runtime-actor/v1",
+            "captured_at": "2026-12-09T20:31:00.890447+00:00",
+            "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+            "turn_id": "01a25c6f-7446-7863-893f-8cce5aac5f23",
+            "actor": {
+              "agent": "codex",
+              "agent_version": "0.172.0",
+              "llm_provider": "openai",
+              "llm_model": "gpt-6.1-sol"
+            },
+            "sources": {
+              "agent": "CODEX_THREAD_ID",
+              "agent_version": "codex.session_meta.cli_version",
+              "llm_provider": "codex.session_meta.model_provider",
+              "llm_model": "codex.turn_context.model"
+            }
+          }
+        },
+        {
+          "operation": "assist-query-school-id",
+          "actor": {
+            "agent": "codex",
+            "agent_version": "0.172.0",
+            "llm_provider": "openai",
+            "llm_model": "gpt-6.1-sol",
+            "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+          },
+          "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+          "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+          "discovery": {
+            "schema": "teaql.runtime-actor/v1",
+            "captured_at": "2026-12-09T20:31:03.903682+00:00",
+            "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+            "turn_id": "01a25c6f-7446-7863-893f-8cce5aac5f23",
+            "actor": {
+              "agent": "codex",
+              "agent_version": "0.172.0",
+              "llm_provider": "openai",
+              "llm_model": "gpt-6.1-sol"
+            },
+            "sources": {
+              "agent": "CODEX_THREAD_ID",
+              "agent_version": "codex.session_meta.cli_version",
+              "llm_provider": "codex.session_meta.model_provider",
+              "llm_model": "codex.turn_context.model"
+            }
+          }
+        },
+        {
+          "operation": "assist-query-school-name",
+          "actor": {
+            "agent": "codex",
+            "agent_version": "0.172.0",
+            "llm_provider": "openai",
+            "llm_model": "gpt-6.1-sol",
+            "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+          },
+          "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+          "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+          "discovery": {
+            "schema": "teaql.runtime-actor/v1",
+            "captured_at": "2026-12-09T20:31:07.010175+00:00",
+            "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+            "turn_id": "01a25c6f-7446-7863-893f-8cce5aac5f23",
+            "actor": {
+              "agent": "codex",
+              "agent_version": "0.172.0",
+              "llm_provider": "openai",
+              "llm_model": "gpt-6.1-sol"
+            },
+            "sources": {
+              "agent": "CODEX_THREAD_ID",
+              "agent_version": "codex.session_meta.cli_version",
+              "llm_provider": "codex.session_meta.model_provider",
+              "llm_model": "codex.turn_context.model"
+            }
+          }
+        },
+        {
+          "operation": "assist-query-school-address",
+          "actor": {
+            "agent": "codex",
+            "agent_version": "0.172.0",
+            "llm_provider": "openai",
+            "llm_model": "gpt-6.1-sol",
+            "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+          },
+          "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+          "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+          "discovery": {
+            "schema": "teaql.runtime-actor/v1",
+            "captured_at": "2026-12-09T20:31:10.071946+00:00",
+            "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+            "turn_id": "01a25c6f-7446-7863-893f-8cce5aac5f23",
+            "actor": {
+              "agent": "codex",
+              "agent_version": "0.172.0",
+              "llm_provider": "openai",
+              "llm_model": "gpt-6.1-sol"
+            },
+            "sources": {
+              "agent": "CODEX_THREAD_ID",
+              "agent_version": "codex.session_meta.cli_version",
+              "llm_provider": "codex.session_meta.model_provider",
+              "llm_model": "codex.turn_context.model"
+            }
+          }
+        },
+        {
+          "operation": "assist-query-school-student_capacity",
+          "actor": {
+            "agent": "codex",
+            "agent_version": "0.172.0",
+            "llm_provider": "openai",
+            "llm_model": "gpt-6.1-sol",
+            "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+          },
+          "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+          "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+          "discovery": {
+            "schema": "teaql.runtime-actor/v1",
+            "captured_at": "2026-12-09T20:31:13.104522+00:00",
+            "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+            "turn_id": "01a25c6f-7446-7863-893f-8cce5aac5f23",
+            "actor": {
+              "agent": "codex",
+              "agent_version": "0.172.0",
+              "llm_provider": "openai",
+              "llm_model": "gpt-6.1-sol"
+            },
+            "sources": {
+              "agent": "CODEX_THREAD_ID",
+              "agent_version": "codex.session_meta.cli_version",
+              "llm_provider": "codex.session_meta.model_provider",
+              "llm_model": "codex.turn_context.model"
+            }
+          }
+        }
+      ],
+      "source_actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol",
+        "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+      },
+      "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+      "parent_model_uuid": "4f64c571-7e14-442b-b9de-8ca9abb379f2",
+      "python": "3.10.12",
+      "deployed_components": "using https://api.teaql.io/latest/version\n\n# TeaQL Component Versions\n\n| Component | Version |\n| --- | --- |\n| **Generator Server** | `20261203.115143` |\n| **teaql-java** | `6.4.0` |\n| **teaql-rs** | `8.3.0` |\n| **teaql-golang** | `v0.7.0` |\n| **teaql-python** | `0.7.0` |\n| **teaql-dotnet** | `0.7.0` |\n| **teaql-ts** | `0.7.0` |\n\n| **teaql-swift** | `0.7.0` |\n\n### Recent Server Commits\n\n```text\nf8e3f230 [2026-12-03 11:51:33] Merge pull request #357 from teaql/codex/cpp-assist-example-style\ne28347a0 [2026-12-03 11:48:31] Align C++ Assist examples with application workflows\ncfc4b187 [2026-12-03 07:15:31] Merge pull request #356 from teaql/codex/align-assist-preview-actions\n2d1f6def [2026-12-03 07:12:51] Align Assist preview rows by action\n3f9f6550 [2026-12-03 07:07:38] Merge pull request #355 from teaql/codex/cpp-assist-before-validation\n```\n\n",
+      "evaluation": {
+        "errors": 0,
+        "warnings": 0,
+        "suggestions": 0
+      },
+      "generated_instructions": {
+        "AGENTS.md": "# school-management-service application instructions\n\n## TeaQL workspace rules\n\n- Work in application-owned files. Keep the generated domain library read-only.\n- Discover API names and signatures through model-aware Assist only.\n  Do not read or search generated library source for API discovery. Use the\n  original evaluated KSML file or directory and its exact entity and field names.\n- Ask for the current entity and action first. Request field-level query help\n  only for the fields you use. If Assist lacks the operation, report\n  `MISSING_ASSIST` with the entity, action, and relevant field or diagnostic.\n\n```text\ncargo teaql --input [model] python-assist-[action]/[entity]\ncargo teaql --input [model] python-assist-query/[entity].[field]\ncargo teaql --input [model] python-assist-write/[entity]\n```\n\nReplace the bracketed values with the actual model path, action, entity, and\nfield. Actions include `query`, `list-page`, `write`, and `expression`.\nUse `write` for creation, updates, and soft deletion. Validate API usage by\ncompiling and testing the application.\n\n- Use the trusted `UserContext` as the only runtime argument for generated query\n  execution and saves. Resolve tenant, actor, authorization, and provider\n  resources from trusted application setup.\n- Keep queries bounded and provide a non-empty purpose and comment. Supply a\n  non-empty audit reason for writes through the API shown by Assist.\n\n## Model entities\n\n| entity-name | display-name |\n|-------------|--------------|\n| platform | Platform |\n| school_type | School Type |\n| school | School |\n\n\n## Application entry and context\n\nStart in `app/main.py`. Use `create_context()` to install the generated\nRuntime Module and configure the provider before calling `context.ensure_schema()`.\n\nEvery query is bounded and has non-blank comment and purpose. Use generated Q\nfor loading and E for loaded traversal. Load all scalar fields before mutation;\nmark_for_deletion() and save(context) the composed graph with a non-blank audit_as\nreason. Child reasons remain local; unannotated children inherit their parent.\nPublic execution accepts only UserContext. Schema changes are explicit through\ncontext.ensure_schema(), with generated bootstrap intact.\n\nVerify twice on one SQLite file without database cleanup. Use unique test labels,\nkeep generated library hashes unchanged, and retain commands, exit statuses and\nskipped/unverified checks. Local source tests do not prove a published artifact.\n\n## Optional standard telemetry\n\nSee [STANDARD_TELEMETRY.md](STANDARD_TELEMETRY.md) for the selected runtime's optional module, trusted activation variables and safe startup diagnostics.\n",
+        "README.md": "# school-management-service Python console\n\nRun `python -m app.main`. Installing the generated Runtime Module is passive;\nschema reconciliation remains an explicit application action.\nThe console main() explicitly awaits `context.ensure_schema()` after `create_context()`\nand before reporting readiness. Importing the console or calling `create_context()`\ndoes not reconcile schema.\n\n\n## Optional standard telemetry\n\nSee [STANDARD_TELEMETRY.md](STANDARD_TELEMETRY.md) for the selected runtime's optional module, trusted activation variables and safe startup diagnostics.\n",
+        "pyproject.toml": "[project]\nname = \"school-management-service-lib\"\nversion = \"1.0.0\"\ndescription = \"Generated python library\"\ndependencies = [\"teaql==0.7.0\", \"aiosqlite>=0.22.1\"]\n\n[tool.setuptools]\npy-modules = [\"Q\", \"E\", \"runtime_module\", \"generated_search_models\"]\n\n[tool.setuptools.packages.find]\nwhere = [\".\"]\ninclude = [\"models*\", \"requests*\"]\n\n[build-system]\nrequires = [\"setuptools>=42\"]\nbuild-backend = \"setuptools.build_meta\""
+      },
+      "generated_files_before": {
+        "teaql-i18n.json": "785b10a761a7e3d13b88878bc8702546b19f9bc637d28e76fa780fc79f97ca3d",
+        "README.md": "03876c123444af56065da4de460e084216a56caeba764af08bbdf5b0c5175f84",
+        "Q.py": "32d715a390697c2918fb06e89a77041c9a915482882ea1f8137e722fe576cf14",
+        "domain.zip": "9f27190baa3001ef1dc7290ed15da83ca9833ae6d4d2c15c5df0cb6201be7d01",
+        "STANDARD_TELEMETRY.md": "03391e8a7ff96c207269a3374437d7a95a16ac6563c58d6b054ab38e3bda3712",
+        "runtime_module.py": "52d1c47522c0d8b11ce02c7db36107517f82fcdb0d767b8c8172e3eb7933bc29",
+        "generated_search_models.py": "9a119d9fa9cb1442f3ecf332107306b71e483945619e0263eff6ecc24258d452",
+        "pyproject.toml": "1b02300eaeeaf886c43525c57d06336e369755652f02d86ac235fe681e0f8b50",
+        "AGENTS.md": "ca588e01c85e786201367f4bb450e40b9489132ffe237c04c9fbea705eae9ba8",
+        "E.py": "6b0228a1ba820c82f549a7089e0c118161beeced5176375e823a92ff10d91707",
+        "app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "app/main.py": "70aff1b2411aec60341511aa40869fc10d1c2a8cca06fd20055ab1b23eccb416",
+        "requests/platform_request.py": "01960e9a4f2876a770caaf2be8656038c69d7998dc18931dbf5a3e692a5063eb",
+        "requests/school_request.py": "6227f50c8b9328e2c51088565ff2069e6b2657bcec38dcb5e00238981b85abeb",
+        "requests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "requests/school_type_request.py": "ee5ebae405254daeb962866b182e271b4ea1ec482f105d4a7a8cf773c91f4d7e",
+        "teaql/model-provenance.json": "6c81891d28bf35761476a35c384374a6a6360159c6fa6e21a126c73d73fd173b",
+        "teaql/checker-model.json": "8e28ee16cddc21191816ed05999142fccb870bf42795f5a1f21268ebd4469e71",
+        "models/school.py": "13b28a00450306e6683f6fc793147e6f8154bf0e5378e7d663eda0d804ea7070",
+        "models/platform.py": "483cb0476dec1ed280bab1917eb7176de115e8e2d46263484d8040204bf291ba",
+        "models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "models/school_type.py": "012ecad367db6b6cf20208779a196b3d75ffcc77dc6d34e0fd67c8787fd32d58"
+      },
+      "submitted_model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+      "submitted_actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol",
+        "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+      },
+      "resolved_dependencies": [
+        "aiomysql==0.3.2",
+        "aiosqlite==0.22.1",
+        "annotated-types==0.8.0",
+        "anyio==4.16.0",
+        "async-timeout==5.0.1",
+        "asyncpg==0.32.0",
+        "certifi==2026.11.20",
+        "cffi==2.1.1",
+        "cryptography==51.0.1",
+        "exceptiongroup==1.3.2",
+        "h11==0.16.0",
+        "httpcore==1.0.9",
+        "httpx==0.29.0",
+        "idna==3.21",
+        "pycparser==3.11",
+        "pydantic==2.14.4",
+        "pydantic_core==2.50.5",
+        "PyMySQL==1.2.4",
+        "school-management-service-lib @ file:///tmp/teaql-school-regeneration-hal_mfk_/python-app-console",
+        "teaql==0.7.0",
+        "typing-inspection==0.4.5",
+        "typing_extensions==4.16.0"
+      ],
+      "runtime": {
+        "version": "0.7.0",
+        "direct_url": null
+      },
+      "published_wheel": {
+        "url": "https://files.pythonhosted.org/packages/2a/0c/b7ba66bf9b2f58e3b2b897d4b085d88bcdfb9da6ffb004602c548f2da787/teaql-0.7.0-py3-none-any.whl",
+        "wheelSha256": "64dfa07435b5412ab1261a118af12b3f34c675660cf49298037230e4f4e9d3e5",
+        "frameworkModules": 92,
+        "changed": []
+      },
+      "additional_assist": [
+        {
+          "action": "debug/school",
+          "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+          "discovery": {
+            "schema": "teaql.runtime-actor/v1",
+            "captured_at": "2026-12-09T20:31:34.057970+00:00",
+            "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+            "turn_id": "01a25c6f-7446-7863-893f-8cce5aac5f23",
+            "actor": {
+              "agent": "codex",
+              "agent_version": "0.172.0",
+              "llm_provider": "openai",
+              "llm_model": "gpt-6.1-sol"
+            },
+            "sources": {
+              "agent": "CODEX_THREAD_ID",
+              "agent_version": "codex.session_meta.cli_version",
+              "llm_provider": "codex.session_meta.model_provider",
+              "llm_model": "codex.turn_context.model"
+            }
+          }
+        },
+        {
+          "action": "query/platform.school_list",
+          "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+          "discovery": {
+            "schema": "teaql.runtime-actor/v1",
+            "captured_at": "2026-12-09T20:31:37.217874+00:00",
+            "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+            "turn_id": "01a25c6f-7446-7863-893f-8cce5aac5f23",
+            "actor": {
+              "agent": "codex",
+              "agent_version": "0.172.0",
+              "llm_provider": "openai",
+              "llm_model": "gpt-6.1-sol"
+            },
+            "sources": {
+              "agent": "CODEX_THREAD_ID",
+              "agent_version": "codex.session_meta.cli_version",
+              "llm_provider": "codex.session_meta.model_provider",
+              "llm_model": "codex.turn_context.model"
+            }
+          }
+        },
+        {
+          "action": "query/platform.name",
+          "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+          "discovery": {
+            "schema": "teaql.runtime-actor/v1",
+            "captured_at": "2026-12-09T20:31:40.359754+00:00",
+            "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+            "turn_id": "01a25c6f-7446-7863-893f-8cce5aac5f23",
+            "actor": {
+              "agent": "codex",
+              "agent_version": "0.172.0",
+              "llm_provider": "openai",
+              "llm_model": "gpt-6.1-sol"
+            },
+            "sources": {
+              "agent": "CODEX_THREAD_ID",
+              "agent_version": "codex.session_meta.cli_version",
+              "llm_provider": "codex.session_meta.model_provider",
+              "llm_model": "codex.turn_context.model"
+            }
+          }
+        },
+        {
+          "action": "query/school.school_type",
+          "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+          "discovery": {
+            "schema": "teaql.runtime-actor/v1",
+            "captured_at": "2026-12-09T20:31:43.614910+00:00",
+            "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+            "turn_id": "01a25c6f-7446-7863-893f-8cce5aac5f23",
+            "actor": {
+              "agent": "codex",
+              "agent_version": "0.172.0",
+              "llm_provider": "openai",
+              "llm_model": "gpt-6.1-sol"
+            },
+            "sources": {
+              "agent": "CODEX_THREAD_ID",
+              "agent_version": "codex.session_meta.cli_version",
+              "llm_provider": "codex.session_meta.model_provider",
+              "llm_model": "codex.turn_context.model"
+            }
+          }
+        },
+        {
+          "action": "query/school_type",
+          "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+          "discovery": {
+            "schema": "teaql.runtime-actor/v1",
+            "captured_at": "2026-12-09T20:31:46.653387+00:00",
+            "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+            "turn_id": "01a25c6f-7446-7863-893f-8cce5aac5f23",
+            "actor": {
+              "agent": "codex",
+              "agent_version": "0.172.0",
+              "llm_provider": "openai",
+              "llm_model": "gpt-6.1-sol"
+            },
+            "sources": {
+              "agent": "CODEX_THREAD_ID",
+              "agent_version": "codex.session_meta.cli_version",
+              "llm_provider": "codex.session_meta.model_provider",
+              "llm_model": "codex.turn_context.model"
+            }
+          }
+        },
+        {
+          "action": "query/school_type.name",
+          "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+          "discovery": {
+            "schema": "teaql.runtime-actor/v1",
+            "captured_at": "2026-12-09T20:31:49.898428+00:00",
+            "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+            "turn_id": "01a25c6f-7446-7863-893f-8cce5aac5f23",
+            "actor": {
+              "agent": "codex",
+              "agent_version": "0.172.0",
+              "llm_provider": "openai",
+              "llm_model": "gpt-6.1-sol"
+            },
+            "sources": {
+              "agent": "CODEX_THREAD_ID",
+              "agent_version": "codex.session_meta.cli_version",
+              "llm_provider": "codex.session_meta.model_provider",
+              "llm_model": "codex.turn_context.model"
+            }
+          }
+        },
+        {
+          "action": "expression/platform",
+          "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+          "discovery": {
+            "schema": "teaql.runtime-actor/v1",
+            "captured_at": "2026-12-09T20:31:52.920930+00:00",
+            "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+            "turn_id": "01a25c6f-7446-7863-893f-8cce5aac5f23",
+            "actor": {
+              "agent": "codex",
+              "agent_version": "0.172.0",
+              "llm_provider": "openai",
+              "llm_model": "gpt-6.1-sol"
+            },
+            "sources": {
+              "agent": "CODEX_THREAD_ID",
+              "agent_version": "codex.session_meta.cli_version",
+              "llm_provider": "codex.session_meta.model_provider",
+              "llm_model": "codex.turn_context.model"
+            }
+          }
+        },
+        {
+          "action": "expression/school_type",
+          "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+          "discovery": {
+            "schema": "teaql.runtime-actor/v1",
+            "captured_at": "2026-12-09T20:31:55.818256+00:00",
+            "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+            "turn_id": "01a25c6f-7446-7863-893f-8cce5aac5f23",
+            "actor": {
+              "agent": "codex",
+              "agent_version": "0.172.0",
+              "llm_provider": "openai",
+              "llm_model": "gpt-6.1-sol"
+            },
+            "sources": {
+              "agent": "CODEX_THREAD_ID",
+              "agent_version": "codex.session_meta.cli_version",
+              "llm_provider": "codex.session_meta.model_provider",
+              "llm_model": "codex.turn_context.model"
+            }
+          }
+        }
+      ],
+      "cases": [
+        {
+          "cleanup": {
+            "provider_closed": 1,
+            "telemetry_shutdown": 1
+          },
+          "diagnostic": "Transport error: no such table: school_data",
+          "error_module": "teaql.sql.executor",
+          "error_type": "TransportError",
+          "outcome": "failed",
+          "phase": "cold",
+          "status": "PASS",
+          "telemetry": "NoopRuntimeTelemetry"
+        },
+        {
+          "audit_events": [
+            {
+              "entity": "Platform",
+              "fields": [
+                {
+                  "field": "id",
+                  "masked": false,
+                  "truncated": false,
+                  "value": "1"
+                },
+                {
+                  "field": "name",
+                  "masked": false,
+                  "truncated": false,
+                  "value": "Campus Learning Platform"
+                },
+                {
+                  "field": "base_url",
+                  "masked": false,
+                  "truncated": false,
+                  "value": "https://campus.example.com"
+                },
+                {
+                  "field": "create_time",
+                  "masked": false,
+                  "truncated": false,
+                  "value": "Timestamp(millis=1796848319250)"
+                },
+                {
+                  "field": "update_time",
+                  "masked": false,
+                  "truncated": false,
+                  "value": "Timestamp(millis=1796848319250)"
+                },
+                {
+                  "field": "version",
+                  "masked": false,
+                  "truncated": false,
+                  "value": "1"
+                }
+              ],
+              "kind": "created"
+            },
+            {
+              "entity": "SchoolType",
+              "fields": [
+                {
+                  "field": "platform",
+                  "masked": false,
+                  "truncated": false,
+                  "value": "1"
+                },
+                {
+                  "field": "id",
+                  "masked": false,
+                  "truncated": false,
+                  "value": "1001"
+                },
+                {
+                  "field": "name",
+                  "masked": false,
+                  "truncated": false,
+                  "value": "Primary"
+                },
+                {
+                  "field": "code",
+                  "masked": false,
+                  "truncated": false,
+                  "value": "PRIMARY"
+                },
+                {
+                  "field": "display_order",
+                  "masked": false,
+                  "truncated": false,
+                  "value": "1"
+                },
+                {
+                  "field": "version",
+                  "masked": false,
+                  "truncated": false,
+                  "value": "1"
+                }
+              ],
+              "kind": "created"
+            },
+            {
+              "entity": "SchoolType",
+              "fields": [
+                {
+                  "field": "platform",
+                  "masked": false,
+                  "truncated": false,
+                  "value": "1"
+                },
+                {
+                  "field": "id",
+                  "masked": false,
+                  "truncated": false,
+                  "value": "1002"
+                },
+                {
+                  "field": "name",
+                  "masked": false,
+                  "truncated": false,
+                  "value": "Secondary"
+                },
+                {
+                  "field": "code",
+                  "masked": false,
+                  "truncated": false,
+                  "value": "SECONDARY"
+                },
+                {
+                  "field": "display_order",
+                  "masked": false,
+                  "truncated": false,
+                  "value": "2"
+                },
+                {
+                  "field": "version",
+                  "masked": false,
+                  "truncated": false,
+                  "value": "1"
+                }
+              ],
+              "kind": "created"
+            },
+            {
+              "entity": "School",
+              "fields": [
+                {
+                  "field": "id",
+                  "masked": false,
+                  "truncated": false,
+                  "value": "1"
+                },
+                {
+                  "field": "platform",
+                  "masked": false,
+                  "truncated": false,
+                  "value": "1"
+                },
+                {
+                  "field": "school_type",
+                  "masked": false,
+                  "truncated": false,
+                  "value": "1001"
+                },
+                {
+                  "field": "name",
+                  "masked": false,
+                  "truncated": false,
+                  "value": "Riverside Primary School"
+                },
+                {
+                  "field": "address",
+                  "masked": true,
+                  "truncated": false,
+                  "value": "TE*************************************9C"
+                },
+                {
+                  "field": "established_date",
+                  "masked": false,
+                  "truncated": false,
+                  "value": "1995-09-01"
+                },
+                {
+                  "field": "student_capacity",
+                  "masked": false,
+                  "truncated": false,
+                  "value": "800"
+                },
+                {
+                  "field": "active",
+                  "masked": false,
+                  "truncated": false,
+                  "value": "True"
+                },
+                {
+                  "field": "create_time",
+                  "masked": false,
+                  "truncated": false,
+                  "value": "Timestamp(millis=1796848319332)"
+                },
+                {
+                  "field": "update_time",
+                  "masked": false,
+                  "truncated": false,
+                  "value": "Timestamp(millis=1796848319332)"
+                },
+                {
+                  "field": "version",
+                  "masked": false,
+                  "truncated": false,
+                  "value": "1"
+                }
+              ],
+              "kind": "created"
+            }
+          ],
+          "cleanup": {
+            "provider_closed": 1,
+            "telemetry_shutdown": 1
+          },
+          "outcome": "committed",
+          "phase": "create",
+          "sql": [
+            {
+              "affected_rows": null,
+              "elapsed_micros": 679,
+              "operation": 1,
+              "parameter_count": 2,
+              "parameterized_sql": "SELECT id, version FROM platform_data WHERE ((version >= ?) AND (id = ?)) LIMIT 1",
+              "result_count": 1,
+              "result_summary": "1 rows returned",
+              "trace_chain": [
+                {
+                  "comment": "Associate the new school with this application",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "purpose",
+                  "name": "Platform"
+                },
+                {
+                  "comment": "Load the seeded school platform",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "comment",
+                  "name": "Platform"
+                }
+              ],
+              "trace_path": [
+                {
+                  "comment": "query",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "operation",
+                  "name": "Platform"
+                },
+                {
+                  "comment": "",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "request",
+                  "name": "Platform"
+                },
+                {
+                  "comment": "",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "provider",
+                  "name": "sqlite"
+                },
+                {
+                  "comment": "",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "sql",
+                  "name": "select"
+                }
+              ]
+            },
+            {
+              "affected_rows": 1,
+              "elapsed_micros": 376,
+              "operation": 2,
+              "parameter_count": 11,
+              "parameterized_sql": "INSERT INTO school_data (id, platform, school_type, name, address, established_date, student_capacity, active, create_time, update_time, version) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+              "result_count": null,
+              "result_summary": "1 rows affected",
+              "trace_chain": [],
+              "trace_path": [
+                {
+                  "comment": "mutation",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "operation",
+                  "name": "School"
+                },
+                {
+                  "comment": "",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "entity",
+                  "name": "School"
+                },
+                {
+                  "comment": "",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "provider",
+                  "name": "sqlite"
+                },
+                {
+                  "comment": "",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "sql",
+                  "name": "insert"
+                }
+              ]
+            },
+            {
+              "affected_rows": null,
+              "elapsed_micros": 417,
+              "operation": 1,
+              "parameter_count": 1,
+              "parameterized_sql": "SELECT id, platform, school_type, name, address, established_date, student_capacity, active, create_time, update_time, version FROM school_data WHERE id = ?",
+              "result_count": 1,
+              "result_summary": "1 rows returned",
+              "trace_chain": [],
+              "trace_path": [
+                {
+                  "comment": "query",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "operation",
+                  "name": "School"
+                },
+                {
+                  "comment": "",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "request",
+                  "name": "School"
+                },
+                {
+                  "comment": "",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "provider",
+                  "name": "sqlite"
+                },
+                {
+                  "comment": "",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "sql",
+                  "name": "select"
+                }
+              ]
+            }
+          ],
+          "status": "PASS",
+          "telemetry": "NoopRuntimeTelemetry"
+        },
+        {
+          "audit_events": [],
+          "cleanup": {
+            "provider_closed": 1,
+            "telemetry_shutdown": 1
+          },
+          "outcome": "selected",
+          "phase": "graph",
+          "sql": [
+            {
+              "affected_rows": null,
+              "elapsed_micros": 1150,
+              "operation": 1,
+              "parameter_count": 2,
+              "parameterized_sql": "SELECT id, version, name FROM platform_data WHERE ((version >= ?) AND (id = ?)) LIMIT 1",
+              "result_count": 1,
+              "result_summary": "1 rows returned",
+              "trace_chain": [
+                {
+                  "comment": "Explain the campus school view through native execution evidence",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "purpose",
+                  "name": "Platform"
+                },
+                {
+                  "comment": "Load the campus diagnostic view",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "comment",
+                  "name": "Platform"
+                }
+              ],
+              "trace_path": [
+                {
+                  "comment": "query",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "operation",
+                  "name": "Platform"
+                },
+                {
+                  "comment": "",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "request",
+                  "name": "Platform"
+                },
+                {
+                  "comment": "",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "provider",
+                  "name": "sqlite"
+                },
+                {
+                  "comment": "",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "sql",
+                  "name": "select"
+                }
+              ]
+            },
+            {
+              "affected_rows": null,
+              "elapsed_micros": 1114,
+              "operation": 1,
+              "parameter_count": 2,
+              "parameterized_sql": "SELECT id, version, name, school_type, platform FROM school_data WHERE ((version >= ?) AND (platform = ?)) ORDER BY id ASC LIMIT 2",
+              "result_count": 1,
+              "result_summary": "1 rows returned",
+              "trace_chain": [
+                {
+                  "comment": "Explain the campus school view through native execution evidence",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "purpose",
+                  "name": "Platform"
+                },
+                {
+                  "comment": "Load the campus diagnostic view",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "comment",
+                  "name": "Platform"
+                },
+                {
+                  "comment": "select_school_list_with(...)",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "comment",
+                  "name": "Platform"
+                },
+                {
+                  "comment": "Load bounded schools belonging to this campus",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "comment",
+                  "name": "School"
+                }
+              ],
+              "trace_path": [
+                {
+                  "comment": "query",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "operation",
+                  "name": "Platform"
+                },
+                {
+                  "comment": "",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "request",
+                  "name": "Platform"
+                },
+                {
+                  "comment": "Platform.school_list",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "relation",
+                  "name": "school_list"
+                },
+                {
+                  "comment": "",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "provider",
+                  "name": "sqlite"
+                },
+                {
+                  "comment": "",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "sql",
+                  "name": "select"
+                }
+              ]
+            },
+            {
+              "affected_rows": null,
+              "elapsed_micros": 1248,
+              "operation": 1,
+              "parameter_count": 2,
+              "parameterized_sql": "SELECT id, version, name FROM school_type_data WHERE ((version >= ?) AND (id = ?)) ORDER BY id ASC LIMIT 2",
+              "result_count": 1,
+              "result_summary": "1 rows returned",
+              "trace_chain": [
+                {
+                  "comment": "Explain the campus school view through native execution evidence",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "purpose",
+                  "name": "Platform"
+                },
+                {
+                  "comment": "Load the campus diagnostic view",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "comment",
+                  "name": "Platform"
+                },
+                {
+                  "comment": "select_school_list_with(...)",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "comment",
+                  "name": "Platform"
+                },
+                {
+                  "comment": "Load bounded schools belonging to this campus",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "comment",
+                  "name": "School"
+                },
+                {
+                  "comment": "select_school_type_with(...)",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "comment",
+                  "name": "School"
+                },
+                {
+                  "comment": "Load each selected school type",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "comment",
+                  "name": "SchoolType"
+                }
+              ],
+              "trace_path": [
+                {
+                  "comment": "query",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "operation",
+                  "name": "Platform"
+                },
+                {
+                  "comment": "",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "request",
+                  "name": "Platform"
+                },
+                {
+                  "comment": "Platform.school_list",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "relation",
+                  "name": "school_list"
+                },
+                {
+                  "comment": "School.school_type",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "relation",
+                  "name": "school_type"
+                },
+                {
+                  "comment": "",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "provider",
+                  "name": "sqlite"
+                },
+                {
+                  "comment": "",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "sql",
+                  "name": "select"
+                }
+              ]
+            }
+          ],
+          "status": "PASS",
+          "telemetry": "NoopRuntimeTelemetry",
+          "view": {
+            "platform": "Campus Learning Platform",
+            "school": "Riverside Primary School",
+            "school_type": "Primary"
+          }
+        },
+        {
+          "audit_events": [],
+          "cleanup": {
+            "provider_closed": 1,
+            "telemetry_shutdown": 1
+          },
+          "masked_debug_sql": [
+            "-- TeaQL MASKED; NOT REPLAYABLE\nSELECT id, version, name FROM school_data WHERE ((version >= 1) AND (address = 'TE*************************************9C' /* masked */)) ORDER BY id ASC LIMIT 2"
+          ],
+          "outcome": "found",
+          "phase": "private",
+          "rows": 1,
+          "sql": [
+            {
+              "affected_rows": null,
+              "elapsed_micros": 1471,
+              "operation": 1,
+              "parameter_count": 2,
+              "parameterized_sql": "SELECT id, version, name FROM school_data WHERE ((version >= ?) AND (address = ?)) ORDER BY id ASC LIMIT 2",
+              "result_count": 1,
+              "result_summary": "1 rows returned",
+              "trace_chain": [
+                {
+                  "comment": "Verify declared private bindings stay outside public diagnostics",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "purpose",
+                  "name": "School"
+                },
+                {
+                  "comment": "Look up the diagnostic school with a private address binding",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "comment",
+                  "name": "School"
+                }
+              ],
+              "trace_path": [
+                {
+                  "comment": "query",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "operation",
+                  "name": "School"
+                },
+                {
+                  "comment": "",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "request",
+                  "name": "School"
+                },
+                {
+                  "comment": "",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "provider",
+                  "name": "sqlite"
+                },
+                {
+                  "comment": "",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "sql",
+                  "name": "select"
+                }
+              ]
+            }
+          ],
+          "status": "PASS",
+          "telemetry": "NoopRuntimeTelemetry"
+        },
+        {
+          "audit_events": [],
+          "cleanup": {
+            "provider_closed": 1,
+            "telemetry_shutdown": 1
+          },
+          "outcome": "empty",
+          "phase": "empty",
+          "rows": 0,
+          "sql": [
+            {
+              "affected_rows": null,
+              "elapsed_micros": 1122,
+              "operation": 1,
+              "parameter_count": 2,
+              "parameterized_sql": "SELECT id, version, name FROM school_data WHERE ((version >= ?) AND (address = ?)) ORDER BY id ASC LIMIT 2",
+              "result_count": 0,
+              "result_summary": "0 rows returned",
+              "trace_chain": [
+                {
+                  "comment": "Verify declared private bindings stay outside public diagnostics",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "purpose",
+                  "name": "School"
+                },
+                {
+                  "comment": "Look up the diagnostic school with a private address binding",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "comment",
+                  "name": "School"
+                }
+              ],
+              "trace_path": [
+                {
+                  "comment": "query",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "operation",
+                  "name": "School"
+                },
+                {
+                  "comment": "",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "request",
+                  "name": "School"
+                },
+                {
+                  "comment": "",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "provider",
+                  "name": "sqlite"
+                },
+                {
+                  "comment": "",
+                  "entity_id": null,
+                  "entity_type": "",
+                  "kind": "sql",
+                  "name": "select"
+                }
+              ]
+            }
+          ],
+          "status": "PASS",
+          "telemetry": "NoopRuntimeTelemetry"
+        }
+      ],
+      "independent_after": {
+        "create": {
+          "schema": {
+            "version": 5,
+            "objects": [
+              [
+                "index",
+                "sqlite_autoindex_teaql_business_id_space_1",
+                "teaql_business_id_space",
+                null
+              ],
+              [
+                "index",
+                "sqlite_autoindex_teaql_id_space_1",
+                "teaql_id_space",
+                null
+              ],
+              [
+                "table",
+                "platform_data",
+                "platform_data",
+                "CREATE TABLE platform_data (id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, base_url VARCHAR(255) NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+              ],
+              [
+                "table",
+                "school_data",
+                "school_data",
+                "CREATE TABLE school_data (id INTEGER PRIMARY KEY NOT NULL, platform INTEGER NOT NULL, school_type INTEGER NOT NULL, name VARCHAR(255) NOT NULL, address VARCHAR(255) NOT NULL, established_date TEXT NOT NULL, student_capacity INTEGER NOT NULL, active INTEGER NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+              ],
+              [
+                "table",
+                "school_type_data",
+                "school_type_data",
+                "CREATE TABLE school_type_data (platform INTEGER NOT NULL, id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, code VARCHAR(255) NOT NULL, display_order TEAQL_DECIMAL_TEXT COLLATE TEAQL_DECIMAL CHECK (display_order IS NULL OR (typeof(display_order) = 'text' AND teaql_decimal_valid(display_order))) NOT NULL, version INTEGER NOT NULL)"
+              ],
+              [
+                "table",
+                "teaql_business_id_space",
+                "teaql_business_id_space",
+                "CREATE TABLE teaql_business_id_space (scope_key VARCHAR(512) NOT NULL PRIMARY KEY, current_value BIGINT NOT NULL, version BIGINT NOT NULL, updated_at BIGINT NOT NULL)"
+              ],
+              [
+                "table",
+                "teaql_id_space",
+                "teaql_id_space",
+                "CREATE TABLE teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)"
+              ]
+            ]
+          },
+          "domain": {
+            "platform_data": {
+              "columns": [
+                "id",
+                "name",
+                "base_url",
+                "create_time",
+                "update_time",
+                "version"
+              ],
+              "rows": [
+                [
+                  1,
+                  "Campus Learning Platform",
+                  "https://campus.example.com",
+                  1796848319250,
+                  1796848319250,
+                  1
+                ]
+              ]
+            },
+            "school_type_data": {
+              "columns": [
+                "platform",
+                "id",
+                "name",
+                "code",
+                "display_order",
+                "version"
+              ],
+              "rows": [
+                [
+                  1,
+                  1001,
+                  "Primary",
+                  "PRIMARY",
+                  "1",
+                  1
+                ],
+                [
+                  1,
+                  1002,
+                  "Secondary",
+                  "SECONDARY",
+                  "2",
+                  1
+                ]
+              ]
+            },
+            "school_data": {
+              "columns": [
+                "id",
+                "platform",
+                "school_type",
+                "name",
+                "address",
+                "established_date",
+                "student_capacity",
+                "active",
+                "create_time",
+                "update_time",
+                "version"
+              ],
+              "rows": [
+                [
+                  1,
+                  1,
+                  1001,
+                  "Riverside Primary School",
+                  "TEAQL-CASE002-PRIVATE-ADDRESS-CANARY-7A9C",
+                  "1995-09-01",
+                  800,
+                  1,
+                  1796848319332,
+                  1796848319332,
+                  1
+                ]
+              ]
+            }
+          },
+          "allocator": {
+            "teaql_id_space": [
+              [
+                "Platform",
+                1
+              ],
+              [
+                "School",
+                1
+              ],
+              [
+                "SchoolType",
+                1002
+              ]
+            ],
+            "teaql_business_id_space": []
+          }
+        },
+        "graph": {
+          "schema": {
+            "version": 5,
+            "objects": [
+              [
+                "index",
+                "sqlite_autoindex_teaql_business_id_space_1",
+                "teaql_business_id_space",
+                null
+              ],
+              [
+                "index",
+                "sqlite_autoindex_teaql_id_space_1",
+                "teaql_id_space",
+                null
+              ],
+              [
+                "table",
+                "platform_data",
+                "platform_data",
+                "CREATE TABLE platform_data (id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, base_url VARCHAR(255) NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+              ],
+              [
+                "table",
+                "school_data",
+                "school_data",
+                "CREATE TABLE school_data (id INTEGER PRIMARY KEY NOT NULL, platform INTEGER NOT NULL, school_type INTEGER NOT NULL, name VARCHAR(255) NOT NULL, address VARCHAR(255) NOT NULL, established_date TEXT NOT NULL, student_capacity INTEGER NOT NULL, active INTEGER NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+              ],
+              [
+                "table",
+                "school_type_data",
+                "school_type_data",
+                "CREATE TABLE school_type_data (platform INTEGER NOT NULL, id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, code VARCHAR(255) NOT NULL, display_order TEAQL_DECIMAL_TEXT COLLATE TEAQL_DECIMAL CHECK (display_order IS NULL OR (typeof(display_order) = 'text' AND teaql_decimal_valid(display_order))) NOT NULL, version INTEGER NOT NULL)"
+              ],
+              [
+                "table",
+                "teaql_business_id_space",
+                "teaql_business_id_space",
+                "CREATE TABLE teaql_business_id_space (scope_key VARCHAR(512) NOT NULL PRIMARY KEY, current_value BIGINT NOT NULL, version BIGINT NOT NULL, updated_at BIGINT NOT NULL)"
+              ],
+              [
+                "table",
+                "teaql_id_space",
+                "teaql_id_space",
+                "CREATE TABLE teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)"
+              ]
+            ]
+          },
+          "domain": {
+            "platform_data": {
+              "columns": [
+                "id",
+                "name",
+                "base_url",
+                "create_time",
+                "update_time",
+                "version"
+              ],
+              "rows": [
+                [
+                  1,
+                  "Campus Learning Platform",
+                  "https://campus.example.com",
+                  1796848319250,
+                  1796848319250,
+                  1
+                ]
+              ]
+            },
+            "school_type_data": {
+              "columns": [
+                "platform",
+                "id",
+                "name",
+                "code",
+                "display_order",
+                "version"
+              ],
+              "rows": [
+                [
+                  1,
+                  1001,
+                  "Primary",
+                  "PRIMARY",
+                  "1",
+                  1
+                ],
+                [
+                  1,
+                  1002,
+                  "Secondary",
+                  "SECONDARY",
+                  "2",
+                  1
+                ]
+              ]
+            },
+            "school_data": {
+              "columns": [
+                "id",
+                "platform",
+                "school_type",
+                "name",
+                "address",
+                "established_date",
+                "student_capacity",
+                "active",
+                "create_time",
+                "update_time",
+                "version"
+              ],
+              "rows": [
+                [
+                  1,
+                  1,
+                  1001,
+                  "Riverside Primary School",
+                  "TEAQL-CASE002-PRIVATE-ADDRESS-CANARY-7A9C",
+                  "1995-09-01",
+                  800,
+                  1,
+                  1796848319332,
+                  1796848319332,
+                  1
+                ]
+              ]
+            }
+          },
+          "allocator": {
+            "teaql_id_space": [
+              [
+                "Platform",
+                1
+              ],
+              [
+                "School",
+                1
+              ],
+              [
+                "SchoolType",
+                1002
+              ]
+            ],
+            "teaql_business_id_space": []
+          }
+        },
+        "private": {
+          "schema": {
+            "version": 5,
+            "objects": [
+              [
+                "index",
+                "sqlite_autoindex_teaql_business_id_space_1",
+                "teaql_business_id_space",
+                null
+              ],
+              [
+                "index",
+                "sqlite_autoindex_teaql_id_space_1",
+                "teaql_id_space",
+                null
+              ],
+              [
+                "table",
+                "platform_data",
+                "platform_data",
+                "CREATE TABLE platform_data (id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, base_url VARCHAR(255) NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+              ],
+              [
+                "table",
+                "school_data",
+                "school_data",
+                "CREATE TABLE school_data (id INTEGER PRIMARY KEY NOT NULL, platform INTEGER NOT NULL, school_type INTEGER NOT NULL, name VARCHAR(255) NOT NULL, address VARCHAR(255) NOT NULL, established_date TEXT NOT NULL, student_capacity INTEGER NOT NULL, active INTEGER NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+              ],
+              [
+                "table",
+                "school_type_data",
+                "school_type_data",
+                "CREATE TABLE school_type_data (platform INTEGER NOT NULL, id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, code VARCHAR(255) NOT NULL, display_order TEAQL_DECIMAL_TEXT COLLATE TEAQL_DECIMAL CHECK (display_order IS NULL OR (typeof(display_order) = 'text' AND teaql_decimal_valid(display_order))) NOT NULL, version INTEGER NOT NULL)"
+              ],
+              [
+                "table",
+                "teaql_business_id_space",
+                "teaql_business_id_space",
+                "CREATE TABLE teaql_business_id_space (scope_key VARCHAR(512) NOT NULL PRIMARY KEY, current_value BIGINT NOT NULL, version BIGINT NOT NULL, updated_at BIGINT NOT NULL)"
+              ],
+              [
+                "table",
+                "teaql_id_space",
+                "teaql_id_space",
+                "CREATE TABLE teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)"
+              ]
+            ]
+          },
+          "domain": {
+            "platform_data": {
+              "columns": [
+                "id",
+                "name",
+                "base_url",
+                "create_time",
+                "update_time",
+                "version"
+              ],
+              "rows": [
+                [
+                  1,
+                  "Campus Learning Platform",
+                  "https://campus.example.com",
+                  1796848319250,
+                  1796848319250,
+                  1
+                ]
+              ]
+            },
+            "school_type_data": {
+              "columns": [
+                "platform",
+                "id",
+                "name",
+                "code",
+                "display_order",
+                "version"
+              ],
+              "rows": [
+                [
+                  1,
+                  1001,
+                  "Primary",
+                  "PRIMARY",
+                  "1",
+                  1
+                ],
+                [
+                  1,
+                  1002,
+                  "Secondary",
+                  "SECONDARY",
+                  "2",
+                  1
+                ]
+              ]
+            },
+            "school_data": {
+              "columns": [
+                "id",
+                "platform",
+                "school_type",
+                "name",
+                "address",
+                "established_date",
+                "student_capacity",
+                "active",
+                "create_time",
+                "update_time",
+                "version"
+              ],
+              "rows": [
+                [
+                  1,
+                  1,
+                  1001,
+                  "Riverside Primary School",
+                  "TEAQL-CASE002-PRIVATE-ADDRESS-CANARY-7A9C",
+                  "1995-09-01",
+                  800,
+                  1,
+                  1796848319332,
+                  1796848319332,
+                  1
+                ]
+              ]
+            }
+          },
+          "allocator": {
+            "teaql_id_space": [
+              [
+                "Platform",
+                1
+              ],
+              [
+                "School",
+                1
+              ],
+              [
+                "SchoolType",
+                1002
+              ]
+            ],
+            "teaql_business_id_space": []
+          }
+        },
+        "empty": {
+          "schema": {
+            "version": 5,
+            "objects": [
+              [
+                "index",
+                "sqlite_autoindex_teaql_business_id_space_1",
+                "teaql_business_id_space",
+                null
+              ],
+              [
+                "index",
+                "sqlite_autoindex_teaql_id_space_1",
+                "teaql_id_space",
+                null
+              ],
+              [
+                "table",
+                "platform_data",
+                "platform_data",
+                "CREATE TABLE platform_data (id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, base_url VARCHAR(255) NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+              ],
+              [
+                "table",
+                "school_data",
+                "school_data",
+                "CREATE TABLE school_data (id INTEGER PRIMARY KEY NOT NULL, platform INTEGER NOT NULL, school_type INTEGER NOT NULL, name VARCHAR(255) NOT NULL, address VARCHAR(255) NOT NULL, established_date TEXT NOT NULL, student_capacity INTEGER NOT NULL, active INTEGER NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+              ],
+              [
+                "table",
+                "school_type_data",
+                "school_type_data",
+                "CREATE TABLE school_type_data (platform INTEGER NOT NULL, id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, code VARCHAR(255) NOT NULL, display_order TEAQL_DECIMAL_TEXT COLLATE TEAQL_DECIMAL CHECK (display_order IS NULL OR (typeof(display_order) = 'text' AND teaql_decimal_valid(display_order))) NOT NULL, version INTEGER NOT NULL)"
+              ],
+              [
+                "table",
+                "teaql_business_id_space",
+                "teaql_business_id_space",
+                "CREATE TABLE teaql_business_id_space (scope_key VARCHAR(512) NOT NULL PRIMARY KEY, current_value BIGINT NOT NULL, version BIGINT NOT NULL, updated_at BIGINT NOT NULL)"
+              ],
+              [
+                "table",
+                "teaql_id_space",
+                "teaql_id_space",
+                "CREATE TABLE teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)"
+              ]
+            ]
+          },
+          "domain": {
+            "platform_data": {
+              "columns": [
+                "id",
+                "name",
+                "base_url",
+                "create_time",
+                "update_time",
+                "version"
+              ],
+              "rows": [
+                [
+                  1,
+                  "Campus Learning Platform",
+                  "https://campus.example.com",
+                  1796848319250,
+                  1796848319250,
+                  1
+                ]
+              ]
+            },
+            "school_type_data": {
+              "columns": [
+                "platform",
+                "id",
+                "name",
+                "code",
+                "display_order",
+                "version"
+              ],
+              "rows": [
+                [
+                  1,
+                  1001,
+                  "Primary",
+                  "PRIMARY",
+                  "1",
+                  1
+                ],
+                [
+                  1,
+                  1002,
+                  "Secondary",
+                  "SECONDARY",
+                  "2",
+                  1
+                ]
+              ]
+            },
+            "school_data": {
+              "columns": [
+                "id",
+                "platform",
+                "school_type",
+                "name",
+                "address",
+                "established_date",
+                "student_capacity",
+                "active",
+                "create_time",
+                "update_time",
+                "version"
+              ],
+              "rows": [
+                [
+                  1,
+                  1,
+                  1001,
+                  "Riverside Primary School",
+                  "TEAQL-CASE002-PRIVATE-ADDRESS-CANARY-7A9C",
+                  "1995-09-01",
+                  800,
+                  1,
+                  1796848319332,
+                  1796848319332,
+                  1
+                ]
+              ]
+            }
+          },
+          "allocator": {
+            "teaql_id_space": [
+              [
+                "Platform",
+                1
+              ],
+              [
+                "School",
+                1
+              ],
+              [
+                "SchoolType",
+                1002
+              ]
+            ],
+            "teaql_business_id_space": []
+          }
+        }
+      },
+      "database_sha256": "d50a1de9315744243862d60d3264cd1489bce6eccb2d7646314dd935fec5616e",
+      "audit_projection_control": {
+        "status": "PASS",
+        "whole_event": "REJECTED",
+        "diagnostic": "No arbitrary-object string conversion in public evidence: teaql.core.value.Value",
+        "bounded_fields": "PASS",
+        "scope": "Synthetic protocol object, not a new business save"
+      },
+      "negative_oracles": [
+        {
+          "control": "address",
+          "original_exit_code": 1,
+          "status": "REJECTED",
+          "diagnostic": "Readiness business field: address",
+          "database_sha256": "aacb526ccd47efdd6880774532ec86cfe2e6a630d0d1dbd0a3d87f3ed057bf61"
+        },
+        {
+          "control": "constant",
+          "original_exit_code": 1,
+          "status": "REJECTED",
+          "diagnostic": "Readiness constant values",
+          "database_sha256": "2d6184bec0d897e3507827dcfdc11bf1899ab9bd110ac169ec58f19717956389"
+        }
+      ],
+      "generated_files_after": {
+        "teaql-i18n.json": "785b10a761a7e3d13b88878bc8702546b19f9bc637d28e76fa780fc79f97ca3d",
+        "README.md": "03876c123444af56065da4de460e084216a56caeba764af08bbdf5b0c5175f84",
+        "Q.py": "32d715a390697c2918fb06e89a77041c9a915482882ea1f8137e722fe576cf14",
+        "domain.zip": "9f27190baa3001ef1dc7290ed15da83ca9833ae6d4d2c15c5df0cb6201be7d01",
+        "STANDARD_TELEMETRY.md": "03391e8a7ff96c207269a3374437d7a95a16ac6563c58d6b054ab38e3bda3712",
+        "runtime_module.py": "52d1c47522c0d8b11ce02c7db36107517f82fcdb0d767b8c8172e3eb7933bc29",
+        "generated_search_models.py": "9a119d9fa9cb1442f3ecf332107306b71e483945619e0263eff6ecc24258d452",
+        "pyproject.toml": "1b02300eaeeaf886c43525c57d06336e369755652f02d86ac235fe681e0f8b50",
+        "AGENTS.md": "ca588e01c85e786201367f4bb450e40b9489132ffe237c04c9fbea705eae9ba8",
+        "E.py": "6b0228a1ba820c82f549a7089e0c118161beeced5176375e823a92ff10d91707",
+        "app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "app/main.py": "70aff1b2411aec60341511aa40869fc10d1c2a8cca06fd20055ab1b23eccb416",
+        "requests/platform_request.py": "01960e9a4f2876a770caaf2be8656038c69d7998dc18931dbf5a3e692a5063eb",
+        "requests/school_request.py": "6227f50c8b9328e2c51088565ff2069e6b2657bcec38dcb5e00238981b85abeb",
+        "requests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "requests/school_type_request.py": "ee5ebae405254daeb962866b182e271b4ea1ec482f105d4a7a8cf773c91f4d7e",
+        "teaql/model-provenance.json": "6c81891d28bf35761476a35c384374a6a6360159c6fa6e21a126c73d73fd173b",
+        "teaql/checker-model.json": "8e28ee16cddc21191816ed05999142fccb870bf42795f5a1f21268ebd4469e71",
+        "models/school.py": "13b28a00450306e6683f6fc793147e6f8154bf0e5378e7d663eda0d804ea7070",
+        "models/platform.py": "483cb0476dec1ed280bab1917eb7176de115e8e2d46263484d8040204bf291ba",
+        "models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "models/school_type.py": "012ecad367db6b6cf20208779a196b3d75ffcc77dc6d34e0fd67c8787fd32d58"
+      },
+      "generated_files_changed": [],
+      "generated_files_unchanged": 22,
+      "scratch_logical_bytes_before_cleanup": 80856140,
+      "status": "PASS",
+      "scratch_removed": true
+    }
+  ],
+  "source_sha256": {
+    "model-diagnostics.xml": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+    "diagnostics-fixture.json": "cc9f04f91ecb4eb315d1775ad43f7991b9b4d4c2a9a8d2d7c142c25404af9954",
+    "diagnostics-framework-source.json": "e62f071971a2b654195e2cecc33496de1bfe21fc36ed40ef4665edca771498d6",
+    "school_diagnostics.py": "c94f8bb86c8be865c64c7d4426319bed9dd88721f1358f17bdd909a46776237c",
+    "sql_evidence.py": "beffefbfdf5887a829416c6fff96e215633ced2bc84ed2cc1520b67921314f28",
+    "verify_diagnostics.py": "2518df09e69e14ef102bf75dd8f3ed87530fb739659dbb9b270ae41ba82065ea",
+    "school_app.py": "24feb2c778e613f57346f11d1184aeebdb2872ce31feeee0324eca0ed05d38d8",
+    "school-fixture.json": "0ca01db749c5bedbbbb2a7ec6f2ed1fb2710275f5fb124e25a7d840aa413429c",
+    "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df",
+    "framework-rules-source.json": "43b2e6b9e5eb7aecb8b0b3127a4b1e0961bf6547b910c11d6fba20771564a7b6",
+    "verify.py": "e86f78531856194dc2a9fb199bd7198ff7466ab8982a491434e7643423c9d538",
+    "regeneration_consumer.py": "1f6f5db0320a6f312c5cff76d45c3f43d9266d6ccc25e777cef2559da768307c",
+    "check_readiness_database.py": "d85c86fdaf0e6b5a6d6998078cd1b1049a7e9ebad14b12780478fd76328023c3",
+    "check_admissions_database.py": "66f5a479b1d2238a6e2eb4291b4201676b5222ebc50c3f8fe6f1b659ad537347",
+    "diagnostics_assist.py": "b871b7de2f47bcda419cc4adafc5f2069d23a43ec6b4c3f9303f40e2f4ce9d1c",
+    "check_diagnostics_database.py": "c4387c9241cb8202935102954e1c2f321c81a0f003a3b93da371fe1a840f2c63",
+    "audit_projection_control.py": "2b49b1bbe0f2232b53b3ac72599239bfbbdf6fd69a0f3359190025855726d645"
+  },
+  "profile_model": "model-diagnostics.xml",
+  "model_source_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+  "native_business_processes": 5,
+  "independent_oracle_processes": 3,
+  "synthetic_protocol_controls": 1,
+  "runtime_scope": "Public Python0.7.0 / Linux / SQLite only; fresh private-field profile, not an existing schema migration or seven-runtime qualification",
+  "evidence_boundary": "Synthetic canaries only; parameterized SQL and native typed trace data; no raw params/debug_sql in SafeSQLExecutionEvidence; masking is not database encryption",
+  "scratch_removed": true
+}

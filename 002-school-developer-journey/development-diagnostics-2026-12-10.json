@@ -1,0 +1,77 @@
+{
+  "runs": [
+    {
+      "run": "diagnostics-native-first",
+      "source_commit": "f66ad051fc97d3a2a466e0bd3b2ac4f8e8d77ef6",
+      "status": "FAIL",
+      "original_exit_code": 1,
+      "receipt_sha256": "7ed2c7b18ed6cf87930acb0ffb4bda246a3994c336d98bebcb1175eb7ad02ca7",
+      "error": "create failed:\nTeaQL telemetry: supported, disabled. Enable full masked diagnostics with TEAQL_TELEMETRY_ENABLED=true TEAQL_TELEMETRY_SERVICE_NAME=<application-name> TEAQL_TELEMETRY_OTLP_ENDPOINT=<collector-url>\nTeaQL mutation policy warning code=MUTATION-POLICY-001 request_key=Platform.saveGraph source=generated_default approval=not_applicable\nTeaQL mutation policy warning code=MUTATION-POLICY-001 request_key=SchoolType.saveGraph source=generated_default approval=not_applicable\nTraceback (most recent call last):\n  File \"/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_diagnostics.py\", line 134, in <module>\n    asyncio.run(run(parser.parse_args()))\n  File \"/usr/lib/python3.10/asyncio/runners.py\", line 44, in run\n    return loop.run_until_complete(main)\n  File \"/usr/lib/python3.10/asyncio/base_events.py\", line 649, in run_until_complete\n    return future.result()\n  File \"/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_diagnostics.py\", line 80, in run\n    require(len(audit.events) == seed_count == 3, 'Exactly three startup seed events')\n  File \"/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_app.py\", line 20, in require\n    raise RuntimeError(message)\nRuntimeError: Exactly three startup seed events\n",
+      "business_completed": 1,
+      "scratch_removed": true,
+      "generated_files_unchanged": 22,
+      "removed_consumer_logical_bytes": 80837380
+    },
+    {
+      "run": "diagnostics-native-second",
+      "source_commit": "0eb7ad1cf7aee5797e786fe98bbbe93cc06dfd00",
+      "status": "FAIL",
+      "original_exit_code": 1,
+      "receipt_sha256": "f45efcfd3b434c0287394960a71be0a5ead677df31162d64859f33a67a930950",
+      "error": "create failed:\nTeaQL telemetry: supported, disabled. Enable full masked diagnostics with TEAQL_TELEMETRY_ENABLED=true TEAQL_TELEMETRY_SERVICE_NAME=<application-name> TEAQL_TELEMETRY_OTLP_ENDPOINT=<collector-url>\nTeaQL mutation policy warning code=MUTATION-POLICY-001 request_key=Platform.saveGraph source=generated_default approval=not_applicable\nTeaQL mutation policy warning code=MUTATION-POLICY-001 request_key=SchoolType.saveGraph source=generated_default approval=not_applicable\nTraceback (most recent call last):\n  File \"/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_diagnostics.py\", line 136, in <module>\n    asyncio.run(run(parser.parse_args()))\n  File \"/usr/lib/python3.10/asyncio/runners.py\", line 44, in run\n    return loop.run_until_complete(main)\n  File \"/usr/lib/python3.10/asyncio/base_events.py\", line 649, in run_until_complete\n    return future.result()\n  File \"/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_diagnostics.py\", line 80, in run\n    require(len(audit.events) == seed_count == 3,\n  File \"/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_app.py\", line 20, in require\n    raise RuntimeError(message)\nRuntimeError: Exactly three startup seed events: {\"first\": 0, \"after_repeat\": 0, \"kinds\": []}\n",
+      "business_completed": 1,
+      "scratch_removed": true,
+      "generated_files_unchanged": 22,
+      "removed_consumer_logical_bytes": 80837529
+    },
+    {
+      "run": "diagnostics-native-third",
+      "source_commit": "51e1aaa67af5bf689833821d2380035d9448ab44",
+      "status": "FAIL",
+      "original_exit_code": 1,
+      "receipt_sha256": "7a957143e713da6cdde43b199589ef13d0e9adb738753d5c0948765f0c3bbd6d",
+      "error": "create failed:\nTeaQL telemetry: supported, disabled. Enable full masked diagnostics with TEAQL_TELEMETRY_ENABLED=true TEAQL_TELEMETRY_SERVICE_NAME=<application-name> TEAQL_TELEMETRY_OTLP_ENDPOINT=<collector-url>\nTeaQL mutation policy warning code=MUTATION-POLICY-001 request_key=Platform.saveGraph source=generated_default approval=not_applicable\nTeaQL mutation policy warning code=MUTATION-POLICY-001 request_key=SchoolType.saveGraph source=generated_default approval=not_applicable\nTraceback (most recent call last):\n  File \"/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_diagnostics.py\", line 142, in <module>\n    asyncio.run(run(parser.parse_args()))\n  File \"/usr/lib/python3.10/asyncio/runners.py\", line 44, in run\n    return loop.run_until_complete(main)\n  File \"/usr/lib/python3.10/asyncio/base_events.py\", line 649, in run_until_complete\n    return future.result()\n  File \"/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_diagnostics.py\", line 86, in run\n    require(len(audit.events) == seed_count == 3,\n  File \"/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_app.py\", line 20, in require\n    raise RuntimeError(message)\nRuntimeError: Exactly three startup seed events: {\"first\": 0, \"after_repeat\": 0, \"kinds\": []}\n",
+      "business_completed": 1,
+      "scratch_removed": true,
+      "generated_files_unchanged": 22,
+      "removed_consumer_logical_bytes": 80837788
+    },
+    {
+      "run": "diagnostics-native-fourth",
+      "source_commit": "01aafabc0896162158eb7b9821d7a730f05e4b8f",
+      "status": "PASS",
+      "original_exit_code": 0,
+      "receipt_sha256": "eb42c5f20897c5c3ea30055e648430034f060e01d7de6dea3ed0a7d6c0dfb2ad",
+      "error": null,
+      "business_completed": 5,
+      "scratch_removed": true,
+      "generated_files_unchanged": 22,
+      "removed_consumer_logical_bytes": 80855724
+    },
+    {
+      "run": "diagnostics-native-fifth",
+      "source_commit": "d526f87664779ae718e109f218dd32f45d5313c1",
+      "status": "PASS",
+      "original_exit_code": 0,
+      "receipt_sha256": "2594d9fe910494ec822e3d3162009a6cd3a085c32d0760aa700bde563026dcdb",
+      "error": null,
+      "business_completed": 5,
+      "scratch_removed": true,
+      "generated_files_unchanged": 22,
+      "removed_consumer_logical_bytes": 80855779
+    },
+    {
+      "run": "diagnostics-reader",
+      "source_commit": "fcdb8f6a5e42e1f1656f7e2723999aabe713b941",
+      "status": "PASS",
+      "original_exit_code": 0,
+      "receipt_sha256": "c964a3f23640a6c5854c3c77f983b69d62b7c93c538cbd6d9a6b33a4cbd78d0b",
+      "error": null,
+      "business_completed": 5,
+      "scratch_removed": true,
+      "generated_files_unchanged": 22,
+      "removed_consumer_logical_bytes": 80856140
+    }
+  ],
+  "scope": "Earlier failures and scoped passes remain immutable local records. Bounded audit fields repair the application projection; no generator/runtime override, generated edits or weakened seed gate. The synthetic protocol control is separate from business executions."
+}
