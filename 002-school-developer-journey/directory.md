@@ -37,6 +37,11 @@ directory functions receive that context; the input dictionary never supplies
 context, policy or a provider. Each process awaits its work and closes its owned
 resources before exiting.
 
+This directory installs the base generated Checker registry. The custom
+1000-capacity rule in [the rule-registration exercise](rules.md) belongs to that
+separate application profile. Installing it here would reject Maple at 1200;
+combine policies and fixtures only as an explicitly reverified business change.
+
 The [fixture](directory-fixture.json) first creates these Schools through actual
 audited saves, rather than direct SQL inserts:
 
