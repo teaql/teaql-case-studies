@@ -25,7 +25,7 @@ case directories below are **planning briefs, not completed or runnable cases**:
 
 | ID | Planned case | Intended task | State |
 | --- | --- | --- | --- |
-| 004 | [Order change delivery](004-order-change-delivery/) | Durable capture, delivery retries and snapshot/tail recovery | Planned; no implementation or execution receipt |
+| 004 | [Order change delivery](004-order-change-delivery/) | Durable capture, delivery retries and snapshot/tail recovery | Implementation in progress; no qualified business receipt or completed public-main case |
 
 The [TF-000 quick-start tutorial](002-school-developer-journey/quick-start.md)
 is now maintained in case 002. Later tutorial bodies will grow with their case implementations; case 002

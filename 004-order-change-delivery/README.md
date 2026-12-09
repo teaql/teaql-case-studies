@@ -1,7 +1,9 @@
 # 004 — Order change delivery
 
-**Status: planned.** This directory reserves the source home for the video
-companion project; it contains no application implementation or passing run.
+**Status: implementation in progress, not a completed case.** The complete
+Order model, synthetic fixtures and initial Java producer are present. Public
+Java6.4.0 artifacts and the unchanged generated workspace compile have been
+checked; durable capture/delivery/recovery business verification is pending.
 See the [series delivery register](../video-series-deliverables.json).
 
 ## Problem and source
@@ -22,7 +24,8 @@ discussion without promising a runnable implementation.
 
 ## Run
 
-**Not runnable yet.** Review the public Java 6.4.0 and Rust 8.3.1 SQLite source
+**No qualified working tutorial yet.** The initial producer is under verification.
+Review the public Java 6.4.0 and Rust 8.3.1 SQLite source
 identified by the video planning inputs, then select and run the exact released
 consumer profile. Keep the complete model, editable producer/consumer code,
 fixtures, pinned packages and bounded runner here. A source implementation is
