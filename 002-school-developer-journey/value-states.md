@@ -147,8 +147,8 @@ version-guarded UPDATE and one committed audit. Independent SQLite sees:
 
 The `required` process tries `entity.update_name(None)`. The generated
 `required` rule rejects it at canonical `name` / client path `/name`, before
-mutation SQL or committed audit. All three tables remain byte-for-value equal
-to the preceding stored snapshot. Required and nonempty are different rules;
+mutation SQL or committed audit. All values and row counts in all three tables remain unchanged
+from the preceding stored snapshot. Required and nonempty are different rules;
 this control says nothing about a blank-name policy.
 
 ## Choose precise carriers — TF-013

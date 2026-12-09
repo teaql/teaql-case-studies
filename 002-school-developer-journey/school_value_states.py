@@ -129,7 +129,10 @@ async def inspect(context):
         .comment('Load the School forward Platform reference explicitly')
         .purpose('Verify modeled forward and reverse references without implicit fetching')
         .execute_for_one(context))
+    before=len(context.sql_logs())
     result['forwardPlatformName']=E.school(forward).platform().name().eval()
+    require(len(context.sql_logs())==before,'Forward expression traversal must perform no SQL')
+    result['forwardReadAdditionalSql']=0
     result['school']=describe(complete)
     return result
 
