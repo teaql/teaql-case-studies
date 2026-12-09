@@ -1,0 +1,23 @@
+{
+  "status": "source-candidate-not-published",
+  "repository": "https://github.com/teaql/teaql-python",
+  "revision": "82d7162750856e7fa17b1090293765049439c2ea",
+  "base_release_tag": "v0.7.0",
+  "base_release_commit": "97fef1f0a703f462cf0aa530e55baac1a537d323",
+  "runtime_version": "0.7.0",
+  "wheel_sha256": "16527ba8a15c77f2e6d673175cc1f8ca3c72789f02a44f54a196adf8a17009b0",
+  "wheel_name": "teaql-0.7.0-py3-none-any.whl",
+  "source_date_epoch": "1796838461",
+  "build_tools": {
+    "setuptools": "80.9.0",
+    "wheel": "0.45.1"
+  },
+  "critical_package_files": {
+    "teaql/runtime/query_list.py": "ddb2a08ef4e342fd0017abffc9c69bcc7aeabe2b15c428832f7594e9f3e08539",
+    "teaql/sql/executor.py": "468386dbf6c09222a87fa6f01d19cc4e36b593b6f9a4542d76c52ae066c943e0",
+    "teaql/runtime/context.py": "11c4d69025dee0334067c022677e75f68101f67e42c5e17dc4bcec15202034b6"
+  },
+  "public_release_failure": "Capacity fallback followed by exact COUNT overwrites row-plan/count-accuracy; public FAIL preserved separately",
+  "source_change": "Preserve row ID-set observation around independent COUNT in finally; retain original error behavior and all assertions",
+  "scope": "Local source build only; no runtime publication/deployment or historical receipt relabeling"
+}

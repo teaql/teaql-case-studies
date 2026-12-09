@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "modelVersion": "1.0.0",
+  "provider": "SQLite",
+  "currency": "USD",
+  "moneyRepresentation": "integer minor units; USD cents; no floating point arithmetic",
+  "limits": {
+    "maxItems": 100,
+    "maxQuantity": 100,
+    "maxUnitPriceMinor": 100000,
+    "maxTotalMinor": 1000000000
+  },
+  "platform": {
+    "name": "Example Order Platform"
+  },
+  "orders": [
+    {
+      "order_number": "ORD-2026-1006",
+      "buyer_reference": "BUYER-D",
+      "order_status": "DRAFT",
+      "currency_code": "USD",
+      "total_minor": 0,
+      "order_note": "Inserted after retaining the first membership",
+      "items": []
+    }
+  ],
+  "profile": "One audited zero-total Order inserted after ID retention; original model and initial five-Order fixture unchanged",
+  "edited_note": "Fresh values are visible through retained identities"
+}

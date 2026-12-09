@@ -1,0 +1,3167 @@
+{
+  "status": "PASS",
+  "observed_at": "2026-12-09T17:55:44.661653+00:00",
+  "scope": "Local source-candidate Python runtime wheel / Linux / SQLite; original model and five-Order graph fixture, source-rendered retained-page Assist candidate; real jump/expiry/capacity/actor+predicate-key/empty/guard/live-values/insertion/invalidation/restart controls, no distributed cache/authorization/other-provider qualification",
+  "commands": [
+    {
+      "step": "client",
+      "argv": [
+        "cargo-teaql",
+        "--version"
+      ],
+      "exit_code": 0,
+      "log_sha256": "6c3907288560e18263c4c3ecd19e193f622b41aa37492c666e3f21f5f0cbf7f2"
+    },
+    {
+      "step": "deployed-components",
+      "argv": [
+        "cargo-teaql",
+        "version"
+      ],
+      "exit_code": 0,
+      "log_sha256": "8f9e41affb8e4df3381b5471363f7ca938dd8e0f1b08c30a25e55a45f2190394"
+    },
+    {
+      "step": "stamp-evaluate",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "d010a232babbee05bf1860e605702917405864d8facdd48523113f9f66e05ad6"
+    },
+    {
+      "step": "evaluate",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "evaluate"
+      ],
+      "exit_code": 0,
+      "log_sha256": "57f069a130ea3297c976fc7b66efcb70f6314fa595e790a57fa136cfd09eeeee"
+    },
+    {
+      "step": "stamp-generate",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "generate",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-app-console",
+        "--output",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/python-app-console"
+      ],
+      "exit_code": 0,
+      "log_sha256": "144b1ed7d8906b6d91eebcba389f5374e56906853700c7522b3d1d47aa34baef"
+    },
+    {
+      "step": "stamp-assist-ensure-schema",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-ensure-schema",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-ensure-schema"
+      ],
+      "exit_code": 0,
+      "log_sha256": "965311902a339682d99f777404c311898b1a327a90390ee8961e9ade24df6f22"
+    },
+    {
+      "step": "stamp-assist-query-commerce_platform",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-query-commerce_platform",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-query/commerce_platform"
+      ],
+      "exit_code": 0,
+      "log_sha256": "5f5fe5bf8d18501f96b6ebf22e10afb91b3a4c74931eedfe10983c0f678acf9c"
+    },
+    {
+      "step": "stamp-assist-write-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-write-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-write/customer_order"
+      ],
+      "exit_code": 0,
+      "log_sha256": "89bb9625916a8b875a66a371f49ae53c8af78a8eba6b220817cc5dd7d25f501b"
+    },
+    {
+      "step": "stamp-assist-query-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-query-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-query/customer_order"
+      ],
+      "exit_code": 0,
+      "log_sha256": "843068810c07bbd27285ac837fb801224125ddaa5a16224e6d25244fbac8e14a"
+    },
+    {
+      "step": "stamp-assist-expression-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-expression-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-expression/customer_order"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b955c6ac979d697fcb3a3de2c608511f8e1911de630770920717d4bc7a78e684"
+    },
+    {
+      "step": "stamp-assist-write-order_item",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-write-order_item",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-write/order_item"
+      ],
+      "exit_code": 0,
+      "log_sha256": "8db302f5b2843584b31b887bca3d64c80c501bf304621e1e327c56f2501d7bc7"
+    },
+    {
+      "step": "stamp-assist-query-order_item",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-query-order_item",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-query/order_item"
+      ],
+      "exit_code": 0,
+      "log_sha256": "43b915a79000f37f2c675f9755fcc7605d438c31d1d397e08f2a3fb33a2b5196"
+    },
+    {
+      "step": "stamp-assist-expression-order_item",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-expression-order_item",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-expression/order_item"
+      ],
+      "exit_code": 0,
+      "log_sha256": "dcae16218f7302c9ec0e495ecf64354acef1c0baab77ce3b5747864c27a1efdf"
+    },
+    {
+      "step": "stamp-assist-debug-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-debug-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-debug/customer_order"
+      ],
+      "exit_code": 0,
+      "log_sha256": "dce6e55e667651338d6a79d9b3b3446929408598c56aa10c54e1f344ac4525f5"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-order_item_list",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-query-customer_order-order_item_list",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-query/customer_order.order_item_list"
+      ],
+      "exit_code": 0,
+      "log_sha256": "c93c9c331400bbee2cb57ed063ccebab7905edf60ef3d0bbd8b93390880b06e7"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-order_note",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-query-customer_order-order_note",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-query/customer_order.order_note"
+      ],
+      "exit_code": 0,
+      "log_sha256": "c74b4212f4fd637028f07198ad3a36af0600842b1fa544b54a0f50e37ea7c16e"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-order_number",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-query-customer_order-order_number",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-query/customer_order.order_number"
+      ],
+      "exit_code": 0,
+      "log_sha256": "95ca56be4bd6946c592f866bc627e57be08562e46db5e35d2c80745d43437511"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-order_status",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-query-customer_order-order_status",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-query/customer_order.order_status"
+      ],
+      "exit_code": 0,
+      "log_sha256": "669d1a19d1037206b83e21d3c82963ee640e480b61097460918e9a063ce0f90b"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-currency_code",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-query-customer_order-currency_code",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-query/customer_order.currency_code"
+      ],
+      "exit_code": 0,
+      "log_sha256": "d1ed0f717354ab0827c7d20dfeae12a1cdb13866a57a2f9f563c09c53b5aa6fa"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-total_minor",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-query-customer_order-total_minor",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-query/customer_order.total_minor"
+      ],
+      "exit_code": 0,
+      "log_sha256": "30f59d5252672d4533231e1c0c905245cfedd01b6fa7506af7dabe8d365e6611"
+    },
+    {
+      "step": "stamp-assist-query-order_item-sku_code",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-query-order_item-sku_code",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-query/order_item.sku_code"
+      ],
+      "exit_code": 0,
+      "log_sha256": "10cc5015d99c512d4848044bb4b4c0fa66e2b3c35b124d45b14d9a204134dd71"
+    },
+    {
+      "step": "stamp-assist-query-order_item-product_name",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-query-order_item-product_name",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-query/order_item.product_name"
+      ],
+      "exit_code": 0,
+      "log_sha256": "216e593c3f8e29d823bb695ae511a354d241ac2bb280b028c3fb0cffd389f66e"
+    },
+    {
+      "step": "stamp-assist-query-order_item-quantity",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-query-order_item-quantity",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-query/order_item.quantity"
+      ],
+      "exit_code": 0,
+      "log_sha256": "db648a724a118c2ef5f01d3988f3c44952cbb693b47410d0f9ff061594450007"
+    },
+    {
+      "step": "stamp-assist-query-order_item-unit_price_minor",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-query-order_item-unit_price_minor",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-query/order_item.unit_price_minor"
+      ],
+      "exit_code": 0,
+      "log_sha256": "f9f8a43a1626258f3ac43d0ed56442f2e7d25caa1dffba99982572d50ba10453"
+    },
+    {
+      "step": "stamp-assist-query-order_item-line_total_minor",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-query-order_item-line_total_minor",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-query/order_item.line_total_minor"
+      ],
+      "exit_code": 0,
+      "log_sha256": "28442048aee2d9afbb0f5dcf33b68eb8d4397b6a8639e765cc43aeaa0edd85a0"
+    },
+    {
+      "step": "venv",
+      "argv": [
+        "/usr/bin/python3",
+        "-m",
+        "venv",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/venv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "install",
+      "argv": [
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/venv/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "--disable-pip-version-check",
+        "--index-url",
+        "https://pypi.org/simple",
+        "-c",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/dependencies.txt",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/python-app-console"
+      ],
+      "exit_code": 0,
+      "log_sha256": "7fb5f02ffde9f47eff5e19ff42c931af2f5a76a956624a608bcce20fe18c149c"
+    },
+    {
+      "step": "resolved-dependencies",
+      "argv": [
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/venv/bin/python",
+        "-m",
+        "pip",
+        "freeze"
+      ],
+      "exit_code": 0,
+      "log_sha256": "d151b35de96c55b33e0d9183917fa335d3e089f26a336a1d0b42fb533dc07d45"
+    },
+    {
+      "step": "runtime-origin",
+      "argv": [
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/venv/bin/python",
+        "-c",
+        "import importlib.metadata as m,json;d=m.distribution('teaql');print(json.dumps({'version':d.version,'direct_url':d.read_text('direct_url.json')}))"
+      ],
+      "exit_code": 0,
+      "log_sha256": "67973c6ccaf218ec36a35891656fb99a16be19c237f34ff3158215f86f0cdbb2"
+    },
+    {
+      "step": "stamp-assist-query-commerce_platform-customer_order_list",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-query-commerce_platform-customer_order_list",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-query/commerce_platform.customer_order_list"
+      ],
+      "exit_code": 0,
+      "log_sha256": "38884a4b18212071db2dd14b163edfcb1b84d0b0a6629bb9338615fcce9588dc"
+    },
+    {
+      "step": "stamp-assist-expression-commerce_platform",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-expression-commerce_platform",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-expression/commerce_platform"
+      ],
+      "exit_code": 0,
+      "log_sha256": "317bd3d19927e76fd9c82368c2f80af6992841d07cae63bdd38687e2c23dd2e1"
+    },
+    {
+      "step": "stamp-assist-query-order_item-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-query-order_item-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-query/order_item.customer_order"
+      ],
+      "exit_code": 0,
+      "log_sha256": "0bb3e52ab75373952ff231d2bb476fb1aaebe2a6429421f21e03fb5b7afc1f6b"
+    },
+    {
+      "step": "stamp-assist-query-order_status",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-query-order_status",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-query/order_status"
+      ],
+      "exit_code": 0,
+      "log_sha256": "ae4692ff87eb9e4f367a7aff2240725629ddd8983f870d1ee337bcc1114acb2f"
+    },
+    {
+      "step": "stamp-assist-expression-order_status",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-expression-order_status",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-expression/order_status"
+      ],
+      "exit_code": 0,
+      "log_sha256": "810ab5c481e9a7047d23c296c436447f809f02d27b81b834233561ce30f882c0"
+    },
+    {
+      "step": "stamp-assist-query-order_status-name",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-query-order_status-name",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-query/order_status.name"
+      ],
+      "exit_code": 0,
+      "log_sha256": "47ff483ca13f9d8ec80d60d8ca9d8745ad24fde0190779166e13ebdd00800a5a"
+    },
+    {
+      "step": "stamp-assist-query-order_status-code",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-query-order_status-code",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-query/order_status.code"
+      ],
+      "exit_code": 0,
+      "log_sha256": "5fa151a25472d5637b7c91809e7ea7b393e0a40e35233daafc59dc6200caf5a8"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-buyer_reference",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-query-customer_order-buyer_reference",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-query/customer_order.buyer_reference"
+      ],
+      "exit_code": 0,
+      "log_sha256": "852c8b7836efdbc046b35a67e4dc5070371328d9805d92c344e24c549a20d148"
+    },
+    {
+      "step": "stamp-assist-query-customer_order-commerce_platform",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-query-customer_order-commerce_platform",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-query/customer_order.commerce_platform"
+      ],
+      "exit_code": 0,
+      "log_sha256": "107eea2d7cf8dcb63c735894e93d59cb29e3cf38bee5fb009c97b5bfa55eac54"
+    },
+    {
+      "step": "stamp-assist-list-page-customer_order",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-list-page-customer_order",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-list-page/customer_order"
+      ],
+      "exit_code": 0,
+      "log_sha256": "88a7695d8dc10292af39254226e9fec1817fc16260800f05a7c2b0cddb7f574b"
+    },
+    {
+      "step": "stamp-assist-retained-runtime",
+      "argv": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b9b68f2c7cf3a9fddc905691d5ca8e75babb3e3b293354b24dd763e2eba3773d"
+    },
+    {
+      "step": "assist-retained-runtime",
+      "argv": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/model.xml",
+        "python-assist-runtime-custom/customer_order"
+      ],
+      "exit_code": 0,
+      "log_sha256": "294a0996b9d36ff95198467515ec5ad5b839bff4fd85d3343decd5968b57aafa"
+    },
+    {
+      "step": "install-source-override",
+      "argv": [
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/venv/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "--no-index",
+        "--no-deps",
+        "--force-reinstall",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/retained-runtime-first/teaql-0.7.0-py3-none-any.whl"
+      ],
+      "exit_code": 0,
+      "log_sha256": "87112b5fd2a5f727d910551f9d9131936a4053564e62706056b7f5a59a2d3225"
+    },
+    {
+      "step": "source-runtime-origin",
+      "argv": [
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/venv/bin/python",
+        "-c",
+        "import importlib.metadata as m,json;d=m.distribution('teaql');print(json.dumps({'version':d.version,'direct_url':d.read_text('direct_url.json')}))"
+      ],
+      "exit_code": 0,
+      "log_sha256": "ae94c2675d7afc438895aefaa3b8bad0e82eff9c4e62aecac2f7943a9250691e"
+    },
+    {
+      "step": "compile",
+      "argv": [
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/venv/bin/python",
+        "-m",
+        "py_compile",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_retained_pages.py",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/retained_setup.py",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/retained_store.py"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "seed",
+      "argv": [
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/venv/bin/python",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_app.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/order-retained-source-first.evidence/order.sqlite",
+        "--fixture",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/graph-fixture.json",
+        "--phase",
+        "seed"
+      ],
+      "exit_code": 0,
+      "log_sha256": "f883fccb9533c7a8e8405407707392f4219979291bb300a8bcd7b8b80678419f"
+    },
+    {
+      "step": "jumps",
+      "argv": [
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_retained_pages.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/order-retained-source-first.evidence/order.sqlite",
+        "--phase",
+        "jumps"
+      ],
+      "exit_code": 0,
+      "log_sha256": "1e6452f762fb8ae507f6d6cf19f5e4cd63a4fa6482773367ac7bdeb06de41f49"
+    },
+    {
+      "step": "expiry",
+      "argv": [
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_retained_pages.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/order-retained-source-first.evidence/order.sqlite",
+        "--phase",
+        "expiry"
+      ],
+      "exit_code": 0,
+      "log_sha256": "5397da9e53c1a17f05a356cbfd3e51458ceb7d6fff4e943d1d2482295063c496"
+    },
+    {
+      "step": "capacity",
+      "argv": [
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_retained_pages.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/order-retained-source-first.evidence/order.sqlite",
+        "--phase",
+        "capacity"
+      ],
+      "exit_code": 0,
+      "log_sha256": "919ecd8fc44e7e53d2596e075d8761c5389d1e78e11783c5bbe4cd9530f85b49"
+    },
+    {
+      "step": "scope",
+      "argv": [
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_retained_pages.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/order-retained-source-first.evidence/order.sqlite",
+        "--phase",
+        "scope"
+      ],
+      "exit_code": 0,
+      "log_sha256": "bde6ae8d85441333dfbb5c73fdc5e68a766394ad89fcd7a3990d140abbcd0d4e"
+    },
+    {
+      "step": "empty",
+      "argv": [
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_retained_pages.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/order-retained-source-first.evidence/order.sqlite",
+        "--phase",
+        "empty"
+      ],
+      "exit_code": 0,
+      "log_sha256": "1618a42f1c33a1fa13181b7c9010ea02e61d30db6209c3c71637906300c30e02"
+    },
+    {
+      "step": "guards",
+      "argv": [
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_retained_pages.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/order-retained-source-first.evidence/order.sqlite",
+        "--phase",
+        "guards"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b16617ee92b58cf306698e08b7b53701a98775183a1f112e4d16240a3cf4b207"
+    },
+    {
+      "step": "consistency",
+      "argv": [
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_retained_pages.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/order-retained-source-first.evidence/order.sqlite",
+        "--phase",
+        "consistency"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b0939fef8947a6eacc01dceefb53ea4e590c7346451486d0ac02472e9e0f0046"
+    },
+    {
+      "step": "restart",
+      "argv": [
+        "/tmp/teaql-order-public-consumer-5sv9q2c1/venv/bin/python",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/order_retained_pages.py",
+        "--database",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/order-retained-source-first.evidence/order.sqlite",
+        "--phase",
+        "restart"
+      ],
+      "exit_code": 0,
+      "log_sha256": "714551b355b65295d70f8fdaed194221d7de64dd90b15ffedc6a5a538f89f3cb"
+    },
+    {
+      "step": "oracle-optimized",
+      "argv": [
+        "/usr/bin/python3",
+        "-O",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/check_retained_database.py",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/order-retained-source-first.evidence/order.sqlite",
+        "--baseline",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/order-retained-source-first.evidence/baseline.json",
+        "--fixture",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/retained-change-fixture.json",
+        "--changed"
+      ],
+      "exit_code": 0,
+      "log_sha256": "73edf9ce6503a9936463a0959f7a9e21f8388f350dab960d7d729a29fe7da085"
+    }
+  ],
+  "assist_authority": {
+    "status": "source-rendered-candidate-not-deployed",
+    "producer_repository": "https://github.com/teaql/teaql-code-gen",
+    "producer_base": "f8e3f23020e054a72c116a4d485223589afe69eb",
+    "producer_commit": "aee913fac305e963847372b0b0e1a6ea2b903044",
+    "template": "generator/src/main/resources/generator/python-assist-list-page/prompt.md.stg",
+    "rendered_customer_order_sha256": "086e399bf6224d7418a8c6fd00f4dd46dd6092ba033f7d882b88dc30dc462252",
+    "runtime": "Published PyPI teaql0.7.0; no source override for the first native attempt",
+    "runtime_wheel_sha256": "64dfa07435b5412ab1261a118af12b3f34c675660cf49298037230e4f4e9d3e5",
+    "public_generator": "20261203.115143 / f8e3f230",
+    "protocol_authority": "Published runtime SelectQuery retained-ID options and UserContext/InMemoryIdSetStore; generator maintainer request template verifies exact wrapper disclosure. No generated domain library source inspection or edits.",
+    "scope": "The candidate discloses setup/request/store/observations. Native paths must be verified separately, preserving public failures and not inferring old WORKSPACE PASS/RELEASE PENDING qualification."
+  },
+  "source_sha256": {
+    "order_app.py": "86b25ff22e05d942f81e4f3c444df0ee6d48b2e715bd5835b7f97098209721f2",
+    "check_database.py": "de79f76bc0ddb3518e0a37158447437a9597d07ae41d39489fa47ebc20621b62",
+    "verify.py": "a7d7be85e8daee1609003f48ed618de39d1bf2c8b9cbc3011b0bcae5579f7a80",
+    "fixture.json": "b0180ff77b66ad175309c4b02e18f4b84227ed624dd952b5edd0058eaf7ecf32",
+    "expectations.json": "178cbb90fe28f013c976dab49a4d180e13e9adea72693c25f5dd77ccf638e461",
+    "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df",
+    "native_consumer.py": "2c38a21c88f3559bec52a6da94b1f8d0261b847785222aae945f2321f8af440c",
+    "graph_consumer.py": "c34cae8dd163fe5e1ceb3dd888ab5d0d22f7350fb1ce402aeb617bd59be385c6",
+    "graph-fixture.json": "bf62c4c6c4a7ae0a48e1a01a3c265a657863f1f6bfcc86135901dd09cce0c5e6",
+    "order_graph_queries.py": "d4cd7207d1593b91aa9f9cf138ddf67f9b894a8aa2826cf0bdda4754b80450a1",
+    "order_aggregate_projection.py": "79fce8666fc0909d0843a18a35b30413a29685d8ce604d7ea4361b86ab81e4ae",
+    "retained_consumer.py": "b7a166557d478e018c5a4c3c7ec2aadc0a3372f98afbed1eeda31fd93f3e76ce",
+    "retained_setup.py": "686b12b4fc47da664e2bbe3d8c944bff8f927d5a53e9b5b40b8297e23bdf7c6b",
+    "retained_store.py": "115680cc7f0277cddb9164994e50244800d464ac58246dfe972d0d18b0dd5a7f",
+    "order_retained_pages.py": "10ceb8600a2036aeae711ac5192c89215fcd1d328a22851f47a3ffb203f4cf75",
+    "check_retained_database.py": "dcbe5b126304a6e6c6d960461439d11594b442cc7f236617bfa11b90cff180fa",
+    "verify_retained_pages.py": "a8d149860b68b1ea7cd1f55653d4f955f834ff434f439c72fcaab1739cae8e12",
+    "retained-change-fixture.json": "3a642d19e308b55bb9f4c70f00a4dcb7d00c61f3b0e0a6838231e7d1eb6dc75a",
+    "retained-assist-customer-order.md": "086e399bf6224d7418a8c6fd00f4dd46dd6092ba033f7d882b88dc30dc462252",
+    "retained-assist-source.json": "fe2d8f4fe249e0be3b76e590d5c678c928edf399f20a661ad7edd3cff52fff50",
+    "missing-assist-retained-2026-12-10.json": "4fe777a3f98201cf32014fd8971ed66d49dab65e85d5fd45ddd887dc475d229d",
+    "retained_source_consumer.py": "f63544e7d647449a933adc0509513a9ad47a44d698eff4b878dc94f492add55e",
+    "retained-runtime-source.json": "b6b0ef5a6fc383f3190ef40b4adeb3216de143c69799da80007a00b71faac8c0",
+    "build_retained_runtime.py": "2d9a4674a14f001427a2d837c2d90487b7afb72b724d086903acb6f65debdb55"
+  },
+  "model_source_sha256": "ef6c555b51e27de076892c6a88252d309342f8ef9090122f8cf0ef8a925dee5a",
+  "python": "3.10.12",
+  "deployed_components": "using https://api.teaql.io/latest/version\n\n# TeaQL Component Versions\n\n| Component | Version |\n| --- | --- |\n| **Generator Server** | `20261203.115143` |\n| **teaql-java** | `6.4.0` |\n| **teaql-rs** | `8.3.0` |\n| **teaql-golang** | `v0.7.0` |\n| **teaql-python** | `0.7.0` |\n| **teaql-dotnet** | `0.7.0` |\n| **teaql-ts** | `0.7.0` |\n\n| **teaql-swift** | `0.7.0` |\n\n### Recent Server Commits\n\n```text\nf8e3f230 [2026-12-03 11:51:33] Merge pull request #357 from teaql/codex/cpp-assist-example-style\ne28347a0 [2026-12-03 11:48:31] Align C++ Assist examples with application workflows\ncfc4b187 [2026-12-03 07:15:31] Merge pull request #356 from teaql/codex/align-assist-preview-actions\n2d1f6def [2026-12-03 07:12:51] Align Assist preview rows by action\n3f9f6550 [2026-12-03 07:07:38] Merge pull request #355 from teaql/codex/cpp-assist-before-validation\n```\n\n",
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "generated_instructions": {
+    "AGENTS.md": "# order-processing-service application instructions\n\n## TeaQL workspace rules\n\n- Work in application-owned files. Keep the generated domain library read-only.\n- Discover API names and signatures through model-aware Assist only.\n  Do not read or search generated library source for API discovery. Use the\n  original evaluated KSML file or directory and its exact entity and field names.\n- Ask for the current entity and action first. Request field-level query help\n  only for the fields you use. If Assist lacks the operation, report\n  `MISSING_ASSIST` with the entity, action, and relevant field or diagnostic.\n\n```text\ncargo teaql --input [model] python-assist-[action]/[entity]\ncargo teaql --input [model] python-assist-query/[entity].[field]\ncargo teaql --input [model] python-assist-write/[entity]\n```\n\nReplace the bracketed values with the actual model path, action, entity, and\nfield. Actions include `query`, `list-page`, `write`, and `expression`.\nUse `write` for creation, updates, and soft deletion. Validate API usage by\ncompiling and testing the application.\n\n- Use the trusted `UserContext` as the only runtime argument for generated query\n  execution and saves. Resolve tenant, actor, authorization, and provider\n  resources from trusted application setup.\n- Keep queries bounded and provide a non-empty purpose and comment. Supply a\n  non-empty audit reason for writes through the API shown by Assist.\n\n## Model entities\n\n| entity-name | display-name |\n|-------------|--------------|\n| commerce_platform | Commerce Platform |\n| order_status | Order Status |\n| customer_order | Customer Order |\n| order_item | Order Item |\n\n\n## Application entry and context\n\nStart in `app/main.py`. Use `create_context()` to install the generated\nRuntime Module and configure the provider before calling `context.ensure_schema()`.\n\nEvery query is bounded and has non-blank comment and purpose. Use generated Q\nfor loading and E for loaded traversal. Load all scalar fields before mutation;\nmark_for_deletion() and save(context) the composed graph with a non-blank audit_as\nreason. Child reasons remain local; unannotated children inherit their parent.\nPublic execution accepts only UserContext. Schema changes are explicit through\ncontext.ensure_schema(), with generated bootstrap intact.\n\nVerify twice on one SQLite file without database cleanup. Use unique test labels,\nkeep generated library hashes unchanged, and retain commands, exit statuses and\nskipped/unverified checks. Local source tests do not prove a published artifact.\n\n## Optional standard telemetry\n\nSee [STANDARD_TELEMETRY.md](STANDARD_TELEMETRY.md) for the selected runtime's optional module, trusted activation variables and safe startup diagnostics.\n",
+    "README.md": "# order-processing-service Python console\n\nRun `python -m app.main`. Installing the generated Runtime Module is passive;\nschema reconciliation remains an explicit application action.\nThe console main() explicitly awaits `context.ensure_schema()` after `create_context()`\nand before reporting readiness. Importing the console or calling `create_context()`\ndoes not reconcile schema.\n\n\n## Optional standard telemetry\n\nSee [STANDARD_TELEMETRY.md](STANDARD_TELEMETRY.md) for the selected runtime's optional module, trusted activation variables and safe startup diagnostics.\n",
+    "pyproject.toml": "[project]\nname = \"order-processing-service-lib\"\nversion = \"1.0.0\"\ndescription = \"Generated python library\"\ndependencies = [\"teaql==0.7.0\", \"aiosqlite>=0.22.1\"]\n\n[tool.setuptools]\npy-modules = [\"Q\", \"E\", \"runtime_module\", \"generated_search_models\"]\n\n[tool.setuptools.packages.find]\nwhere = [\".\"]\ninclude = [\"models*\", \"requests*\"]\n\n[build-system]\nrequires = [\"setuptools>=42\"]\nbuild-backend = \"setuptools.build_meta\""
+  },
+  "resolved_dependencies": [
+    "aiomysql==0.3.2",
+    "aiosqlite==0.22.1",
+    "annotated-types==0.8.0",
+    "anyio==4.16.0",
+    "async-timeout==5.0.1",
+    "asyncpg==0.32.0",
+    "certifi==2026.11.20",
+    "cffi==2.1.1",
+    "cryptography==51.0.1",
+    "exceptiongroup==1.3.2",
+    "h11==0.16.0",
+    "httpcore==1.0.9",
+    "httpx==0.29.0",
+    "idna==3.21",
+    "order-processing-service-lib @ file:///tmp/teaql-order-public-consumer-5sv9q2c1/python-app-console",
+    "pycparser==3.11",
+    "pydantic==2.14.4",
+    "pydantic_core==2.50.5",
+    "PyMySQL==1.2.4",
+    "teaql==0.7.0",
+    "typing-inspection==0.4.5",
+    "typing_extensions==4.16.0"
+  ],
+  "generated_python_sha256": {
+    "Q.py": "e38a89f62097f9a0dc630a31aa755c29362ff4a8293510108bd31ba6bbf90214",
+    "runtime_module.py": "e5808f5c97c158817af2e26b129ec5d308d241e20202d407c0807d639c9280f0",
+    "generated_search_models.py": "e941f0b18e0242e46bd35cdb926782a2b3ecf2e878f0a18a01c106e0f39afa4f",
+    "E.py": "6f8089a7ea4daa393eb1997aa1e6b9aa95e6379f3ef6e3d1142482801f967655",
+    "app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "app/main.py": "74ca48dbae2f6591f32fb8145242a445f3b539519c5ab50e5d7450cb51c49ad9",
+    "requests/customer_order_request.py": "dcf19572f673ddcd465991c4a2028970ccb025e2e5d03b23b529a2c6540e6813",
+    "requests/order_status_request.py": "2444a41566b60c33460dcb50d2e2d9889a65a35246a3e76d4bc973fd783a9532",
+    "requests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "requests/commerce_platform_request.py": "8c5f489d26d08bba270ea70cfbc66e461c047c027543ea19b22db72204ace429",
+    "requests/order_item_request.py": "1272ff088c62da76fd725ca16f180dd6ca610fbdae85113953928d61348a57bf",
+    "build/lib/Q.py": "e38a89f62097f9a0dc630a31aa755c29362ff4a8293510108bd31ba6bbf90214",
+    "build/lib/runtime_module.py": "e5808f5c97c158817af2e26b129ec5d308d241e20202d407c0807d639c9280f0",
+    "build/lib/generated_search_models.py": "e941f0b18e0242e46bd35cdb926782a2b3ecf2e878f0a18a01c106e0f39afa4f",
+    "build/lib/E.py": "6f8089a7ea4daa393eb1997aa1e6b9aa95e6379f3ef6e3d1142482801f967655",
+    "build/lib/requests/customer_order_request.py": "dcf19572f673ddcd465991c4a2028970ccb025e2e5d03b23b529a2c6540e6813",
+    "build/lib/requests/order_status_request.py": "2444a41566b60c33460dcb50d2e2d9889a65a35246a3e76d4bc973fd783a9532",
+    "build/lib/requests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "build/lib/requests/commerce_platform_request.py": "8c5f489d26d08bba270ea70cfbc66e461c047c027543ea19b22db72204ace429",
+    "build/lib/requests/order_item_request.py": "1272ff088c62da76fd725ca16f180dd6ca610fbdae85113953928d61348a57bf",
+    "build/lib/models/order_item.py": "811049396d17460c4f0833b3ed84af26decfed93ae6758ce280c68a8aa894c8b",
+    "build/lib/models/commerce_platform.py": "4ae1af8a568e08ebbb73f1e856357c394fc2fd5fca2b4827ca0626e395b6b628",
+    "build/lib/models/customer_order.py": "b41728b33dd6bd0beec934e45cf8dc117e20dfbc422a11061b431e730fbbf3dc",
+    "build/lib/models/order_status.py": "27c98a5942c904ff1527e0c43400e484ad76628b72b408ddbaa1e7c08fc7f655",
+    "build/lib/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "models/order_item.py": "811049396d17460c4f0833b3ed84af26decfed93ae6758ce280c68a8aa894c8b",
+    "models/commerce_platform.py": "4ae1af8a568e08ebbb73f1e856357c394fc2fd5fca2b4827ca0626e395b6b628",
+    "models/customer_order.py": "b41728b33dd6bd0beec934e45cf8dc117e20dfbc422a11061b431e730fbbf3dc",
+    "models/order_status.py": "27c98a5942c904ff1527e0c43400e484ad76628b72b408ddbaa1e7c08fc7f655",
+    "models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "runtime_mode": "source-candidate",
+  "published_package_preparation_only": {
+    "version": "0.7.0",
+    "direct_url": null
+  },
+  "runtime": {
+    "version": "0.7.0",
+    "direct_url": "{\"archive_info\": {}, \"url\": \"file:///home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/003-order-processing/.case-runs/retained-runtime-first/teaql-0.7.0-py3-none-any.whl\"}"
+  },
+  "runtime_source": {
+    "status": "source-candidate-not-published",
+    "repository": "https://github.com/teaql/teaql-python",
+    "revision": "82d7162750856e7fa17b1090293765049439c2ea",
+    "base_release_tag": "v0.7.0",
+    "base_release_commit": "97fef1f0a703f462cf0aa530e55baac1a537d323",
+    "runtime_version": "0.7.0",
+    "wheel_sha256": "16527ba8a15c77f2e6d673175cc1f8ca3c72789f02a44f54a196adf8a17009b0",
+    "wheel_name": "teaql-0.7.0-py3-none-any.whl",
+    "source_date_epoch": "1796838461",
+    "build_tools": {
+      "setuptools": "80.9.0",
+      "wheel": "0.45.1"
+    },
+    "critical_package_files": {
+      "teaql/runtime/query_list.py": "ddb2a08ef4e342fd0017abffc9c69bcc7aeabe2b15c428832f7594e9f3e08539",
+      "teaql/sql/executor.py": "468386dbf6c09222a87fa6f01d19cc4e36b593b6f9a4542d76c52ae066c943e0",
+      "teaql/runtime/context.py": "11c4d69025dee0334067c022677e75f68101f67e42c5e17dc4bcec15202034b6"
+    },
+    "public_release_failure": "Capacity fallback followed by exact COUNT overwrites row-plan/count-accuracy; public FAIL preserved separately",
+    "source_change": "Preserve row ID-set observation around independent COUNT in finally; retain original error behavior and all assertions",
+    "scope": "Local source build only; no runtime publication/deployment or historical receipt relabeling"
+  },
+  "independent_before": {
+    "commerce_platform_data": {
+      "columns": [
+        "id",
+        "name",
+        "create_time",
+        "update_time",
+        "version"
+      ],
+      "rows": [
+        [
+          1,
+          "Example Order Platform",
+          1796838997693,
+          1796838997693,
+          1
+        ]
+      ]
+    },
+    "order_status_data": {
+      "columns": [
+        "commerce_platform",
+        "id",
+        "name",
+        "code",
+        "display_order",
+        "color",
+        "progress",
+        "version"
+      ],
+      "rows": [
+        [
+          1,
+          1001,
+          "Draft",
+          "DRAFT",
+          "1",
+          "#9CA3AF",
+          "0",
+          1
+        ],
+        [
+          1,
+          1002,
+          "Confirmed",
+          "CONFIRMED",
+          "2",
+          "#398DE8",
+          "100",
+          1
+        ],
+        [
+          1,
+          1003,
+          "Cancelled",
+          "CANCELLED",
+          "3",
+          "#DC2626",
+          "0",
+          1
+        ]
+      ]
+    },
+    "customer_order_data": {
+      "columns": [
+        "id",
+        "commerce_platform",
+        "order_status",
+        "order_number",
+        "buyer_reference",
+        "currency_code",
+        "total_minor",
+        "order_note",
+        "create_time",
+        "update_time",
+        "version"
+      ],
+      "rows": [
+        [
+          1,
+          1,
+          1001,
+          "ORD-2026-1001",
+          "BUYER-A",
+          "USD",
+          3850,
+          "Leave at reception",
+          1796838997827,
+          1796838997827,
+          1
+        ],
+        [
+          2,
+          1,
+          1001,
+          "ORD-2026-1002",
+          "BUYER-A",
+          "USD",
+          3850,
+          null,
+          1796838997875,
+          1796838997875,
+          1
+        ],
+        [
+          3,
+          1,
+          1001,
+          "ORD-2026-1003",
+          "BUYER-B",
+          "USD",
+          3850,
+          "",
+          1796838997929,
+          1796838997929,
+          1
+        ],
+        [
+          4,
+          1,
+          1001,
+          "ORD-2026-1004",
+          "BUYER-B",
+          "USD",
+          0,
+          null,
+          1796838997973,
+          1796838997973,
+          1
+        ],
+        [
+          5,
+          1,
+          1001,
+          "ORD-2026-1005",
+          "BUYER-C",
+          "USD",
+          0,
+          null,
+          1796838997997,
+          1796838997997,
+          1
+        ]
+      ]
+    },
+    "order_item_data": {
+      "columns": [
+        "id",
+        "customer_order",
+        "sku_code",
+        "product_name",
+        "quantity",
+        "unit_price_minor",
+        "line_total_minor",
+        "create_time",
+        "update_time",
+        "version"
+      ],
+      "rows": [
+        [
+          1,
+          1,
+          "SKU-NOTEBOOK",
+          "Notebook",
+          2,
+          1250,
+          2500,
+          1796838997827,
+          1796838997827,
+          1
+        ],
+        [
+          2,
+          1,
+          "SKU-PEN",
+          "Pen",
+          3,
+          450,
+          1350,
+          1796838997827,
+          1796838997827,
+          1
+        ],
+        [
+          3,
+          2,
+          "SKU-NOTEBOOK",
+          "Notebook",
+          2,
+          1250,
+          2500,
+          1796838997875,
+          1796838997875,
+          1
+        ],
+        [
+          4,
+          2,
+          "SKU-PEN",
+          "Pen",
+          3,
+          450,
+          1350,
+          1796838997875,
+          1796838997875,
+          1
+        ],
+        [
+          5,
+          3,
+          "SKU-NOTEBOOK",
+          "Notebook",
+          2,
+          1250,
+          2500,
+          1796838997929,
+          1796838997929,
+          1
+        ],
+        [
+          6,
+          3,
+          "SKU-PEN",
+          "Pen",
+          3,
+          450,
+          1350,
+          1796838997929,
+          1796838997929,
+          1
+        ],
+        [
+          7,
+          5,
+          "SKU-ZERO",
+          "Complimentary sample",
+          1,
+          0,
+          0,
+          1796838997997,
+          1796838997997,
+          1
+        ]
+      ]
+    }
+  },
+  "cases": [
+    {
+      "phase": "jumps",
+      "status": "PASS",
+      "value": {
+        "pages": [
+          {
+            "accuracy": "EXACT",
+            "ids": [
+              4,
+              5
+            ],
+            "offset": 0,
+            "plan": "ID_SET_BUILD",
+            "retainedCount": 5,
+            "rows": [
+              {
+                "amount": 0,
+                "id": 4,
+                "note": null,
+                "number": "ORD-2026-1004",
+                "version": 1
+              },
+              {
+                "amount": 0,
+                "id": 5,
+                "note": null,
+                "number": "ORD-2026-1005",
+                "version": 1
+              }
+            ],
+            "sql": [
+              {
+                "comment": "Read one bounded Order page with retained ID membership",
+                "parameterCount": 2,
+                "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+                "resultCount": 5,
+                "sql": "SELECT id FROM customer_order_data WHERE ((version >= ?) AND (currency_code = ?)) ORDER BY total_minor ASC, id ASC LIMIT 21",
+                "traceChain": [
+                  "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='collect CustomerOrder IDs for pagination', kind='comment', name='CustomerOrder')"
+                ],
+                "tracePath": [
+                  "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                ]
+              },
+              {
+                "comment": "Read one bounded Order page with retained ID membership",
+                "parameterCount": 4,
+                "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+                "resultCount": 2,
+                "sql": "SELECT id, version, order_number, total_minor, order_note FROM customer_order_data WHERE (((version >= ?) AND (currency_code = ?)) AND (id IN (?, ?))) ORDER BY total_minor ASC, id ASC",
+                "traceChain": [
+                  "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')"
+                ],
+                "tracePath": [
+                  "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                ]
+              }
+            ],
+            "storeEvents": [
+              {
+                "hit": false,
+                "keySha256": "f4935033c8f4b2658ca3c4b8abfd7256bcf9d34c29913f8ba69a6d2dded52216",
+                "operation": "get"
+              },
+              {
+                "hit": false,
+                "keySha256": "f4935033c8f4b2658ca3c4b8abfd7256bcf9d34c29913f8ba69a6d2dded52216",
+                "operation": "get"
+              },
+              {
+                "expiresAt": 1796839298.695001,
+                "idCount": 5,
+                "keySha256": "f4935033c8f4b2658ca3c4b8abfd7256bcf9d34c29913f8ba69a6d2dded52216",
+                "operation": "put"
+              }
+            ],
+            "total": 5
+          },
+          {
+            "accuracy": "EXACT",
+            "ids": [
+              3
+            ],
+            "offset": 4,
+            "plan": "ID_SET_HIT",
+            "retainedCount": 5,
+            "rows": [
+              {
+                "amount": 3850,
+                "id": 3,
+                "note": "",
+                "number": "ORD-2026-1003",
+                "version": 1
+              }
+            ],
+            "sql": [
+              {
+                "comment": "Read one bounded Order page with retained ID membership",
+                "parameterCount": 3,
+                "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+                "resultCount": 1,
+                "sql": "SELECT id, version, order_number, total_minor, order_note FROM customer_order_data WHERE (((version >= ?) AND (currency_code = ?)) AND (id IN (?))) ORDER BY total_minor ASC, id ASC",
+                "traceChain": [
+                  "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')"
+                ],
+                "tracePath": [
+                  "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                ]
+              }
+            ],
+            "storeEvents": [
+              {
+                "hit": true,
+                "keySha256": "f4935033c8f4b2658ca3c4b8abfd7256bcf9d34c29913f8ba69a6d2dded52216",
+                "operation": "get"
+              }
+            ],
+            "total": 5
+          },
+          {
+            "accuracy": "EXACT",
+            "ids": [
+              1,
+              2
+            ],
+            "offset": 2,
+            "plan": "ID_SET_HIT",
+            "retainedCount": 5,
+            "rows": [
+              {
+                "amount": 3850,
+                "id": 1,
+                "note": "Leave at reception",
+                "number": "ORD-2026-1001",
+                "version": 1
+              },
+              {
+                "amount": 3850,
+                "id": 2,
+                "note": null,
+                "number": "ORD-2026-1002",
+                "version": 1
+              }
+            ],
+            "sql": [
+              {
+                "comment": "Read one bounded Order page with retained ID membership",
+                "parameterCount": 4,
+                "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+                "resultCount": 2,
+                "sql": "SELECT id, version, order_number, total_minor, order_note FROM customer_order_data WHERE (((version >= ?) AND (currency_code = ?)) AND (id IN (?, ?))) ORDER BY total_minor ASC, id ASC",
+                "traceChain": [
+                  "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')"
+                ],
+                "tracePath": [
+                  "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                ]
+              }
+            ],
+            "storeEvents": [
+              {
+                "hit": true,
+                "keySha256": "f4935033c8f4b2658ca3c4b8abfd7256bcf9d34c29913f8ba69a6d2dded52216",
+                "operation": "get"
+              }
+            ],
+            "total": 5
+          },
+          {
+            "accuracy": "EXACT",
+            "ids": [
+              4,
+              5
+            ],
+            "offset": 0,
+            "plan": "ID_SET_HIT",
+            "retainedCount": 5,
+            "rows": [
+              {
+                "amount": 0,
+                "id": 4,
+                "note": null,
+                "number": "ORD-2026-1004",
+                "version": 1
+              },
+              {
+                "amount": 0,
+                "id": 5,
+                "note": null,
+                "number": "ORD-2026-1005",
+                "version": 1
+              }
+            ],
+            "sql": [
+              {
+                "comment": "Read one bounded Order page with retained ID membership",
+                "parameterCount": 4,
+                "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+                "resultCount": 2,
+                "sql": "SELECT id, version, order_number, total_minor, order_note FROM customer_order_data WHERE (((version >= ?) AND (currency_code = ?)) AND (id IN (?, ?))) ORDER BY total_minor ASC, id ASC",
+                "traceChain": [
+                  "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')"
+                ],
+                "tracePath": [
+                  "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                ]
+              }
+            ],
+            "storeEvents": [
+              {
+                "hit": true,
+                "keySha256": "f4935033c8f4b2658ca3c4b8abfd7256bcf9d34c29913f8ba69a6d2dded52216",
+                "operation": "get"
+              }
+            ],
+            "total": 5
+          },
+          {
+            "accuracy": "EXACT",
+            "ids": [],
+            "offset": 6,
+            "plan": "ID_SET_HIT",
+            "retainedCount": 5,
+            "rows": [],
+            "sql": [],
+            "storeEvents": [
+              {
+                "hit": true,
+                "keySha256": "f4935033c8f4b2658ca3c4b8abfd7256bcf9d34c29913f8ba69a6d2dded52216",
+                "operation": "get"
+              }
+            ],
+            "total": 5
+          }
+        ],
+        "storedIdCount": 5
+      }
+    },
+    {
+      "phase": "expiry",
+      "status": "PASS",
+      "value": {
+        "actualSleepSeconds": 1.1523714729119092,
+        "pages": [
+          {
+            "accuracy": "EXACT",
+            "ids": [
+              4,
+              5
+            ],
+            "offset": 0,
+            "plan": "ID_SET_BUILD",
+            "retainedCount": 5,
+            "rows": [
+              {
+                "amount": 0,
+                "id": 4,
+                "note": null,
+                "number": "ORD-2026-1004",
+                "version": 1
+              },
+              {
+                "amount": 0,
+                "id": 5,
+                "note": null,
+                "number": "ORD-2026-1005",
+                "version": 1
+              }
+            ],
+            "sql": [
+              {
+                "comment": "Read one bounded Order page with retained ID membership",
+                "parameterCount": 2,
+                "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+                "resultCount": 5,
+                "sql": "SELECT id FROM customer_order_data WHERE ((version >= ?) AND (currency_code = ?)) ORDER BY total_minor ASC, id ASC LIMIT 21",
+                "traceChain": [
+                  "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='collect CustomerOrder IDs for pagination', kind='comment', name='CustomerOrder')"
+                ],
+                "tracePath": [
+                  "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                ]
+              },
+              {
+                "comment": "Read one bounded Order page with retained ID membership",
+                "parameterCount": 4,
+                "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+                "resultCount": 2,
+                "sql": "SELECT id, version, order_number, total_minor, order_note FROM customer_order_data WHERE (((version >= ?) AND (currency_code = ?)) AND (id IN (?, ?))) ORDER BY total_minor ASC, id ASC",
+                "traceChain": [
+                  "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')"
+                ],
+                "tracePath": [
+                  "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                ]
+              }
+            ],
+            "storeEvents": [
+              {
+                "hit": false,
+                "keySha256": "adb994ea12204d2c1aff885d4574c129de2de9f4c496e77131bcca0e8366dbc6",
+                "operation": "get"
+              },
+              {
+                "hit": false,
+                "keySha256": "adb994ea12204d2c1aff885d4574c129de2de9f4c496e77131bcca0e8366dbc6",
+                "operation": "get"
+              },
+              {
+                "expiresAt": 1796839000.3401268,
+                "idCount": 5,
+                "keySha256": "adb994ea12204d2c1aff885d4574c129de2de9f4c496e77131bcca0e8366dbc6",
+                "operation": "put"
+              }
+            ],
+            "total": 5
+          },
+          {
+            "accuracy": "EXACT",
+            "ids": [
+              4,
+              5
+            ],
+            "offset": 0,
+            "plan": "ID_SET_BUILD",
+            "retainedCount": 5,
+            "rows": [
+              {
+                "amount": 0,
+                "id": 4,
+                "note": null,
+                "number": "ORD-2026-1004",
+                "version": 1
+              },
+              {
+                "amount": 0,
+                "id": 5,
+                "note": null,
+                "number": "ORD-2026-1005",
+                "version": 1
+              }
+            ],
+            "sql": [
+              {
+                "comment": "Read one bounded Order page with retained ID membership",
+                "parameterCount": 2,
+                "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+                "resultCount": 5,
+                "sql": "SELECT id FROM customer_order_data WHERE ((version >= ?) AND (currency_code = ?)) ORDER BY total_minor ASC, id ASC LIMIT 21",
+                "traceChain": [
+                  "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='collect CustomerOrder IDs for pagination', kind='comment', name='CustomerOrder')"
+                ],
+                "tracePath": [
+                  "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                ]
+              },
+              {
+                "comment": "Read one bounded Order page with retained ID membership",
+                "parameterCount": 4,
+                "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+                "resultCount": 2,
+                "sql": "SELECT id, version, order_number, total_minor, order_note FROM customer_order_data WHERE (((version >= ?) AND (currency_code = ?)) AND (id IN (?, ?))) ORDER BY total_minor ASC, id ASC",
+                "traceChain": [
+                  "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')"
+                ],
+                "tracePath": [
+                  "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                ]
+              }
+            ],
+            "storeEvents": [
+              {
+                "hit": false,
+                "keySha256": "adb994ea12204d2c1aff885d4574c129de2de9f4c496e77131bcca0e8366dbc6",
+                "operation": "get"
+              },
+              {
+                "hit": false,
+                "keySha256": "adb994ea12204d2c1aff885d4574c129de2de9f4c496e77131bcca0e8366dbc6",
+                "operation": "get"
+              },
+              {
+                "expiresAt": 1796839001.507388,
+                "idCount": 5,
+                "keySha256": "adb994ea12204d2c1aff885d4574c129de2de9f4c496e77131bcca0e8366dbc6",
+                "operation": "put"
+              }
+            ],
+            "total": 5
+          }
+        ],
+        "sameKeyRebuilt": true
+      }
+    },
+    {
+      "phase": "capacity",
+      "status": "PASS",
+      "value": {
+        "accuracy": "LOWER_BOUND",
+        "ids": [
+          1,
+          2
+        ],
+        "offset": 2,
+        "plan": "ID_SET_FALLBACK_LIMIT_EXCEEDED",
+        "retainedCount": 4,
+        "rows": [
+          {
+            "amount": 3850,
+            "id": 1,
+            "note": "Leave at reception",
+            "number": "ORD-2026-1001",
+            "version": 1
+          },
+          {
+            "amount": 3850,
+            "id": 2,
+            "note": null,
+            "number": "ORD-2026-1002",
+            "version": 1
+          }
+        ],
+        "sql": [
+          {
+            "comment": "Read one bounded Order page with retained ID membership",
+            "parameterCount": 2,
+            "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+            "resultCount": 4,
+            "sql": "SELECT id FROM customer_order_data WHERE ((version >= ?) AND (currency_code = ?)) ORDER BY total_minor ASC, id ASC LIMIT 4",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='collect CustomerOrder IDs for pagination', kind='comment', name='CustomerOrder')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          },
+          {
+            "comment": "Read one bounded Order page with retained ID membership",
+            "parameterCount": 2,
+            "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+            "resultCount": 2,
+            "sql": "SELECT id, version, order_number, total_minor, order_note FROM customer_order_data WHERE ((version >= ?) AND (currency_code = ?)) ORDER BY total_minor ASC, id ASC LIMIT 2 OFFSET 2",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          },
+          {
+            "comment": "Read one bounded Order page with retained ID membership",
+            "parameterCount": 2,
+            "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+            "resultCount": 1,
+            "sql": "SELECT COUNT(id) AS count FROM customer_order_data WHERE ((version >= ?) AND (currency_code = ?))",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='count()', kind='comment', name='CustomerOrder')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          }
+        ],
+        "storeEvents": [
+          {
+            "hit": false,
+            "keySha256": "fbc0b5aebb9a045bd0e9695aa46425b9a8ee5f08ee70c8996b4d25a3806429d8",
+            "operation": "get"
+          },
+          {
+            "hit": false,
+            "keySha256": "fbc0b5aebb9a045bd0e9695aa46425b9a8ee5f08ee70c8996b4d25a3806429d8",
+            "operation": "get"
+          }
+        ],
+        "total": 5
+      }
+    },
+    {
+      "phase": "scope",
+      "status": "PASS",
+      "value": {
+        "distinctBuiltKeys": 3,
+        "requests": [
+          {
+            "buyer": null,
+            "trustedFixtureActor": "reader-a",
+            "value": {
+              "accuracy": "EXACT",
+              "ids": [
+                4,
+                5
+              ],
+              "offset": 0,
+              "plan": "ID_SET_BUILD",
+              "retainedCount": 5,
+              "rows": [
+                {
+                  "amount": 0,
+                  "id": 4,
+                  "note": null,
+                  "number": "ORD-2026-1004",
+                  "version": 1
+                },
+                {
+                  "amount": 0,
+                  "id": 5,
+                  "note": null,
+                  "number": "ORD-2026-1005",
+                  "version": 1
+                }
+              ],
+              "sql": [
+                {
+                  "comment": "Read one bounded Order page with retained ID membership",
+                  "parameterCount": 2,
+                  "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+                  "resultCount": 5,
+                  "sql": "SELECT id FROM customer_order_data WHERE ((version >= ?) AND (currency_code = ?)) ORDER BY total_minor ASC, id ASC LIMIT 21",
+                  "traceChain": [
+                    "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+                    "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')",
+                    "TraceNode(entity_type='', entity_id=None, comment='collect CustomerOrder IDs for pagination', kind='comment', name='CustomerOrder')"
+                  ],
+                  "tracePath": [
+                    "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                    "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                    "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                    "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                  ]
+                },
+                {
+                  "comment": "Read one bounded Order page with retained ID membership",
+                  "parameterCount": 4,
+                  "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+                  "resultCount": 2,
+                  "sql": "SELECT id, version, order_number, total_minor, order_note FROM customer_order_data WHERE (((version >= ?) AND (currency_code = ?)) AND (id IN (?, ?))) ORDER BY total_minor ASC, id ASC",
+                  "traceChain": [
+                    "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+                    "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')"
+                  ],
+                  "tracePath": [
+                    "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                    "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                    "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                    "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                  ]
+                }
+              ],
+              "storeEvents": [
+                {
+                  "hit": false,
+                  "keySha256": "a45762fe9e42f5a88659db7daff48407036686e50f4962fcb10d0b2a4873909a",
+                  "operation": "get"
+                },
+                {
+                  "hit": false,
+                  "keySha256": "a45762fe9e42f5a88659db7daff48407036686e50f4962fcb10d0b2a4873909a",
+                  "operation": "get"
+                },
+                {
+                  "expiresAt": 1796839301.7510576,
+                  "idCount": 5,
+                  "keySha256": "a45762fe9e42f5a88659db7daff48407036686e50f4962fcb10d0b2a4873909a",
+                  "operation": "put"
+                }
+              ],
+              "total": 5
+            }
+          },
+          {
+            "buyer": null,
+            "trustedFixtureActor": "reader-b",
+            "value": {
+              "accuracy": "EXACT",
+              "ids": [
+                4,
+                5
+              ],
+              "offset": 0,
+              "plan": "ID_SET_BUILD",
+              "retainedCount": 5,
+              "rows": [
+                {
+                  "amount": 0,
+                  "id": 4,
+                  "note": null,
+                  "number": "ORD-2026-1004",
+                  "version": 1
+                },
+                {
+                  "amount": 0,
+                  "id": 5,
+                  "note": null,
+                  "number": "ORD-2026-1005",
+                  "version": 1
+                }
+              ],
+              "sql": [
+                {
+                  "comment": "Read one bounded Order page with retained ID membership",
+                  "parameterCount": 2,
+                  "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+                  "resultCount": 5,
+                  "sql": "SELECT id FROM customer_order_data WHERE ((version >= ?) AND (currency_code = ?)) ORDER BY total_minor ASC, id ASC LIMIT 21",
+                  "traceChain": [
+                    "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+                    "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')",
+                    "TraceNode(entity_type='', entity_id=None, comment='collect CustomerOrder IDs for pagination', kind='comment', name='CustomerOrder')"
+                  ],
+                  "tracePath": [
+                    "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                    "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                    "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                    "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                  ]
+                },
+                {
+                  "comment": "Read one bounded Order page with retained ID membership",
+                  "parameterCount": 4,
+                  "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+                  "resultCount": 2,
+                  "sql": "SELECT id, version, order_number, total_minor, order_note FROM customer_order_data WHERE (((version >= ?) AND (currency_code = ?)) AND (id IN (?, ?))) ORDER BY total_minor ASC, id ASC",
+                  "traceChain": [
+                    "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+                    "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')"
+                  ],
+                  "tracePath": [
+                    "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                    "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                    "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                    "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                  ]
+                }
+              ],
+              "storeEvents": [
+                {
+                  "hit": false,
+                  "keySha256": "ba925dbe46db07af4106e510e7ab44df38c350a9f7f5d9a28afe895813be01cf",
+                  "operation": "get"
+                },
+                {
+                  "hit": false,
+                  "keySha256": "ba925dbe46db07af4106e510e7ab44df38c350a9f7f5d9a28afe895813be01cf",
+                  "operation": "get"
+                },
+                {
+                  "expiresAt": 1796839301.765996,
+                  "idCount": 5,
+                  "keySha256": "ba925dbe46db07af4106e510e7ab44df38c350a9f7f5d9a28afe895813be01cf",
+                  "operation": "put"
+                }
+              ],
+              "total": 5
+            }
+          },
+          {
+            "buyer": null,
+            "trustedFixtureActor": "reader-a",
+            "value": {
+              "accuracy": "EXACT",
+              "ids": [
+                4,
+                5
+              ],
+              "offset": 0,
+              "plan": "ID_SET_HIT",
+              "retainedCount": 5,
+              "rows": [
+                {
+                  "amount": 0,
+                  "id": 4,
+                  "note": null,
+                  "number": "ORD-2026-1004",
+                  "version": 1
+                },
+                {
+                  "amount": 0,
+                  "id": 5,
+                  "note": null,
+                  "number": "ORD-2026-1005",
+                  "version": 1
+                }
+              ],
+              "sql": [
+                {
+                  "comment": "Read one bounded Order page with retained ID membership",
+                  "parameterCount": 4,
+                  "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+                  "resultCount": 2,
+                  "sql": "SELECT id, version, order_number, total_minor, order_note FROM customer_order_data WHERE (((version >= ?) AND (currency_code = ?)) AND (id IN (?, ?))) ORDER BY total_minor ASC, id ASC",
+                  "traceChain": [
+                    "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+                    "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')"
+                  ],
+                  "tracePath": [
+                    "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                    "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                    "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                    "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                  ]
+                }
+              ],
+              "storeEvents": [
+                {
+                  "hit": true,
+                  "keySha256": "a45762fe9e42f5a88659db7daff48407036686e50f4962fcb10d0b2a4873909a",
+                  "operation": "get"
+                }
+              ],
+              "total": 5
+            }
+          },
+          {
+            "buyer": "BUYER-A",
+            "trustedFixtureActor": "reader-a",
+            "value": {
+              "accuracy": "EXACT",
+              "ids": [
+                1,
+                2
+              ],
+              "offset": 0,
+              "plan": "ID_SET_BUILD",
+              "retainedCount": 2,
+              "rows": [
+                {
+                  "amount": 3850,
+                  "id": 1,
+                  "note": "Leave at reception",
+                  "number": "ORD-2026-1001",
+                  "version": 1
+                },
+                {
+                  "amount": 3850,
+                  "id": 2,
+                  "note": null,
+                  "number": "ORD-2026-1002",
+                  "version": 1
+                }
+              ],
+              "sql": [
+                {
+                  "comment": "Read one bounded Order page with retained ID membership",
+                  "parameterCount": 3,
+                  "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+                  "resultCount": 2,
+                  "sql": "SELECT id FROM customer_order_data WHERE (((version >= ?) AND (currency_code = ?)) AND (buyer_reference = ?)) ORDER BY total_minor ASC, id ASC LIMIT 21",
+                  "traceChain": [
+                    "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+                    "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')",
+                    "TraceNode(entity_type='', entity_id=None, comment='collect CustomerOrder IDs for pagination', kind='comment', name='CustomerOrder')"
+                  ],
+                  "tracePath": [
+                    "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                    "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                    "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                    "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                  ]
+                },
+                {
+                  "comment": "Read one bounded Order page with retained ID membership",
+                  "parameterCount": 5,
+                  "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+                  "resultCount": 2,
+                  "sql": "SELECT id, version, order_number, total_minor, order_note FROM customer_order_data WHERE ((((version >= ?) AND (currency_code = ?)) AND (buyer_reference = ?)) AND (id IN (?, ?))) ORDER BY total_minor ASC, id ASC",
+                  "traceChain": [
+                    "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+                    "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')"
+                  ],
+                  "tracePath": [
+                    "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                    "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                    "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                    "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                  ]
+                }
+              ],
+              "storeEvents": [
+                {
+                  "hit": false,
+                  "keySha256": "7b7dd2a6f73ad1505942327f4445870c249f07b1f0be4497d02a897824c7d4f0",
+                  "operation": "get"
+                },
+                {
+                  "hit": false,
+                  "keySha256": "7b7dd2a6f73ad1505942327f4445870c249f07b1f0be4497d02a897824c7d4f0",
+                  "operation": "get"
+                },
+                {
+                  "expiresAt": 1796839301.7907913,
+                  "idCount": 2,
+                  "keySha256": "7b7dd2a6f73ad1505942327f4445870c249f07b1f0be4497d02a897824c7d4f0",
+                  "operation": "put"
+                }
+              ],
+              "total": 2
+            }
+          },
+          {
+            "buyer": null,
+            "trustedFixtureActor": "reader-a",
+            "value": {
+              "accuracy": "EXACT",
+              "ids": [
+                4,
+                5
+              ],
+              "offset": 0,
+              "plan": "ID_SET_HIT",
+              "retainedCount": 5,
+              "rows": [
+                {
+                  "amount": 0,
+                  "id": 4,
+                  "note": null,
+                  "number": "ORD-2026-1004",
+                  "version": 1
+                },
+                {
+                  "amount": 0,
+                  "id": 5,
+                  "note": null,
+                  "number": "ORD-2026-1005",
+                  "version": 1
+                }
+              ],
+              "sql": [
+                {
+                  "comment": "Read one bounded Order page with retained ID membership",
+                  "parameterCount": 4,
+                  "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+                  "resultCount": 2,
+                  "sql": "SELECT id, version, order_number, total_minor, order_note FROM customer_order_data WHERE (((version >= ?) AND (currency_code = ?)) AND (id IN (?, ?))) ORDER BY total_minor ASC, id ASC",
+                  "traceChain": [
+                    "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+                    "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')"
+                  ],
+                  "tracePath": [
+                    "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                    "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                    "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                    "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                  ]
+                }
+              ],
+              "storeEvents": [
+                {
+                  "hit": true,
+                  "keySha256": "a45762fe9e42f5a88659db7daff48407036686e50f4962fcb10d0b2a4873909a",
+                  "operation": "get"
+                }
+              ],
+              "total": 5
+            }
+          }
+        ],
+        "scope": "Trusted actor cache-key separation only; this is not a tenant permission or authorization test"
+      }
+    },
+    {
+      "phase": "empty",
+      "status": "PASS",
+      "value": {
+        "pages": [
+          {
+            "accuracy": "EXACT",
+            "ids": [],
+            "offset": 0,
+            "plan": "ID_SET_BUILD",
+            "retainedCount": 0,
+            "rows": [],
+            "sql": [
+              {
+                "comment": "Read one bounded Order page with retained ID membership",
+                "parameterCount": 3,
+                "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+                "resultCount": 0,
+                "sql": "SELECT id FROM customer_order_data WHERE (((version >= ?) AND (currency_code = ?)) AND (buyer_reference = ?)) ORDER BY total_minor ASC, id ASC LIMIT 21",
+                "traceChain": [
+                  "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='collect CustomerOrder IDs for pagination', kind='comment', name='CustomerOrder')"
+                ],
+                "tracePath": [
+                  "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                  "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+                ]
+              }
+            ],
+            "storeEvents": [
+              {
+                "hit": false,
+                "keySha256": "096a26fbda720a02f46c5a895c91a0255b520932f1a5eda8db6c12eb3389fa8f",
+                "operation": "get"
+              },
+              {
+                "hit": false,
+                "keySha256": "096a26fbda720a02f46c5a895c91a0255b520932f1a5eda8db6c12eb3389fa8f",
+                "operation": "get"
+              },
+              {
+                "expiresAt": 1796839302.3930728,
+                "idCount": 0,
+                "keySha256": "096a26fbda720a02f46c5a895c91a0255b520932f1a5eda8db6c12eb3389fa8f",
+                "operation": "put"
+              }
+            ],
+            "total": 0
+          },
+          {
+            "accuracy": "EXACT",
+            "ids": [],
+            "offset": 0,
+            "plan": "ID_SET_HIT",
+            "retainedCount": 0,
+            "rows": [],
+            "sql": [],
+            "storeEvents": [
+              {
+                "hit": true,
+                "keySha256": "096a26fbda720a02f46c5a895c91a0255b520932f1a5eda8db6c12eb3389fa8f",
+                "operation": "get"
+              }
+            ],
+            "total": 0
+          }
+        ]
+      }
+    },
+    {
+      "phase": "guards",
+      "status": "PASS",
+      "value": {
+        "rejected": [
+          {
+            "diagnostic": "invalid retained page bounds",
+            "sql": 0,
+            "storeCalls": 0
+          },
+          {
+            "diagnostic": "invalid retained page bounds",
+            "sql": 0,
+            "storeCalls": 0
+          },
+          {
+            "diagnostic": "invalid retained page bounds",
+            "sql": 0,
+            "storeCalls": 0
+          },
+          {
+            "diagnostic": "invalid retained page bounds",
+            "sql": 0,
+            "storeCalls": 0
+          },
+          {
+            "diagnostic": "invalid retained page configuration",
+            "sql": 0,
+            "storeCalls": 0
+          },
+          {
+            "diagnostic": "invalid retained page configuration",
+            "sql": 0,
+            "storeCalls": 0
+          },
+          {
+            "diagnostic": "invalid retained page configuration",
+            "sql": 0,
+            "storeCalls": 0
+          },
+          {
+            "diagnostic": "invalid retained page configuration",
+            "sql": 0,
+            "storeCalls": 0
+          }
+        ],
+        "scope": "Application-owned Assist helper input validation"
+      }
+    },
+    {
+      "phase": "consistency",
+      "status": "PASS",
+      "value": {
+        "afterInvalidation": {
+          "accuracy": "EXACT",
+          "ids": [
+            6,
+            1
+          ],
+          "offset": 2,
+          "plan": "ID_SET_BUILD",
+          "retainedCount": 6,
+          "rows": [
+            {
+              "amount": 0,
+              "id": 6,
+              "note": "Inserted after retaining the first membership",
+              "number": "ORD-2026-1006",
+              "version": 1
+            },
+            {
+              "amount": 3850,
+              "id": 1,
+              "note": "Fresh values are visible through retained identities",
+              "number": "ORD-2026-1001",
+              "version": 2
+            }
+          ],
+          "sql": [
+            {
+              "comment": "Read one bounded Order page with retained ID membership",
+              "parameterCount": 2,
+              "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+              "resultCount": 6,
+              "sql": "SELECT id FROM customer_order_data WHERE ((version >= ?) AND (currency_code = ?)) ORDER BY total_minor ASC, id ASC LIMIT 21",
+              "traceChain": [
+                "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+                "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')",
+                "TraceNode(entity_type='', entity_id=None, comment='collect CustomerOrder IDs for pagination', kind='comment', name='CustomerOrder')"
+              ],
+              "tracePath": [
+                "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+              ]
+            },
+            {
+              "comment": "Read one bounded Order page with retained ID membership",
+              "parameterCount": 4,
+              "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+              "resultCount": 2,
+              "sql": "SELECT id, version, order_number, total_minor, order_note FROM customer_order_data WHERE (((version >= ?) AND (currency_code = ?)) AND (id IN (?, ?))) ORDER BY total_minor ASC, id ASC",
+              "traceChain": [
+                "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+                "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')"
+              ],
+              "tracePath": [
+                "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+              ]
+            }
+          ],
+          "storeEvents": [
+            {
+              "hit": false,
+              "keySha256": "eaa4b7ec388d4006e2d2a81e3abc6f1b66674162471644416691bdb0c07a1044",
+              "operation": "get"
+            },
+            {
+              "hit": false,
+              "keySha256": "eaa4b7ec388d4006e2d2a81e3abc6f1b66674162471644416691bdb0c07a1044",
+              "operation": "get"
+            },
+            {
+              "expiresAt": 1796839303.722993,
+              "idCount": 6,
+              "keySha256": "eaa4b7ec388d4006e2d2a81e3abc6f1b66674162471644416691bdb0c07a1044",
+              "operation": "put"
+            }
+          ],
+          "total": 6
+        },
+        "before": {
+          "accuracy": "EXACT",
+          "ids": [
+            1,
+            2
+          ],
+          "offset": 2,
+          "plan": "ID_SET_BUILD",
+          "retainedCount": 5,
+          "rows": [
+            {
+              "amount": 3850,
+              "id": 1,
+              "note": "Leave at reception",
+              "number": "ORD-2026-1001",
+              "version": 1
+            },
+            {
+              "amount": 3850,
+              "id": 2,
+              "note": null,
+              "number": "ORD-2026-1002",
+              "version": 1
+            }
+          ],
+          "sql": [
+            {
+              "comment": "Read one bounded Order page with retained ID membership",
+              "parameterCount": 2,
+              "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+              "resultCount": 5,
+              "sql": "SELECT id FROM customer_order_data WHERE ((version >= ?) AND (currency_code = ?)) ORDER BY total_minor ASC, id ASC LIMIT 21",
+              "traceChain": [
+                "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+                "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')",
+                "TraceNode(entity_type='', entity_id=None, comment='collect CustomerOrder IDs for pagination', kind='comment', name='CustomerOrder')"
+              ],
+              "tracePath": [
+                "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+              ]
+            },
+            {
+              "comment": "Read one bounded Order page with retained ID membership",
+              "parameterCount": 4,
+              "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+              "resultCount": 2,
+              "sql": "SELECT id, version, order_number, total_minor, order_note FROM customer_order_data WHERE (((version >= ?) AND (currency_code = ?)) AND (id IN (?, ?))) ORDER BY total_minor ASC, id ASC",
+              "traceChain": [
+                "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+                "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')"
+              ],
+              "tracePath": [
+                "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+              ]
+            }
+          ],
+          "storeEvents": [
+            {
+              "hit": false,
+              "keySha256": "eaa4b7ec388d4006e2d2a81e3abc6f1b66674162471644416691bdb0c07a1044",
+              "operation": "get"
+            },
+            {
+              "hit": false,
+              "keySha256": "eaa4b7ec388d4006e2d2a81e3abc6f1b66674162471644416691bdb0c07a1044",
+              "operation": "get"
+            },
+            {
+              "expiresAt": 1796839303.6433847,
+              "idCount": 5,
+              "keySha256": "eaa4b7ec388d4006e2d2a81e3abc6f1b66674162471644416691bdb0c07a1044",
+              "operation": "put"
+            }
+          ],
+          "total": 5
+        },
+        "committedAudits": 2,
+        "freshNamespace": {
+          "accuracy": "EXACT",
+          "ids": [
+            6,
+            1
+          ],
+          "offset": 2,
+          "plan": "ID_SET_BUILD",
+          "retainedCount": 6,
+          "rows": [
+            {
+              "amount": 0,
+              "id": 6,
+              "note": "Inserted after retaining the first membership",
+              "number": "ORD-2026-1006",
+              "version": 1
+            },
+            {
+              "amount": 3850,
+              "id": 1,
+              "note": "Fresh values are visible through retained identities",
+              "number": "ORD-2026-1001",
+              "version": 2
+            }
+          ],
+          "sql": [
+            {
+              "comment": "Read one bounded Order page with retained ID membership",
+              "parameterCount": 2,
+              "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+              "resultCount": 6,
+              "sql": "SELECT id FROM customer_order_data WHERE ((version >= ?) AND (currency_code = ?)) ORDER BY total_minor ASC, id ASC LIMIT 21",
+              "traceChain": [
+                "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+                "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')",
+                "TraceNode(entity_type='', entity_id=None, comment='collect CustomerOrder IDs for pagination', kind='comment', name='CustomerOrder')"
+              ],
+              "tracePath": [
+                "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+              ]
+            },
+            {
+              "comment": "Read one bounded Order page with retained ID membership",
+              "parameterCount": 4,
+              "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+              "resultCount": 2,
+              "sql": "SELECT id, version, order_number, total_minor, order_note FROM customer_order_data WHERE (((version >= ?) AND (currency_code = ?)) AND (id IN (?, ?))) ORDER BY total_minor ASC, id ASC",
+              "traceChain": [
+                "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+                "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')"
+              ],
+              "tracePath": [
+                "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+              ]
+            }
+          ],
+          "storeEvents": [
+            {
+              "hit": false,
+              "keySha256": "8602806f3e3257c08ff6fbf875dfafc434bc3683950eacb7ea001395d4114ae7",
+              "operation": "get"
+            },
+            {
+              "hit": false,
+              "keySha256": "8602806f3e3257c08ff6fbf875dfafc434bc3683950eacb7ea001395d4114ae7",
+              "operation": "get"
+            },
+            {
+              "expiresAt": 1796839303.7085474,
+              "idCount": 6,
+              "keySha256": "8602806f3e3257c08ff6fbf875dfafc434bc3683950eacb7ea001395d4114ae7",
+              "operation": "put"
+            }
+          ],
+          "total": 6
+        },
+        "limit": "Retained identities preserve membership until rebuild, not row values or revoked permissions",
+        "retainedAfterWrites": {
+          "accuracy": "EXACT",
+          "ids": [
+            1,
+            2
+          ],
+          "offset": 2,
+          "plan": "ID_SET_HIT",
+          "retainedCount": 5,
+          "rows": [
+            {
+              "amount": 3850,
+              "id": 1,
+              "note": "Fresh values are visible through retained identities",
+              "number": "ORD-2026-1001",
+              "version": 2
+            },
+            {
+              "amount": 3850,
+              "id": 2,
+              "note": null,
+              "number": "ORD-2026-1002",
+              "version": 1
+            }
+          ],
+          "sql": [
+            {
+              "comment": "Read one bounded Order page with retained ID membership",
+              "parameterCount": 4,
+              "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+              "resultCount": 2,
+              "sql": "SELECT id, version, order_number, total_minor, order_note FROM customer_order_data WHERE (((version >= ?) AND (currency_code = ?)) AND (id IN (?, ?))) ORDER BY total_minor ASC, id ASC",
+              "traceChain": [
+                "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+                "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')"
+              ],
+              "tracePath": [
+                "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+                "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+                "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+                "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+              ]
+            }
+          ],
+          "storeEvents": [
+            {
+              "hit": true,
+              "keySha256": "eaa4b7ec388d4006e2d2a81e3abc6f1b66674162471644416691bdb0c07a1044",
+              "operation": "get"
+            }
+          ],
+          "total": 5
+        }
+      }
+    },
+    {
+      "phase": "restart",
+      "status": "PASS",
+      "value": {
+        "accuracy": "EXACT",
+        "ids": [
+          4,
+          5
+        ],
+        "offset": 0,
+        "plan": "ID_SET_BUILD",
+        "retainedCount": 6,
+        "rows": [
+          {
+            "amount": 0,
+            "id": 4,
+            "note": null,
+            "number": "ORD-2026-1004",
+            "version": 1
+          },
+          {
+            "amount": 0,
+            "id": 5,
+            "note": null,
+            "number": "ORD-2026-1005",
+            "version": 1
+          }
+        ],
+        "sql": [
+          {
+            "comment": "Read one bounded Order page with retained ID membership",
+            "parameterCount": 2,
+            "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+            "resultCount": 6,
+            "sql": "SELECT id FROM customer_order_data WHERE ((version >= ?) AND (currency_code = ?)) ORDER BY total_minor ASC, id ASC LIMIT 21",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='collect CustomerOrder IDs for pagination', kind='comment', name='CustomerOrder')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          },
+          {
+            "comment": "Read one bounded Order page with retained ID membership",
+            "parameterCount": 4,
+            "purpose": "Verify explicit page jumps, cache lifetime and the limits of retained identities",
+            "resultCount": 2,
+            "sql": "SELECT id, version, order_number, total_minor, order_note FROM customer_order_data WHERE (((version >= ?) AND (currency_code = ?)) AND (id IN (?, ?))) ORDER BY total_minor ASC, id ASC",
+            "traceChain": [
+              "TraceNode(entity_type='', entity_id=None, comment='Verify explicit page jumps, cache lifetime and the limits of retained identities', kind='purpose', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='Read one bounded Order page with retained ID membership', kind='comment', name='CustomerOrder')"
+            ],
+            "tracePath": [
+              "TraceNode(entity_type='', entity_id=None, comment='query', kind='operation', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='request', name='CustomerOrder')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='provider', name='sqlite')",
+              "TraceNode(entity_type='', entity_id=None, comment='', kind='sql', name='select')"
+            ]
+          }
+        ],
+        "storeEvents": [
+          {
+            "hit": false,
+            "keySha256": "07ec4ea05797f57238bddaba45419fb79975e5fc4f3ee9c39869920ac0958055",
+            "operation": "get"
+          },
+          {
+            "hit": false,
+            "keySha256": "07ec4ea05797f57238bddaba45419fb79975e5fc4f3ee9c39869920ac0958055",
+            "operation": "get"
+          },
+          {
+            "expiresAt": 1796839304.3770514,
+            "idCount": 6,
+            "keySha256": "07ec4ea05797f57238bddaba45419fb79975e5fc4f3ee9c39869920ac0958055",
+            "operation": "put"
+          }
+        ],
+        "total": 6
+      }
+    }
+  ],
+  "independent_after": {
+    "commerce_platform_data": {
+      "columns": [
+        "id",
+        "name",
+        "create_time",
+        "update_time",
+        "version"
+      ],
+      "rows": [
+        [
+          1,
+          "Example Order Platform",
+          1796838997693,
+          1796838997693,
+          1
+        ]
+      ]
+    },
+    "order_status_data": {
+      "columns": [
+        "commerce_platform",
+        "id",
+        "name",
+        "code",
+        "display_order",
+        "color",
+        "progress",
+        "version"
+      ],
+      "rows": [
+        [
+          1,
+          1001,
+          "Draft",
+          "DRAFT",
+          "1",
+          "#9CA3AF",
+          "0",
+          1
+        ],
+        [
+          1,
+          1002,
+          "Confirmed",
+          "CONFIRMED",
+          "2",
+          "#398DE8",
+          "100",
+          1
+        ],
+        [
+          1,
+          1003,
+          "Cancelled",
+          "CANCELLED",
+          "3",
+          "#DC2626",
+          "0",
+          1
+        ]
+      ]
+    },
+    "customer_order_data": {
+      "columns": [
+        "id",
+        "commerce_platform",
+        "order_status",
+        "order_number",
+        "buyer_reference",
+        "currency_code",
+        "total_minor",
+        "order_note",
+        "create_time",
+        "update_time",
+        "version"
+      ],
+      "rows": [
+        [
+          1,
+          1,
+          1001,
+          "ORD-2026-1001",
+          "BUYER-A",
+          "USD",
+          3850,
+          "Fresh values are visible through retained identities",
+          1796838997827,
+          1796839003654,
+          2
+        ],
+        [
+          2,
+          1,
+          1001,
+          "ORD-2026-1002",
+          "BUYER-A",
+          "USD",
+          3850,
+          null,
+          1796838997875,
+          1796838997875,
+          1
+        ],
+        [
+          3,
+          1,
+          1001,
+          "ORD-2026-1003",
+          "BUYER-B",
+          "USD",
+          3850,
+          "",
+          1796838997929,
+          1796838997929,
+          1
+        ],
+        [
+          4,
+          1,
+          1001,
+          "ORD-2026-1004",
+          "BUYER-B",
+          "USD",
+          0,
+          null,
+          1796838997973,
+          1796838997973,
+          1
+        ],
+        [
+          5,
+          1,
+          1001,
+          "ORD-2026-1005",
+          "BUYER-C",
+          "USD",
+          0,
+          null,
+          1796838997997,
+          1796838997997,
+          1
+        ],
+        [
+          6,
+          1,
+          1001,
+          "ORD-2026-1006",
+          "BUYER-D",
+          "USD",
+          0,
+          "Inserted after retaining the first membership",
+          1796839003680,
+          1796839003680,
+          1
+        ]
+      ]
+    },
+    "order_item_data": {
+      "columns": [
+        "id",
+        "customer_order",
+        "sku_code",
+        "product_name",
+        "quantity",
+        "unit_price_minor",
+        "line_total_minor",
+        "create_time",
+        "update_time",
+        "version"
+      ],
+      "rows": [
+        [
+          1,
+          1,
+          "SKU-NOTEBOOK",
+          "Notebook",
+          2,
+          1250,
+          2500,
+          1796838997827,
+          1796838997827,
+          1
+        ],
+        [
+          2,
+          1,
+          "SKU-PEN",
+          "Pen",
+          3,
+          450,
+          1350,
+          1796838997827,
+          1796838997827,
+          1
+        ],
+        [
+          3,
+          2,
+          "SKU-NOTEBOOK",
+          "Notebook",
+          2,
+          1250,
+          2500,
+          1796838997875,
+          1796838997875,
+          1
+        ],
+        [
+          4,
+          2,
+          "SKU-PEN",
+          "Pen",
+          3,
+          450,
+          1350,
+          1796838997875,
+          1796838997875,
+          1
+        ],
+        [
+          5,
+          3,
+          "SKU-NOTEBOOK",
+          "Notebook",
+          2,
+          1250,
+          2500,
+          1796838997929,
+          1796838997929,
+          1
+        ],
+        [
+          6,
+          3,
+          "SKU-PEN",
+          "Pen",
+          3,
+          450,
+          1350,
+          1796838997929,
+          1796838997929,
+          1
+        ],
+        [
+          7,
+          5,
+          "SKU-ZERO",
+          "Complimentary sample",
+          1,
+          0,
+          0,
+          1796838997997,
+          1796838997997,
+          1
+        ]
+      ]
+    }
+  },
+  "native_processes_attempted": 9,
+  "negative_oracle": {
+    "status": "PASS",
+    "diagnostic": "Retained updated note mismatch",
+    "database_sha256": "8dfe1bc81a9f02c913e4f14d6ea341e8ec3205008e23ee3265d558ed57bc4883"
+  },
+  "database_sha256": "f73eacd1672af8ed05fe41e6f0a5356ec6bfa0a3bd782daef3c1785d65814e07",
+  "generated_files_unchanged": 24,
+  "generated_files_changed": [],
+  "scratch_bytes_before_cleanup": 81324644,
+  "scratch_removed": true
+}

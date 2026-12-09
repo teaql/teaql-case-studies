@@ -61,7 +61,8 @@
         "child-deletion.md",
         "record-recovery.md",
         "rust-recovery-status.md",
-        "graph-queries.md"
+        "graph-queries.md",
+        "retained-pages.md"
       ],
       "tutorial_status": "verified-first-task",
       "verified_scope": "Eight first-flow operations and two real version-guarded conflict/rollback controls; 12 native processes including bootstrap and fixture seed; no aggregate/paging/tenant qualification",
@@ -73,7 +74,10 @@
       "record_recovery_receipt": "003-order-processing/verification-2026-12-09.record-recovery.json",
       "record_recovery_scope": "Current public generator / Rust 1.97.1 / six public 8.3.0 crates / Linux / SQLite; independent two-entity record model, same-ID audited recovery with correction, stale-tombstone zero-row guard, mark-only no-write and fresh-process readback; no full Order status/item/inheritance or other-runtime qualification",
       "graph_queries_receipt": "003-order-processing/verification-2026-12-10.graph-queries.json",
-      "graph_queries_scope": "Published Python 0.7.0 / Linux / SQLite; original Order model with a fresh five-parent/seven-item graph fixture; bounded deep graph, SQLite per-parent TopN, application-loop versus native forward selection, relation COUNT/SUM, grouped rows and Facets; no server window-plan, retained-ID pagination, TFP, permissions or other-runtime qualification"
+      "graph_queries_scope": "Published Python 0.7.0 / Linux / SQLite; original Order model with a fresh five-parent/seven-item graph fixture; bounded deep graph, SQLite per-parent TopN, application-loop versus native forward selection, relation COUNT/SUM, grouped rows and Facets; no server window-plan, retained-ID pagination, TFP, permissions or other-runtime qualification",
+      "retained_pages_source_receipt": "003-order-processing/verification-2026-12-10.retained-source.json",
+      "retained_pages_public_receipt": "003-order-processing/verification-2026-12-10.retained-public.json",
+      "retained_pages_scope": "Linux/Python3.10/SQLite; original Order model. Public Python0.7.0 capacity-observation FAIL, separate pinned unpublished runtime source candidate full lifecycle PASS; source-rendered Assist candidate undeployed; no snapshot/distributed cache/authorization or other-runtime qualification"
     },
     {
       "id": "004",
@@ -346,9 +350,12 @@
     {
       "episode_id": "TF-032",
       "case_id": "003",
-      "status": "planned",
-      "tutorial_path": "003-order-processing/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified-source-candidate",
+      "tutorial_path": "003-order-processing/retained-pages.md",
+      "tutorial_status": "verified-source-candidate",
+      "verification_receipt": "003-order-processing/verification-2026-12-10.retained-source.json",
+      "public_failure_receipt": "003-order-processing/verification-2026-12-10.retained-public.json",
+      "qualification": "Linux/Python3.10/SQLite; original Order model. Public Python0.7.0 capacity-observation FAIL, separate pinned unpublished runtime source candidate full lifecycle PASS; source-rendered Assist candidate undeployed; no snapshot/distributed cache/authorization or other-runtime qualification"
     },
     {
       "episode_id": "TF-033",

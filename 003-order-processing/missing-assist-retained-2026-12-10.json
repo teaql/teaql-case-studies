@@ -1,0 +1,24 @@
+{
+  "status": "MISSING_ASSIST",
+  "affected_episode": "TF-032",
+  "scope": "Retained-ID request/store/observation/expiry/scope setup only; no global goal blocker and no unsupported-implementation claim",
+  "entity": "customer_order",
+  "action": "query / list-page / runtime-custom",
+  "fields": [
+    "buyer_reference",
+    "currency_code",
+    "total_minor",
+    "id"
+  ],
+  "public_generator": "20261203.115143 / f8e3f230",
+  "runtime": "Published Python 0.7.0",
+  "diagnostic": "Current entity/list-page/runtime-custom Assist gives bounded list/count/stream and generic trusted context assembly, but no complete retained-ID enablement, store protocol, native observation/count accuracy or expiry/scope recipe. Historical site examples use a separately dated WORKSPACE PASS / RELEASE PENDING qualification and cannot be inherited as a current public pass.",
+  "compiler_diagnostic": null,
+  "not_attempted_reason": "Do not guess undisclosed wrapper/store methods or inspect generated SDK source. First repair disclosure from exact published framework/producer protocol, then run the complete retained-ID task on an owned consumer.",
+  "response_sha256": {
+    "order-graph-assist-001/python-assist-query-customer_order.log": "b49272148ff01eff92c9b814c2d0d4833b51bf9cc2fd27fcc9c900b0cfeeb553",
+    "order-graph-assist-002/python-assist-list-page-customer_order.log": "07c0ad88344bec2055a3525cb7923e76b667e60992b5c4c48f48d611d58eddb2",
+    "order-graph-assist-002/python-assist-runtime-custom-customer_order.log": "441e9bb9dbb61ee7565026b810445ffbadded5318903a0e31c780795f0d40884"
+  },
+  "continued_independent_work": "TF026\u2013031 completed against their own real native receipt; remaining catalogue tasks continue"
+}
