@@ -12,7 +12,7 @@ from query_consumer import public_consumer
 from verify_value_states import snapshot
 
 SOURCES=('school_app.py','school_value_states.py','school_directory.py','directory-fixture.json',
-         'query_consumer.py','verify_directory.py','verify_value_states.py','verify.py','dependencies.txt')
+         'query_consumer.py','verify_directory.py','verify_value_states.py','value_states_consumer.py','verify.py','dependencies.txt')
 
 
 def check_rows(state,inserted):
