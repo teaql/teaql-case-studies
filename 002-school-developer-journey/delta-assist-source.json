@@ -1,0 +1,11 @@
+{
+  "status": "source-rendered-candidate-not-deployed",
+  "producer_repository": "https://github.com/teaql/teaql-code-gen",
+  "producer_base": "f8e3f23020e054a72c116a4d485223589afe69eb",
+  "producer_commit": "d22c80409716cdbef8d6c1f37886732230d22656",
+  "template": "generator/src/main/resources/generator/python-assist-runtime-custom/prompt.md.stg",
+  "rendered_school_sha256": "75303fb26e71ac1f5043ba64c75ee0e026a690c395e4398a22f9e7bfc7ee87dc",
+  "runtime": "Published Python0.7.0; no source runtime override",
+  "runtime_wheel_sha256": "64dfa07435b5412ab1261a118af12b3f34c675660cf49298037230e4f4e9d3e5",
+  "scope": "Generic registered-delta Checker/Value/text derivation protocol only. Application binds same-object/version single-save view; callback updates lack identity metadata. No generic full-state/row-authorization or seven-runtime parity claim."
+}
