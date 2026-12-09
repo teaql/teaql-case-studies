@@ -1,0 +1,13 @@
+{
+  "status": "source-rendered-candidate-not-deployed",
+  "producer_repository": "https://github.com/teaql/teaql-code-gen",
+  "producer_base": "f8e3f23020e054a72c116a4d485223589afe69eb",
+  "producer_commit": "aee913fac305e963847372b0b0e1a6ea2b903044",
+  "template": "generator/src/main/resources/generator/python-assist-list-page/prompt.md.stg",
+  "rendered_customer_order_sha256": "086e399bf6224d7418a8c6fd00f4dd46dd6092ba033f7d882b88dc30dc462252",
+  "runtime": "Published PyPI teaql0.7.0; no source override for the first native attempt",
+  "runtime_wheel_sha256": "64dfa07435b5412ab1261a118af12b3f34c675660cf49298037230e4f4e9d3e5",
+  "public_generator": "20261203.115143 / f8e3f230",
+  "protocol_authority": "Published runtime SelectQuery retained-ID options and UserContext/InMemoryIdSetStore; generator maintainer request template verifies exact wrapper disclosure. No generated domain library source inspection or edits.",
+  "scope": "The candidate discloses setup/request/store/observations. Native paths must be verified separately, preserving public failures and not inferring old WORKSPACE PASS/RELEASE PENDING qualification."
+}
