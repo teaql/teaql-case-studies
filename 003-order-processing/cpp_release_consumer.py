@@ -91,8 +91,12 @@ def verify(options,report,evidence,kind):
             require(run('client',['cargo-teaql','--version']).strip()=='teaql 2.0.14','Exact CLI2.0.14 required')
             # Even --version can migrate Conan state. Probe in a registered owned
             # empty home before the compatible package cache is ever accessed.
-            probe=scratch/'conan-version-home';probe.mkdir();version_env={**env,'CONAN_HOME':str(probe)}
-            require(run('conan-version',[conan,'--version'],environment=version_env).strip()=='Conan version 2.35.0','Exact Conan2.35.0 required; incompatible probe cannot touch shared/default caches')
+            probe=scratch/'conan-version-home';probe.mkdir();probe_cwd=scratch/'conan-version-cwd';probe_cwd.mkdir()
+            # .conanrc overrides CONAN_HOME in both old and current clients.
+            # Own the nearest configuration too, rather than inheriting one.
+            (probe_cwd/'.conanrc').write_text('conan_home='+str(probe)+'\n')
+            version_env={**env,'CONAN_HOME':str(probe)}
+            require(run('conan-version',[conan,'--version'],cwd=probe_cwd,environment=version_env).strip()=='Conan version 2.35.0','Exact Conan2.35.0 required; incompatible probe cannot touch shared/default caches')
             require((home/'version.txt').read_text().strip()=='2.35.0','Compatible cache version required, no migration permitted')
             report['toolchain']={}
             for name,path,version in [('clang',tool/'llvm-23.1.3/bin/clang++','23.1.3'),('gcc',tool/'gcc-16.2.0/bin/g++','16.2.0'),('cmake',tool/'cmake-4.4.4/bin/cmake','4.4.4'),('ninja',tool/'ninja-1.13.2/ninja','1.13.2')]:
@@ -118,6 +122,9 @@ def verify(options,report,evidence,kind):
             if kind=='attachment':
                 with(workspace/'cpp_app_console/CMakeLists.txt').open('a')as f:f.write('\n'+(source/'app-targets.cmake').read_text())
             profile='profiles/linux-x86_64-clang23-debug'
+            config=workspace/'.conanrc';require(not config.exists(),'Review unexpected generated cache configuration')
+            config.write_text('conan_home='+str(home)+'\n')
+            report['conan_configuration']=dict(explicit_home=str(home),workspace_rc_sha256=sha(config),version_probe_home_is_disposable=True)
             graph=json.loads(run('conan-install',[conan,'install','.','-r','teaql','--build=never','-pr:h',profile,'-pr:b',profile,'-of','build/conan','--format=json'],cwd=workspace))
             nodes=[v for v in graph['graph']['nodes'].values()if v.get('package_id')];require(len(nodes)==2,'Exact two published dependencies required')
             public=None;report['packages']=[]
@@ -125,6 +132,7 @@ def verify(options,report,evidence,kind):
                 actual=next((v for v in nodes if v['ref']==pin['ref']),None)
                 require(actual is not None and actual['binary']in['Cache','Download']and all(actual[k]==pin[k]for k in ['rrev','package_id','prev'])and all(actual['settings'].get(k)==v for k,v in pin['settings'].items()),'Exact public Conan reference/revisions/settings; source builds forbidden')
                 report['packages'].append({k:actual[k]for k in ['ref','rrev','package_id','prev','binary','settings','package_folder']})
+                require(Path(actual['package_folder']).resolve().is_relative_to(home),'Selected package must belong to the explicit compatible cache')
                 if actual['ref'].startswith('teaql-cpp/'):
                     public=Path(actual['package_folder']);observed=fingerprints(public);expected=identity['publishedFiles'if kind=='attachment'else'installedFiles']
                     require(len(observed)==338 and observed==expected,'All338 installed public runtime files must match, not a local candidate')
