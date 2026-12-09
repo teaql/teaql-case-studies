@@ -198,7 +198,10 @@ async def run(options):
     telemetry = context.runtime_telemetry(); events = []
     try:
         await context.ensure_schema(); seed_audits = audit.count
-        if options.phase == 'create': value = brief(await create_admissions_school(context, FIXTURE, events))
+        if options.phase == 'create':
+            payload = {field: FIXTURE[field] for field in
+                ('name', 'address', 'established_date', 'student_capacity', 'active')}
+            value = brief(await create_admissions_school(context, payload, events))
         elif options.phase == 'capacity-reject': value = await expect_rule_rejection(context, audit, {'student_capacity': 0}, events)
         elif options.phase == 'close': value = brief(await edit_admissions_school(context, 1, {'active': False}, events))
         elif options.phase == 'zero-capacity': value = brief(await edit_admissions_school(context, 1, {'student_capacity': 0}, events))
