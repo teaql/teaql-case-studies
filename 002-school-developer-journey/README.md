@@ -1,7 +1,8 @@
 # 002 — School developer journey
 
-**Status: planned.** This directory reserves the source home for the video
-companion project; it contains no application implementation or passing run.
+**Status: implementation in progress.** The first application-owned School
+flow has passed local create/readback and negative-intent checks; the standalone
+runner, final tutorial and public-main verification are still being completed.
 See the [series delivery register](../video-series-deliverables.json).
 
 ## Problem and source
@@ -28,7 +29,7 @@ are design-only tutorial notes assigned here, with no runnable feature promised.
 
 ## Run
 
-**Not runnable yet.** The first proposed profile is Python + SQLite on Linux.
+The first implementation uses Python + SQLite on Linux.
 Implementation must include the complete model, editable application, synthetic
 fixtures, pinned public dependencies and a standalone runner here. The viewer
 must not need the website or conformance checkout. Run model evaluation before
@@ -36,7 +37,9 @@ generation, discover APIs with current Assist and preserve generated libraries.
 
 ## Verification results
 
-**Planned; no execution receipt.** Required first acceptance: generate/build,
+The [development run](development-check-2026-12-09.json) retains the first actual
+checks and the repaired test-diagnostic mismatch. It is not final standalone
+case acceptance or a completed public-main delivery. Required first acceptance: generate/build,
 startup/schema, audited School save, bounded query with comment/purpose,
 new-process readback and independent SQLite state confirmation. Preserve exact
 commands, source hashes, versions and failures. Each later feature needs its own

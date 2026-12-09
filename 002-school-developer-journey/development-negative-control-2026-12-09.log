@@ -1,0 +1,29 @@
+TeaQL telemetry: supported, disabled. Enable full masked diagnostics with TEAQL_TELEMETRY_ENABLED=true TEAQL_TELEMETRY_SERVICE_NAME=<application-name> TEAQL_TELEMETRY_OTLP_ENDPOINT=<collector-url>
+Traceback (most recent call last):
+  File "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_app.py", line 103, in negative_controls
+    await school.audit_as(" ").save(context)
+  File "/tmp/teaql-video-school-3_jecgbj/venv/lib/python3.10/site-packages/models/school.py", line 277, in audit_as
+    MutationIntent(comment)
+  File "<string>", line 4, in __init__
+  File "/tmp/teaql-video-school-3_jecgbj/venv/lib/python3.10/site-packages/teaql/core/request_intent.py", line 51, in __post_init__
+    require_intent(self.comment, 'comment', 'mutation')
+  File "/tmp/teaql-video-school-3_jecgbj/venv/lib/python3.10/site-packages/teaql/core/request_intent.py", line 28, in require_intent
+    raise RequestIntentError(code, field_name, request_kind)
+teaql.core.request_intent.RequestIntentError: REQUEST_COMMENT_REQUIRED: mutation request requires non-blank comment; supply comment at the request entry point
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_app.py", line 141, in <module>
+    asyncio.run(run(parser.parse_args()))
+  File "/usr/lib/python3.10/asyncio/runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "/usr/lib/python3.10/asyncio/base_events.py", line 649, in run_until_complete
+    return future.result()
+  File "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_app.py", line 125, in run
+    failures = await negative_controls(context, fixture) if options.phase == "controls" else []
+  File "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_app.py", line 105, in negative_controls
+    require("audit" in str(error).lower() or "reason" in str(error).lower(),
+  File "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/school_app.py", line 19, in require
+    raise RuntimeError(message)
+RuntimeError: Unexpected blank-audit rejection: REQUEST_COMMENT_REQUIRED: mutation request requires non-blank comment; supply comment at the request entry point

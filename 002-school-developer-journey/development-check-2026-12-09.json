@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "scope": "Development run of the public Python 0.7.0 School application, before final standalone-runner acceptance",
+  "modelUuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+  "sourceSha256": {
+    "model.xml": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+    "school_app.py": "24feb2c778e613f57346f11d1184aeebdb2872ce31feeee0324eca0ed05d38d8",
+    "school-fixture.json": "0ca01db749c5bedbbbb2a7ec6f2ed1fb2710275f5fb124e25a7d840aa413429c",
+    "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df",
+    "model-invalid-constant.xml": "137bbd0b427d0edbea6d5e04a71fe8324cd55170b43f924905e984d3a80c6c01"
+  },
+  "checks": [
+    "saved complete model before evaluation",
+    "evaluation 0 errors, 0 warnings, 0 suggestions",
+    "public generation and generated application AGENTS read",
+    "progressive entity/action and used-field Assist",
+    "Python compile",
+    "real audited School creation",
+    "separate-process readback",
+    "three RequestIntentError rejections",
+    "independent SQLite expected-state check",
+    "original generated files unchanged"
+  ],
+  "independentSql": {
+    "status": "PASS",
+    "school": [
+      [
+        1,
+        1,
+        1001,
+        "Riverside Primary School",
+        "12 River Road, Springfield",
+        "1995-09-01",
+        800,
+        1,
+        1
+      ]
+    ],
+    "platform": [
+      [
+        1,
+        "Campus Learning Platform",
+        1
+      ]
+    ],
+    "schoolTypes": [
+      [
+        1001,
+        "PRIMARY",
+        1
+      ],
+      [
+        1002,
+        "SECONDARY",
+        1
+      ]
+    ],
+    "databaseSha256": "8ae7c44177a9346f6b047ff2bc4fd0ac562af4bf7239927ece195688a7655c36"
+  },
+  "retainedDevelopmentFailure": {
+    "command": "negative-controls-001",
+    "exitCode": 1,
+    "diagnostic": "development-negative-control-2026-12-09.log",
+    "cause": "Test expected audit/reason wording; public MutationIntent correctly reports REQUEST_COMMENT_REQUIRED for a blank audit reason",
+    "repair": "Catch RequestIntentError and require exact REQUEST_COMMENT_REQUIRED; do not accept arbitrary exceptions"
+  },
+  "runtimeWarnings": [
+    "MUTATION-POLICY-001 generated_default policy warnings remain; not production policy approval"
+  ],
+  "finalStandaloneAcceptance": "pending",
+  "invalidModelControl": {
+    "status": "EXPECTED_REJECTION",
+    "cliExitCode": 1,
+    "errors": 1,
+    "warnings": 1,
+    "rule": "KSML-CONSTANT-008",
+    "evidence": "evaluation-invalid-2026-12-09.md"
+  }
+}
