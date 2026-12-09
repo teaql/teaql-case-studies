@@ -61,7 +61,9 @@ def verify(options, report, evidence):
         require(run('client',[cli,'--version']).strip()=='teaql 2.0.14','Use pinned client');report['rustc']=run('rustc',['rustc','--version']).strip();report['cargo']=run('cargo',['cargo','--version']).strip()
         marker=target/'.case003-owner.json';expected={'owner':'case003-order-recovery','rustc':report['rustc'],'teaql':'8.3.0','debug':0,'incremental':False}
         if marker.exists():require(json.loads(marker.read_text())==expected,'Use a compatible owned target directory')
-        else:marker.write_text(json.dumps(expected,indent=2)+'\n')
+        else:
+            require(not any(target.iterdir()),'Refuse a nonempty target without the case ownership marker')
+            marker.write_text(json.dumps(expected,indent=2)+'\n')
         report['deployed_components']=run('deployed-components',[cli,'version']);evaluated=teaql('evaluate','evaluate');counts={}
         for key in ['Errors','Warnings','Suggestions']:
             found=re.search(r'\*\*'+key+r'\*\*:\s*(\d+)',evaluated);require(found is not None,'Malformed evaluation');counts[key.lower()]=int(found[1])

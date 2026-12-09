@@ -16,44 +16,5 @@ jobs:
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: '3.15'
-      - name: Check case layout, Python syntax, links, and current receipt hashes
-        shell: bash
-        run: |
-          python3 - <<'PY'
-          import ast
-          import hashlib
-          import json
-          from pathlib import Path
-          import re
-
-          root = Path.cwd()
-          index = (root / 'README.md').read_text()
-          cases = sorted(p for p in root.iterdir() if p.is_dir() and not p.name.startswith('.'))
-          ids = set()
-          for case in cases:
-              assert re.fullmatch(r'\d{3}-[a-z0-9]+(?:-[a-z0-9]+)*', case.name), case
-              assert case.name[:3] not in ids, f'Duplicate case ID: {case}'
-              ids.add(case.name[:3])
-              readme = case / 'README.md'
-              assert readme.is_file() and f']({case.name}/)' in index, case
-              for target in re.findall(r'\]\(([^)]+)\)', readme.read_text()):
-                  if '://' not in target and not target.startswith('#'):
-                      assert (case / target.split('#')[0]).exists(), target
-              for source in case.glob('*.py'):
-                  ast.parse(source.read_text(), filename=str(source))
-              reports = sorted(case.glob('verification-*.json'))
-              for report in reports:
-                  assert json.loads(report.read_text())['status'] in {'PASS', 'FAIL'}, report
-              if reports:
-                  # Older receipts describe their own source revisions.
-                  current = json.loads(reports[-1].read_text())
-                  hashes = dict(current['source_sha256'])
-                  hashes['model.xml'] = current['model_source_sha256']
-                  if 'runner_sha256' in current:
-                      hashes['verify.py'] = current['runner_sha256']
-                  for name, expected in hashes.items():
-                      path = (case / name).resolve()
-                      assert path.is_relative_to(case), name
-                      assert hashlib.sha256(path.read_bytes()).hexdigest() == expected, name
-              print(f'PASS {case.name}: layout, links, syntax, and recorded source identity')
-          PY
+      - name: Check all current case profiles
+        run: python3 check_repository.py

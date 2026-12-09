@@ -27,7 +27,7 @@ def consumer(options,report,evidence):
              'record-recovery-model-source.json','public_rust_consumer.py','verify_record_recovery.py','verify.py','check_database.py']
     lock=CASE/'record-recovery.Cargo.lock'
     if lock.exists():sources.append(lock.name)
-    report.update(source_sha256={n:sha(CASE/n) for n in sources},model_source_sha256=sha(CASE/'model-record-recovery.xml'),
+    report.update(source_sha256={n:sha(CASE/n) for n in sources},model_source_sha256=sha(CASE/'model-record-recovery.xml'),profile_model='model-record-recovery.xml',
                   dependency_lock_mode='committed-input' if lock.exists() else 'initial-resolution-development')
     target=options.target_dir.resolve();require(target!=Path('/home/philip/shared-cargo-target'),'Never use the inherited shared target')
     target.mkdir(parents=True,exist_ok=True);report['target_directory']=str(target)
@@ -58,7 +58,9 @@ def consumer(options,report,evidence):
         report['rustc']=run('rustc',['rustc','--version']).strip();report['cargo']=run('cargo',['cargo','--version']).strip()
         marker=target/'.case003-owner.json';expected={'owner':'case003-order-recovery','rustc':report['rustc'],'teaql':'8.3.0','debug':0,'incremental':False}
         if marker.exists():require(json.loads(marker.read_text())==expected,'Use a compatible owned target directory')
-        else:marker.write_text(json.dumps(expected,indent=2)+'\n')
+        else:
+            require(not any(target.iterdir()),'Refuse a nonempty target without the case ownership marker')
+            marker.write_text(json.dumps(expected,indent=2)+'\n')
         report['deployed_components']=run('deployed-components',[cli,'version']);evaluated=teaql('evaluate','evaluate');counts={}
         for key in ['Errors','Warnings','Suggestions']:
             found=re.search(r'\*\*'+key+r'\*\*:\s*(\d+)',evaluated);require(found is not None,'Malformed evaluation');counts[key.lower()]=int(found[1])
@@ -84,7 +86,7 @@ def consumer(options,report,evidence):
             failed=sys.exc_info()[0] is not None;before=sum(p.stat().st_size for p in target.rglob('*') if p.is_file())
             try:
                 run('cleanup-owned-record-packages',['cargo','clean','--manifest-path',app/'Cargo.toml','-p','case003-order-record-recovery','-p','order-record-recovery-service-core'])
-                after=sum(p.stat().st_size for p in target.rglob('*') if p.is_file());report['owned_package_cleanup']={'status':'PASS','removed_bytes':before-after,'runtime_dependency_cache_retained_bytes':after,'shared_target_touched':False}
+                after=sum(p.stat().st_size for p in target.rglob('*') if p.is_file());report['owned_package_cleanup']={'status':'PASS','removed_logical_file_bytes':before-after,'runtime_dependency_cache_retained_logical_bytes':after,'shared_target_touched':False}
             except (OSError,RuntimeError) as error:
                 report['owned_package_cleanup']={'status':'FAIL','error':str(error)}
                 if not failed:raise
