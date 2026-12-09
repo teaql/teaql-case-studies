@@ -1,0 +1,49 @@
+{
+  "status": "SOURCE-IMPORT-VERIFIED",
+  "origin_repository": "teaql/teaql-documentation-examples-and-evidence",
+  "origin_commit": "0794ab0762aef2bfecb32adb4fd742f7d64b5fc6",
+  "origin_directory": "static/examples/cpp/order/secure-document",
+  "origin_main_inclusion_verified": true,
+  "files": {
+    "cpp_document_main.cpp": "main.cpp",
+    "cpp_document_document_support.hpp": "document_support.hpp",
+    "cpp_document_document_service.hpp": "document_service.hpp",
+    "cpp_document_strict_json.hpp": "strict_json.hpp",
+    "cpp_document_model.xml": "model.xml",
+    "cpp_document_model_review.md": "model-review.md",
+    "cpp_document_verify.py": "verify.py",
+    "cpp_document_check_document_database.py": "check_document_database.py",
+    "cpp_document_verify_database_controls.py": "verify_database_controls.py",
+    "cpp_document_README.origin.txt": "README.md"
+  },
+  "sha256": {
+    "cpp_document_main.cpp": "b8030fb4ed8ecaa9ec95a39adb07a3f0de7ff58f5cb35774bc2895ce3d8aa9ef",
+    "cpp_document_document_support.hpp": "b928050873abc41f132da2ac6585dad31931e297d79fa9d4b9d5f272eca01fac",
+    "cpp_document_document_service.hpp": "db18f2cd647f43eae50cb723e309ff908c7dd83853db94c6d3adad273503bcba",
+    "cpp_document_strict_json.hpp": "004961798cade589d6cfe8a270a3b98c7563ef90bf98bb1c02d800282afc61c3",
+    "cpp_document_model.xml": "3a853b6b1fd726edfe6bd34843ad0bd6441255a4e728a7a01c01aac039f24c5f",
+    "cpp_document_model_review.md": "d4cfd3f4144417ac23007e7312d1b03d3373b0056ab68761d75f28a1424efe38",
+    "cpp_document_verify.py": "cb281a9dcb516c0d27193abda04bc7ccaaf018eb9aa29cc954953d67e830f058",
+    "cpp_document_check_document_database.py": "710cc121ec54dbb9cb719cb9cd2df4e4355115dfe5a44df7adc3c2638ad641fd",
+    "cpp_document_verify_database_controls.py": "77993e48c5a516a82804801813de8f131f33626d5aa8667731e73f9b732103fa",
+    "cpp_document_origin_receipt.json": "aaa813f662143180eed5aa1538de19a7dae2227d29abb1ff82452774e42539bb",
+    "cpp_document_package_identity.json": "dd00f06bde1963f1c0ee843efc1d43893d2d1a9e432a62a2427f5a82c700ae3e",
+    "cpp_document_README.origin.txt": "71a9925bd671e43d5d642cd61ffd8c34d48c6a81e5c1e5fb4f56488e9b410870",
+    "cpp_document_AGENTS.md": "d684d11cdacdbb167416899e2a601fea29720e6b2cd36d7f0c24d306aeb5c64c"
+  },
+  "source_model": "cpp_document_model.xml",
+  "expected_sdk_files": 13,
+  "expected_installed_runtime_files": 338,
+  "runtime_release": "0.2.0",
+  "runtime_source": "d0730d124d4f3a0970e137df7eea25c63730c033",
+  "generator_source": "f8e3f23020e054a72c116a4d485223589afe69eb",
+  "generator_service": "20261203.115143",
+  "toolchain": {
+    "clang": "23.1.3",
+    "gcc": "16.2.0",
+    "cmake": "4.4.4",
+    "ninja": "1.13.2"
+  },
+  "scope": "Flat case-owned source names map back to the original application layout inside an owned temporary consumer. All source/fixture bytes remain identical to the committed origin; no generated SDK source is copied or inspected. This is not a new native PASS or optional module/cloud/provider admission.",
+  "instructions_file": "cpp_document_AGENTS.md"
+}

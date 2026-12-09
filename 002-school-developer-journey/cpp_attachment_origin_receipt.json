@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "status": "QUALIFIED_PUBLIC_LOCAL_STORAGE_AND_FILE_BINDING",
+  "date": "2026-12-04",
+  "siteRevisionAtQualification": "a978899eeed94dca7c92747cd0fedc8715b44704",
+  "runtimeRelease": "0.2.0",
+  "runtimeSource": "d0730d124d4f3a0970e137df7eea25c63730c033",
+  "generatorVersion": "20261203.115143",
+  "generatorSource": "f8e3f23020e054a72c116a4d485223589afe69eb",
+  "sourceHashes": {
+    "school/object-storage/AGENTS.md": "d684d11cdacdbb167416899e2a601fea29720e6b2cd36d7f0c24d306aeb5c64c",
+    "school/object-storage/README.md": "c05dd030e95b70e8e20db552cc271bcc79b7e0f21de4d924d10869d7806e1d54",
+    "school/object-storage/app-targets.cmake": "95fb64010627199cf2fc6f873c3a509cafb3cdc68b6105363f41fcc68d8131e6",
+    "school/object-storage/check_business.py": "449c742de6b7507f7a0cc1faf38558c84b2a3a96b5295bfb7b703e7c3923e758",
+    "school/object-storage/decimal_constraints.py": "85f3a95b9fc32c9e28f780d42aa19e29586188a630e0d121ab57bdb73b9f8cab",
+    "school/object-storage/file_store.hpp": "fb8f966b759749dbdb4d75c4b5fe71bd9006f39d3dfabea774c61690ce2b491e",
+    "school/object-storage/inputs/contract-v1.pdf": "7e931bcad2f4098932c2b46e83de6ade633efdc07498cf849d6f217930c3bbfc",
+    "school/object-storage/inputs/contract-v2.pdf": "9aecb93f3becc753fe532bf0cd0ea6332534c87a75c188be6df4403d04bf1e8b",
+    "school/object-storage/inputs/contract-v3.pdf": "f5e877ec4abbb48b0f76e894c68be9da636e174e89a962547c2355388b1bd935",
+    "school/object-storage/inputs/cover.png": "09f3f5db986c6c065d40bc4a182d9ef11ed2a2b674f1e5269e036e89a7233973",
+    "school/object-storage/lifetime-controls.cpp": "411d4dab66232543657e585ce355f07d05ea3103c5e09eed5dab3efea80effeb",
+    "school/object-storage/main.cpp": "ea5d6bc211f6c81099ba65a161edfd1c76a16c21b6e656f37ae6cf69506fece1",
+    "school/object-storage/model.xml": "510b43d9a8ae80da34217f9309c68f8a134a49a41a7df13007e10fd6aa9aa392",
+    "school/object-storage/provider-controls.cpp": "cc8390d1ec454da568c3b375a9bc5fef2308b06248c7cc499a3a5d106725d1a1",
+    "school/object-storage/test_checker.py": "4e92dbba033951d8834e57aca886ce1109217dfb4c3cbf8e1268e723633688be",
+    "school/object-storage/verify.py": "5238191425caebad068e7b05df5979617d2ed499f5fe06e445bb58cfcdc0f2f9",
+    "school/file-sample-binding/README.md": "c6dfef6dbb9c3ef624106efc6c21d694809ae95af9e148edff06dd3910fa6a1b",
+    "school/file-sample-binding/check_database.py": "b7e7e7bcbb45ad3940dea7868db8adcf2fd28da17ab628a33d55dc3bb90a119c",
+    "school/file-sample-binding/main.cpp": "b6ab67ad76686dcfe5057ae2ff5c3c5194e3cd512ce9d39ef9faf53b28c1eb4b",
+    "school/file-sample-binding/model.xml": "f155950d4fbc51ef6e3c8ae4b3a5a96b401d7c5f5d68a02da17024c5c9b8f0ea",
+    "school/file-sample-binding/test_checker.py": "ac9234ab9a9a77a00be411414cea280528f6cb4905166842288b95611e2f792d"
+  },
+  "optionalKeyApplication": "explicit/final-public-v3/receipt.json",
+  "requiredFileBinding": "file-binding/receipt.json",
+  "packageIdentity": "explicit/package-and-sdk-identity.json",
+  "failuresRetained": true,
+  "archiveSymlinkDescriptors": [
+    "explicit/final-public-v2/negative/file-symlink/objects/upload-2xF9ok.symlink.json",
+    "explicit/oracle-negative-v1/file-symlink/objects/upload-Ht1AAi.symlink.json",
+    "explicit/final-public-v3/negative/file-symlink/objects/upload-jVqfa0.symlink.json"
+  ],
+  "historicalSevenRuntimeReceiptsUnchanged": true,
+  "limits": [
+    "Application local adapter/manual keys; no optional BlobReferenceModule/secure-document integration qualification",
+    "Local read URL explicitly Unsupported; no cloud/provider/encryption/format-validation inference",
+    "Crash recovery, power-loss durability and production authentication unqualified"
+  ],
+  "deliveryGuards": "delivery-checks/companion-final-guards.json",
+  "originalSourceAndReceiptTests": {
+    "school": 51,
+    "order": 101,
+    "failed": 0
+  },
+  "qualificationSourceSnapshot": "explicit/reader-source-v3",
+  "fixtureWhitespace": "PDF fixed-width xref bytes retained exactly; maintained code whitespace gate excludes binary inputs and immutable archives; full all-byte input/SDK checks remain required."
+}

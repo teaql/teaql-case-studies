@@ -1,0 +1,66 @@
+{
+  "status": "PASS_WITH_EXPLICIT_SCOPE",
+  "scope": "Application-owned local CLI adapter over public C++ reference/document SPI; not optional secure-document module or HTTP authentication",
+  "nativeCommands": 62,
+  "distinctScenarioCommands": 62,
+  "repeatedPortableRunAddsNoNewCaseCount": true,
+  "scenarios": {
+    "business": {
+      "nativeCommands": 15,
+      "receipt": "artifacts/cpp-alignment/secure-document/portable-v1/business/receipt.json",
+      "sha256": "4962b01398d4e182ed6d19b8be3a1af1bc3c5664a7fd865b9670f3f32d98e777"
+    },
+    "boundaries": {
+      "nativeCommands": 37,
+      "receipt": "artifacts/cpp-alignment/secure-document/portable-v1/boundaries/receipt.json",
+      "sha256": "1f5932df1678ab594174762c3210bdf06f8804404ec2c8035824db195adff7fa"
+    },
+    "recovery": {
+      "nativeCommands": 10,
+      "receipt": "artifacts/cpp-alignment/secure-document/portable-v1/recovery/receipt.json",
+      "sha256": "20fb9a5def1b793a6bd7cd934becbe1850c26cbb27aefefc3784d875e1baf858"
+    }
+  },
+  "sql": {
+    "status": "PASS",
+    "checkerSha256": "710cc121ec54dbb9cb719cb9cd2df4e4355115dfe5a44df7adc3c2638ad641fd",
+    "positiveDatabaseStates": 9,
+    "positiveExecutions": 18,
+    "corruptionCopies": 47,
+    "negativeExecutions": 94,
+    "commands": 112,
+    "credentialsRetainedPrivately": true
+  },
+  "sourceFiles": {
+    "strict_json.hpp": "004961798cade589d6cfe8a270a3b98c7563ef90bf98bb1c02d800282afc61c3",
+    "README.md": "71a9925bd671e43d5d642cd61ffd8c34d48c6a81e5c1e5fb4f56488e9b410870",
+    "document_support.hpp": "b928050873abc41f132da2ac6585dad31931e297d79fa9d4b9d5f272eca01fac",
+    "verify.py": "cb281a9dcb516c0d27193abda04bc7ccaaf018eb9aa29cc954953d67e830f058",
+    "model.xml": "3a853b6b1fd726edfe6bd34843ad0bd6441255a4e728a7a01c01aac039f24c5f",
+    "verify_database_controls.py": "77993e48c5a516a82804801813de8f131f33626d5aa8667731e73f9b732103fa",
+    "document_service.hpp": "db18f2cd647f43eae50cb723e309ff908c7dd83853db94c6d3adad273503bcba",
+    "model-review.md": "d4cfd3f4144417ac23007e7312d1b03d3373b0056ab68761d75f28a1424efe38",
+    "check_document_database.py": "710cc121ec54dbb9cb719cb9cd2df4e4355115dfe5a44df7adc3c2638ad641fd",
+    "main.cpp": "b8030fb4ed8ecaa9ec95a39adb07a3f0de7ff58f5cb35774bc2895ce3d8aa9ef"
+  },
+  "sourceDirectory": ".alignment/workspaces/teaql-documentation-examples-and-evidence/static/examples/cpp/order/secure-document",
+  "publicBinaryIdentity": "public-package-sdk-identity.json",
+  "sdkIdentity": "sdk-after.json",
+  "remaining": [
+    "Independent guide reader run",
+    "Published immutable companion source lock",
+    "Website guide and shared page acceptance",
+    "Semantic evidence gate and required site checks/build",
+    "Remaining whole-plan shared/other-language work"
+  ],
+  "logicalSource": "static/examples/cpp/order/secure-document",
+  "logicalEvidence": "static/examples/cpp/evidence/2026-12-04-secure-document",
+  "publicationStage": "Native checkpoint; reader guide acceptance remains pending",
+  "portableFormattingProof": "portable-harness-format-only.json",
+  "historicalSourceGuards": {
+    "school": 51,
+    "order": 101,
+    "python": "3.13.18",
+    "status": "PASS"
+  }
+}
