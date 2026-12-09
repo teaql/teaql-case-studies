@@ -66,7 +66,7 @@ async def top_per_parent(context):
         .purpose('Show that a global limit is a different business population').execute_for_list(context))
     require([E.order_item(item).id().eval() for item in global_rows]==[1],'Deterministic global tie-breaker')
     return {'perParent':actual,'perParentSql':nested_sql,'globalIds':[1],'globalSql':safe_reads(context),
-        'scope':'SQLite default AlwaysProbe; threshold zero does not qualify server window strategies'}
+        'scope':'Explicit threshold zero: actual SQLite partition/window SQL; no other-provider strategy qualification'}
 
 
 async def n_plus_one(context):
@@ -85,7 +85,7 @@ async def n_plus_one(context):
         repeated.append(E.order_status(status).name().eval())
     loop_sql=safe_reads(context);context.enable_select_sql_log()
     batch=await (Q.customer_orders_minimal().select_order_number().order_by_id_ascending().limit(6)
-        .select_order_status_with(Q.order_statuses_minimal().select_name().limit(3)
+        .select_order_status_with(Q.order_statuses_minimal().select_name().limit(3).top_n_probe_parent_threshold(0)
             .comment('Select distinct related status details for the bounded screen'))
         .comment('Read the same screen with generated relation selection')
         .purpose('Keep repeated related lookups inside the runtime relation plan').execute_for_list(context))
@@ -141,7 +141,8 @@ async def grouped_amounts(context):
     actual=[dict(row) for row in rows]
     require(actual==[{'buyer':'BUYER-A','amount':7700,'orders':2},
         {'buyer':'BUYER-B','amount':3850,'orders':2},{'buyer':'BUYER-C','amount':0,'orders':1}],
-        'Native grouped rows must preserve buyer/amount/orders aliases and numeric zero')
+        'Native grouped rows must preserve buyer/amount/orders aliases and numeric zero: '+
+        json.dumps({'rows':actual,'sql':safe_reads(context)},sort_keys=True))
     return {'currency':'USD','rows':actual,'sql':safe_reads(context)}
 
 
