@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "command": "python3 verify_cache_lock.py --report .case-runs/cache-lock-final.json",
+  "source_commit": "4df40161b16fcbe878f2d14b274d03cb91d85fee",
+  "executed_guide_sha256": "457abdc7c39a3a06a62727fea119d1cb4211addba0c12807a480b4368b9c793b",
+  "primary_receipt_sha256": "b981fce349ed3672233ca399de9ee4959453e53f24b71984fb646b18a6af9c5f",
+  "execution_launcher_sha256": "7012f47befd2c220d885898364c7c4ad3f25eb25ce59592fb68c40ea759fb704",
+  "primary_and_reader_same_execution": true,
+  "native_parent_processes": 4,
+  "native_child_processes": 1,
+  "native_processes": 5,
+  "independent_oracle_processes": 4,
+  "modeled_operations": 13,
+  "actor": {
+    "agent": "codex",
+    "agent_version": "0.172.0",
+    "llm_provider": "openai",
+    "llm_model": "gpt-6.1-sol"
+  },
+  "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+  "scope": "Published Python0.7.0 immutable wheel / Linux / original School model / SQLite. Trusted-context scoped cache keys/five input or setup rejections versus raw ungoverned process cache; actual audited800->900 update, stale process-memory view, explicit invalidation/refill, positive and unset/nonpositive TTL, native same-process lock contention/ownership/lease/timeout, actual child cache miss and same-name local lock acquisition while parent still holds it. Source-rendered undeployed Assist candidate only, not deployed public help. No remote cache/lock, distributed exclusion/fencing, authentication, other runtime/provider/host or migration qualification."
+}

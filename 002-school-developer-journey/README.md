@@ -261,3 +261,27 @@ retains the fixture race and two oracle representation failures. Credential-free
 loopback trust/TLS-disabled fixture settings are not production configuration.
 Neither profile qualifies another runtime/host, migrations, general provider
 parity, TFP endpoints, exporters or durable delivery.
+
+## Trusted-scope cache and local lock boundaries
+
+[Cache a School view and verify local lock boundaries](cache-lock.md) uses the
+unchanged model and public Python 0.7.0/SQLite. The task binds cache keys to trusted
+application context scope, distinguishes a raw cross-scope cache read from a
+scoped-adapter miss, and rejects five client/setup overrides. A real audited
+capacity 800-to-900 update leaves the view stale until explicit invalidation and
+readback; TTL, copied views, type mismatches and actual process isolation are
+checked with delegated real SQLite counters. These application scope controls
+are not authentication or row authorization.
+
+The actual local lock exercises same-context ownership, wrong-owner release,
+timeout/expiry and an actual child acquiring the same key while the parent still
+holds it. The missing remote-provider guard rejects the unconfigured native True
+fallback; no distributed exclusion/fencing or remote provider is qualified. The
+[primary receipt](verification-2026-12-10.cache-lock.json) and [reader](reader-cache-lock-2026-12-10.json)
+describe one final five-process execution with four optimized oracle processes,
+including three real corrupted database copies. Full updated state stays fixed
+through local locks and final reads; all owned providers/children close. The
+[development record](development-cache-lock-2026-12-10.json) keeps earlier scopes
+separate. Public Assist still lacks these recipes; [source-rendered candidate PR 365](https://github.com/teaql/teaql-code-gen/pull/365)
+and its [regression record](cache-lock-assist-verification.json) remain explicitly
+undeployed, while the native runtime is the immutable published 0.7.0 wheel.
