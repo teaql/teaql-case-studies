@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root name="order-workflow-service" version="1.0.0" org="example" data_service="sqlite" _module_key="root" cfg_mask_china_mobile="false" model_uuid="9d92a299-d4c8-417c-9e1c-7d4f84ab1a52" agent="codex" agent_version="0.172.0" llm_provider="openai" llm_model="gpt-6.1-sol" skill_version="77093b5fb9113ef869a129ffc6e67c4765000864">
+  <commerce_platform _name="Commerce Platform" _module="Order Management" _module_key="order-management" name="Example Order Platform" create_time="createTime()" update_time="updateTime()" />
+  <order_status _name="Order Status" _module="Order Management" _module_key="order-management" commerce_platform="commerce_platform()" id="id()" name="string()" code="string()" display_order="number()" _constant="true" _identifier="code">
+    <_value id="1001" name="Draft" code="DRAFT" display_order="1" />
+    <_value id="1002" name="Confirmed" code="CONFIRMED" display_order="2" />
+    <_value id="1003" name="Cancelled" code="CANCELLED" display_order="3" />
+  </order_status>
+  <customer_order _name="Customer Order" _module="Order Management" _module_key="order-management" commerce_platform="commerce_platform()" order_status="order_status()" order_number="ORD-2026-1001" buyer_reference="BUYER-A" currency_code="USD" total_minor="3850" order_note="string()?" create_time="createTime()" update_time="updateTime()" />
+  <order_item _name="Order Item" _module="Order Management" _module_key="order-management" customer_order="customer_order()" sku_code="SKU-NOTEBOOK" product_name="Notebook" quantity="2" unit_price_minor="1250" line_total_minor="2500" create_time="createTime()" update_time="updateTime()" />
+</root>

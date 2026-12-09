@@ -148,3 +148,9 @@ lock ownership/timeout/expiry/process boundaries. The native public Python 0.7.0
 SQLite task and its five-process reader are separate from undeployed source
 Assist guidance. No authenticated tenant/row policy, remote cache or distributed
 lock support is inferred.
+
+The separate native C++ companions are maintained in
+[Case 002: School attachments](002-school-developer-journey/cpp-attachments.md)
+and [Case 003: protected Order documents](003-order-processing/cpp-documents.md).
+Their public-package/native receipts are separate from the Python learning path
+and historical seven-runtime evidence.

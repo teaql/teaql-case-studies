@@ -165,3 +165,16 @@ two corruption controls and 24 unchanged SDK files. The
 [Assist source candidate](transaction-assist-source.json) keep native execution
 separate from the undeployed guidance improvement. Existing rollback and
 historical receipts retain their own narrower identities.
+
+## Separate C++ protected-document profile
+
+[Edit an Order through a protected document](cpp-documents.md): open a bounded
+projection, edit quantity, remove a line explicitly and reconcile the exact
+command after retry. TF-063/TF-077 belong to this Order case rather than School.
+[The receipt](verification-2026-12-10.cpp-documents.json) and
+[literal reader](reader-cpp-documents-2026-12-10.json) cover public C++0.2.0,
+Linux/SQLite and the application-owned document SPI adapter, including actual
+replay, current permission, expiry/rotation, strict JSON, transaction rollback
+and two-process concurrency. They do not qualify optional document modules,
+HTTP/browser authentication, cloud/KMS, encrypted business bodies or other
+runtimes/providers. Private credentials and payloads remain outside the repository.

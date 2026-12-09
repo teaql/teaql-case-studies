@@ -285,3 +285,14 @@ through local locks and final reads; all owned providers/children close. The
 separate. Public Assist still lacks these recipes; [source-rendered candidate PR 365](https://github.com/teaql/teaql-code-gen/pull/365)
 and its [regression record](cache-lock-assist-verification.json) remain explicitly
 undeployed, while the native runtime is the immutable published 0.7.0 wheel.
+
+## Separate C++ attachment profile
+
+[Upload, replace and clear School attachments](cpp-attachments.md) with actual
+PDF/PNG fixtures, a private local ObjectStorage provider and audited nullable
+keys. This is the Case 002 companion for TF-062 and the native C++ profile lesson
+TF-088. [Its receipt](verification-2026-12-10.cpp-attachments.json) and
+[literal reader](reader-cpp-attachments-2026-12-10.json) qualify only public
+C++0.2.0/C++20/Linux/SQLite3.53.2 and this application adapter. They do not
+extend the Python or historical seven-runtime receipts to C++, cloud storage,
+optional Blob modules, HTTP read URLs, encryption or every native capability.

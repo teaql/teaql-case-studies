@@ -1,0 +1,4 @@
+add_executable(teaql_storage_controls src/provider-controls.cpp)
+target_link_libraries(teaql_storage_controls PRIVATE school_management_service)
+add_executable(teaql_copy_controls src/lifetime-controls.cpp)
+target_link_libraries(teaql_copy_controls PRIVATE school_management_service)
