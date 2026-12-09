@@ -173,7 +173,7 @@ new process reads the same result. Independent SQLite checks root/item versions
 advance to 2, pen and other Orders remain unchanged, and total equals the sum of
 all active lines. Buyer-reference filters are not tenant authorization.
 
-## Reject a stale winner and prove real rollback — TF-035 / TF-037
+## Reject a stale winner and prove real rollback — TF-035 / TF-038
 
 The complete verifier makes two independent copies of the seeded database before
 the positive edit. On one copy it loads two separate current Order graphs, commits
@@ -223,3 +223,8 @@ deep graphs, cross-save transactions, multi-tenant authorization and incremental
 aggregation are not granted verification by this receipt. TF-094 remains a
 design-only lesson. Other languages, hosts, providers, HTTP endpoints and cloud
 infrastructure need separate evidence.
+
+Episode mapping correction: the composed atomic-save/rollback demonstration belongs
+to TF-038. TF-037 is reserved for deleted-record recovery and remains unverified
+by this case receipt. This heading/register correction changes no commands or
+native source; the dated reader receipt retains its original guide hash.
