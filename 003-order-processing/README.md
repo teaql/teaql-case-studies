@@ -16,6 +16,10 @@ expected state together. Reuse one implementation for graph/aggregate and
 transaction lessons rather than making a disconnected project per short video.
 TF-025–040 are the initial episode assignments.
 
+This README owns the corresponding tutorial text alongside the future model,
+application, fixtures, runner and receipts. TF-094 is an additional design-only
+incremental-aggregation discussion; it does not promise an implemented feature.
+
 ## Run
 
 **Not runnable yet.** Select the concrete published runtime/provider and retain

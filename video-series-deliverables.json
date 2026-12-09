@@ -13,7 +13,12 @@
       "title": "School developer journey",
       "status": "planned",
       "scope": "Create and query a School application; evolve its model, rules, runtime assembly and diagnostics.",
-      "profile": "Proposed initial Python + SQLite on Linux; other native profiles need separate runs."
+      "profile": "Proposed initial Python + SQLite on Linux; other native profiles need separate runs.",
+      "tutorial_documents": [
+        "README.md",
+        "quick-start.md"
+      ],
+      "tutorial_status": "planned"
     },
     {
       "id": "003",
@@ -21,7 +26,11 @@
       "title": "Order processing",
       "status": "planned",
       "scope": "Read an Order graph, compute summaries and verify audited edits, conflicts and atomic transactions.",
-      "profile": "Choose and pin the public runtime/provider from the executed task; no profile newly qualified."
+      "profile": "Choose and pin the public runtime/provider from the executed task; no profile newly qualified.",
+      "tutorial_documents": [
+        "README.md"
+      ],
+      "tutorial_status": "planned"
     },
     {
       "id": "004",
@@ -29,498 +38,697 @@
       "title": "Order change delivery",
       "status": "planned",
       "scope": "Deliver committed Order facts with scoped durable capture, retry/deduplication and snapshot-to-tail recovery.",
-      "profile": "Review current public Java/Rust SQLite implementations and run their exact consumers before scripting."
+      "profile": "Review current public Java/Rust SQLite implementations and run their exact consumers before scripting.",
+      "tutorial_documents": [
+        "README.md"
+      ],
+      "tutorial_status": "planned"
     }
   ],
   "assignments": [
     {
       "episode_id": "TF-000",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/quick-start.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-001",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-002",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-003",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-004",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-005",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-006",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-007",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-008",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-009",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-010",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-011",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-012",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-013",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-014",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-015",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-016",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-017",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-018",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-019",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-020",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-021",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-022",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-023",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-024",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-025",
       "case_id": "003",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "003-order-processing/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-026",
       "case_id": "003",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "003-order-processing/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-027",
       "case_id": "003",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "003-order-processing/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-028",
       "case_id": "003",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "003-order-processing/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-029",
       "case_id": "003",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "003-order-processing/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-030",
       "case_id": "003",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "003-order-processing/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-031",
       "case_id": "003",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "003-order-processing/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-032",
       "case_id": "003",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "003-order-processing/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-033",
       "case_id": "003",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "003-order-processing/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-034",
       "case_id": "003",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "003-order-processing/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-035",
       "case_id": "003",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "003-order-processing/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-036",
       "case_id": "003",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "003-order-processing/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-037",
       "case_id": "003",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "003-order-processing/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-038",
       "case_id": "003",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "003-order-processing/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-039",
       "case_id": "003",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "003-order-processing/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-040",
       "case_id": "003",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "003-order-processing/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-041",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-042",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-043",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-044",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-045",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-046",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-047",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-048",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-049",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-050",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-051",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-052",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-053",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-054",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-055",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-056",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-057",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-058",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-059",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-060",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-061",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-062",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-063",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-064",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-065",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-066",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-067",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-068",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-069",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-070",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-071",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-072",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-073",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-074",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-075",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-076",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-077",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-078",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-079",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-080",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-081",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-082",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-083",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-084",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-085",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-086",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-087",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-088",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-089",
       "case_id": "004",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "004-order-change-delivery/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-090",
       "case_id": "004",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "004-order-change-delivery/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-091",
       "case_id": "004",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "004-order-change-delivery/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-092",
-      "case_id": null,
+      "case_id": "002",
       "status": "design-only",
-      "reason": "Design discussion; no runnable project is promised. Any future example must be added to a numbered case before recording."
+      "reason": "Tutorial/design discussion belongs with this case; no runnable implementation is promised.",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-093",
-      "case_id": null,
+      "case_id": "004",
       "status": "design-only",
-      "reason": "Design discussion; no runnable project is promised. Any future example must be added to a numbered case before recording."
+      "reason": "Tutorial/design discussion belongs with this case; no runnable implementation is promised.",
+      "tutorial_path": "004-order-change-delivery/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-094",
-      "case_id": null,
+      "case_id": "003",
       "status": "design-only",
-      "reason": "Design discussion; no runnable project is promised. Any future example must be added to a numbered case before recording."
+      "reason": "Tutorial/design discussion belongs with this case; no runnable implementation is promised.",
+      "tutorial_path": "003-order-processing/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-095",
-      "case_id": null,
+      "case_id": "002",
       "status": "design-only",
-      "reason": "Design discussion; no runnable project is promised. Any future example must be added to a numbered case before recording."
+      "reason": "Tutorial/design discussion belongs with this case; no runnable implementation is promised.",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     },
     {
       "episode_id": "TF-096",
       "case_id": "002",
-      "status": "planned"
+      "status": "planned",
+      "tutorial_path": "002-school-developer-journey/README.md",
+      "tutorial_status": "planned"
     }
-  ]
+  ],
+  "ownershipRule": "Every companion tutorial text and its model, editable application, fixtures, dependencies, runner and receipts belong together in the numbered case. Conformance owns video production planning/visuals; the website links the case. Design-only text has a case owner but promises no runnable implementation."
 }
