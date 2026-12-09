@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "modelVersion": "1.0.0",
+  "provider": "SQLite",
+  "currency": "USD",
+  "moneyRepresentation": "integer minor units; USD cents; no floating point arithmetic",
+  "limits": {
+    "maxItems": 100,
+    "maxQuantity": 100,
+    "maxUnitPriceMinor": 100000,
+    "maxTotalMinor": 1000000000
+  },
+  "platform": {
+    "name": "Example Order Platform"
+  },
+  "orders": [
+    {
+      "order_number": "ORD-2026-1001",
+      "buyer_reference": "BUYER-A",
+      "order_status": "DRAFT",
+      "currency_code": "USD",
+      "total_minor": 3850,
+      "order_note": "Leave at reception",
+      "items": [
+        {
+          "sku_code": "SKU-NOTEBOOK",
+          "product_name": "Notebook",
+          "quantity": 2,
+          "unit_price_minor": 1250,
+          "line_total_minor": 2500
+        },
+        {
+          "sku_code": "SKU-PEN",
+          "product_name": "Pen",
+          "quantity": 3,
+          "unit_price_minor": 450,
+          "line_total_minor": 1350
+        }
+      ]
+    },
+    {
+      "order_number": "ORD-2026-1002",
+      "buyer_reference": "BUYER-A",
+      "order_status": "DRAFT",
+      "currency_code": "USD",
+      "total_minor": 3850,
+      "order_note": null,
+      "items": [
+        {
+          "sku_code": "SKU-NOTEBOOK",
+          "product_name": "Notebook",
+          "quantity": 2,
+          "unit_price_minor": 1250,
+          "line_total_minor": 2500
+        },
+        {
+          "sku_code": "SKU-PEN",
+          "product_name": "Pen",
+          "quantity": 3,
+          "unit_price_minor": 450,
+          "line_total_minor": 1350
+        }
+      ]
+    },
+    {
+      "order_number": "ORD-2026-1003",
+      "buyer_reference": "BUYER-A",
+      "order_status": "DRAFT",
+      "currency_code": "USD",
+      "total_minor": 3850,
+      "order_note": "",
+      "items": [
+        {
+          "sku_code": "SKU-NOTEBOOK",
+          "product_name": "Notebook",
+          "quantity": 2,
+          "unit_price_minor": 1250,
+          "line_total_minor": 2500
+        },
+        {
+          "sku_code": "SKU-PEN",
+          "product_name": "Pen",
+          "quantity": 3,
+          "unit_price_minor": 450,
+          "line_total_minor": 1350
+        }
+      ]
+    }
+  ]
+}

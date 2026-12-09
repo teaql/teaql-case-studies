@@ -1,0 +1,30 @@
+{
+  "repository": "teaql/teaql-documentation-examples-and-evidence",
+  "revision": "44e53eb6ccb8c8f430164e07fa031bc4dcba6311",
+  "migration": "Synthetic model/fixtures/expected inputs only; no dated execution receipt migrated or requalified",
+  "modelIdentity": "Independent case: newly assigned UUID; source template lacked model_uuid",
+  "adaptation": "Case root name and stable independent UUID; concrete optional note example retains nullable semantics without generic-string warning; status badge colors/progress fully specified with explicit values after actual evaluator suggestions; no UI or transition enforcement inferred",
+  "files": [
+    {
+      "sourcePath": "static/examples/order/model.xml",
+      "casePath": "model.xml",
+      "originSha256": "889a3da34df2edaf359ff169ec5dc8c146acbdd79297ed08cdeda3205e0397b4"
+    },
+    {
+      "sourcePath": "static/examples/order/fixture.json",
+      "casePath": "fixture.json",
+      "originSha256": "b0180ff77b66ad175309c4b02e18f4b84227ed624dd952b5edd0058eaf7ecf32"
+    },
+    {
+      "sourcePath": "static/examples/order/expectations.json",
+      "casePath": "expectations.json",
+      "originSha256": "178cbb90fe28f013c976dab49a4d180e13e9adea72693c25f5dd77ccf638e461"
+    },
+    {
+      "sourcePath": "static/examples/order/native/python/main.py",
+      "originSha256": "d23369e99494b2c9eba8662da8ae48c57b003ea31a5c20ba8ad4d8ddd3421cc5",
+      "adaptedCasePath": "order_app.py",
+      "migration": "Business task vocabulary/fixture arithmetic adapted; current awaited creation, single graph save, explicit resource ownership and Debug Assist evidence are new case implementation, not copied execution evidence"
+    }
+  ]
+}
