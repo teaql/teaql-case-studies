@@ -127,6 +127,13 @@ public final class CommittedOrderApp {
                     for (var mutation : payload.path("mutations")) {
                         require(mutation.path("entity_type").asText().matches("[a-z][a-z0-9]*(?:_[a-z0-9]+)*"),
                             "Committed entity names must use canonical KSML naming");
+                        require(java.util.Set.of("customer_order", "order_item").contains(mutation.path("entity_type").asText()),
+                            "Committed entity must match the complete Order KSML model");
+                        for (var value : mutation.path("fields")) {
+                            if (value.has("entity_type")) require(java.util.Set.of(
+                                "commerce_platform", "order_status", "customer_order").contains(value.path("entity_type").asText()),
+                                "Committed references must preserve exact KSML identities");
+                        }
                     }
                 }
                 System.out.println("CASE004_REAL_AUDITED_CAPTURE_PASS orders=3 lines=6 outbox=3; DELIVERY_AND_RECOVERY_STILL_REQUIRED");

@@ -42,6 +42,18 @@ def main():
         profile={'profile':'java-sqlite-explicit-utc-localdatetime-millis-v1','business_zone':'UTC','submitted_model_sha256':proof['submitted_model_sha256']}
         accepted_hash=hashlib.sha256(json.dumps(profile,sort_keys=True,separators=(',',':')).encode()).hexdigest()
         report.update(runtime_origin=o.runtime_profile,accepted_semantic_profile=profile,accepted_model_hash='sha256:'+accepted_hash)
+        if proof.get('generator_origin')=='source':
+            require(o.runtime_profile=='source','A source-generated SDK is never a public-generator/package pass')
+            generator_build=Path(proof['generator_source_build'])
+            require(sha(generator_build)==proof['generator_source_build_sha256'],'Exact generator build receipt')
+            generated=json.loads(generator_build.read_text())
+            require(generated['status']=='PASS'and generated['profile']=='SOURCE-CANDIDATE-NOT-PUBLISHED','Passing source generator regression required')
+            require(generated['source_commit']==proof['generator_source_commit'],'Exact source generator identity')
+            require(subprocess.check_output(['git','rev-parse','HEAD'],cwd=generated['source_checkout'],text=True).strip()==generated['source_commit']
+                and not subprocess.check_output(['git','status','--porcelain'],cwd=generated['source_checkout']),'Clean exact source generator candidate')
+            generator_jar=Path(generated['source_maven_cache'])/'io/teaql/generator/1.1.0/generator-1.1.0.jar'
+            require(sha(generator_jar)==proof['generator_artifact_sha256'],'Exact source generator artifact')
+            report.update(generator_origin='source',generator_source_commit=proof['generator_source_commit'],generator_source_build_sha256=sha(generator_build),generator_artifact_sha256=sha(generator_jar))
         if o.runtime_profile=='source':
             require(o.source_build and o.runtime_config and o.kit,'Source profile needs exact build receipt/config/current Kit')
             built=json.loads(o.source_build.read_text());require(built['status']=='PASS'and built['profile']=='SOURCE-CANDIDATE-NOT-PUBLISHED','Verified source build, never public-package relabel')
