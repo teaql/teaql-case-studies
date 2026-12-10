@@ -178,3 +178,14 @@ replay, current permission, expiry/rotation, strict JSON, transaction rollback
 and two-process concurrency. They do not qualify optional document modules,
 HTTP/browser authentication, cloud/KMS, encrypted business bodies or other
 runtimes/providers. Private credentials and payloads remain outside the repository.
+
+
+## Incremental aggregation design worksheet — TF-094
+
+[Explore an incremental Order summary](incremental-aggregate-design.md) using
+the original fixture and actual model status IDs. The standalone standard-library
+worksheet checks replacement contributions, duplicate routes, version gaps,
+group moves and isolated recomputation in normal and optimized Python. Its
+receipt explicitly says DESIGN_ONLY and verifies no TeaQL runtime aggregation,
+durable worker or performance feature. The working Order application above
+keeps its separate recomputation behavior and native qualification.
