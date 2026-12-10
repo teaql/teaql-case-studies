@@ -1,0 +1,155 @@
+{
+  "status": "PASS",
+  "profile": "go-school",
+  "runtime_origin": "release",
+  "commands": [
+    {
+      "step": "public-go-school",
+      "args": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/probe_go_school.py",
+        "--discovery",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-go-reader/run-001/discovery",
+        "--skill-dir",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-go-reader/agent-kit/skills/build-teaql-app",
+        "--go-bin",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/cache/toolchains/otel-go1.27.4/go/bin/go",
+        "--cache-dir",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-go-reader/go-public-1.27.4",
+        "--report",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-go-reader/run-001/verification.evidence/native.json"
+      ],
+      "original_exit_code": 0,
+      "timed_out": false,
+      "stdout_sha256": "5affbf3c9a9b21756d0e870e3c97f211f298ebc61d84ed588dbce6d37737c3b8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "independent-corruption-controls",
+      "args": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/check_go_school_controls.py",
+        "--native",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-go-reader/run-001/verification.evidence/native.json",
+        "--report",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-go-reader/run-001/verification.evidence/controls.json"
+      ],
+      "original_exit_code": 0,
+      "timed_out": false,
+      "stdout_sha256": "94209c1cd2f14edff1210a850b86bd7c5405b57f9d478f681b04d1efe8b49616",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "date": "2026-12-10",
+  "profile_model": "model.xml",
+  "model_source_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+  "source_sha256": {
+    "check_go_school_controls.py": "ae957e677cbb28f4c145ebac9ec9896ff1f05dd0463e58643cb38772725ab9aa",
+    "check_go_school_database.py": "11c8d6bbab9039b0f4306d5853fac6637141eaa9d0b079a656f566cf85fdc5a2",
+    "check_java_school_database.py": "4dad250c7b4b834e187bd56b06eeb1fddb53f217e32f24a2f2609b9adb51ebde",
+    "development-go-school-clock-003.json": "0c2806bb4bce109b133293a2d6764017d30ab559b74975286ebb6d4ac9d43aaa",
+    "development-go-school-lock-005.json": "e8aa78b22169acc930a054e9284779609708b76d5071621b86bd71d52caecea2",
+    "development-go-school-module-verify-001.json": "d8cef8fef9971e625778d1084561c0e53cb96a46d17441b1407fb132bd3329ea",
+    "development-go-school-source-001.tar.gz": "56d41b9ecfc3093c2afee6f355b24f0c4da46bd6739d6a2d6f81897e65b5c2f6",
+    "development-go-school-source-003.tar.gz": "e57ae14233dc98c641e3b2b489ead394eca91b9639541513d42c4b843d5c5b7d",
+    "development-go-school-source-005.tar.gz": "37b7481097f2152fb06ac2ab793104cf683cae52c6b1c14e4d84b4a544935a93",
+    "discover_go_school.py": "988ffead145cefd877096fd34327c1fb47eecf02dedbfdfc18544dc8577441cc",
+    "go-release-lock.json": "3998db3dfa8a7ce909128580106c9ff773ebf29b7d283eaf2e661e7972d74b9d",
+    "java_source_support.py": "ff99f24e6456c8723d6704c1f8cadf568f349a375db7c3f82c6996e8a44d3eb8",
+    "model.xml": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+    "probe_go_school.py": "4bd57d026d078f3d95408d396e5aaaef27397696094ee386dfc6cd6e7cc96a33",
+    "school-go.mod": "ec6f9657cb75a6a59ad47ff77b6972d6385e734778f5c6cc44a1d52082afe36b",
+    "school-go.sum": "c6544caf27359b1c6487335ca74ec214a35b682ed9b7af7be69f546200f09f1b",
+    "school-java-fixture.json": "f8efb75dfa18e09ef18e18aa57949465fb9a381985f52aae795398684b31d722",
+    "school_native.go": "b0c2406e67b9b545d8e11a28ff69886bbea0b801ae814e1b26acfbf977a8d6b1",
+    "verify_go_school.py": "26e1b90c0642026a91f307d67f3ccfd40a11d972b792ab64402aac0ddf6b8c83"
+  },
+  "host": {
+    "system": "Linux",
+    "machine": "x86_64"
+  },
+  "published_runtime_version": "v0.7.0",
+  "go": "1.27.4",
+  "runtime_module": {
+    "Path": "github.com/teaql/teaql-golang",
+    "Version": "v0.7.0",
+    "Sum": "h1:2pzqWD08bmmowP1DM0Eya2Rnc/VXFvpAEVzRTwowMtk=",
+    "GoModSum": "h1:z6ptFUFzaX6ic0FY9djZEHz+HMhTLOZhXgNbPunJTRA="
+  },
+  "public_zip_sha256": "9843b66eee2ce6329ccc8c1c28ed01ea5e92a1062249439b61d21498ea148d45",
+  "public_go_mod_sha256": "b23d5f05f1a09d7ca697526dd01e3c2ae2128f8884d6cb103a31e7277b0dac20",
+  "public_dependency_modules_verified": 52,
+  "public_runtime_readiness_sha256": "2c3611ebf93d32b52a9d143239ce479eff36ca7009ec8d48f78cb20533e9223f",
+  "dependency_lock_sha256": {
+    "go.mod": "ec6f9657cb75a6a59ad47ff77b6972d6385e734778f5c6cc44a1d52082afe36b",
+    "go.sum": "c6544caf27359b1c6487335ca74ec214a35b682ed9b7af7be69f546200f09f1b"
+  },
+  "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "fresh_model_operations": 24,
+  "current_host_matches_all_model_operations": true,
+  "generated_sdk_files": 27,
+  "generated_library_unchanged": true,
+  "native_business_processes": 4,
+  "independent_positive_sql_processes": 10,
+  "damaged_databases_retained": 17,
+  "independent_rejections": 34,
+  "original_versions": [
+    1,
+    1
+  ],
+  "final_versions": [
+    2,
+    1
+  ],
+  "business_events": [
+    4,
+    0,
+    1,
+    0
+  ],
+  "observed_bootstrap_events": [
+    3,
+    0,
+    0,
+    0
+  ],
+  "actual_sqlite_handle_counts": [
+    {
+      "before": 1,
+      "after": 0
+    },
+    {
+      "before": 1,
+      "after": 0
+    },
+    {
+      "before": 1,
+      "after": 0
+    },
+    {
+      "before": 1,
+      "after": 0
+    }
+  ],
+  "physical_foreign_keys_declared": false,
+  "reference_integrity_checked": true,
+  "native_scratch_removed": true,
+  "native_logical_bytes_removed": 23513638,
+  "native_receipt_sha256": "395ed34a29591bff5ed9fdf4a968408acf3068626acbac308dad493059552b5b",
+  "controls_receipt_sha256": "74f8119ca808302f108daf9b635d5700e0c528a6a05c81f6abde300dd4491bf8",
+  "domain_tables": 3,
+  "domain_rows": 7,
+  "infrastructure_tables": 2,
+  "infrastructure_rows": 3,
+  "physical_allocator_keys": [
+    "Platform",
+    "School",
+    "School Type"
+  ],
+  "scope": "Exact public github.com/teaql/teaql-golangv0.7.0/Go1.27.4/Linux x86_64/CGO file SQLite full School task.27 unchanged SDK files;52 identical public dependencies verified independently from the local generated module. Actual database/sql pool obtained through the public runtime readiness resource and explicitly closed. No physical FK enforcement,external identity/role authorization,TFP,other provider/runtime,telemetry export or cross-runtime DB qualification."
+}

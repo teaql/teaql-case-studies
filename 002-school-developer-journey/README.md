@@ -365,3 +365,24 @@ The provider does not emit physical foreign keys; the independent oracle checks
 reference integrity explicitly. Setting userIdentifier alone does not verify
 audit actor propagation. This Node task grants no browser/Expo,identity/roles,
 TFP,telemetry exporter,other provider/runtime or cross-runtime database scope.
+
+
+## Complete native Go School and owned database pool
+
+[Run the original School task in Go](go-school.md) using published v0.7.0,
+Go 1.27.4 and the CGO file SQLite provider on Linux. The
+[dated receipt](verification-2026-12-10.go-school.json),
+[five-block fresh-store reader](reader-go-school-2026-12-10.json) and
+[generation binding](go-generation-2026-12-10.json) retain 24 fresh operations,
+27 unchanged SDK files, exact public checksums/ZIP bytes, 52 identical verified
+public dependencies and two readonly builds. Four native processes and ten
+independent SQL positives cover complete creation,current-state correction and
+new-process readback; 17 retained damaged copies cause 34 actual rejections. Every
+owned pool closes with actual SQLite handles going from 1 to 0.
+
+The five-table projection includes an empty business-ID allocator and literal
+internal keys,not a cross-runtime DB format. Independent reference checks do
+not create physical foreign keys. The module-verify,clock-parser and incomplete
+checksum-input failures retain their exact source recipes and original failures;
+all final assertions remain required. No external identity/roles,TFP,exporter,
+other provider/runtime or cross-runtime DB qualification follows.

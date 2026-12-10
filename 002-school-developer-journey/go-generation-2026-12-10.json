@@ -1,0 +1,161 @@
+{
+  "status": "PASS_GENERATION_SOURCE_BINDING",
+  "profile": "go-school",
+  "primary_receipt_sha256": "6ed5f89e98b54176f7654704900c4066242fbfc10c3a027bbc70af17005d99ea",
+  "native_receipt_sha256": "395ed34a29591bff5ed9fdf4a968408acf3068626acbac308dad493059552b5b",
+  "discovery_receipt_sha256": "591fea0bc18bbe78cc8e2292798af6d50813418ee30b279df9fb37a2c31122e6",
+  "generator_origin": "public-service",
+  "generator_server": "20261203.115143",
+  "generator_source_commit": "f8e3f23020e054a72c116a4d485223589afe69eb",
+  "captured_component_versions": "using https://api.teaql.io/latest/version\n\n# TeaQL Component Versions\n\n| Component | Version |\n| --- | --- |\n| **Generator Server** | `20261203.115143` |\n| **teaql-java** | `6.4.0` |\n| **teaql-rs** | `8.3.0` |\n| **teaql-golang** | `v0.7.0` |\n| **teaql-python** | `0.7.0` |\n| **teaql-dotnet** | `0.7.0` |\n| **teaql-ts** | `0.7.0` |\n\n| **teaql-swift** | `0.7.0` |\n\n### Recent Server Commits\n\n```text\nf8e3f230 [2026-12-03 11:51:33] Merge pull request #357 from teaql/codex/cpp-assist-example-style\ne28347a0 [2026-12-03 11:48:31] Align C++ Assist examples with application workflows\ncfc4b187 [2026-12-03 07:15:31] Merge pull request #356 from teaql/codex/align-assist-preview-actions\n2d1f6def [2026-12-03 07:12:51] Align Assist preview rows by action\n3f9f6550 [2026-12-03 07:07:38] Merge pull request #355 from teaql/codex/cpp-assist-before-validation\n```\n\n",
+  "service_advertised_go_runtime": "v0.7.0",
+  "actual_consumer_public_runtime": "v0.7.0",
+  "public_generation_targets": [
+    "golang-lib-core",
+    "golang-app-console"
+  ],
+  "client": "teaql 2.0.14",
+  "go": "go version go1.27.4 linux/amd64",
+  "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+  "model_source_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+  "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "fresh_model_operations": 24,
+  "current_host_matches_all_model_operations": true,
+  "source_lock_sha256": "3998db3dfa8a7ce909128580106c9ff773ebf29b7d283eaf2e661e7972d74b9d",
+  "generated_archive_sha256": "8c341a21a7e8c74add8fc1b7d41e0d2feb5667019c4ba0184e76c939a06d7b94",
+  "generated_library_sha256": {
+    "golang-lib-core/entity_json.go": "7b39c65a147e4d1de344d209261e130f34cfd848a13e300df7ce83cd666865a6",
+    "golang-lib-core/go.mod": "5b26713f2e0bd12974b9d2c76a12cee5f0b9b543ba1ce4e7297c732bbb4d794b",
+    "golang-lib-core/e.go": "4dbf656a5c4fdebe4e877166353cab849a94d21de06967086915cd26b155a435",
+    "golang-lib-core/lib.go": "8d4d2db09bce758d256d63814b47a05922467445e11a2d91fee0daef9cbff5e0",
+    "golang-lib-core/domain.zip": "eae3b0255aab1caf919a4a3b9f7e41e54818c878029cc3c7ff9111687f79ce3f",
+    "golang-lib-core/runtime.go": "e447a585b17067f223c708c67e96d8d1cdd8ce123016fc3d43b4f7217d2b55a0",
+    "golang-lib-core/q.go": "53e0fd84b305502c98cd533ffe6280568083b0bfb73d37615756758885f0c975",
+    "golang-lib-core/school_type/request.go": "79e72de0f2825ce99a8df201771fbdff9ae889c9e0a9304ea752a032763befd5",
+    "golang-lib-core/school_type/entity.go": "cc304d286f6686f9d6332040f296148591e00a2d15d217c578658b835c8b398b",
+    "golang-lib-core/school_type/expression.go": "d1e5cffeed58408d4c035a9992e2120a7c36261e54eaf99ebe274f0394a279e6",
+    "golang-lib-core/school_type/checker.go": "fede55c385b25274234d30c25971ff0f0bb123b83e44784843f0a23d260fe4b6",
+    "golang-lib-core/school_type/behavior.go": "a05e868f84fe6ef03c85c6ea73938887bb3758ff7dea74942ec5ef9d50e2ce28",
+    "golang-lib-core/internal/expressiongraph/graph.go": "037dac587eabaa9cf9fd12e0f8af15431d101148b8694b433d5af0a0867bd329",
+    "golang-lib-core/internal/generatedsearch/search_models.go": "a31452e7f781ecbae548883b080afaca0bae9e099486ee87a1c5989228384164",
+    "golang-lib-core/internal/generatedjson/model.go": "b33aa1f3a994d0d6fef96f217d726f17de47ca488c3445981e3e365a45c5c9aa",
+    "golang-lib-core/teaql/model-provenance.json": "70d4a27da3ac72c62d12311dc512fb142448e612c17a71397d21576cf6b81752",
+    "golang-lib-core/teaql/checker-model.json": "d20402b2a81d6497d189de0395c924d04c3d06a2c4eb8e432df61a84ced90b51",
+    "golang-lib-core/school/request.go": "4332ba0eac2e0d30d421d7e0144fa61276addcf1389c65a9d4367b506c3b0ac1",
+    "golang-lib-core/school/entity.go": "629351d1c3d5aaeab6ed1fb66751062234d16029281b62c9bcb13d24a73b06cc",
+    "golang-lib-core/school/expression.go": "1b7684780a9e5286cfeae5d8468f8257039d6d0843e9fd1049e0d4d55e24c748",
+    "golang-lib-core/school/checker.go": "7eeb520f1f690e5abb2a56446ad5f919a96839d7709297d0d7887493a906d6df",
+    "golang-lib-core/school/behavior.go": "67f8698be5914f10037b8369505c8b792df48e74dbd2cf26fc281ea44254c0e6",
+    "golang-lib-core/platform/request.go": "968d5229e6b8dd3724b6a087df6b43a0f9b42dc410981c27cdb84592969f5ab0",
+    "golang-lib-core/platform/entity.go": "53ae3d79eb98550e177c8c4da14457ea4f9b5f57b08cc2fefb2ede1ca8c0487f",
+    "golang-lib-core/platform/expression.go": "8ff3a8831738474483ede8debb758a959733a79d7bcb42980b53a4547ad5269c",
+    "golang-lib-core/platform/checker.go": "ae95114ab80d2d5e2793f9392cf55f54a5c9fd68401a6a24946d7a8f4368a1bd",
+    "golang-lib-core/platform/behavior.go": "a2bf9efebdfc883eb0e6457f2f79646f578212889cf9a1fd20f91f0a1a1be5a8"
+  },
+  "generated_instructions_sha256": "e81673f0ad6105866f49f63cb5aff2fe7a21a0946ced1daad08e7e3853f753e5",
+  "public_runtime_readiness_sha256": "2c3611ebf93d32b52a9d143239ce479eff36ca7009ec8d48f78cb20533e9223f",
+  "capture_stamp_operations": [
+    {
+      "operation": "evaluate",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "generate-library",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "generate-workspace",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "write-platform",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "query-platform",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "expression-platform",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "write-school",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "query-school",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "expression-school",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-platform-id",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-platform-name",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-id",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-version",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-name",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-address",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-platform",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-school_type",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-student_capacity",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-established_date",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-active",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-create_time",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-update_time",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "runtime-custom",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "ensure-schema",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    }
+  ],
+  "scope": "Public source metadata from the same actual cold reader. Generated domain source was not read for API discovery. Runtime/context.go is public published runtime authority for the owned db provider resource. No additional native or capability qualification."
+}
