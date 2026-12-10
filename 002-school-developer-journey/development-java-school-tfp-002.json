@@ -1,0 +1,25 @@
+{
+  "status": "FAIL",
+  "profile": "java-python-tfp-wheel-verifier-development",
+  "original_exit_code": 1,
+  "failure": "The new release-byte checker guessed more than100 namespace files; the exact public artifact has fewer. No business/server process ran in this aggregate attempt. Replace the guessed threshold with exact public wheel namespace identity, retaining all per-file byte comparisons.",
+  "source_snapshot": "development-java-school-tfp-source-002.tar.gz",
+  "source_snapshot_sha256": "49a92856a4e0f05da40316608cc866eba2b474a34319c1e4a240e4554bc665ea",
+  "source_sha256": {
+    "SchoolNativeApp.java": "4fb1c3d404e1f0a8d815634beeb90c3cfe372560a38e130c3c7d4f78a4f2b9ae",
+    "SchoolTfpReadEndpointApp.java": "58dde756a6a7833b1ba1e8a466c42f6c084b04a24524869f82548c3d4cccd86c",
+    "WorkspaceTeaQLDatabase.java": "346a82cfa511b400fd190e8b9d1cdb371821e0a9d21f58295f84a93fd28582d9",
+    "check_java_school_database.py": "4dad250c7b4b834e187bd56b06eeb1fddb53f217e32f24a2f2609b9adb51ebde",
+    "check_tfp_python_release.py": "6b24eb80ded8ae732ebd1ac977858b5d555dd722ed54ecbc66055f591e80a43f",
+    "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df",
+    "java-release-lock.json": "fce1614ba5e3c826b5f317152f35b212e9f1172dedcd74c0cae027f2072414ae",
+    "java_source_support.py": "ff99f24e6456c8723d6704c1f8cadf568f349a375db7c3f82c6996e8a44d3eb8",
+    "model.xml": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+    "probe_java_school_tfp.py": "0f9d31b4972e2d05c9bec4fca76818ba7f215998fe5806694a14473194694949",
+    "school-java-fixture.json": "f8efb75dfa18e09ef18e18aa57949465fb9a381985f52aae795398684b31d722",
+    "school_tfp_client.py": "01538201d4e1e0ba9545e9fe04ef25275a0604d3423002bf4f3f127657558bba",
+    "tfp-python-release-lock.json": "1e22c3bb054f771f332cc09e55e63293c93817dc851015810fb575a3d8765c8d",
+    "verify_java_school_tfp.py": "81cf2337ec5b7276f3086109863db6ed98d7d3562676616ce87dbcbaf65f2c2a"
+  },
+  "native_scratch_removed": true
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "release": "0.7.0",
+  "source_revision": "97fef1f0a703f462cf0aa530e55baac1a537d323",
+  "pypi_authority": "https://pypi.org/pypi/teaql/0.7.0/json",
+  "wheel": {
+    "filename": "teaql-0.7.0-py3-none-any.whl",
+    "sha256": "64dfa07435b5412ab1261a118af12b3f34c675660cf49298037230e4f4e9d3e5",
+    "url": "https://files.pythonhosted.org/packages/2a/0c/b7ba66bf9b2f58e3b2b897d4b085d88bcdfb9da6ffb004602c548f2da787/teaql-0.7.0-py3-none-any.whl"
+  },
+  "java_provider_packages": {
+    "org/xerial/sqlite-jdbc/3.53.2.1/sqlite-jdbc-3.53.2.1.jar": {
+      "version": "3.53.2.1",
+      "sha256": "f55e405ed96d5ffe629e05b7b51b059e1c7d64527c0cc90a972fbac06730ccc1"
+    },
+    "com/zaxxer/HikariCP/6.3.0/HikariCP-6.3.0.jar": {
+      "version": "6.3.0",
+      "sha256": "07c6344059af30a135144209c7c8bd666b8823124422ec859864d209d4ab7ca1"
+    }
+  },
+  "scope": "Release bytes only; execution qualification remains separate.",
+  "namespace_files": 96,
+  "namespace_manifest_sha256": "a3c13489ca77ffb45bd33e48a2a9586ed82628a1b875b45ad111433f5e000bb0"
+}
