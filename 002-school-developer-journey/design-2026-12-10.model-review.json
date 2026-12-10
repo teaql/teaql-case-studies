@@ -1,0 +1,142 @@
+{
+  "status": "PASS_WORKSHEET_ONLY",
+  "qualification": "DESIGN_ONLY",
+  "teaql_runtime_feature_verified": false,
+  "profile_model": "model.xml",
+  "model_source_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+  "engineering_project_name": "teaql-harness-workbench",
+  "execution": "Python standard-library XML/model-diff and review-packet rehearsal only;no Workbench application,UI,generation,provider or fresh native run",
+  "added_fields": [
+    "school.website"
+  ],
+  "relationships": [
+    [
+      "school",
+      "platform",
+      "platform"
+    ],
+    [
+      "school",
+      "school_type",
+      "school_type"
+    ],
+    [
+      "school_type",
+      "platform",
+      "platform"
+    ]
+  ],
+  "required_artifact_roles": [
+    "model-evaluation",
+    "model-review-workbench",
+    "database-design",
+    "architecture",
+    "model-library",
+    "initial-workspace"
+  ],
+  "packet": {
+    "project": "teaql-harness-workbench",
+    "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+    "candidate_sha256": "587349c78aa3cffd6ed934c011799a13cb5ac51c1e36889aa3b4b4052939cd3a",
+    "retained_evaluation": {
+      "errors": 0,
+      "warnings": 0,
+      "suggestions": 0
+    },
+    "retained_evaluation_receipt": "model-review-evaluation-2026-12-10.json",
+    "required_artifact_roles": [
+      "model-evaluation",
+      "model-review-workbench",
+      "database-design",
+      "architecture",
+      "model-library",
+      "initial-workspace"
+    ],
+    "decision": "needs-human-review",
+    "reviewer": "worksheet-developer",
+    "reason": "Review the optional School website and its data/lifecycle implications",
+    "qualification": "DESIGN_ONLY",
+    "production_ready": false
+  },
+  "result": "READY_FOR_HUMAN_REVIEW_ONLY",
+  "checks": [
+    "original-model-identity",
+    "actual-additive-field",
+    "constant-object-identities-unchanged",
+    "actual-three-model-relations",
+    "six-artifact-responsibilities",
+    "ready-for-review-only",
+    "project-rename",
+    "different-model",
+    "changed-candidate",
+    "nonzero-evaluation",
+    "missing-artifact",
+    "duplicate-artifact",
+    "production-approval",
+    "missing-reviewer",
+    "blank-reason",
+    "runtime-promotion"
+  ],
+  "rejected_inputs": [
+    {
+      "scenario": "project-rename",
+      "diagnostic": "Retain approved engineering project name"
+    },
+    {
+      "scenario": "different-model",
+      "diagnostic": "Review must bind the original model identity"
+    },
+    {
+      "scenario": "changed-candidate",
+      "diagnostic": "Review must bind the exact candidate bytes"
+    },
+    {
+      "scenario": "nonzero-evaluation",
+      "diagnostic": "Retained model evaluation must have zero errors"
+    },
+    {
+      "scenario": "missing-artifact",
+      "diagnostic": "Six distinct handoff artifact responsibilities required"
+    },
+    {
+      "scenario": "duplicate-artifact",
+      "diagnostic": "Six distinct handoff artifact responsibilities required"
+    },
+    {
+      "scenario": "production-approval",
+      "diagnostic": "A worksheet cannot grant deployment approval"
+    },
+    {
+      "scenario": "missing-reviewer",
+      "diagnostic": "Explicit reviewer and review reason required"
+    },
+    {
+      "scenario": "blank-reason",
+      "diagnostic": "Explicit reviewer and review reason required"
+    },
+    {
+      "scenario": "runtime-promotion",
+      "diagnostic": "Design packet cannot promote runtime or production status"
+    }
+  ],
+  "pending_implementation": [
+    "role-specific usable review UI",
+    "trusted review identity and permissions",
+    "versioned artifact generation and source binding",
+    "review decision persistence and collaboration",
+    "database migration review and implementation",
+    "complete business/customization/integration/production qualification"
+  ],
+  "source_sha256": {
+    "model.xml": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+    "model-growth.xml": "587349c78aa3cffd6ed934c011799a13cb5ac51c1e36889aa3b4b4052939cd3a",
+    "model-review-evaluation-2026-12-10.json": "7d7d22a45876e8567178d116f2815a3fde9a76f3cc1d51a0643bbd2fbcdc2525",
+    "evaluate_model_review.py": "dbfa5f5c6e7fa30a5f62814d6b0ecf733b22ddeb5be59154628a584d9f8f709d",
+    "model_review_design.py": "6c831b5ace1598cf21faf179b0db852cd4f29269fbb61fa8be13835c08ca884c",
+    "model-review-authority.json": "2acc288636601b5e3ad29ea8829ba5cce0440910124f42f5f9a16bb8c7e6455c",
+    "development-model-review-receipt-binding-001.json": "18f2f13d0c9bdf81ff305f2f197fd726ed9d84d7de274090040f337e0df7b4c3",
+    "development-model-review-receipt-binding-source-001.tar.gz": "23a1a92a0303dd0493e0e0f3dd837570ac37820020ddda556dd9956431303ae0",
+    "development-model-review-literal-002.json": "11f573826bfb7a88dd99e851e6ce053e1508e77fcae5028dfefb27f2d3f85b04",
+    "development-model-review-literal-source-002.tar.gz": "136c596cb285517595812bde9678c53cb728bb6fa6ff293d1c51df928dd07e7d"
+  }
+}

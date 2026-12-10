@@ -431,3 +431,24 @@ awaited owned scope ends, actual SQLite handles go from 1 to 0 in all four
 completed processes. No invented close API, physical FK enforcement, iOS/macOS,
 cancellation/streams, TFP, other provider/exporter or cross-runtime DB claim is
 made. The tool-manager dispatch failure and its exact source snapshot remain.
+
+
+## Design worksheets: controlled reveal and model review
+
+[Review a protected-field reveal design](protected-reveal-design.md) with 18
+actual standard-library checks and ten rejected requests, covering sparse
+metadata, distinct field states, trusted binding and absolute expiry. The
+[worksheet receipt](design-2026-12-10.protected-reveal.json) and
+[literal reader](reader-protected-reveal-design-2026-12-10.json) establish only
+the rehearsal. No actual plaintext, cryptography, grant store or reveal endpoint
+is used; expiry cannot recall plaintext already received by a client.
+
+[Prepare a model-review handoff](model-review-design.md) with 16 checks and ten
+rejected packets. It compares the actual optional website change, binds a fresh
+model-only evaluation to exact source bytes and retains six handoff artifact
+responsibilities. The [worksheet receipt](design-2026-12-10.model-review.json)
+and [literal reader](reader-model-review-design-2026-12-10.json) grant only
+`READY_FOR_HUMAN_REVIEW_ONLY`. Original receipt-binding and literal-assumption
+failures stay retained. No Workbench UI, authenticated approval, migration or
+production application is implemented. The engineering name remains
+`teaql-harness-workbench`; no rejected replacement is adopted.

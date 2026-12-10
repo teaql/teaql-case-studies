@@ -213,3 +213,13 @@ reader checks the exact public dependency graph, complete saved struct values,
 current-state correction, independent SQL/corruption controls, local row-audit
 attribution and actual handle release after awaited owned scope. iOS/macOS,
 external authentication, TFP and other providers remain separate qualifications.
+
+
+Case 002 includes executable design worksheets for
+[controlled reveal](002-school-developer-journey/protected-reveal-design.md) and
+[model-review handoff](002-school-developer-journey/model-review-design.md).
+Case 004 includes a [governed event projection worksheet](004-order-change-delivery/change-projection-design.md).
+Each has actual standard-library scenarios, source-bound receipts and a literal
+reader. They remain DESIGN_ONLY: no encryption/reveal endpoint, Workbench UI,
+production approval or governed streaming runtime is qualified. The engineering
+project name remains `teaql-harness-workbench`.

@@ -1,0 +1,17 @@
+{
+  "status": "PASS_WORKSHEET_READER_ONLY",
+  "qualification": "DESIGN_ONLY",
+  "teaql_runtime_feature_verified": false,
+  "actual_exit_code": 0,
+  "executed_bash_blocks": 2,
+  "executed_guide_sha256": "14d762b9298ea4b0455b618ba3192f227e4b588b1c209dbd4ea1456398d72c14",
+  "executed_bash_blocks_sha256": [
+    "67a728ae009061af780480c62a1a532bfb61bf4a54ff9509c2e498766edeb82f",
+    "38c884320ec3f522ebc0e450998445457acc89258364b6aa7638660cae8d06c8"
+  ],
+  "primary_receipt_sha256": "e57590f609b02eb3fb03f586cc80d911672216bbd984b7f067514e1a343b63be",
+  "normal_optimized_identical": true,
+  "checks": 19,
+  "rejected_inputs": 10,
+  "scope": "Two literal blocks in a fresh owned report area. Standard-library synthetic projection/mapping/sequence rehearsal only;no TeaQL streams,durable Outbox/Inbox/worker,authorization,crypto or production qualification."
+}
