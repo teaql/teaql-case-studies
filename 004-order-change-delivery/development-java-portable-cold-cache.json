@@ -1,0 +1,33 @@
+{
+  "status": "FAIL",
+  "date": "2026-12-10",
+  "scope": "First cold tutorial attempt; no business save executed",
+  "published_package_pass": false,
+  "original_exit_code": 1,
+  "failed_step": "core-build",
+  "diagnostic": "maven-enforcer-plugin:3.5.0 unavailable in isolated cache while offline",
+  "source_sha256_at_failure": {
+    "CommittedOrderApp.java": "e6e3ab7bda3f2d1ea6f8aaaf2b7fd462436bf6914038d3b254a577224f4a9a39",
+    "WorkspaceTeaQLDatabase.java": "28f323e66cf93e04cb4a0bc8106013bd7b3ed3de1525aee7ca0fac5bb36ad2b3",
+    "CommittedDeliveryApp.java": "69edafaf8e91a149d498c86a77d6cd3b503ef979be1dfc72b65c6eecd61c9ecc",
+    "order-fixture.json": "b0180ff77b66ad175309c4b02e18f4b84227ed624dd952b5edd0058eaf7ecf32",
+    "java-source-lock.json": "8f68d50d7d417a6f0fb2cae3c5c1123e4d87149ab1a9f446550ad73ed0ba2450",
+    "java-committed-target-fixture.json": "e9d2fa951a966196b2e7738f09791448a3450be48e6fdcdaa18eb62af3218c92",
+    "bootstrap_java_maven.py": "0812610ffd5b01ca714046f6a476934c9410d1dcdee3f78545bf9983cdbb7300",
+    "java-maven-tool.json": "a7bcdd8e4e43ef2dbb634e128c9a867b0adb15469fce38572f9041768e773ef9",
+    "java_source_support.py": "ff99f24e6456c8723d6704c1f8cadf568f349a375db7c3f82c6996e8a44d3eb8",
+    "prepare_java_source.py": "c543584b9dcc5b76c399d78460edc4cc2f69077e95b06f62c6792be5a6ca7255",
+    "discover_java_source.py": "c036b387a8c58d8ed4284f6b3bc9b84cab416cb14d103e03351ebd08651f34c8",
+    "probe_java_delivery.py": "794061a58e842d460def452aa4b28e8aa081516694aa847d0e31b0d8e1931300",
+    "verify_java_delivery_database.py": "e910240fdca90b30b9c600b4f4135a6019aa0e4a16023e6a7ca233e0345fdb12",
+    "verify_java_capture_database.py": "724f797fcb1e542892b19e9cddda59860a66054570e20e0dc52be5f796695e7f",
+    "probe_java_delivery_controls.py": "e2f62bf0666691a417397f269fd77841d4805beac4813902d1eb710701276b7f",
+    "verify_java_source.py": "6b304264197953812fd1d26255958d12e34d9bec46ef688628c0514a2ecfe024"
+  },
+  "model_source_sha256": "ce5f2c903b892bcb214e4e2b6b46567e30d505237618da992ec5c6dc862ee935",
+  "generated_library_unchanged": true,
+  "current_host_matches_all_model_operations": true,
+  "scratch_removed": true,
+  "diagnostic_sha256": "e10356ae54d343fa7e9d9a986511ae10f93414bf8ded2d9f7eeae8d84f5e3b2e",
+  "correction": "Separate explicit online generated-workspace dependency setup; full native gate retains offline core and app builds and every business/SQL assertion."
+}

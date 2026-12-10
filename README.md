@@ -26,7 +26,7 @@ completed published-package case**:
 
 | ID | Planned case | Intended task | State |
 | --- | --- | --- | --- |
-| 004 | [Order change delivery](004-order-change-delivery/) | Durable capture, delivery retries and snapshot/tail recovery | Source-only native scenario passed; portable tutorial and main acceptance pending; published package blocked |
+| 004 | [Order change delivery](004-order-change-delivery/) | Durable capture, delivery retries and snapshot/tail recovery | Verified Java/SQLite source-preview tutorial and literal-reader run; published Java6.4 capture blocked |
 
 The [TF-000 quick-start tutorial](002-school-developer-journey/quick-start.md)
 is now maintained in case 002. Later tutorial bodies will grow with their case implementations; case 002
@@ -105,7 +105,7 @@ Case 003's [transaction outcome tutorial](003-order-processing/transaction-outco
 executes confirmed rollback with retained intent, explicitly injected uncertain
 commit acknowledgements and post-commit application delivery failure. Public
 Python0.7.0/SQLite is verified; the detailed Assist recipe is a source candidate,
-and volatile delivery is separate from Case 004's planned durable stream work.
+and volatile delivery is separate from Case 004's separately verified source-preview durable stream work.
 
 Case 002's [admissions tutorial](002-school-developer-journey/admissions.md)
 contains the complete cross-field/partial-update and trusted-reviewer application,

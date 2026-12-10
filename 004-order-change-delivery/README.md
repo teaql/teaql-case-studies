@@ -1,6 +1,6 @@
 # 004 — Order change delivery
 
-**Status: source-only end-to-end development passed; case packaging in progress.**
+**Status: verified Java/SQLite source preview; published Java 6.4.0 capture remains blocked.**
 The complete Order model, synthetic fixtures, actual Java publishers and
 authenticated receiver are present. The published Java 6.4.0 capture failure is
 retained. A separate committed source candidate passes the local delivery,
@@ -8,7 +8,8 @@ rollback, process-crash/retry and snapshot/tail scenario; it is not a published
 package compatibility pass. See the [source-only development receipt](development-java-delivery.json).
 The first public native save failed; the [development findings](development-java-capture.md)
 and [original failure record](development-java-capture.json) explain the release
-and source-candidate boundaries without presenting a working tutorial.
+and source-candidate boundaries. The [Java source-preview tutorial](java-source-preview.md)
+now includes case-owned tool preparation, model discovery and the complete local run.
 See the [series delivery register](../video-series-deliverables.json).
 
 ## Problem and source
@@ -23,22 +24,21 @@ capture, ordered dispatch/Inbox handling and snapshot plus tail recovery. The
 case must identify the actual transaction boundary, durable state and receiver
 application semantics before claiming reliability.
 
-This README owns the tutorial text alongside the future producer/consumer
+This case owns the tutorial text alongside the actual producer/consumer
 implementation and receipts. TF-093 adds a design-only governed projection
 discussion without promising a runnable implementation.
 
 ## Run
 
-**Portable preparation and a literal fresh-reader tutorial are still pending.**
-The case is not complete and has not acquired final video-script qualification.
-The retained public Java 6.4.0 attempt fails before durable capture. The successful
-development consumer instead requires both exact source candidates identified
-in its receipt. The current probe consumes a fresh generated-source archive,
-passing source-build receipt, explicit workspace config and isolated dependency
-store. It checks the actual current caller, clean source commits, artifact hashes
-and generated-library immutability. Portable preparation for these inputs is
-being packaged here before the final tutorial and reader replay. Rust is a
-planning source, not an executed runtime in this receipt.
+Follow the [source-preview tutorial](java-source-preview.md) from its first Bash
+block. It downloads checksum-locked Maven, fetches clean public source pins,
+builds candidates in private stores, evaluates and generates a fresh model, obtains
+progressive Assist, then executes the real publishers/receivers and SQL controls.
+Do not substitute the published Java package: its retained capture attempt fails
+before durable capture. Rust is a planning source, not an executed runtime here.
+The [dated source-preview receipt](verification-2026-12-10.java-source-preview.json)
+and [literal-reader binding](reader-java-source-preview-2026-12-10.json) record the
+actual executed tutorial and its exact scope.
 
 ## Verification results
 
@@ -50,12 +50,13 @@ SQL checks pass; 19 corruption scenarios retain 25 damaged databases and produce
 and payload tampering after repairing the outer digest. These are source-only
 results. Earlier development failures are retained separately.
 
-Final tutorial acceptance still requires reproducible preparation and reader
-replay. Required evidence includes committed capture,
-restart/retry, duplicate delivery, receiver state and recovery from a snapshot
-boundary. Exercise a failed delivery and document its relation to the committed
-business result. Report ordering/deduplication within the demonstrated scope;
-do not claim universal exactly-once processing.
+The case-owned portable entry points and final literal-reader replay pass the
+same complete scenario. Both verification builds remain offline. This
+case reports ordering/deduplication within the demonstrated scope, not universal
+exactly-once external processing.
+The first cold replay [failed at an unavailable offline build plugin](development-java-portable-cold-cache.json).
+The tutorial now separates online dependency preparation from the unchanged
+offline native gate; the failure is retained, not counted as business execution.
 
 ## Scope and limitations
 
@@ -64,4 +65,4 @@ IPC between separate JVMs. No published-release pass, other provider/runtime,
 HTTP/TFP endpoint, broker or cloud transport is established here.
 Protected field reveal, governed export, incremental aggregation and Workbench
 review videos remain design discussions; they are not executable deliverables
-of this planned case. The engineering name stays `teaql-harness-workbench`.
+of this source-preview case. The engineering name stays `teaql-harness-workbench`.

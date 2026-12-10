@@ -113,16 +113,19 @@
       "id": "004",
       "path": "004-order-change-delivery",
       "title": "Order change delivery",
-      "status": "planned",
+      "status": "verified-source-candidate",
       "scope": "Deliver committed Order facts with scoped durable capture, retry/deduplication and snapshot-to-tail recovery.",
       "profile": "Linux Java/SQLite signed local IPC. Source runtime2b3eb5da and generator0a1ec8e2 pass; publishedJava6.4.0 capture remains failed. No Rust/provider/HTTP/TFP/cloud parity.",
       "tutorial_documents": [
-        "README.md"
+        "README.md",
+        "java-source-preview.md"
       ],
-      "tutorial_status": "portable-preparation-and-literal-reader-pending",
+      "tutorial_status": "verified-source-candidate",
       "development_status": "source-only-native-passed",
       "development_receipt": "004-order-change-delivery/development-java-delivery.json",
-      "published_package_status": "blocked"
+      "published_package_status": "blocked",
+      "verification_receipt": "004-order-change-delivery/verification-2026-12-10.java-source-preview.json",
+      "reader_receipt": "004-order-change-delivery/reader-java-source-preview-2026-12-10.json"
     }
   ],
   "assignments": [
@@ -823,23 +826,29 @@
     {
       "episode_id": "TF-089",
       "case_id": "004",
-      "status": "planned",
-      "tutorial_path": "004-order-change-delivery/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified-source-candidate",
+      "tutorial_path": "004-order-change-delivery/java-source-preview.md",
+      "tutorial_status": "verified-source-candidate",
+      "verification_receipt": "004-order-change-delivery/verification-2026-12-10.java-source-preview.json",
+      "qualification": "Linux Java/SQLite source preview only; runtime2b3eb5da and generator0a1ec8e2 unreleased candidates, 32 SDK files unchanged, actual publishers/receiver JVMs, crash/retry/rollback/snapshot3+tail4, independent SQL controls. Published Java6.4 capture remains failed; no other runtime/provider, HTTP/TFP, broker or cloud qualification."
     },
     {
       "episode_id": "TF-090",
       "case_id": "004",
-      "status": "planned",
-      "tutorial_path": "004-order-change-delivery/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified-source-candidate",
+      "tutorial_path": "004-order-change-delivery/java-source-preview.md",
+      "tutorial_status": "verified-source-candidate",
+      "verification_receipt": "004-order-change-delivery/verification-2026-12-10.java-source-preview.json",
+      "qualification": "Linux Java/SQLite source preview only; runtime2b3eb5da and generator0a1ec8e2 unreleased candidates, 32 SDK files unchanged, actual publishers/receiver JVMs, crash/retry/rollback/snapshot3+tail4, independent SQL controls. Published Java6.4 capture remains failed; no other runtime/provider, HTTP/TFP, broker or cloud qualification."
     },
     {
       "episode_id": "TF-091",
       "case_id": "004",
-      "status": "planned",
-      "tutorial_path": "004-order-change-delivery/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified-source-candidate",
+      "tutorial_path": "004-order-change-delivery/java-source-preview.md",
+      "tutorial_status": "verified-source-candidate",
+      "verification_receipt": "004-order-change-delivery/verification-2026-12-10.java-source-preview.json",
+      "qualification": "Linux Java/SQLite source preview only; runtime2b3eb5da and generator0a1ec8e2 unreleased candidates, 32 SDK files unchanged, actual publishers/receiver JVMs, crash/retry/rollback/snapshot3+tail4, independent SQL controls. Published Java6.4 capture remains failed; no other runtime/provider, HTTP/TFP, broker or cloud qualification."
     },
     {
       "episode_id": "TF-092",

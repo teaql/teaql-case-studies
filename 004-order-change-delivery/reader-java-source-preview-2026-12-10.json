@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "date": "2026-12-10",
+  "profile": "java-source-preview",
+  "published_package_pass": false,
+  "primary_and_reader_same_execution": true,
+  "primary_receipt_sha256": "965088e289c84ec4894e80ac9be97f322662508ec93a46fcd925edada3cef149",
+  "reviewed_guide_sha256": "ca46a843003cd2aecb5a48f2cd760b2c0e8b4b6b1ab159a41077f2cba40de836",
+  "executed_bash_blocks_sha256": [
+    "1a69ac884bf72cf5fca43356fde22f71362b9a56b7340d14a1d61b09941ae7fb",
+    "e1517fd4a65e1d7272e8decc6f82469669b9a5f6b8846531b079e04b7d69fbc1",
+    "66ab35943fcec23515b5876b0c835c3d54b598dd33fbe7f4c663b87c96d872cb",
+    "1b30c3d89bc5aed71eadfe28a1b7b708496f99feb353f82c5da4164c0142cf09",
+    "11f0d8b6d27e3986ce9177ae2c40ad1ad9fafa3b1dac86e8182a338bc480b96f",
+    "2343ba4de319e61ea201912266d9fec9b5621897b009fc187fc749e3b7ecedd0"
+  ],
+  "binding_scope": "All six exact ordered tutorial Bash blocks executed. Passing one-time Maven/source setup from first attempt reused for the final task after preserving its cold-plugin failure; setup blocks unchanged. Prose is reviewed, not executed.",
+  "cold_cache_failure_sha256": "32dbeab2b4a1d7abab289af952fac6fc158f9423304f272eba23945ff1847b6a",
+  "original_reader_exit": 1,
+  "transient_retry_exit": 1,
+  "transient_retry_diagnostic": "PUBLIC Assist connection timed out at customer_order.buyer_reference; no generation library edits or business execution; separate full discovery retry passed.",
+  "final_reader_exit": 0,
+  "preparation_receipt_sha256": "437109527f0b4cba9347e96ce6e2fd76ad95d30d097b4c22d8d249b41019951b",
+  "dependency_preparation_receipt_sha256": "4dd14fdc4f94f12d88dbf6e7fff2442683216aa1fd2e3cb6677e8ef777dd7b6c",
+  "dependency_preparation_native_commands": 0,
+  "native_builds_offline": true,
+  "runtime_source_commit": "2b3eb5da2178bf3ccc09d82fc3470ea229ae1528",
+  "generator_source_commit": "0a1ec8e2edc113e7116512228c3c5f060a06d831",
+  "source_runtime_artifacts": {
+    "io/teaql/teaql-dynamic-fields-api/6.4.0/teaql-dynamic-fields-api-6.4.0-sources.jar": "d5f21fde5fa36dd10661907656369e25f3ae7c6636606654ee2a838baa159d04",
+    "io/teaql/teaql-dynamic-fields-api/6.4.0/teaql-dynamic-fields-api-6.4.0.jar": "72e9f9f8e56132affa1cb4de2d7c3a95a861964450d5aa06758cbd7995718efa",
+    "io/teaql/teaql-dynamic-fields-jdbc/6.4.0/teaql-dynamic-fields-jdbc-6.4.0-sources.jar": "a99a2d7deb5ca486b3368c0b434192b8db36bad7b6ddef6181fb339a4eb9f33f",
+    "io/teaql/teaql-dynamic-fields-jdbc/6.4.0/teaql-dynamic-fields-jdbc-6.4.0.jar": "2e1b1b9fd6207699e40e33d9558752c0548514c9944094b20bc4009e9e5da9a4",
+    "io/teaql/teaql-query-json/6.4.0/teaql-query-json-6.4.0-sources.jar": "2b9d782833e053848deed74d0dbebc92c69520826591e69cc42cfbf7f13c02de",
+    "io/teaql/teaql-query-json/6.4.0/teaql-query-json-6.4.0.jar": "a525102a9adba8a15979be33d8d4041c686db5f5ffa8067650a99174fba1552a",
+    "io/teaql/teaql-sql-portable/6.4.0/teaql-sql-portable-6.4.0.jar": "f1681d1470bdc5cb3993cb0e7404ed635688ed23f63caad3638de859cbe89816",
+    "io/teaql/teaql-sql-portable/6.4.0/teaql-sql-portable-6.4.0-sources.jar": "e395b040788f11937e5752c23a4a169746ff8055d0bd5fe4030e7fb4b5723406",
+    "io/teaql/teaql-utils/6.4.0/teaql-utils-6.4.0.jar": "ba5d4563ca4d9f6c0cc7a4af4ece5cb541341ce3f0e2f5cf49c8d8eb86cf0520",
+    "io/teaql/teaql-utils/6.4.0/teaql-utils-6.4.0-sources.jar": "1e125274129007873741c4d14f17d4d3e78816e7952a73501b42ce29bb076be2",
+    "io/teaql/teaql-core/6.4.0/teaql-core-6.4.0.jar": "0da217b74b237ce920fccf61085976f60a0c41e8d8f549775202d3af05e25345",
+    "io/teaql/teaql-core/6.4.0/teaql-core-6.4.0-sources.jar": "999bb26c9d36658207075747fefa3af022a5a4a912a8b27c37e4b14d191c80de",
+    "io/teaql/teaql-sqlite/6.4.0/teaql-sqlite-6.4.0.jar": "9e141d71428e6bc26081f3b80622b8a2bd6a11ef2265bc110570c3296a308cd9",
+    "io/teaql/teaql-sqlite/6.4.0/teaql-sqlite-6.4.0-sources.jar": "5eb81bcfe6ab92ec8e6bcff9fd2e735445069694109c2befdec7e4794992b8f6",
+    "io/teaql/teaql-provider-jdbc/6.4.0/teaql-provider-jdbc-6.4.0-sources.jar": "70e75084b57e8bf76ffb1691f6707728c5b67c95c09daccd196430b780f81709",
+    "io/teaql/teaql-provider-jdbc/6.4.0/teaql-provider-jdbc-6.4.0.jar": "325e152768f8d5dc2253c8f11e162cfc3525b039e232e380cf091b5d4a8d7c9e",
+    "io/teaql/teaql-runtime/6.4.0/teaql-runtime-6.4.0.jar": "e38a0a3dd714312135e05d74eee1ce8049231525dd62c9057e285bebeb28013a",
+    "io/teaql/teaql-runtime/6.4.0/teaql-runtime-6.4.0-sources.jar": "d50d06c8d40edb2785671ac7b4f57f3908ef3105aaa701405b65cc4111d6a7bb",
+    "io/teaql/teaql-data-service-sql/6.4.0/teaql-data-service-sql-6.4.0.jar": "9febf5221381d90299755007f0b33a9eaa2eee8fb8ef26bafd73b558a4c66890",
+    "io/teaql/teaql-data-service-sql/6.4.0/teaql-data-service-sql-6.4.0-sources.jar": "9cca810ecd9f9acbb87f6899537f7fd43d2e79878d0467a8dcf6919bde2c43a3"
+  },
+  "framework_tests": {
+    "tests": 2000,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "generator_tests": {
+    "tests": 15,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "tool_versions": {
+    "maven-version": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)",
+    "build-java-version": "openjdk 17.0.21.0.3 2026-10-24",
+    "consumer-java-version": "openjdk 25.0.2 2026-01-20"
+  },
+  "scope": "Linux Java/SQLite source preview, local signed spool IPC between separate JVMs. No published package, other runtime/provider, HTTP/TFP or cloud transport qualification."
+}

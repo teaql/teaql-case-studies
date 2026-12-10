@@ -1,7 +1,8 @@
 # Case004 implementation inventory
 
 The complete four-entity model and existing audited three-Order graph producer
-remain unchanged. This is an implementation inventory, not a working tutorial.
+remain unchanged. See the [source-preview tutorial](java-source-preview.md) for
+the reader's executable workflow; this file maps the implementation.
 
 The delivery application reuses `CommittedOrderApp` for generated module/pool
 assembly and its verified fixture graph save. Its additional business operation
@@ -20,11 +21,12 @@ The transport is bounded local IPC between separate JVM processes using private
 spool files. It is not an HTTP endpoint, TFP server, cloud transport or a claim
 about another provider/runtime.
 
-Planned fault points are before delivery and after the receiver has committed
+Executed fault points are before delivery and after the receiver has committed
 but before the publisher records its ACK. Restart must redeliver the exact
 immutable record; only the actual receiver may return its duplicate outcome.
-Snapshot at a nonzero sequence must be followed by a real audited update and
-tail apply. Replaying that original snapshot after tail apply must not rewind
-domain state or checkpoints. An outer transaction failure must leave the
-business update, Outbox and sequence uncommitted. These statements remain
-requirements until the retained native commands and independent SQL checks pass.
+The receiver returns its own duplicate outcome on restart. Snapshot at nonzero
+sequence three is followed by a real audited update and tail apply at four.
+Replaying that original snapshot after tail apply does not rewind domain state
+or checkpoints. An outer transaction failure leaves the business update, Outbox
+and sequence uncommitted. These assertions pass in the retained source-only
+native commands and independent SQL checks; they do not qualify Java 6.4.0.
