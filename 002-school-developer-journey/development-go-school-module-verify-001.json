@@ -1,0 +1,23 @@
+{
+  "status": "FAIL",
+  "original_exit_code": 1,
+  "generated_library_unchanged": true,
+  "scratch_removed": true,
+  "source_sha256": {
+    "model.xml": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+    "school_native.go": "b0c2406e67b9b545d8e11a28ff69886bbea0b801ae814e1b26acfbf977a8d6b1",
+    "go-release-lock.json": "3998db3dfa8a7ce909128580106c9ff773ebf29b7d283eaf2e661e7972d74b9d",
+    "discover_go_school.py": "988ffead145cefd877096fd34327c1fb47eecf02dedbfdfc18544dc8577441cc",
+    "probe_go_school.py": "06f36bb6dfbef9e02e2f7c5b7e08c6ae4fb7291111389814cd176b1f5770ce30",
+    "java_source_support.py": "ff99f24e6456c8723d6704c1f8cadf568f349a375db7c3f82c6996e8a44d3eb8",
+    "school-java-fixture.json": "f8efb75dfa18e09ef18e18aa57949465fb9a381985f52aae795398684b31d722"
+  },
+  "source_snapshot": "development-go-school-source-001.tar.gz",
+  "source_snapshot_sha256": "56d41b9ecfc3093c2afee6f355b24f0c4da46bd6739d6a2d6f81897e65b5c2f6",
+  "business_processes": 0,
+  "independent_positive_sql_processes": 0,
+  "diagnostic": "public-module-verify failed; original diagnostics retained",
+  "original_verify_exit_code": 1,
+  "original_verify_diagnostic": "school-management-service-core-workspace/lib v0.0.0: missing ziphash: open hash: no such file or directory\n",
+  "repair": "Verify exactly the same52 public dependency modules in an owned module view without the local generated entry. Preserve graph equality,go mod verify,exact public runtime hashes,readonly builds and all original SDK fingerprints."
+}
