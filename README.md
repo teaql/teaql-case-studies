@@ -182,3 +182,10 @@ independent SQL/corruption controls and a fresh five-block reader verify the
 whole record update and actual SQLite handles closing after runtime scope.
 This is a separate Linux/SQLite profile; older Rust 8.3.0 recovery and historical
 receipts retain their original identities.
+
+
+Case002's [complete native Node School task](002-school-developer-journey/typescript-school.md)
+uses public TeaQL0.7.0 with an exact npm lock and a fresh-store literal reader.
+Four processes,full independent SQL/corruption checks and explicit SQLite close
+are verified. Browser/Expo,physical FK enforcement and audit actor propagation
+are separate boundaries; this does not extend another runtime's receipts.

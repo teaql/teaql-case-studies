@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "runtime_package": "@teaql/teaql",
+  "runtime_release": "0.7.0",
+  "runtime_repository": "https://github.com/teaql/teaql-ts",
+  "runtime_tag_refs": [
+    "7bf27b41837da323cfa5787abf8081158f680ead\trefs/tags/v0.7.0",
+    "527fb0ac5da770193afba295d4277155db3fc32d\trefs/tags/v0.7.0^{}"
+  ],
+  "npm_authority": "https://registry.npmjs.org/@teaql%2fteaql/0.7.0",
+  "tarball": "https://registry.npmjs.org/@teaql/teaql/-/teaql-0.7.0.tgz",
+  "integrity": "sha512-8i8grGLRvVh/khruMmTPHbewWKjFsLwxQvRtzOjyCnD7TpTb+hqJppyhmlfL+EfIGYV3eYAnbrk0ahXiFs9aiQ==",
+  "shasum": "a69610d5094f08f9c3033d66efbe98b117cf36ce",
+  "node": "24.19.0",
+  "npm": "11.17.0",
+  "client": "2.0.14",
+  "kit_revision": "77093b5fb9113ef869a129ffc6e67c4765000864",
+  "scope": "Published npm bytes/source and exact Node host tools only; full native School execution pending. No browser/provider/endpoint qualification."
+}

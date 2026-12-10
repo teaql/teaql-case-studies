@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "profile": "typescript-school",
+  "primary_and_reader_same_execution": true,
+  "actual_exit_code": 0,
+  "primary_receipt_sha256": "84b007baa43f2778e62fc1ba4412f5fe1276bfe915a0f927b867740a0e21a311",
+  "executed_guide_sha256": "78763144d4157d251f2d0189d9f53c71743a5ae28f88e33183f3838c31f28b74",
+  "executed_bash_blocks": 5,
+  "executed_bash_blocks_sha256": [
+    "1df4cc6cb051f384f2cf29c10cecfe25366243971576d34ab1cba592155c05ff",
+    "cdcb18d9a84132e92a7e9a1881384835711a8dd7eb7d1c0e10b6a749111378bd",
+    "61097c6c951a81e153cc57b89324a859690428da9c7996abb42419be278c0e42",
+    "4e51bb199f9816c84f5ebcf49289ac89d1898e1967976fbe35e3ca31cbffe33c",
+    "1fb40f6fc096c155553f0cb228673541fceaf7d90a924f7791ef3f6cf2f526c8"
+  ],
+  "launch_sha256": "e40df5f0fb3afcb951c30dd588164aaa44acdf563312ca5288275d3d082abfda",
+  "fresh_owned_npm_store": true,
+  "scope": "Actual five literal tutorial Bash blocks from a fresh owned public npm store and fresh Kit clone. Current-caller24 model operations,exact public Node0.7.0/376packagefiles/37unchangedSDKfiles/committed npm ci,4native/10SQL/15damaged/30rejections/realFD1to0. No source override,physical FK/auth/actor/TFP/browser/Expo/other provider qualification."
+}
