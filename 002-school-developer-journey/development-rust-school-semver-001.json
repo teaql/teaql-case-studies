@@ -1,0 +1,52 @@
+{
+  "status": "FAIL",
+  "failure": "Generated original workspace semver8.3.0 resolved public8.3.1; exact8.3.0 gate rejected before compilation/business. New School profile will deliberately lock verified8.3.1; historical8.3.0 receipts remain unchanged.",
+  "original_exit_code": 1,
+  "selected_runtime_packages": [
+    {
+      "name": "teaql-core",
+      "version": "8.3.1",
+      "source": "registry+https://github.com/rust-lang/crates.io-index"
+    },
+    {
+      "name": "teaql-data-service",
+      "version": "8.3.1",
+      "source": "registry+https://github.com/rust-lang/crates.io-index"
+    },
+    {
+      "name": "teaql-macros",
+      "version": "8.3.1",
+      "source": "registry+https://github.com/rust-lang/crates.io-index"
+    },
+    {
+      "name": "teaql-provider-sqlite",
+      "version": "8.3.1",
+      "source": "registry+https://github.com/rust-lang/crates.io-index"
+    },
+    {
+      "name": "teaql-runtime",
+      "version": "8.3.1",
+      "source": "registry+https://github.com/rust-lang/crates.io-index"
+    },
+    {
+      "name": "teaql-sql",
+      "version": "8.3.1",
+      "source": "registry+https://github.com/rust-lang/crates.io-index"
+    }
+  ],
+  "source_snapshot": "development-rust-school-source-001.tar.gz",
+  "source_snapshot_sha256": "849693937714d46c0b27f935e6f7fdf5f9ef35e311c7e2e82cf15d5d3cc74977",
+  "source_sha256": {
+    "model.xml": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+    "school_native.rs": "a2eaecf295ad51e256d0bd6eec616ff389157c86d9ff9692463e7392f43d394f",
+    "school-rust.Cargo.toml": "bc9859fb275d29e81c1f1d3e00f5d74007ff5a7d3cc7993c89d07040eac79ca5",
+    "rust-release-lock.json": "eb0fbc2c8b9c5b8b0570c06dd2441a3a38940e909b7c0c8655b61ca9ed0ccb76",
+    "discover_rust_school.py": "c309ce8d94a586d1ea968efae238f98c165a4e3831cf896bf25c7824b3e4f88e",
+    "probe_rust_school.py": "1c170b0f496f7afbce1fd388e7828b55a0455cf0938dbe3fb474cf980ba435ff",
+    "java_source_support.py": "ff99f24e6456c8723d6704c1f8cadf568f349a375db7c3f82c6996e8a44d3eb8",
+    "school-java-fixture.json": "f8efb75dfa18e09ef18e18aa57949465fb9a381985f52aae795398684b31d722"
+  },
+  "original_workspace_compile_executed": false,
+  "business_processes": 0,
+  "native_scratch_removed": true
+}

@@ -1,41 +1,41 @@
 {
   "schemaVersion": 1,
-  "runtime_release": "8.3.0",
+  "runtime_release": "8.3.1",
   "runtime_repository": "https://github.com/teaql/teaql-rs",
   "runtime_tag_refs": [
-    "20df2444c9b19c4d5e5a05e33307a18d11d4f86f\trefs/tags/v8.3.0",
-    "97090d513808a6249d7af1dc97ee752fcee4b47d\trefs/tags/v8.3.0^{}"
+    "af77b9d39d1b84d92ff6c4955f7f74b6f0cfd9ba\trefs/tags/v8.3.1",
+    "3e70328ec0971384ae833811d49e8b9b934844c3\trefs/tags/v8.3.1^{}"
   ],
   "packages": {
     "teaql-core": {
-      "version": "8.3.0",
-      "checksum": "8661461dd7977ecf1957a808bbb5e6afe20e3e53cbccec399e94964bd85da7e1",
-      "authority": "https://crates.io/api/v1/crates/teaql-core/8.3.0"
+      "version": "8.3.1",
+      "checksum": "934e6072e19452de463acc3a77b538e31d1ba20a7dcb0c68467470c1c96125c1",
+      "authority": "https://crates.io/api/v1/crates/teaql-core/8.3.1"
     },
     "teaql-macros": {
-      "version": "8.3.0",
-      "checksum": "435b14b8ac35aa4e6d434526f9cd7302346eca49b3450f91d3165c7935f07ddf",
-      "authority": "https://crates.io/api/v1/crates/teaql-macros/8.3.0"
+      "version": "8.3.1",
+      "checksum": "fe49d49edb488fbabaf928f5e30b86f69c20767969846684680fb9231e7fc658",
+      "authority": "https://crates.io/api/v1/crates/teaql-macros/8.3.1"
     },
     "teaql-runtime": {
-      "version": "8.3.0",
-      "checksum": "a95887bef0831c6b9bd677d22a0dfb391d754429fb7d85efa4b3eb5a82a374dd",
-      "authority": "https://crates.io/api/v1/crates/teaql-runtime/8.3.0"
+      "version": "8.3.1",
+      "checksum": "9037c7bbe21b8e594c677d000bff3b0e97aa35b40479fe931f3030eca48da44b",
+      "authority": "https://crates.io/api/v1/crates/teaql-runtime/8.3.1"
     },
     "teaql-sql": {
-      "version": "8.3.0",
-      "checksum": "fb60b46892ad3ac347be0db06109cc5ecaa254c2280821e6eb24c71fe76fcc42",
-      "authority": "https://crates.io/api/v1/crates/teaql-sql/8.3.0"
+      "version": "8.3.1",
+      "checksum": "e05a80e6e2eec82ac7b0408e91d54c305068f370543b8e6f70beea5541bbc5dc",
+      "authority": "https://crates.io/api/v1/crates/teaql-sql/8.3.1"
     },
     "teaql-data-service": {
-      "version": "8.3.0",
-      "checksum": "fb79e76d7a4b3370f0e8aad6acee5a33c224108309e2575002a90b7c3daa956f",
-      "authority": "https://crates.io/api/v1/crates/teaql-data-service/8.3.0"
+      "version": "8.3.1",
+      "checksum": "8225f6817715d5e9a22747f3f7dffa3cf761de39ffd4a1887c7b431431c81739",
+      "authority": "https://crates.io/api/v1/crates/teaql-data-service/8.3.1"
     },
     "teaql-provider-sqlite": {
-      "version": "8.3.0",
-      "checksum": "8247acd73aeba184303da40b92bf0edf997fbfc6be0d039e997720a2507e900c",
-      "authority": "https://crates.io/api/v1/crates/teaql-provider-sqlite/8.3.0"
+      "version": "8.3.1",
+      "checksum": "be6abbdbc1e1951eb0f40ef1881d4ddbbc7250dae00e6ca5d5112124f057f097",
+      "authority": "https://crates.io/api/v1/crates/teaql-provider-sqlite/8.3.1"
     }
   },
   "client": "2.0.14",
