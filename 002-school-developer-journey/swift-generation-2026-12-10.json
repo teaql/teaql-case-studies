@@ -1,0 +1,166 @@
+{
+  "status": "PASS_GENERATION_SOURCE_BINDING",
+  "profile": "swift-school",
+  "primary_receipt_sha256": "daa982c65e882f76b05a6c3278984f1b69e1983fb8497f0a12e10455aaacfc00",
+  "native_receipt_sha256": "52c1da56f65c7e394e5ed2ace867a85c56233ea9a2d84a4ac3a4b13c865eeadb",
+  "discovery_receipt_sha256": "b6f46fb65f07a3ac0593b6a17b15e316f69b409421f5349e9061fef3a8bf86cc",
+  "generator_origin": "public-service",
+  "generator_server": "20261203.115143",
+  "generator_source_commit": "f8e3f23020e054a72c116a4d485223589afe69eb",
+  "captured_component_versions": "using https://api.teaql.io/latest/version\n\n# TeaQL Component Versions\n\n| Component | Version |\n| --- | --- |\n| **Generator Server** | `20261203.115143` |\n| **teaql-java** | `6.4.0` |\n| **teaql-rs** | `8.3.0` |\n| **teaql-golang** | `v0.7.0` |\n| **teaql-python** | `0.7.0` |\n| **teaql-dotnet** | `0.7.0` |\n| **teaql-ts** | `0.7.0` |\n\n| **teaql-swift** | `0.7.0` |\n\n### Recent Server Commits\n\n```text\nf8e3f230 [2026-12-03 11:51:33] Merge pull request #357 from teaql/codex/cpp-assist-example-style\ne28347a0 [2026-12-03 11:48:31] Align C++ Assist examples with application workflows\ncfc4b187 [2026-12-03 07:15:31] Merge pull request #356 from teaql/codex/align-assist-preview-actions\n2d1f6def [2026-12-03 07:12:51] Align Assist preview rows by action\n3f9f6550 [2026-12-03 07:07:38] Merge pull request #355 from teaql/codex/cpp-assist-before-validation\n```\n\n",
+  "service_advertised_swift_runtime": "0.7.0",
+  "actual_consumer_public_runtime": "0.7.0",
+  "public_generation_targets": [
+    "swift-lib-core",
+    "swift-app-console"
+  ],
+  "client": "teaql 2.0.14",
+  "swift": "Swift version 6.3.3 (swift-6.3.3-RELEASE)\nTarget: x86_64-unknown-linux-gnu",
+  "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+  "model_source_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+  "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "fresh_model_operations": 24,
+  "current_host_matches_all_model_operations": true,
+  "source_lock_sha256": "8b758474e17b77aa4538357bfed5738eb764c574eb4ebd79fda7d008395eaf4a",
+  "generated_archive_sha256": "9ff944e3b813be6e95ab252f056b22d5292c4cb4adb27b3bc31984825c935b01",
+  "generated_library_sha256": {
+    "swift-lib-core/teaql-i18n.json": "785b10a761a7e3d13b88878bc8702546b19f9bc637d28e76fa780fc79f97ca3d",
+    "swift-lib-core/README.md": "45a4631ab6059da333208b3e3462bdd79c8159522f8d8126e181fb68bbe0d5b2",
+    "swift-lib-core/Package.swift": "a35edd5618a89a695640ad9aa568df5bc2ac718f1ab5b382924016f3b7ec2b81",
+    "swift-lib-core/domain.zip": "1b8050becfa6455e68895b8d13d6604d6488da8119a34a931153fc5b1317f777",
+    "swift-lib-core/Sources/GeneratedTeaQL/RuntimeModule.swift": "374369ca80c4fff6b69a63666a2029fc55992c5a6af73f9f8dfcb98f22f86614",
+    "swift-lib-core/Sources/GeneratedTeaQL/E.swift": "02a146e7e82a3bc2a2c3c297d7097f6cc97a65785ae77bb680eefc52a65b4c43",
+    "swift-lib-core/Sources/GeneratedTeaQL/GeneratedSearchModels.swift": "636de51e11502959e01afc503c8aafb92e896f8067e05cda543f0b4276c94458",
+    "swift-lib-core/Sources/GeneratedTeaQL/Q.swift": "43c8f6aa5cb8f762121529babae4926a4b7668a879da509f9a0d2bb1a6ee20ce",
+    "swift-lib-core/Sources/GeneratedTeaQL/RequestState.swift": "85b75526d6445ff92166c4765a3ec0490e88d1e23ee69ebe47ce14bad0249b9c",
+    "swift-lib-core/Sources/GeneratedTeaQL/Requests/SchoolTypeRequest.swift": "bad3989b24dff8132bc6cbe8c2d5bb45ad322459fe474097c5bb8ad5cc0d51b9",
+    "swift-lib-core/Sources/GeneratedTeaQL/Requests/SchoolRequest.swift": "71cf842b57443359cc91ef8f56667b9c5d14ff3be0ac99d5696751a1fd92995f",
+    "swift-lib-core/Sources/GeneratedTeaQL/Requests/PlatformRequest.swift": "fe0a1498f4b97350a2a77e097654e3319e023cd54555d0c9edc89060ae3431ce",
+    "swift-lib-core/Sources/GeneratedTeaQL/Models/SchoolType.swift": "2cbba27e9edde54437eb2373bbba99eaca0a938b1b0de59cae1515753cca25b7",
+    "swift-lib-core/Sources/GeneratedTeaQL/Models/School.swift": "0541f07721cb44222106b95446a4e4b0400753f1702334dcff3220ab010f6399",
+    "swift-lib-core/Sources/GeneratedTeaQL/Models/Platform.swift": "2368a79c3b3b6a6501e3c52dd9ce335dd275847d98abe79a7c1e2eadbb7e2e92",
+    "swift-lib-core/teaql/model-provenance.json": "70d4a27da3ac72c62d12311dc512fb142448e612c17a71397d21576cf6b81752",
+    "swift-lib-core/teaql/checker-model.json": "8e28ee16cddc21191816ed05999142fccb870bf42795f5a1f21268ebd4469e71",
+    "swift-app-console/teaql-i18n.json": "785b10a761a7e3d13b88878bc8702546b19f9bc637d28e76fa780fc79f97ca3d",
+    "swift-app-console/Package.swift": "18de4b3f044a7531d11daeafd06196d25562f4a8ffdd1346d55dd431c4e14025",
+    "swift-app-console/domain.zip": "4498a90736812c6846b7433daebc55b52719cef5b4f18b268f9c9faf457d558d",
+    "swift-app-console/Sources/GeneratedTeaQL/RuntimeModule.swift": "374369ca80c4fff6b69a63666a2029fc55992c5a6af73f9f8dfcb98f22f86614",
+    "swift-app-console/Sources/GeneratedTeaQL/E.swift": "02a146e7e82a3bc2a2c3c297d7097f6cc97a65785ae77bb680eefc52a65b4c43",
+    "swift-app-console/Sources/GeneratedTeaQL/GeneratedSearchModels.swift": "636de51e11502959e01afc503c8aafb92e896f8067e05cda543f0b4276c94458",
+    "swift-app-console/Sources/GeneratedTeaQL/Q.swift": "43c8f6aa5cb8f762121529babae4926a4b7668a879da509f9a0d2bb1a6ee20ce",
+    "swift-app-console/Sources/GeneratedTeaQL/RequestState.swift": "85b75526d6445ff92166c4765a3ec0490e88d1e23ee69ebe47ce14bad0249b9c",
+    "swift-app-console/Sources/GeneratedTeaQL/Requests/SchoolTypeRequest.swift": "bad3989b24dff8132bc6cbe8c2d5bb45ad322459fe474097c5bb8ad5cc0d51b9",
+    "swift-app-console/Sources/GeneratedTeaQL/Requests/SchoolRequest.swift": "71cf842b57443359cc91ef8f56667b9c5d14ff3be0ac99d5696751a1fd92995f",
+    "swift-app-console/Sources/GeneratedTeaQL/Requests/PlatformRequest.swift": "fe0a1498f4b97350a2a77e097654e3319e023cd54555d0c9edc89060ae3431ce",
+    "swift-app-console/Sources/GeneratedTeaQL/Models/SchoolType.swift": "2cbba27e9edde54437eb2373bbba99eaca0a938b1b0de59cae1515753cca25b7",
+    "swift-app-console/Sources/GeneratedTeaQL/Models/School.swift": "0541f07721cb44222106b95446a4e4b0400753f1702334dcff3220ab010f6399",
+    "swift-app-console/Sources/GeneratedTeaQL/Models/Platform.swift": "2368a79c3b3b6a6501e3c52dd9ce335dd275847d98abe79a7c1e2eadbb7e2e92",
+    "swift-app-console/teaql/model-provenance.json": "70d4a27da3ac72c62d12311dc512fb142448e612c17a71397d21576cf6b81752",
+    "swift-app-console/teaql/checker-model.json": "8e28ee16cddc21191816ed05999142fccb870bf42795f5a1f21268ebd4469e71"
+  },
+  "generated_instructions_sha256": "00c61f6bcdf4b73d457bfe6c6e16e80f6bab5a4f2f1cbbd54f4edb91da1059b1",
+  "capture_stamp_operations": [
+    {
+      "operation": "evaluate",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "generate-library",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "generate-workspace",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "write-platform",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "query-platform",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "expression-platform",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "write-school",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "query-school",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "expression-school",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-platform-id",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-platform-name",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-id",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-version",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-name",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-address",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-platform",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-school_type",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-student_capacity",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-established_date",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-active",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-create_time",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-update_time",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "runtime-custom",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "ensure-schema",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    }
+  ],
+  "scope": "Public source metadata from the same actual cold reader. Generated domain source was not read for API discovery. This exact Linux scope release and value-type persistence task only; no extra host/provider/feature qualification."
+}

@@ -1,0 +1,13 @@
+{
+  "status": "FAIL",
+  "original_exit_code": 1,
+  "business_processes": 0,
+  "compiled": false,
+  "generated_library_unchanged": true,
+  "scratch_removed": true,
+  "diagnostic": "Exact native Swift compiler/target",
+  "observed_cli_stdout": "1.1.2\n",
+  "source_snapshot": "development-swift-school-tool-dispatch-source-001.tar.gz",
+  "source_snapshot_sha256": "28abe32c3140709f404dbd296902d772ea9a56c8355b7ea27fe53f268375ca86",
+  "repair": "Keep the exact requested Swift executable basename when making its path absolute. Resolving the swift symlink changes argv[0] to swiftly and runs tool-manager1.1.2. Do not change the installed toolchain or relax the exact Swift6.3.3/Linux compiler gate."
+}
