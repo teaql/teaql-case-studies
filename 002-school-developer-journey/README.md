@@ -320,3 +320,22 @@ mutation, production IdP/TLS/browser, other runtime/provider, masking, encryptio
 or durable change delivery. The separate native Java task above keeps its own
 local-operator scope. Original error-classification and release-checker failures
 remain in the linked development receipts and small exact source snapshots.
+
+
+## Complete native Rust School and owned runtime lifetime
+
+[Run the original School task in Rust](rust-school.md) using published 8.3.1
+packages, rustc/Cargo 1.97.1 and file SQLite on Linux. The
+[dated native receipt](verification-2026-12-10.rust-school.json) and
+[five-block cold reader](reader-rust-school-2026-12-10.json) bind four real
+processes, ten independent SQL positives, twelve retained damaged databases and
+24 expected rejections. All 29 generated library files remain unchanged; both
+builds are locked/offline, and each process observes an open SQLite handle
+while its runtime is alive and zero after the scope ends.
+
+The complete model, exact package checksums and two Cargo locks stay in this
+case. Current physical schema, UTC millisecond carriers and allocator keys are
+explicit profile projections. The original semver selection and missing-trait
+compile failures remain linked in the guide. This does not qualify identity,
+roles, TFP, another host/provider/runtime, cross-runtime database reuse or
+durable delivery; earlier Rust 8.3.0 and historical receipts keep their identity.
