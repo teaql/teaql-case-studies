@@ -1,0 +1,97 @@
+{
+  "status": "PASS_WORKSHEET_ONLY",
+  "qualification": "DESIGN_ONLY",
+  "teaql_runtime_feature_verified": false,
+  "profile_model": "model.xml",
+  "model_source_sha256": "ce5f2c903b892bcb214e4e2b6b46567e30d505237618da992ec5c6dc862ee935",
+  "execution": "Python standard-library in-memory synthetic fact projection only;no TeaQL stream,Outbox,Inbox,broker,provider,network or persistent mapping/worker",
+  "source_object_rows": 13,
+  "source_order_rows": 3,
+  "source_item_rows": 6,
+  "snapshot_watermark": 1,
+  "first_tail_sequence": 2,
+  "target_checkpoints": {
+    "worksheet-target-A": 2,
+    "worksheet-target-B": 3
+  },
+  "repeat_buyer_tokens": 1,
+  "checks": [
+    "initial-snapshot-watermark",
+    "tail-after-watermark",
+    "duplicate-idempotent",
+    "mapping-survives-worksheet-reconstruction",
+    "repeat-buyers-and-reference-closure",
+    "target-namespaces-isolated",
+    "removed-values-never-in-projection",
+    "same-sequence-different-content",
+    "source-sequence-gap",
+    "policy-version-mix",
+    "model-version-mix",
+    "unclassified-field",
+    "credential-field",
+    "nested-value",
+    "broken-reference",
+    "source-object-version-gap",
+    "transaction-projection-no-partial-apply",
+    "independent-target-progress",
+    "original-fact-and-fixture-unchanged"
+  ],
+  "rejected_inputs": [
+    {
+      "scenario": "same-sequence-different-content",
+      "diagnostic": "Duplicate sequence with different content"
+    },
+    {
+      "scenario": "source-sequence-gap",
+      "diagnostic": "Projection sequence gap or stale event"
+    },
+    {
+      "scenario": "policy-version-mix",
+      "diagnostic": "Pinned model/profile version required;rebuild rather than mix"
+    },
+    {
+      "scenario": "model-version-mix",
+      "diagnostic": "Pinned model/profile version required;rebuild rather than mix"
+    },
+    {
+      "scenario": "unclassified-field",
+      "diagnostic": "Unclassified field cannot be exported"
+    },
+    {
+      "scenario": "credential-field",
+      "diagnostic": "Unclassified field cannot be exported"
+    },
+    {
+      "scenario": "nested-value",
+      "diagnostic": "Unsupported nested/derived value cannot be exported"
+    },
+    {
+      "scenario": "broken-reference",
+      "diagnostic": "Mapped reference closure required"
+    },
+    {
+      "scenario": "source-object-version-gap",
+      "diagnostic": "Source object version gap"
+    },
+    {
+      "scenario": "transaction-projection-no-partial-apply",
+      "diagnostic": "Stable source object mapping required"
+    }
+  ],
+  "toy_mapping_warning": "Predictable toy tokens are not cryptographic pseudonymization or anonymization;mapping data never belongs in low-trust consumer output.",
+  "pending_implementation": [
+    "trusted export authorization and revocation",
+    "committed source capture and raw/masked channel isolation",
+    "durable Inbox/checkpoint/transaction grouping",
+    "production mapping/key persistence and rotation",
+    "bounded consistent snapshot plus tail",
+    "safe retry/dead-letter/errors/artifacts",
+    "independent runtime/provider/format/host and security evidence"
+  ],
+  "source_sha256": {
+    "model.xml": "ce5f2c903b892bcb214e4e2b6b46567e30d505237618da992ec5c6dc862ee935",
+    "order-fixture.json": "b0180ff77b66ad175309c4b02e18f4b84227ed624dd952b5edd0058eaf7ecf32",
+    "change_projection_design.py": "df771f1d0af01fa9d67baa073c97b76d9f64f76eea01ea08f579777cac8f95fa",
+    "change-projection-authority.json": "7c1b8aae9cc7c88f1de68038ef3ab6d6ace30efbf5401d5790f0dfb24cbebc49"
+  }
+}

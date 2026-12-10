@@ -66,3 +66,18 @@ HTTP/TFP endpoint, broker or cloud transport is established here.
 Protected field reveal, governed export, incremental aggregation and Workbench
 review videos remain design discussions; they are not executable deliverables
 of this source-preview case. The engineering name stays `teaql-harness-workbench`.
+
+
+## Design worksheet: governed raw/masked projections
+
+[Review a change-stream projection](change-projection-design.md) using 13
+synthetic fixture object rows, explicit field handling, target-local toy mapping,
+snapshot watermark1 and tail2. Nineteen actual checks include ten rejected
+inputs; source facts remain unchanged, duplicate content is idempotent, failed
+projection leaves its whole in-memory target unchanged and a second target can
+progress independently. The [worksheet receipt](design-2026-12-10.change-projection.json)
+and [literal reader](reader-change-projection-design-2026-12-10.json) are
+DESIGN_ONLY. Predictable toy tokens are not cryptographic pseudonyms or
+anonymization. No durable stream/Inbox/worker, export authorization, production
+mapping, broker, artifact exporter or cloud support is implemented. The Java
+native source-preview receipt keeps its separate scope and release boundary.

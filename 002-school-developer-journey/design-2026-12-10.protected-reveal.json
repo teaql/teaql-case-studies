@@ -1,0 +1,106 @@
+{
+  "status": "PASS_WORKSHEET_ONLY",
+  "qualification": "DESIGN_ONLY",
+  "teaql_runtime_feature_verified": false,
+  "execution": "Python standard-library metadata/authorization-decision rehearsal only; no TeaQL runtime,cryptography,grant store,HTTP endpoint or client plaintext",
+  "profile_model": "model.xml",
+  "model_source_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+  "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+  "worksheet_field": "school.address",
+  "absolute_grant_seconds": 30,
+  "distinct_presentations": [
+    "NOT_LOADED",
+    "NULL",
+    "LOCKED_OMIT_ORDINARY_VALUE",
+    "REVEALED_METADATA_ONLY"
+  ],
+  "effective_metadata": {
+    "protected": true,
+    "profile": "worksheet-school-contact",
+    "defaultState": "LOCKED",
+    "supportedRevealModes": [
+      "REQUEST_ONCE",
+      "SHORT_SESSION"
+    ],
+    "state": "REVEALED",
+    "mode": "SHORT_SESSION",
+    "expiresAt": 130
+  },
+  "checks": [
+    "sparse-merge-retains-general-profile",
+    "ordinary-instance-inherits-locked",
+    "notloaded-remains-distinct",
+    "loaded-null-remains-distinct",
+    "explicit-authorized-request",
+    "new-context-same-trusted-session",
+    "expiry-restores-locked",
+    "permission-required-even-with-revealed-metadata",
+    "ordinary-get",
+    "blank-purpose",
+    "untrusted-context-override",
+    "different-session",
+    "permission-revoked",
+    "audit-unavailable",
+    "grant-revoked",
+    "outside-field-scope",
+    "absolute-expiry",
+    "sliding-extension-not-allowed"
+  ],
+  "rejected_inputs": [
+    {
+      "scenario": "ordinary-get",
+      "diagnostic": "Explicit non-prefetchable reveal operation required"
+    },
+    {
+      "scenario": "blank-purpose",
+      "diagnostic": "Nonempty business purpose required"
+    },
+    {
+      "scenario": "untrusted-context-override",
+      "diagnostic": "Ordinary input cannot replace trusted context or grant"
+    },
+    {
+      "scenario": "different-session",
+      "diagnostic": "Active trusted binding required"
+    },
+    {
+      "scenario": "permission-revoked",
+      "diagnostic": "Current trusted actor/session/permission required"
+    },
+    {
+      "scenario": "audit-unavailable",
+      "diagnostic": "Reveal evidence must be recordable"
+    },
+    {
+      "scenario": "grant-revoked",
+      "diagnostic": "Active trusted binding required"
+    },
+    {
+      "scenario": "outside-field-scope",
+      "diagnostic": "Exact modeled field scope required"
+    },
+    {
+      "scenario": "absolute-expiry",
+      "diagnostic": "Absolute non-sliding30second worksheet lifetime"
+    },
+    {
+      "scenario": "sliding-extension-not-allowed",
+      "diagnostic": "Absolute non-sliding30second worksheet lifetime"
+    }
+  ],
+  "client_boundary": "Expiry limits future authorized disclosure;it cannot recall plaintext already received,copied or photographed.",
+  "pending_implementation": [
+    "provider-backed authenticated encryption and field binding",
+    "key custody/rotation/revocation",
+    "portable metadata merge schema",
+    "grant persistence and current authorization",
+    "actual safe serialization and explicit reveal endpoint",
+    "client handling and security review",
+    "independent runtime/provider/host execution evidence"
+  ],
+  "source_sha256": {
+    "model.xml": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+    "protected_reveal_design.py": "d60d1abec07277fe563b21e8ef3519db638a7183706ddd1457fab47e78c05a75",
+    "protected-reveal-authority.json": "5dc91c6ea1a102b91b050fa1b8ee9d99b496a953fe4f3cc2f934fbf4c744054c"
+  }
+}

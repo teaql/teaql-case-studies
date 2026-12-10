@@ -1,0 +1,17 @@
+{
+  "status": "PASS_WORKSHEET_READER_ONLY",
+  "qualification": "DESIGN_ONLY",
+  "teaql_runtime_feature_verified": false,
+  "actual_exit_code": 0,
+  "executed_bash_blocks": 2,
+  "executed_guide_sha256": "897b83c79397ce938929d0cf2e8f8008e1e79d214191e6dcfd7d339c6f7ce64a",
+  "executed_bash_blocks_sha256": [
+    "c249c73a33f9a33c4621c62274b05457c093aa434142f20dd91f505a29d8d48d",
+    "90290fa157b89b4a45776d5c09bcb41480933ad8d82808860f5ba37cd278f869"
+  ],
+  "primary_receipt_sha256": "4492ac59762927f224fad52b418697c733a96ea4d2cc0b2f83e2bb07ec8095ff",
+  "normal_optimized_identical": true,
+  "checks": 18,
+  "rejected_inputs": 10,
+  "scope": "Two literal guide blocks run in a fresh owned report area. Python standard library decision/metadata rehearsal only;no TeaQL runtime,encryption,provider,reveal endpoint or actual plaintext."
+}

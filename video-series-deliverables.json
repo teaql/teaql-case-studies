@@ -41,7 +41,9 @@
         "typescript-school.md",
         "go-school.md",
         "dotnet-school.md",
-        "swift-school.md"
+        "swift-school.md",
+        "protected-reveal-design.md",
+        "model-review-design.md"
       ],
       "tutorial_status": "verified-first-task",
       "verified_scope": "TeaQL Python 0.7.0 / Python 3.10.12 / Linux x86_64 / file SQLite; first School create/read task; 7 tests",
@@ -88,7 +90,9 @@
       "dotnet_school_receipt": "002-school-developer-journey/verification-2026-12-10.dotnet-school.json",
       "dotnet_school_scope": "Exact public five TeaQL0.7.0 NuGet packages/.NET SDK8.0.428/runtime8.0.34/Linux x86_64/SQLite3.49.1 full School task. Explicitly unpooled application-owned SqliteConnection closes after awaited work; no pooled server qualification. Raw signed archive hashes,independent NuGet content hashes,installed runtime files and30SDK artifacts checked. No physical FK enforcement,external identity/roles,TFP,other provider/runtime,exporter or cross-runtime DB qualification.",
       "swift_school_receipt": "002-school-developer-journey/verification-2026-12-10.swift-school.json",
-      "swift_school_scope": "Exact public Swift0.7.0/Swift6.3.3/Linux x86_64/SQLite3.37.2 full School task.33SDK artifacts unchanged,25 exact clean public SwiftPM packages,committed resolved input and two locked builds. Keep returned saved Swift struct values;real empty-audit rejection;native Date/SQL whole milliseconds;actual provider handle release1to0 after awaited owned scope. Six physical tables including native row audit and SQLite internal sequence;local actor attribution verified,not external identity authentication. No physical FK enforcement,iOS/macOS UI/cancellation/TFP,other provider/runtime,exporter or cross-runtime DB qualification."
+      "swift_school_scope": "Exact public Swift0.7.0/Swift6.3.3/Linux x86_64/SQLite3.37.2 full School task.33SDK artifacts unchanged,25 exact clean public SwiftPM packages,committed resolved input and two locked builds. Keep returned saved Swift struct values;real empty-audit rejection;native Date/SQL whole milliseconds;actual provider handle release1to0 after awaited owned scope. Six physical tables including native row audit and SQLite internal sequence;local actor attribution verified,not external identity authentication. No physical FK enforcement,iOS/macOS UI/cancellation/TFP,other provider/runtime,exporter or cross-runtime DB qualification.",
+      "protected_reveal_design_receipt": "002-school-developer-journey/design-2026-12-10.protected-reveal.json",
+      "model_review_design_receipt": "002-school-developer-journey/design-2026-12-10.model-review.json"
     },
     {
       "id": "003",
@@ -139,14 +143,16 @@
       "profile": "Linux Java/SQLite signed local IPC. Source runtime2b3eb5da and generator0a1ec8e2 pass; publishedJava6.4.0 capture remains failed. No Rust/provider/HTTP/TFP/cloud parity.",
       "tutorial_documents": [
         "README.md",
-        "java-source-preview.md"
+        "java-source-preview.md",
+        "change-projection-design.md"
       ],
       "tutorial_status": "verified-source-candidate",
       "development_status": "source-only-native-passed",
       "development_receipt": "004-order-change-delivery/development-java-delivery.json",
       "published_package_status": "blocked",
       "verification_receipt": "004-order-change-delivery/verification-2026-12-10.java-source-preview.json",
-      "reader_receipt": "004-order-change-delivery/reader-java-source-preview-2026-12-10.json"
+      "reader_receipt": "004-order-change-delivery/reader-java-source-preview-2026-12-10.json",
+      "change_projection_design_receipt": "004-order-change-delivery/design-2026-12-10.change-projection.json"
     }
   ],
   "assignments": [
@@ -895,17 +901,21 @@
       "episode_id": "TF-092",
       "case_id": "002",
       "status": "design-only",
-      "reason": "Tutorial/design discussion belongs with this case; no runnable implementation is promised.",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "reason": "Verified executable design rehearsal;the proposed feature still needs its own implementation and runtime/provider evidence.",
+      "tutorial_path": "002-school-developer-journey/protected-reveal-design.md",
+      "tutorial_status": "verified-design-worksheet",
+      "design_receipt": "002-school-developer-journey/design-2026-12-10.protected-reveal.json",
+      "qualification": "DESIGN_ONLY. Executed standard-library worksheet and literal reader;no TeaQL runtime feature,production security,Workbench UI or durable stream qualification."
     },
     {
       "episode_id": "TF-093",
       "case_id": "004",
       "status": "design-only",
-      "reason": "Tutorial/design discussion belongs with this case; no runnable implementation is promised.",
-      "tutorial_path": "004-order-change-delivery/README.md",
-      "tutorial_status": "planned"
+      "reason": "Verified executable design rehearsal;the proposed feature still needs its own implementation and runtime/provider evidence.",
+      "tutorial_path": "004-order-change-delivery/change-projection-design.md",
+      "tutorial_status": "verified-design-worksheet",
+      "design_receipt": "004-order-change-delivery/design-2026-12-10.change-projection.json",
+      "qualification": "DESIGN_ONLY. Executed standard-library worksheet and literal reader;no TeaQL runtime feature,production security,Workbench UI or durable stream qualification."
     },
     {
       "episode_id": "TF-094",
@@ -921,9 +931,11 @@
       "episode_id": "TF-095",
       "case_id": "002",
       "status": "design-only",
-      "reason": "Tutorial/design discussion belongs with this case; no runnable implementation is promised.",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "reason": "Verified executable design rehearsal;the proposed feature still needs its own implementation and runtime/provider evidence.",
+      "tutorial_path": "002-school-developer-journey/model-review-design.md",
+      "tutorial_status": "verified-design-worksheet",
+      "design_receipt": "002-school-developer-journey/design-2026-12-10.model-review.json",
+      "qualification": "DESIGN_ONLY. Executed standard-library worksheet and literal reader;no TeaQL runtime feature,production security,Workbench UI or durable stream qualification."
     },
     {
       "episode_id": "TF-096",
