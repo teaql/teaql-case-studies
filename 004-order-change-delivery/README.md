@@ -4,6 +4,9 @@
 Order model, synthetic fixtures and initial Java producer are present. Public
 Java6.4.0 artifacts and the unchanged generated workspace compile have been
 checked; durable capture/delivery/recovery business verification is pending.
+The first public native save failed; the [development findings](development-java-capture.md)
+and [original failure record](development-java-capture.json) explain the release
+and source-candidate boundaries without presenting a working tutorial.
 See the [series delivery register](../video-series-deliverables.json).
 
 ## Problem and source
@@ -33,7 +36,8 @@ not automatically a passing published-package consumer.
 
 ## Verification results
 
-**Planned; no execution receipt.** Required evidence includes committed capture,
+**No qualified business receipt.** Development failures are retained separately.
+Required evidence includes committed capture,
 restart/retry, duplicate delivery, receiver state and recovery from a snapshot
 boundary. Exercise a failed delivery and document its relation to the committed
 business result. Report ordering/deduplication within the demonstrated scope;
