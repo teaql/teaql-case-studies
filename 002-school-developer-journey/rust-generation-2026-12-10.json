@@ -61,5 +61,103 @@
     "rust-lib-core/lib/src/platform/request.rs": "bdaccd58e30302bd8778e59d689f9a148568b14351b9abeaee3c173c1b483de5"
   },
   "generated_instructions_sha256": "59d5e185a004e766bb165ac19468f08d0f7d032e1361c79548e521efd00657cf",
-  "scope": "Additional public source summary of the same actual cold reader execution. Original dated PASS receipt/reader bytes unchanged. Captured service advertises Rust 8.3.0; actual separately pinned public consumer is 8.3.1. This record adds no new business/native/runtime qualification."
+  "scope": "Additional public source summary of the same actual cold reader execution. Original dated PASS receipt/reader bytes unchanged. Captured service advertises Rust 8.3.0; actual separately pinned public consumer is 8.3.1. This record adds no new business/native/runtime qualification.",
+  "capture_stamp_operations": [
+    {
+      "operation": "evaluate",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "generate-library",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "generate-workspace",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "write-platform",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "query-platform",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "expression-platform",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "write-school",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "query-school",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "expression-school",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-platform-id",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-platform-name",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-id",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-version",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-name",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-address",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-platform",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-school_type",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-student_capacity",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-established_date",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-active",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-create_time",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-update_time",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "runtime-custom",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "ensure-schema",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    }
+  ]
 }
