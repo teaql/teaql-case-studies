@@ -345,3 +345,23 @@ the actual server build/source, submitted-model hash and all 29 generated-librar
 fingerprints from that same cold reader. It explicitly preserves the service's
 advertised 8.3.0 and the separately verified consumer's 8.3.1 identities. The
 original dated native/reader receipts are unchanged.
+
+
+## Complete native TypeScript School and explicit close
+
+[Run the Node School task](typescript-school.md) with published `@teaql/teaql`
+0.7.0, Node24.19.0/npm11.17.0 and file SQLite on Linux. The
+[dated native receipt](verification-2026-12-10.typescript-school.json),
+[five-block fresh-store reader](reader-typescript-school-2026-12-10.json) and
+[generation/source binding](typescript-generation-2026-12-10.json) retain the
+whole original model,24 fresh model operations,37 unchanged SDK artifacts and
+376 byte-identical public runtime files. Four native processes and ten positive
+independent SQL checks verify complete creation, current-state correction and
+new-process readback. Fifteen retained damaged databases cause30 actual semantic
+rejections in normal/optimized Python. Each actual SQLite handle count goes
+from1 to0 after the awaited owned service close.
+
+The provider does not emit physical foreign keys; the independent oracle checks
+reference integrity explicitly. Setting userIdentifier alone does not verify
+audit actor propagation. This Node task grants no browser/Expo,identity/roles,
+TFP,telemetry exporter,other provider/runtime or cross-runtime database scope.
