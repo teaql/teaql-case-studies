@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "profile": "privacy-boundary",
+  "primary_and_reader_same_execution": true,
+  "actual_exit_code": 0,
+  "primary_receipt_sha256": "191b78b40c04c331d814e2de03db1a96e4a2ce3045d3a45223d51e3eb84b332d",
+  "executed_guide_sha256": "1c56745c2aa08c155ad99857a11681d8f823644cab37783efa26cb87e3e39fee",
+  "executed_bash_blocks": 3,
+  "executed_bash_blocks_sha256": [
+    "7148c10bb04bbd058c4a5a88d57216f594fb1f7fd6cce7ab72abb62a93496d95",
+    "3ff73f1ef6846b68151ade185f522c38ae371ce3168fc8ad7c36a43447c4f1bd",
+    "b241e1d81b94194e22972c2d42ea612519b262db2f89225e6b63e410e232f9d8"
+  ],
+  "launch_sha256": "bb6dd3b8f7376ffe90a36645c42de71d3c76f51cd4882cb95150ba88f908f6aa",
+  "fresh_owned_pip_store": true,
+  "actor": {
+    "agent": "codex",
+    "agent_version": "0.172.0",
+    "llm_provider": "openai",
+    "llm_model": "gpt-6.1-sol"
+  },
+  "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+  "scope": "Exact public Python0.7.0/Python3.10.12/Linux x86_64/file SQLite existing native privacy-boundary task only. Original business/verifier assertions unchanged;22original SDK artifacts and actual installed generated Python modules sealed;all92installed runtime modules match immutable public wheel. No other runtime/provider,external authentication,row/tenant authorization,encryption/reveal endpoint or general serialization qualification."
+}

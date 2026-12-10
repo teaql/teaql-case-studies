@@ -1,0 +1,1483 @@
+{
+  "status": "PASS_OBSERVED_NATIVE_BOUNDARY",
+  "profile": "actor-attribution",
+  "primary_receipt_sha256": "3135736ceb963083c1220da13570bc8b531c5addadd0f642bbd47a7c1e923585",
+  "native_receipt_sha256": "0000c17a49f5a10d1dc211da622c9cd135ad5115959da90ed41d3f4d505fc942",
+  "cases": [
+    {
+      "events": [
+        {
+          "active": true,
+          "activeSupplied": true,
+          "baseline": null,
+          "capacity": 800,
+          "capacitySupplied": true,
+          "idSupplied": true,
+          "readOnlyCheck": true,
+          "reviewedBy": "registry-admin-7",
+          "stage": "bound-cross-check",
+          "suppliedBeforeFix": [
+            "active",
+            "address",
+            "established_date",
+            "id",
+            "name",
+            "platform",
+            "school_type",
+            "student_capacity"
+          ],
+          "versionSupplied": false
+        }
+      ],
+      "phase": "create",
+      "schoolCommittedAudits": 1,
+      "scopeReleased": true,
+      "status": "PASS",
+      "trustedActor": "registry-admin-7",
+      "value": {
+        "active": true,
+        "address": "12 River Road, Springfield",
+        "capacity": 800,
+        "id": 1,
+        "name": "Riverside Primary School",
+        "reviewedBy": "registry-admin-7",
+        "version": 1
+      }
+    },
+    {
+      "events": [
+        {
+          "active": true,
+          "activeSupplied": false,
+          "baseline": {
+            "active": true,
+            "capacity": 800,
+            "id": 1,
+            "version": 1
+          },
+          "capacity": 0,
+          "capacitySupplied": true,
+          "idSupplied": false,
+          "readOnlyCheck": true,
+          "reviewedBy": "registry-admin-9",
+          "stage": "bound-cross-check",
+          "suppliedBeforeFix": [
+            "student_capacity"
+          ],
+          "versionSupplied": false
+        }
+      ],
+      "phase": "capacity-reject",
+      "schoolCommittedAudits": 0,
+      "scopeReleased": true,
+      "status": "PASS",
+      "trustedActor": "registry-admin-9",
+      "value": {
+        "committedAudits": 0,
+        "mutationSql": 0,
+        "wire": [
+          {
+            "entityType": "School",
+            "inputValue": 0,
+            "instancePath": "/studentCapacity",
+            "location": [
+              {
+                "kind": "property",
+                "name": "student_capacity"
+              }
+            ],
+            "message": "The student capacity must be at least 1.",
+            "ruleId": "min",
+            "systemValue": 1
+          }
+        ]
+      }
+    },
+    {
+      "events": [
+        {
+          "active": false,
+          "activeSupplied": true,
+          "baseline": {
+            "active": true,
+            "capacity": 800,
+            "id": 1,
+            "version": 1
+          },
+          "capacity": 800,
+          "capacitySupplied": false,
+          "idSupplied": false,
+          "readOnlyCheck": true,
+          "reviewedBy": "registry-admin-9",
+          "stage": "bound-cross-check",
+          "suppliedBeforeFix": [
+            "active"
+          ],
+          "versionSupplied": false
+        }
+      ],
+      "phase": "close",
+      "schoolCommittedAudits": 1,
+      "scopeReleased": true,
+      "status": "PASS",
+      "trustedActor": "registry-admin-9",
+      "value": {
+        "active": false,
+        "address": "12 River Road, Springfield",
+        "capacity": 800,
+        "id": 1,
+        "name": "Riverside Primary School",
+        "reviewedBy": "registry-admin-9",
+        "version": 2
+      }
+    },
+    {
+      "events": [
+        {
+          "active": false,
+          "activeSupplied": false,
+          "baseline": {
+            "active": false,
+            "capacity": 800,
+            "id": 1,
+            "version": 2
+          },
+          "capacity": 0,
+          "capacitySupplied": true,
+          "idSupplied": false,
+          "readOnlyCheck": true,
+          "reviewedBy": "registry-admin-9",
+          "stage": "bound-cross-check",
+          "suppliedBeforeFix": [
+            "student_capacity"
+          ],
+          "versionSupplied": false
+        }
+      ],
+      "phase": "zero-capacity",
+      "schoolCommittedAudits": 1,
+      "scopeReleased": true,
+      "status": "PASS",
+      "trustedActor": "registry-admin-9",
+      "value": {
+        "active": false,
+        "address": "12 River Road, Springfield",
+        "capacity": 0,
+        "id": 1,
+        "name": "Riverside Primary School",
+        "reviewedBy": "registry-admin-9",
+        "version": 3
+      }
+    },
+    {
+      "events": [
+        {
+          "active": true,
+          "activeSupplied": true,
+          "baseline": {
+            "active": false,
+            "capacity": 0,
+            "id": 1,
+            "version": 3
+          },
+          "capacity": 0,
+          "capacitySupplied": false,
+          "idSupplied": false,
+          "readOnlyCheck": true,
+          "reviewedBy": "registry-admin-9",
+          "stage": "bound-cross-check",
+          "suppliedBeforeFix": [
+            "active"
+          ],
+          "versionSupplied": false
+        }
+      ],
+      "phase": "reopen-reject",
+      "schoolCommittedAudits": 0,
+      "scopeReleased": true,
+      "status": "PASS",
+      "trustedActor": "registry-admin-9",
+      "value": {
+        "committedAudits": 0,
+        "mutationSql": 0,
+        "wire": [
+          {
+            "entityType": "School",
+            "inputValue": 0,
+            "instancePath": "/studentCapacity",
+            "location": [
+              {
+                "kind": "property",
+                "name": "student_capacity"
+              }
+            ],
+            "message": "The student capacity must be at least 1.",
+            "ruleId": "min",
+            "systemValue": 1
+          }
+        ]
+      }
+    },
+    {
+      "events": [
+        {
+          "active": true,
+          "activeSupplied": true,
+          "baseline": {
+            "active": false,
+            "capacity": 0,
+            "id": 1,
+            "version": 3
+          },
+          "capacity": 400,
+          "capacitySupplied": true,
+          "idSupplied": false,
+          "readOnlyCheck": true,
+          "reviewedBy": "registry-admin-9",
+          "stage": "bound-cross-check",
+          "suppliedBeforeFix": [
+            "active",
+            "student_capacity"
+          ],
+          "versionSupplied": false
+        }
+      ],
+      "phase": "positive-reopen",
+      "schoolCommittedAudits": 1,
+      "scopeReleased": true,
+      "status": "PASS",
+      "trustedActor": "registry-admin-9",
+      "value": {
+        "active": true,
+        "address": "12 River Road, Springfield",
+        "capacity": 400,
+        "id": 1,
+        "name": "Riverside Primary School",
+        "reviewedBy": "registry-admin-9",
+        "version": 4
+      }
+    },
+    {
+      "events": [
+        {
+          "active": true,
+          "activeSupplied": false,
+          "baseline": {
+            "active": true,
+            "capacity": 400,
+            "id": 1,
+            "version": 4
+          },
+          "capacity": 400,
+          "capacitySupplied": false,
+          "idSupplied": false,
+          "readOnlyCheck": true,
+          "reviewedBy": "registry-admin-7",
+          "stage": "bound-cross-check",
+          "suppliedBeforeFix": [
+            "address"
+          ],
+          "versionSupplied": false
+        }
+      ],
+      "phase": "unrelated-edit",
+      "schoolCommittedAudits": 1,
+      "scopeReleased": true,
+      "status": "PASS",
+      "trustedActor": "registry-admin-7",
+      "value": {
+        "active": true,
+        "address": "18 River Road, Springfield",
+        "capacity": 400,
+        "id": 1,
+        "name": "Riverside Primary School",
+        "reviewedBy": "registry-admin-7",
+        "sql": [
+          {
+            "affectedRows": 1,
+            "parameterCount": 6,
+            "sql": "UPDATE school_data SET address = ?, update_time = ?, reviewed_by_reference = ?, version = ? WHERE id = ? AND version = ?"
+          }
+        ],
+        "version": 5
+      }
+    },
+    {
+      "events": [
+        {
+          "active": true,
+          "activeSupplied": false,
+          "baseline": {
+            "active": true,
+            "capacity": 400,
+            "id": 1,
+            "version": 5
+          },
+          "capacity": 400,
+          "capacitySupplied": false,
+          "idSupplied": false,
+          "readOnlyCheck": true,
+          "reviewedBy": "registry-admin-9",
+          "stage": "bound-cross-check",
+          "suppliedBeforeFix": [
+            "name"
+          ],
+          "versionSupplied": false
+        }
+      ],
+      "phase": "guards",
+      "schoolCommittedAudits": 0,
+      "scopeReleased": true,
+      "status": "PASS",
+      "trustedActor": "registry-admin-9",
+      "value": {
+        "controls": [
+          {
+            "audits": 0,
+            "case": "untrusted-or-invalid-input",
+            "diagnostic": "Unsupported School input",
+            "sql": 0
+          },
+          {
+            "audits": 0,
+            "case": "untrusted-or-invalid-input",
+            "diagnostic": "Unsupported School input",
+            "sql": 0
+          },
+          {
+            "audits": 0,
+            "case": "untrusted-or-invalid-input",
+            "diagnostic": "Unsupported School input",
+            "sql": 0
+          },
+          {
+            "audits": 0,
+            "case": "untrusted-or-invalid-input",
+            "diagnostic": "Unsupported School input",
+            "sql": 0
+          },
+          {
+            "audits": 0,
+            "case": "untrusted-or-invalid-input",
+            "diagnostic": "Unsupported School input",
+            "sql": 0
+          },
+          {
+            "audits": 0,
+            "case": "untrusted-or-invalid-input",
+            "diagnostic": "Unsupported School input",
+            "sql": 0
+          },
+          {
+            "audits": 0,
+            "case": "untrusted-or-invalid-input",
+            "diagnostic": "Unsupported School input",
+            "sql": 0
+          },
+          {
+            "audits": 0,
+            "case": "untrusted-or-invalid-input",
+            "diagnostic": "Unsupported School input",
+            "sql": 0
+          },
+          {
+            "audits": 0,
+            "case": "untrusted-or-invalid-input",
+            "diagnostic": "Invalid School input",
+            "sql": 0
+          },
+          {
+            "audits": 0,
+            "case": "untrusted-or-invalid-input",
+            "diagnostic": "Invalid School input",
+            "sql": 0
+          },
+          {
+            "audits": 0,
+            "case": "other-object",
+            "diagnostic": "School save scope belongs to another object",
+            "mutationSql": 0
+          },
+          {
+            "audits": 0,
+            "case": "wrong-original-version",
+            "diagnostic": "School save scope identity or original version changed",
+            "mutationSql": 0
+          },
+          {
+            "audits": 0,
+            "case": "unbound-sdk-save",
+            "diagnostic": "Bound School validation scope required",
+            "mutationSql": 0
+          },
+          {
+            "audits": 0,
+            "case": "missing-trusted-actor",
+            "diagnostic": "trusted text resource required",
+            "mutationSql": 0
+          },
+          {
+            "audits": 0,
+            "case": "closed-scope",
+            "diagnostic": "School save scope is closed",
+            "mutationSql": 0
+          },
+          {
+            "audits": 0,
+            "case": "generated-required",
+            "mutationSql": 0,
+            "rules": [
+              "required"
+            ]
+          },
+          {
+            "case": "incomplete-entity",
+            "mutationSql": 0,
+            "type": "TeaQLNotLoadedError"
+          }
+        ]
+      }
+    },
+    {
+      "events": [],
+      "phase": "restart",
+      "schoolCommittedAudits": 0,
+      "scopeReleased": true,
+      "status": "PASS",
+      "trustedActor": "registry-admin-7",
+      "value": {
+        "active": true,
+        "address": "18 River Road, Springfield",
+        "capacity": 400,
+        "id": 1,
+        "name": "Riverside Primary School",
+        "reviewedBy": "registry-admin-7",
+        "version": 5
+      }
+    },
+    {
+      "events": [
+        {
+          "active": false,
+          "activeSupplied": true,
+          "baseline": {
+            "active": true,
+            "capacity": 800,
+            "id": 1,
+            "version": 1
+          },
+          "capacity": 800,
+          "capacitySupplied": false,
+          "idSupplied": false,
+          "readOnlyCheck": true,
+          "reviewedBy": "registry-admin-9",
+          "stage": "bound-cross-check",
+          "suppliedBeforeFix": [
+            "active"
+          ],
+          "versionSupplied": false
+        },
+        {
+          "active": false,
+          "activeSupplied": false,
+          "baseline": {
+            "active": false,
+            "capacity": 800,
+            "id": 1,
+            "version": 2
+          },
+          "capacity": 0,
+          "capacitySupplied": true,
+          "idSupplied": false,
+          "readOnlyCheck": true,
+          "reviewedBy": "registry-admin-9",
+          "stage": "bound-cross-check",
+          "suppliedBeforeFix": [
+            "student_capacity"
+          ],
+          "versionSupplied": false
+        }
+      ],
+      "phase": "concurrency",
+      "schoolCommittedAudits": 1,
+      "scopeReleased": true,
+      "status": "PASS",
+      "trustedActor": "registry-admin-9",
+      "value": {
+        "committedAuditsFromFailedSave": 0,
+        "diagnostic": "Mutation provider did not return authoritative persisted state for School",
+        "sql": [
+          {
+            "affectedRows": 0,
+            "parameterCount": 6,
+            "sql": "UPDATE school_data SET student_capacity = ?, update_time = ?, reviewed_by_reference = ?, version = ? WHERE id = ? AND version = ?"
+          }
+        ],
+        "staleLogicalActive": false,
+        "staleLogicalCapacity": 0,
+        "staleOriginalVersion": 2,
+        "winner": {
+          "active": true,
+          "address": "12 River Road, Springfield",
+          "capacity": 800,
+          "id": 1,
+          "name": "Riverside Primary School",
+          "reviewedBy": "registry-admin-7",
+          "version": 3
+        }
+      }
+    },
+    {
+      "events": [],
+      "phase": "restart-concurrency",
+      "schoolCommittedAudits": 0,
+      "scopeReleased": true,
+      "status": "PASS",
+      "trustedActor": "registry-admin-9",
+      "value": {
+        "active": true,
+        "address": "12 River Road, Springfield",
+        "capacity": 800,
+        "id": 1,
+        "name": "Riverside Primary School",
+        "reviewedBy": "registry-admin-7",
+        "version": 3
+      }
+    }
+  ],
+  "negative_oracles": [
+    {
+      "status": "PASS",
+      "diagnostic": "Admissions field mismatch: reviewed_by_reference",
+      "database_sha256": "6e0e339cff49be68b4844458ef9dbebaad04ad306ee218d9e6bbf372c4d7dfe8"
+    },
+    {
+      "status": "PASS",
+      "diagnostic": "Unrelated admissions domain table changed: school_type_data",
+      "database_sha256": "0e4c6b036f5e0497ff809eb52f4b9764e47d63faacd152b42a50f9ce64a1151f"
+    }
+  ],
+  "database_sha256": {
+    "corrupted-constant.sqlite": "0e4c6b036f5e0497ff809eb52f4b9764e47d63faacd152b42a50f9ce64a1151f",
+    "corrupted-actor.sqlite": "6e0e339cff49be68b4844458ef9dbebaad04ad306ee218d9e6bbf372c4d7dfe8",
+    "concurrency.sqlite": "d25fac44a7da875b42a58c15c5af45863fa5517177d0fae98148bd8b3f2d84dc",
+    "admissions.sqlite": "ac4f9daa99f9278ce48669fbe2556bded8bc4591f119191494932c81e19597c5"
+  },
+  "evidence_scope": "Exact existing native verifier observations copied from the same successful literal reader execution; no new runtime feature qualification.",
+  "independent_after": {
+    "create": {
+      "platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "base_url",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Campus Learning Platform",
+            "https://campus.example.com",
+            1796885435985,
+            1796885435985,
+            1
+          ]
+        ]
+      },
+      "school_type_data": {
+        "columns": [
+          "platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Primary",
+            "PRIMARY",
+            "1",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Secondary",
+            "SECONDARY",
+            "2",
+            1
+          ]
+        ]
+      },
+      "school_data": {
+        "columns": [
+          "id",
+          "platform",
+          "school_type",
+          "name",
+          "address",
+          "established_date",
+          "student_capacity",
+          "active",
+          "create_time",
+          "update_time",
+          "reviewed_by_reference",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "Riverside Primary School",
+            "12 River Road, Springfield",
+            "1995-09-01",
+            800,
+            1,
+            1796885436050,
+            1796885436050,
+            "registry-admin-7",
+            1
+          ]
+        ]
+      }
+    },
+    "capacity-reject": {
+      "platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "base_url",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Campus Learning Platform",
+            "https://campus.example.com",
+            1796885435985,
+            1796885435985,
+            1
+          ]
+        ]
+      },
+      "school_type_data": {
+        "columns": [
+          "platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Primary",
+            "PRIMARY",
+            "1",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Secondary",
+            "SECONDARY",
+            "2",
+            1
+          ]
+        ]
+      },
+      "school_data": {
+        "columns": [
+          "id",
+          "platform",
+          "school_type",
+          "name",
+          "address",
+          "established_date",
+          "student_capacity",
+          "active",
+          "create_time",
+          "update_time",
+          "reviewed_by_reference",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "Riverside Primary School",
+            "12 River Road, Springfield",
+            "1995-09-01",
+            800,
+            1,
+            1796885436050,
+            1796885436050,
+            "registry-admin-7",
+            1
+          ]
+        ]
+      }
+    },
+    "close": {
+      "platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "base_url",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Campus Learning Platform",
+            "https://campus.example.com",
+            1796885435985,
+            1796885435985,
+            1
+          ]
+        ]
+      },
+      "school_type_data": {
+        "columns": [
+          "platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Primary",
+            "PRIMARY",
+            "1",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Secondary",
+            "SECONDARY",
+            "2",
+            1
+          ]
+        ]
+      },
+      "school_data": {
+        "columns": [
+          "id",
+          "platform",
+          "school_type",
+          "name",
+          "address",
+          "established_date",
+          "student_capacity",
+          "active",
+          "create_time",
+          "update_time",
+          "reviewed_by_reference",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "Riverside Primary School",
+            "12 River Road, Springfield",
+            "1995-09-01",
+            800,
+            0,
+            1796885436050,
+            1796885437426,
+            "registry-admin-9",
+            2
+          ]
+        ]
+      }
+    },
+    "zero-capacity": {
+      "platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "base_url",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Campus Learning Platform",
+            "https://campus.example.com",
+            1796885435985,
+            1796885435985,
+            1
+          ]
+        ]
+      },
+      "school_type_data": {
+        "columns": [
+          "platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Primary",
+            "PRIMARY",
+            "1",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Secondary",
+            "SECONDARY",
+            "2",
+            1
+          ]
+        ]
+      },
+      "school_data": {
+        "columns": [
+          "id",
+          "platform",
+          "school_type",
+          "name",
+          "address",
+          "established_date",
+          "student_capacity",
+          "active",
+          "create_time",
+          "update_time",
+          "reviewed_by_reference",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "Riverside Primary School",
+            "12 River Road, Springfield",
+            "1995-09-01",
+            0,
+            0,
+            1796885436050,
+            1796885438112,
+            "registry-admin-9",
+            3
+          ]
+        ]
+      }
+    },
+    "reopen-reject": {
+      "platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "base_url",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Campus Learning Platform",
+            "https://campus.example.com",
+            1796885435985,
+            1796885435985,
+            1
+          ]
+        ]
+      },
+      "school_type_data": {
+        "columns": [
+          "platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Primary",
+            "PRIMARY",
+            "1",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Secondary",
+            "SECONDARY",
+            "2",
+            1
+          ]
+        ]
+      },
+      "school_data": {
+        "columns": [
+          "id",
+          "platform",
+          "school_type",
+          "name",
+          "address",
+          "established_date",
+          "student_capacity",
+          "active",
+          "create_time",
+          "update_time",
+          "reviewed_by_reference",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "Riverside Primary School",
+            "12 River Road, Springfield",
+            "1995-09-01",
+            0,
+            0,
+            1796885436050,
+            1796885438112,
+            "registry-admin-9",
+            3
+          ]
+        ]
+      }
+    },
+    "positive-reopen": {
+      "platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "base_url",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Campus Learning Platform",
+            "https://campus.example.com",
+            1796885435985,
+            1796885435985,
+            1
+          ]
+        ]
+      },
+      "school_type_data": {
+        "columns": [
+          "platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Primary",
+            "PRIMARY",
+            "1",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Secondary",
+            "SECONDARY",
+            "2",
+            1
+          ]
+        ]
+      },
+      "school_data": {
+        "columns": [
+          "id",
+          "platform",
+          "school_type",
+          "name",
+          "address",
+          "established_date",
+          "student_capacity",
+          "active",
+          "create_time",
+          "update_time",
+          "reviewed_by_reference",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "Riverside Primary School",
+            "12 River Road, Springfield",
+            "1995-09-01",
+            400,
+            1,
+            1796885436050,
+            1796885439492,
+            "registry-admin-9",
+            4
+          ]
+        ]
+      }
+    },
+    "unrelated-edit": {
+      "platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "base_url",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Campus Learning Platform",
+            "https://campus.example.com",
+            1796885435985,
+            1796885435985,
+            1
+          ]
+        ]
+      },
+      "school_type_data": {
+        "columns": [
+          "platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Primary",
+            "PRIMARY",
+            "1",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Secondary",
+            "SECONDARY",
+            "2",
+            1
+          ]
+        ]
+      },
+      "school_data": {
+        "columns": [
+          "id",
+          "platform",
+          "school_type",
+          "name",
+          "address",
+          "established_date",
+          "student_capacity",
+          "active",
+          "create_time",
+          "update_time",
+          "reviewed_by_reference",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "Riverside Primary School",
+            "18 River Road, Springfield",
+            "1995-09-01",
+            400,
+            1,
+            1796885436050,
+            1796885440169,
+            "registry-admin-7",
+            5
+          ]
+        ]
+      }
+    },
+    "guards": {
+      "platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "base_url",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Campus Learning Platform",
+            "https://campus.example.com",
+            1796885435985,
+            1796885435985,
+            1
+          ]
+        ]
+      },
+      "school_type_data": {
+        "columns": [
+          "platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Primary",
+            "PRIMARY",
+            "1",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Secondary",
+            "SECONDARY",
+            "2",
+            1
+          ]
+        ]
+      },
+      "school_data": {
+        "columns": [
+          "id",
+          "platform",
+          "school_type",
+          "name",
+          "address",
+          "established_date",
+          "student_capacity",
+          "active",
+          "create_time",
+          "update_time",
+          "reviewed_by_reference",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "Riverside Primary School",
+            "18 River Road, Springfield",
+            "1995-09-01",
+            400,
+            1,
+            1796885436050,
+            1796885440169,
+            "registry-admin-7",
+            5
+          ]
+        ]
+      }
+    },
+    "restart": {
+      "platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "base_url",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Campus Learning Platform",
+            "https://campus.example.com",
+            1796885435985,
+            1796885435985,
+            1
+          ]
+        ]
+      },
+      "school_type_data": {
+        "columns": [
+          "platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Primary",
+            "PRIMARY",
+            "1",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Secondary",
+            "SECONDARY",
+            "2",
+            1
+          ]
+        ]
+      },
+      "school_data": {
+        "columns": [
+          "id",
+          "platform",
+          "school_type",
+          "name",
+          "address",
+          "established_date",
+          "student_capacity",
+          "active",
+          "create_time",
+          "update_time",
+          "reviewed_by_reference",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "Riverside Primary School",
+            "18 River Road, Springfield",
+            "1995-09-01",
+            400,
+            1,
+            1796885436050,
+            1796885440169,
+            "registry-admin-7",
+            5
+          ]
+        ]
+      }
+    },
+    "concurrency": {
+      "platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "base_url",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Campus Learning Platform",
+            "https://campus.example.com",
+            1796885435985,
+            1796885435985,
+            1
+          ]
+        ]
+      },
+      "school_type_data": {
+        "columns": [
+          "platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Primary",
+            "PRIMARY",
+            "1",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Secondary",
+            "SECONDARY",
+            "2",
+            1
+          ]
+        ]
+      },
+      "school_data": {
+        "columns": [
+          "id",
+          "platform",
+          "school_type",
+          "name",
+          "address",
+          "established_date",
+          "student_capacity",
+          "active",
+          "create_time",
+          "update_time",
+          "reviewed_by_reference",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "Riverside Primary School",
+            "12 River Road, Springfield",
+            "1995-09-01",
+            800,
+            1,
+            1796885436050,
+            1796885442313,
+            "registry-admin-7",
+            3
+          ]
+        ]
+      }
+    },
+    "restart-concurrency": {
+      "platform_data": {
+        "columns": [
+          "id",
+          "name",
+          "base_url",
+          "create_time",
+          "update_time",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            "Campus Learning Platform",
+            "https://campus.example.com",
+            1796885435985,
+            1796885435985,
+            1
+          ]
+        ]
+      },
+      "school_type_data": {
+        "columns": [
+          "platform",
+          "id",
+          "name",
+          "code",
+          "display_order",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1001,
+            "Primary",
+            "PRIMARY",
+            "1",
+            1
+          ],
+          [
+            1,
+            1002,
+            "Secondary",
+            "SECONDARY",
+            "2",
+            1
+          ]
+        ]
+      },
+      "school_data": {
+        "columns": [
+          "id",
+          "platform",
+          "school_type",
+          "name",
+          "address",
+          "established_date",
+          "student_capacity",
+          "active",
+          "create_time",
+          "update_time",
+          "reviewed_by_reference",
+          "version"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            1001,
+            "Riverside Primary School",
+            "12 River Road, Springfield",
+            "1995-09-01",
+            800,
+            1,
+            1796885436050,
+            1796885442313,
+            "registry-admin-7",
+            3
+          ]
+        ]
+      }
+    }
+  },
+  "policy_boundary": "Application-owned single-School validation/attribution; generated-default mutation policy retained, not tenant or row-authorization approval",
+  "assist_authority": {
+    "status": "source-rendered-candidate-not-deployed",
+    "producer_repository": "https://github.com/teaql/teaql-code-gen",
+    "producer_base": "f8e3f23020e054a72c116a4d485223589afe69eb",
+    "producer_commit": "d22c80409716cdbef8d6c1f37886732230d22656",
+    "template": "generator/src/main/resources/generator/python-assist-runtime-custom/prompt.md.stg",
+    "rendered_school_sha256": "75303fb26e71ac1f5043ba64c75ee0e026a690c395e4398a22f9e7bfc7ee87dc",
+    "runtime": "Published Python0.7.0; no source runtime override",
+    "runtime_wheel_sha256": "64dfa07435b5412ab1261a118af12b3f34c675660cf49298037230e4f4e9d3e5",
+    "scope": "Generic registered-delta Checker/Value/text derivation protocol only. Application binds same-object/version single-save view; callback updates lack identity metadata. No generic full-state/row-authorization or seven-runtime parity claim."
+  }
+}

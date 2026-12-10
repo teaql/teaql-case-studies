@@ -1,0 +1,1368 @@
+{
+  "status": "PASS_OBSERVED_NATIVE_BOUNDARY",
+  "profile": "privacy-boundary",
+  "primary_receipt_sha256": "191b78b40c04c331d814e2de03db1a96e4a2ce3045d3a45223d51e3eb84b332d",
+  "native_receipt_sha256": "e549af3c7c1020fb9d0f58ae684b2132e090dcaab0626339dd9a00b77f73ef30",
+  "cases": [
+    {
+      "cleanup": {
+        "provider_closed": 1,
+        "telemetry_shutdown": 1
+      },
+      "diagnostic": "Transport error: no such table: school_data",
+      "error_module": "teaql.sql.executor",
+      "error_type": "TransportError",
+      "outcome": "failed",
+      "phase": "cold",
+      "status": "PASS",
+      "telemetry": "NoopRuntimeTelemetry"
+    },
+    {
+      "audit_events": [
+        {
+          "entity": "Platform",
+          "fields": [
+            {
+              "field": "id",
+              "masked": false,
+              "truncated": false,
+              "value": "1"
+            },
+            {
+              "field": "name",
+              "masked": false,
+              "truncated": false,
+              "value": "Campus Learning Platform"
+            },
+            {
+              "field": "base_url",
+              "masked": false,
+              "truncated": false,
+              "value": "https://campus.example.com"
+            },
+            {
+              "field": "create_time",
+              "masked": false,
+              "truncated": false,
+              "value": "Timestamp(millis=1796885886650)"
+            },
+            {
+              "field": "update_time",
+              "masked": false,
+              "truncated": false,
+              "value": "Timestamp(millis=1796885886650)"
+            },
+            {
+              "field": "version",
+              "masked": false,
+              "truncated": false,
+              "value": "1"
+            }
+          ],
+          "kind": "created"
+        },
+        {
+          "entity": "SchoolType",
+          "fields": [
+            {
+              "field": "platform",
+              "masked": false,
+              "truncated": false,
+              "value": "1"
+            },
+            {
+              "field": "id",
+              "masked": false,
+              "truncated": false,
+              "value": "1001"
+            },
+            {
+              "field": "name",
+              "masked": false,
+              "truncated": false,
+              "value": "Primary"
+            },
+            {
+              "field": "code",
+              "masked": false,
+              "truncated": false,
+              "value": "PRIMARY"
+            },
+            {
+              "field": "display_order",
+              "masked": false,
+              "truncated": false,
+              "value": "1"
+            },
+            {
+              "field": "version",
+              "masked": false,
+              "truncated": false,
+              "value": "1"
+            }
+          ],
+          "kind": "created"
+        },
+        {
+          "entity": "SchoolType",
+          "fields": [
+            {
+              "field": "platform",
+              "masked": false,
+              "truncated": false,
+              "value": "1"
+            },
+            {
+              "field": "id",
+              "masked": false,
+              "truncated": false,
+              "value": "1002"
+            },
+            {
+              "field": "name",
+              "masked": false,
+              "truncated": false,
+              "value": "Secondary"
+            },
+            {
+              "field": "code",
+              "masked": false,
+              "truncated": false,
+              "value": "SECONDARY"
+            },
+            {
+              "field": "display_order",
+              "masked": false,
+              "truncated": false,
+              "value": "2"
+            },
+            {
+              "field": "version",
+              "masked": false,
+              "truncated": false,
+              "value": "1"
+            }
+          ],
+          "kind": "created"
+        },
+        {
+          "entity": "School",
+          "fields": [
+            {
+              "field": "id",
+              "masked": false,
+              "truncated": false,
+              "value": "1"
+            },
+            {
+              "field": "platform",
+              "masked": false,
+              "truncated": false,
+              "value": "1"
+            },
+            {
+              "field": "school_type",
+              "masked": false,
+              "truncated": false,
+              "value": "1001"
+            },
+            {
+              "field": "name",
+              "masked": false,
+              "truncated": false,
+              "value": "Riverside Primary School"
+            },
+            {
+              "field": "address",
+              "masked": true,
+              "truncated": false,
+              "value": "TE*************************************9C"
+            },
+            {
+              "field": "established_date",
+              "masked": false,
+              "truncated": false,
+              "value": "1995-09-01"
+            },
+            {
+              "field": "student_capacity",
+              "masked": false,
+              "truncated": false,
+              "value": "800"
+            },
+            {
+              "field": "active",
+              "masked": false,
+              "truncated": false,
+              "value": "True"
+            },
+            {
+              "field": "create_time",
+              "masked": false,
+              "truncated": false,
+              "value": "Timestamp(millis=1796885886735)"
+            },
+            {
+              "field": "update_time",
+              "masked": false,
+              "truncated": false,
+              "value": "Timestamp(millis=1796885886735)"
+            },
+            {
+              "field": "version",
+              "masked": false,
+              "truncated": false,
+              "value": "1"
+            }
+          ],
+          "kind": "created"
+        }
+      ],
+      "cleanup": {
+        "provider_closed": 1,
+        "telemetry_shutdown": 1
+      },
+      "outcome": "committed",
+      "phase": "create",
+      "sql": [
+        {
+          "affected_rows": null,
+          "elapsed_micros": 863,
+          "operation": 1,
+          "parameter_count": 2,
+          "parameterized_sql": "SELECT id, version FROM platform_data WHERE ((version >= ?) AND (id = ?)) LIMIT 1",
+          "result_count": 1,
+          "result_summary": "1 rows returned",
+          "trace_chain": [
+            {
+              "comment": "Associate the new school with this application",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "purpose",
+              "name": "Platform"
+            },
+            {
+              "comment": "Load the seeded school platform",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "comment",
+              "name": "Platform"
+            }
+          ],
+          "trace_path": [
+            {
+              "comment": "query",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "operation",
+              "name": "Platform"
+            },
+            {
+              "comment": "",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "request",
+              "name": "Platform"
+            },
+            {
+              "comment": "",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "provider",
+              "name": "sqlite"
+            },
+            {
+              "comment": "",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "sql",
+              "name": "select"
+            }
+          ]
+        },
+        {
+          "affected_rows": 1,
+          "elapsed_micros": 413,
+          "operation": 2,
+          "parameter_count": 11,
+          "parameterized_sql": "INSERT INTO school_data (id, platform, school_type, name, address, established_date, student_capacity, active, create_time, update_time, version) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+          "result_count": null,
+          "result_summary": "1 rows affected",
+          "trace_chain": [],
+          "trace_path": [
+            {
+              "comment": "mutation",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "operation",
+              "name": "School"
+            },
+            {
+              "comment": "",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "entity",
+              "name": "School"
+            },
+            {
+              "comment": "",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "provider",
+              "name": "sqlite"
+            },
+            {
+              "comment": "",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "sql",
+              "name": "insert"
+            }
+          ]
+        },
+        {
+          "affected_rows": null,
+          "elapsed_micros": 523,
+          "operation": 1,
+          "parameter_count": 1,
+          "parameterized_sql": "SELECT id, platform, school_type, name, address, established_date, student_capacity, active, create_time, update_time, version FROM school_data WHERE id = ?",
+          "result_count": 1,
+          "result_summary": "1 rows returned",
+          "trace_chain": [],
+          "trace_path": [
+            {
+              "comment": "query",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "operation",
+              "name": "School"
+            },
+            {
+              "comment": "",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "request",
+              "name": "School"
+            },
+            {
+              "comment": "",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "provider",
+              "name": "sqlite"
+            },
+            {
+              "comment": "",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "sql",
+              "name": "select"
+            }
+          ]
+        }
+      ],
+      "status": "PASS",
+      "telemetry": "NoopRuntimeTelemetry"
+    },
+    {
+      "audit_events": [],
+      "cleanup": {
+        "provider_closed": 1,
+        "telemetry_shutdown": 1
+      },
+      "outcome": "selected",
+      "phase": "graph",
+      "sql": [
+        {
+          "affected_rows": null,
+          "elapsed_micros": 1153,
+          "operation": 1,
+          "parameter_count": 2,
+          "parameterized_sql": "SELECT id, version, name FROM platform_data WHERE ((version >= ?) AND (id = ?)) LIMIT 1",
+          "result_count": 1,
+          "result_summary": "1 rows returned",
+          "trace_chain": [
+            {
+              "comment": "Explain the campus school view through native execution evidence",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "purpose",
+              "name": "Platform"
+            },
+            {
+              "comment": "Load the campus diagnostic view",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "comment",
+              "name": "Platform"
+            }
+          ],
+          "trace_path": [
+            {
+              "comment": "query",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "operation",
+              "name": "Platform"
+            },
+            {
+              "comment": "",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "request",
+              "name": "Platform"
+            },
+            {
+              "comment": "",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "provider",
+              "name": "sqlite"
+            },
+            {
+              "comment": "",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "sql",
+              "name": "select"
+            }
+          ]
+        },
+        {
+          "affected_rows": null,
+          "elapsed_micros": 1065,
+          "operation": 1,
+          "parameter_count": 2,
+          "parameterized_sql": "SELECT id, version, name, school_type, platform FROM school_data WHERE ((version >= ?) AND (platform = ?)) ORDER BY id ASC LIMIT 2",
+          "result_count": 1,
+          "result_summary": "1 rows returned",
+          "trace_chain": [
+            {
+              "comment": "Explain the campus school view through native execution evidence",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "purpose",
+              "name": "Platform"
+            },
+            {
+              "comment": "Load the campus diagnostic view",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "comment",
+              "name": "Platform"
+            },
+            {
+              "comment": "select_school_list_with(...)",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "comment",
+              "name": "Platform"
+            },
+            {
+              "comment": "Load bounded schools belonging to this campus",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "comment",
+              "name": "School"
+            }
+          ],
+          "trace_path": [
+            {
+              "comment": "query",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "operation",
+              "name": "Platform"
+            },
+            {
+              "comment": "",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "request",
+              "name": "Platform"
+            },
+            {
+              "comment": "Platform.school_list",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "relation",
+              "name": "school_list"
+            },
+            {
+              "comment": "",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "provider",
+              "name": "sqlite"
+            },
+            {
+              "comment": "",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "sql",
+              "name": "select"
+            }
+          ]
+        },
+        {
+          "affected_rows": null,
+          "elapsed_micros": 1299,
+          "operation": 1,
+          "parameter_count": 2,
+          "parameterized_sql": "SELECT id, version, name FROM school_type_data WHERE ((version >= ?) AND (id = ?)) ORDER BY id ASC LIMIT 2",
+          "result_count": 1,
+          "result_summary": "1 rows returned",
+          "trace_chain": [
+            {
+              "comment": "Explain the campus school view through native execution evidence",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "purpose",
+              "name": "Platform"
+            },
+            {
+              "comment": "Load the campus diagnostic view",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "comment",
+              "name": "Platform"
+            },
+            {
+              "comment": "select_school_list_with(...)",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "comment",
+              "name": "Platform"
+            },
+            {
+              "comment": "Load bounded schools belonging to this campus",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "comment",
+              "name": "School"
+            },
+            {
+              "comment": "select_school_type_with(...)",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "comment",
+              "name": "School"
+            },
+            {
+              "comment": "Load each selected school type",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "comment",
+              "name": "SchoolType"
+            }
+          ],
+          "trace_path": [
+            {
+              "comment": "query",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "operation",
+              "name": "Platform"
+            },
+            {
+              "comment": "",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "request",
+              "name": "Platform"
+            },
+            {
+              "comment": "Platform.school_list",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "relation",
+              "name": "school_list"
+            },
+            {
+              "comment": "School.school_type",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "relation",
+              "name": "school_type"
+            },
+            {
+              "comment": "",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "provider",
+              "name": "sqlite"
+            },
+            {
+              "comment": "",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "sql",
+              "name": "select"
+            }
+          ]
+        }
+      ],
+      "status": "PASS",
+      "telemetry": "NoopRuntimeTelemetry",
+      "view": {
+        "platform": "Campus Learning Platform",
+        "school": "Riverside Primary School",
+        "school_type": "Primary"
+      }
+    },
+    {
+      "audit_events": [],
+      "cleanup": {
+        "provider_closed": 1,
+        "telemetry_shutdown": 1
+      },
+      "masked_debug_sql": [
+        "-- TeaQL MASKED; NOT REPLAYABLE\nSELECT id, version, name FROM school_data WHERE ((version >= 1) AND (address = 'TE*************************************9C' /* masked */)) ORDER BY id ASC LIMIT 2"
+      ],
+      "outcome": "found",
+      "phase": "private",
+      "rows": 1,
+      "sql": [
+        {
+          "affected_rows": null,
+          "elapsed_micros": 1238,
+          "operation": 1,
+          "parameter_count": 2,
+          "parameterized_sql": "SELECT id, version, name FROM school_data WHERE ((version >= ?) AND (address = ?)) ORDER BY id ASC LIMIT 2",
+          "result_count": 1,
+          "result_summary": "1 rows returned",
+          "trace_chain": [
+            {
+              "comment": "Verify declared private bindings stay outside public diagnostics",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "purpose",
+              "name": "School"
+            },
+            {
+              "comment": "Look up the diagnostic school with a private address binding",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "comment",
+              "name": "School"
+            }
+          ],
+          "trace_path": [
+            {
+              "comment": "query",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "operation",
+              "name": "School"
+            },
+            {
+              "comment": "",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "request",
+              "name": "School"
+            },
+            {
+              "comment": "",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "provider",
+              "name": "sqlite"
+            },
+            {
+              "comment": "",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "sql",
+              "name": "select"
+            }
+          ]
+        }
+      ],
+      "status": "PASS",
+      "telemetry": "NoopRuntimeTelemetry"
+    },
+    {
+      "audit_events": [],
+      "cleanup": {
+        "provider_closed": 1,
+        "telemetry_shutdown": 1
+      },
+      "outcome": "empty",
+      "phase": "empty",
+      "rows": 0,
+      "sql": [
+        {
+          "affected_rows": null,
+          "elapsed_micros": 1179,
+          "operation": 1,
+          "parameter_count": 2,
+          "parameterized_sql": "SELECT id, version, name FROM school_data WHERE ((version >= ?) AND (address = ?)) ORDER BY id ASC LIMIT 2",
+          "result_count": 0,
+          "result_summary": "0 rows returned",
+          "trace_chain": [
+            {
+              "comment": "Verify declared private bindings stay outside public diagnostics",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "purpose",
+              "name": "School"
+            },
+            {
+              "comment": "Look up the diagnostic school with a private address binding",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "comment",
+              "name": "School"
+            }
+          ],
+          "trace_path": [
+            {
+              "comment": "query",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "operation",
+              "name": "School"
+            },
+            {
+              "comment": "",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "request",
+              "name": "School"
+            },
+            {
+              "comment": "",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "provider",
+              "name": "sqlite"
+            },
+            {
+              "comment": "",
+              "entity_id": null,
+              "entity_type": "",
+              "kind": "sql",
+              "name": "select"
+            }
+          ]
+        }
+      ],
+      "status": "PASS",
+      "telemetry": "NoopRuntimeTelemetry"
+    }
+  ],
+  "negative_oracles": [
+    {
+      "control": "address",
+      "original_exit_code": 1,
+      "status": "REJECTED",
+      "diagnostic": "Readiness business field: address",
+      "database_sha256": "dc3dd614eac3c3df3d0485ba0e83cf8876570ee0f4cd0f247e5b76e283cac8f9"
+    },
+    {
+      "control": "constant",
+      "original_exit_code": 1,
+      "status": "REJECTED",
+      "diagnostic": "Readiness constant values",
+      "database_sha256": "8daed1439267b48a7505e096d65ea87e0dbb8ac07a4ef391f8c10de8df7a61bf"
+    }
+  ],
+  "database_sha256": "bca9174cc6b81695a6147d880cc4a6ee245e88b76f9ce1afa396e2dea10faae1",
+  "evidence_scope": "Exact existing native verifier observations copied from the same successful literal reader execution; no new runtime feature qualification.",
+  "independent_after": {
+    "create": {
+      "schema": {
+        "version": 5,
+        "objects": [
+          [
+            "index",
+            "sqlite_autoindex_teaql_business_id_space_1",
+            "teaql_business_id_space",
+            null
+          ],
+          [
+            "index",
+            "sqlite_autoindex_teaql_id_space_1",
+            "teaql_id_space",
+            null
+          ],
+          [
+            "table",
+            "platform_data",
+            "platform_data",
+            "CREATE TABLE platform_data (id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, base_url VARCHAR(255) NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "school_data",
+            "school_data",
+            "CREATE TABLE school_data (id INTEGER PRIMARY KEY NOT NULL, platform INTEGER NOT NULL, school_type INTEGER NOT NULL, name VARCHAR(255) NOT NULL, address VARCHAR(255) NOT NULL, established_date TEXT NOT NULL, student_capacity INTEGER NOT NULL, active INTEGER NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "school_type_data",
+            "school_type_data",
+            "CREATE TABLE school_type_data (platform INTEGER NOT NULL, id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, code VARCHAR(255) NOT NULL, display_order TEAQL_DECIMAL_TEXT COLLATE TEAQL_DECIMAL CHECK (display_order IS NULL OR (typeof(display_order) = 'text' AND teaql_decimal_valid(display_order))) NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "teaql_business_id_space",
+            "teaql_business_id_space",
+            "CREATE TABLE teaql_business_id_space (scope_key VARCHAR(512) NOT NULL PRIMARY KEY, current_value BIGINT NOT NULL, version BIGINT NOT NULL, updated_at BIGINT NOT NULL)"
+          ],
+          [
+            "table",
+            "teaql_id_space",
+            "teaql_id_space",
+            "CREATE TABLE teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)"
+          ]
+        ]
+      },
+      "domain": {
+        "platform_data": {
+          "columns": [
+            "id",
+            "name",
+            "base_url",
+            "create_time",
+            "update_time",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              "Campus Learning Platform",
+              "https://campus.example.com",
+              1796885886650,
+              1796885886650,
+              1
+            ]
+          ]
+        },
+        "school_type_data": {
+          "columns": [
+            "platform",
+            "id",
+            "name",
+            "code",
+            "display_order",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              1001,
+              "Primary",
+              "PRIMARY",
+              "1",
+              1
+            ],
+            [
+              1,
+              1002,
+              "Secondary",
+              "SECONDARY",
+              "2",
+              1
+            ]
+          ]
+        },
+        "school_data": {
+          "columns": [
+            "id",
+            "platform",
+            "school_type",
+            "name",
+            "address",
+            "established_date",
+            "student_capacity",
+            "active",
+            "create_time",
+            "update_time",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              1,
+              1001,
+              "Riverside Primary School",
+              "TEAQL-CASE002-PRIVATE-ADDRESS-CANARY-7A9C",
+              "1995-09-01",
+              800,
+              1,
+              1796885886735,
+              1796885886735,
+              1
+            ]
+          ]
+        }
+      },
+      "allocator": {
+        "teaql_id_space": [
+          [
+            "Platform",
+            1
+          ],
+          [
+            "School",
+            1
+          ],
+          [
+            "SchoolType",
+            1002
+          ]
+        ],
+        "teaql_business_id_space": []
+      }
+    },
+    "graph": {
+      "schema": {
+        "version": 5,
+        "objects": [
+          [
+            "index",
+            "sqlite_autoindex_teaql_business_id_space_1",
+            "teaql_business_id_space",
+            null
+          ],
+          [
+            "index",
+            "sqlite_autoindex_teaql_id_space_1",
+            "teaql_id_space",
+            null
+          ],
+          [
+            "table",
+            "platform_data",
+            "platform_data",
+            "CREATE TABLE platform_data (id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, base_url VARCHAR(255) NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "school_data",
+            "school_data",
+            "CREATE TABLE school_data (id INTEGER PRIMARY KEY NOT NULL, platform INTEGER NOT NULL, school_type INTEGER NOT NULL, name VARCHAR(255) NOT NULL, address VARCHAR(255) NOT NULL, established_date TEXT NOT NULL, student_capacity INTEGER NOT NULL, active INTEGER NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "school_type_data",
+            "school_type_data",
+            "CREATE TABLE school_type_data (platform INTEGER NOT NULL, id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, code VARCHAR(255) NOT NULL, display_order TEAQL_DECIMAL_TEXT COLLATE TEAQL_DECIMAL CHECK (display_order IS NULL OR (typeof(display_order) = 'text' AND teaql_decimal_valid(display_order))) NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "teaql_business_id_space",
+            "teaql_business_id_space",
+            "CREATE TABLE teaql_business_id_space (scope_key VARCHAR(512) NOT NULL PRIMARY KEY, current_value BIGINT NOT NULL, version BIGINT NOT NULL, updated_at BIGINT NOT NULL)"
+          ],
+          [
+            "table",
+            "teaql_id_space",
+            "teaql_id_space",
+            "CREATE TABLE teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)"
+          ]
+        ]
+      },
+      "domain": {
+        "platform_data": {
+          "columns": [
+            "id",
+            "name",
+            "base_url",
+            "create_time",
+            "update_time",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              "Campus Learning Platform",
+              "https://campus.example.com",
+              1796885886650,
+              1796885886650,
+              1
+            ]
+          ]
+        },
+        "school_type_data": {
+          "columns": [
+            "platform",
+            "id",
+            "name",
+            "code",
+            "display_order",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              1001,
+              "Primary",
+              "PRIMARY",
+              "1",
+              1
+            ],
+            [
+              1,
+              1002,
+              "Secondary",
+              "SECONDARY",
+              "2",
+              1
+            ]
+          ]
+        },
+        "school_data": {
+          "columns": [
+            "id",
+            "platform",
+            "school_type",
+            "name",
+            "address",
+            "established_date",
+            "student_capacity",
+            "active",
+            "create_time",
+            "update_time",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              1,
+              1001,
+              "Riverside Primary School",
+              "TEAQL-CASE002-PRIVATE-ADDRESS-CANARY-7A9C",
+              "1995-09-01",
+              800,
+              1,
+              1796885886735,
+              1796885886735,
+              1
+            ]
+          ]
+        }
+      },
+      "allocator": {
+        "teaql_id_space": [
+          [
+            "Platform",
+            1
+          ],
+          [
+            "School",
+            1
+          ],
+          [
+            "SchoolType",
+            1002
+          ]
+        ],
+        "teaql_business_id_space": []
+      }
+    },
+    "private": {
+      "schema": {
+        "version": 5,
+        "objects": [
+          [
+            "index",
+            "sqlite_autoindex_teaql_business_id_space_1",
+            "teaql_business_id_space",
+            null
+          ],
+          [
+            "index",
+            "sqlite_autoindex_teaql_id_space_1",
+            "teaql_id_space",
+            null
+          ],
+          [
+            "table",
+            "platform_data",
+            "platform_data",
+            "CREATE TABLE platform_data (id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, base_url VARCHAR(255) NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "school_data",
+            "school_data",
+            "CREATE TABLE school_data (id INTEGER PRIMARY KEY NOT NULL, platform INTEGER NOT NULL, school_type INTEGER NOT NULL, name VARCHAR(255) NOT NULL, address VARCHAR(255) NOT NULL, established_date TEXT NOT NULL, student_capacity INTEGER NOT NULL, active INTEGER NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "school_type_data",
+            "school_type_data",
+            "CREATE TABLE school_type_data (platform INTEGER NOT NULL, id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, code VARCHAR(255) NOT NULL, display_order TEAQL_DECIMAL_TEXT COLLATE TEAQL_DECIMAL CHECK (display_order IS NULL OR (typeof(display_order) = 'text' AND teaql_decimal_valid(display_order))) NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "teaql_business_id_space",
+            "teaql_business_id_space",
+            "CREATE TABLE teaql_business_id_space (scope_key VARCHAR(512) NOT NULL PRIMARY KEY, current_value BIGINT NOT NULL, version BIGINT NOT NULL, updated_at BIGINT NOT NULL)"
+          ],
+          [
+            "table",
+            "teaql_id_space",
+            "teaql_id_space",
+            "CREATE TABLE teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)"
+          ]
+        ]
+      },
+      "domain": {
+        "platform_data": {
+          "columns": [
+            "id",
+            "name",
+            "base_url",
+            "create_time",
+            "update_time",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              "Campus Learning Platform",
+              "https://campus.example.com",
+              1796885886650,
+              1796885886650,
+              1
+            ]
+          ]
+        },
+        "school_type_data": {
+          "columns": [
+            "platform",
+            "id",
+            "name",
+            "code",
+            "display_order",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              1001,
+              "Primary",
+              "PRIMARY",
+              "1",
+              1
+            ],
+            [
+              1,
+              1002,
+              "Secondary",
+              "SECONDARY",
+              "2",
+              1
+            ]
+          ]
+        },
+        "school_data": {
+          "columns": [
+            "id",
+            "platform",
+            "school_type",
+            "name",
+            "address",
+            "established_date",
+            "student_capacity",
+            "active",
+            "create_time",
+            "update_time",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              1,
+              1001,
+              "Riverside Primary School",
+              "TEAQL-CASE002-PRIVATE-ADDRESS-CANARY-7A9C",
+              "1995-09-01",
+              800,
+              1,
+              1796885886735,
+              1796885886735,
+              1
+            ]
+          ]
+        }
+      },
+      "allocator": {
+        "teaql_id_space": [
+          [
+            "Platform",
+            1
+          ],
+          [
+            "School",
+            1
+          ],
+          [
+            "SchoolType",
+            1002
+          ]
+        ],
+        "teaql_business_id_space": []
+      }
+    },
+    "empty": {
+      "schema": {
+        "version": 5,
+        "objects": [
+          [
+            "index",
+            "sqlite_autoindex_teaql_business_id_space_1",
+            "teaql_business_id_space",
+            null
+          ],
+          [
+            "index",
+            "sqlite_autoindex_teaql_id_space_1",
+            "teaql_id_space",
+            null
+          ],
+          [
+            "table",
+            "platform_data",
+            "platform_data",
+            "CREATE TABLE platform_data (id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, base_url VARCHAR(255) NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "school_data",
+            "school_data",
+            "CREATE TABLE school_data (id INTEGER PRIMARY KEY NOT NULL, platform INTEGER NOT NULL, school_type INTEGER NOT NULL, name VARCHAR(255) NOT NULL, address VARCHAR(255) NOT NULL, established_date TEXT NOT NULL, student_capacity INTEGER NOT NULL, active INTEGER NOT NULL, create_time INTEGER NOT NULL, update_time INTEGER NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "school_type_data",
+            "school_type_data",
+            "CREATE TABLE school_type_data (platform INTEGER NOT NULL, id INTEGER PRIMARY KEY NOT NULL, name VARCHAR(255) NOT NULL, code VARCHAR(255) NOT NULL, display_order TEAQL_DECIMAL_TEXT COLLATE TEAQL_DECIMAL CHECK (display_order IS NULL OR (typeof(display_order) = 'text' AND teaql_decimal_valid(display_order))) NOT NULL, version INTEGER NOT NULL)"
+          ],
+          [
+            "table",
+            "teaql_business_id_space",
+            "teaql_business_id_space",
+            "CREATE TABLE teaql_business_id_space (scope_key VARCHAR(512) NOT NULL PRIMARY KEY, current_value BIGINT NOT NULL, version BIGINT NOT NULL, updated_at BIGINT NOT NULL)"
+          ],
+          [
+            "table",
+            "teaql_id_space",
+            "teaql_id_space",
+            "CREATE TABLE teaql_id_space (type_name VARCHAR(255) NOT NULL PRIMARY KEY, current_level BIGINT NOT NULL)"
+          ]
+        ]
+      },
+      "domain": {
+        "platform_data": {
+          "columns": [
+            "id",
+            "name",
+            "base_url",
+            "create_time",
+            "update_time",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              "Campus Learning Platform",
+              "https://campus.example.com",
+              1796885886650,
+              1796885886650,
+              1
+            ]
+          ]
+        },
+        "school_type_data": {
+          "columns": [
+            "platform",
+            "id",
+            "name",
+            "code",
+            "display_order",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              1001,
+              "Primary",
+              "PRIMARY",
+              "1",
+              1
+            ],
+            [
+              1,
+              1002,
+              "Secondary",
+              "SECONDARY",
+              "2",
+              1
+            ]
+          ]
+        },
+        "school_data": {
+          "columns": [
+            "id",
+            "platform",
+            "school_type",
+            "name",
+            "address",
+            "established_date",
+            "student_capacity",
+            "active",
+            "create_time",
+            "update_time",
+            "version"
+          ],
+          "rows": [
+            [
+              1,
+              1,
+              1001,
+              "Riverside Primary School",
+              "TEAQL-CASE002-PRIVATE-ADDRESS-CANARY-7A9C",
+              "1995-09-01",
+              800,
+              1,
+              1796885886735,
+              1796885886735,
+              1
+            ]
+          ]
+        }
+      },
+      "allocator": {
+        "teaql_id_space": [
+          [
+            "Platform",
+            1
+          ],
+          [
+            "School",
+            1
+          ],
+          [
+            "SchoolType",
+            1002
+          ]
+        ],
+        "teaql_business_id_space": []
+      }
+    }
+  },
+  "audit_projection_control": {
+    "status": "PASS",
+    "whole_event": "REJECTED",
+    "diagnostic": "No arbitrary-object string conversion in public evidence: teaql.core.value.Value",
+    "bounded_fields": "PASS",
+    "scope": "Synthetic protocol object, not a new business save"
+  },
+  "native_lookup_returns_address": false,
+  "masking_is_database_encryption": false
+}
