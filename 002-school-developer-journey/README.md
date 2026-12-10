@@ -25,6 +25,12 @@ filtered totals and live offset-page changes.
 [Own the awaited Python task](async-ownership.md) through normal work and an
 explicit application-error cleanup path.
 
+For the native JVM path, [build and run the complete Java School task](java-school.md).
+Its published Java 6.4.0/SQLite profile has its own model discovery, 27 unchanged
+generated files, native processes, independent SQL controls and literal-reader
+receipt. Explicit Platform predicates in this local example do not establish
+authentication, role-based row authorization or a TFP endpoint.
+
 ## Design
 
 [model.xml](model.xml) defines Platform, School Type constants and School.

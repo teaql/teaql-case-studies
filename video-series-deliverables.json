@@ -34,7 +34,8 @@
         "tool-boundary.md",
         "provider-switch.md",
         "cache-lock.md",
-        "cpp-attachments.md"
+        "cpp-attachments.md",
+        "java-school.md"
       ],
       "tutorial_status": "verified-first-task",
       "verified_scope": "TeaQL Python 0.7.0 / Python 3.10.12 / Linux x86_64 / file SQLite; first School create/read task; 7 tests",
@@ -769,9 +770,11 @@
     {
       "episode_id": "TF-081",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/java-school.md",
+      "tutorial_status": "verified-public-package",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-10.java-school.json",
+      "qualification": "Published Java6.4.0 / Linux x86_64 / JDK25.0.2 / Maven3.9.11 / SQLite JDBC3.53.2.1. Complete School model,27 unchanged SDK files,nine exact TeaQL JARs,four native JVMs,ten independent positive SQL processes,nine damaged copies and18 expected rejections. Explicit Platform filters only; no authentication/role authorization,TFP endpoint,other provider/runtime or durable-delivery qualification."
     },
     {
       "episode_id": "TF-082",
