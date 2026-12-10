@@ -1,9 +1,11 @@
 # 004 — Order change delivery
 
-**Status: implementation in progress, not a completed case.** The complete
-Order model, synthetic fixtures and initial Java producer are present. Public
-Java6.4.0 artifacts and the unchanged generated workspace compile have been
-checked; durable capture/delivery/recovery business verification is pending.
+**Status: source-only end-to-end development passed; case packaging in progress.**
+The complete Order model, synthetic fixtures, actual Java publishers and
+authenticated receiver are present. The published Java 6.4.0 capture failure is
+retained. A separate committed source candidate passes the local delivery,
+rollback, process-crash/retry and snapshot/tail scenario; it is not a published
+package compatibility pass. See the [source-only development receipt](development-java-delivery.json).
 The first public native save failed; the [development findings](development-java-capture.md)
 and [original failure record](development-java-capture.json) explain the release
 and source-candidate boundaries without presenting a working tutorial.
@@ -27,7 +29,8 @@ discussion without promising a runnable implementation.
 
 ## Run
 
-**No qualified working tutorial yet.** The initial producer is under verification.
+**Portable preparation and a literal fresh-reader tutorial are still pending.**
+The case is not complete and has not acquired final video-script qualification.
 Review the public Java 6.4.0 and Rust 8.3.1 SQLite source
 identified by the video planning inputs, then select and run the exact released
 consumer profile. Keep the complete model, editable producer/consumer code,
@@ -36,8 +39,16 @@ not automatically a passing published-package consumer.
 
 ## Verification results
 
-**No qualified business receipt.** Development failures are retained separately.
-Required evidence includes committed capture,
+The [development receipt](development-java-delivery.json) identifies actual source
+commits, 20 parent commands, separate receiver JVMs, original expected failure
+codes and 2000 passing framework tests. Independent ordinary/optimized Python
+SQL checks pass; 19 corruption scenarios retain 25 damaged databases and produce
+38 expected rejections, including coherent corruption of all three databases
+and payload tampering after repairing the outer digest. These are source-only
+results. Earlier development failures are retained separately.
+
+Final tutorial acceptance still requires reproducible preparation and reader
+replay. Required evidence includes committed capture,
 restart/retry, duplicate delivery, receiver state and recovery from a snapshot
 boundary. Exercise a failed delivery and document its relation to the committed
 business result. Report ordering/deduplication within the demonstrated scope;
@@ -45,7 +56,9 @@ do not claim universal exactly-once processing.
 
 ## Scope and limitations
 
-No provider, transport, cloud service or runtime parity is established here.
+The verified development profile is Linux Java/SQLite with signed local spool
+IPC between separate JVMs. No published-release pass, other provider/runtime,
+HTTP/TFP endpoint, broker or cloud transport is established here.
 Protected field reveal, governed export, incremental aggregation and Workbench
 review videos remain design discussions; they are not executable deliverables
 of this planned case. The engineering name stays `teaql-harness-workbench`.
