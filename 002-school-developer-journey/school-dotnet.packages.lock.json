@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net8.0": {
+      "TeaQL.Core": {
+        "type": "Direct",
+        "requested": "[0.7.0, 0.7.0]",
+        "resolved": "0.7.0",
+        "contentHash": "qzQdoNM4AogiZSOCgnD96tU5NZbmQ+S8YcoJUtppl3pY2SrQ44wkl+AxrCSCACBmx6z6TsbbZ+Tgcx8nlY3Kfg=="
+      },
+      "TeaQL.DataService": {
+        "type": "Direct",
+        "requested": "[0.7.0, 0.7.0]",
+        "resolved": "0.7.0",
+        "contentHash": "/zHgf/5J5KRr8nVqREXR+2+q6wWCU5VPNkFdm7r6/pSbQrp3HIyIJU/x5wI5oAJYmQbPOPZtFWKOa2/x1V+ToA==",
+        "dependencies": {
+          "TeaQL.Core": "0.7.0"
+        }
+      },
+      "TeaQL.Provider.Sqlite": {
+        "type": "Direct",
+        "requested": "[0.7.0, 0.7.0]",
+        "resolved": "0.7.0",
+        "contentHash": "PxVfRNs9gm6h6EC/7Cc9y3bt+5HfUFeO2ZZWZtKRra7gKUrylJ06yvXUF8hA2+qBpyRv5KuJ+U0SmTJnLP+aDw==",
+        "dependencies": {
+          "Microsoft.Data.Sqlite": "10.0.10",
+          "TeaQL.Core": "0.7.0",
+          "TeaQL.DataService": "0.7.0",
+          "TeaQL.Runtime": "0.7.0",
+          "TeaQL.Sql": "0.7.0"
+        }
+      },
+      "TeaQL.Runtime": {
+        "type": "Direct",
+        "requested": "[0.7.0, 0.7.0]",
+        "resolved": "0.7.0",
+        "contentHash": "0rmTR1zoC0b5vcqmMKghynDQ06hG2Kitst+LDkyVjNkjxmd6zMgfcw0Ws1KFYNfFuui3wq5TrG2b1F5MfCQU2Q==",
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.10",
+          "Microsoft.Extensions.Logging.Abstractions": "10.0.10",
+          "TeaQL.Core": "0.7.0",
+          "TeaQL.DataService": "0.7.0"
+        }
+      },
+      "TeaQL.Sql": {
+        "type": "Direct",
+        "requested": "[0.7.0, 0.7.0]",
+        "resolved": "0.7.0",
+        "contentHash": "4jFWMVdL8rmC7wXKZPWTjMg/6NNLF7hgdaoBLGEV6YddEdaRWrP+AHseaQqp/hlPEhl0hK3lEQ4CGa+LuXDF5Q==",
+        "dependencies": {
+          "TeaQL.Core": "0.7.0",
+          "TeaQL.DataService": "0.7.0"
+        }
+      },
+      "Microsoft.Data.Sqlite": {
+        "type": "Transitive",
+        "resolved": "10.0.10",
+        "contentHash": "58JwZ39lCvRXHfV5O6RQfbHEDu8ZsXI7weRoVRR4jrGRxxkS+qyeuGrN2xD+9VYEICApYr0iTSL6PuU+DdsvPg==",
+        "dependencies": {
+          "Microsoft.Data.Sqlite.Core": "10.0.10",
+          "SQLitePCLRaw.bundle_e_sqlite3": "2.1.11",
+          "SQLitePCLRaw.core": "2.1.11"
+        }
+      },
+      "Microsoft.Data.Sqlite.Core": {
+        "type": "Transitive",
+        "resolved": "10.0.10",
+        "contentHash": "TPCs0ldm7AWqcKmp6f/Xr+14sat7hx4rHfRlS4RgCURBH2thEWbAKEyX7cCWr63zVJVOJIJZTg2cBiUXa8ys6g==",
+        "dependencies": {
+          "SQLitePCLRaw.core": "2.1.11"
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection.Abstractions": {
+        "type": "Transitive",
+        "resolved": "10.0.10",
+        "contentHash": "z/2xXlFw2aLGjHyEm6E0tQ+In6VfzQzTrtArbQ2c0TQE16ZbyDCMGPvaUT9I0s8rgy9sRWlU2P9waW37qV04qA=="
+      },
+      "Microsoft.Extensions.Logging.Abstractions": {
+        "type": "Transitive",
+        "resolved": "10.0.10",
+        "contentHash": "zkFxGYUvdxAvIKTyXHrmW+Sux53D4SezD9dMyZ6hrwwzPQJNuwCRy1f5W7AvYTqacEGhWF2XderRQG1OvbV8og==",
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.10",
+          "System.Diagnostics.DiagnosticSource": "10.0.10"
+        }
+      },
+      "SQLitePCLRaw.bundle_e_sqlite3": {
+        "type": "Transitive",
+        "resolved": "2.1.11",
+        "contentHash": "DC4nA7yWnf4UZdgJDF+9Mus4/cb0Y3Sfgi3gDnAoKNAIBwzkskNAbNbyu+u4atT0ruVlZNJfwZmwiEwE5oz9LQ==",
+        "dependencies": {
+          "SQLitePCLRaw.lib.e_sqlite3": "2.1.11",
+          "SQLitePCLRaw.provider.e_sqlite3": "2.1.11"
+        }
+      },
+      "SQLitePCLRaw.core": {
+        "type": "Transitive",
+        "resolved": "2.1.11",
+        "contentHash": "PK0GLFkfhZzLQeR3PJf71FmhtHox+U3vcY6ZtswoMjrefkB9k6ErNJEnwXqc5KgXDSjige2XXrezqS39gkpQKA==",
+        "dependencies": {
+          "System.Memory": "4.5.3"
+        }
+      },
+      "SQLitePCLRaw.lib.e_sqlite3": {
+        "type": "Transitive",
+        "resolved": "2.1.11",
+        "contentHash": "Ev2ytaXiOlWZ4b3R67GZBsemTINslLD1DCJr2xiacpn4tbapu0Q4dHEzSvZSMnVWeE5nlObU3VZN2p81q3XOYQ=="
+      },
+      "SQLitePCLRaw.provider.e_sqlite3": {
+        "type": "Transitive",
+        "resolved": "2.1.11",
+        "contentHash": "Y/0ZkR+r0Cg3DQFuCl1RBnv/tmxpIZRU3HUvelPw6MVaKHwYYR8YNvgs0vuNuXCMvlyJ+Fh88U1D4tah1tt6qw==",
+        "dependencies": {
+          "SQLitePCLRaw.core": "2.1.11"
+        }
+      },
+      "System.Diagnostics.DiagnosticSource": {
+        "type": "Transitive",
+        "resolved": "10.0.10",
+        "contentHash": "cjtKi6ERMYWp6b9UTVPcwDT29PjKDtlM3W9OwnWL5abRsI8ku42Q2wqZoLIIXJnT/XF2s2CjuK8Nl4a3mmTxQQ=="
+      },
+      "System.Memory": {
+        "type": "Transitive",
+        "resolved": "4.5.3",
+        "contentHash": "3oDzvc/zzetpTKWMShs1AADwZjQ/36HnsufHRPcOjyRAAMLDlu2iD33MBI2opxnezcVUtXyqDXXjoFMOU9c7SA=="
+      }
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "status": "PASS_GENERATION_SOURCE_BINDING",
+  "profile": "dotnet-school",
+  "primary_receipt_sha256": "ffaf0c058c0d660e32d7bfa08e314fa4fae5aa170a2c2e782d2bb10659660ca8",
+  "native_receipt_sha256": "6f8416e15ee5c2fd1decd9441f261b2c8f4d07c77e25b18d06241923b92688af",
+  "discovery_receipt_sha256": "363f05bc359543455a77179f2ef9411c68a45a56a5d3e59978ff49497e443908",
+  "generator_origin": "public-service",
+  "generator_server": "20261203.115143",
+  "generator_source_commit": "f8e3f23020e054a72c116a4d485223589afe69eb",
+  "captured_component_versions": "using https://api.teaql.io/latest/version\n\n# TeaQL Component Versions\n\n| Component | Version |\n| --- | --- |\n| **Generator Server** | `20261203.115143` |\n| **teaql-java** | `6.4.0` |\n| **teaql-rs** | `8.3.0` |\n| **teaql-golang** | `v0.7.0` |\n| **teaql-python** | `0.7.0` |\n| **teaql-dotnet** | `0.7.0` |\n| **teaql-ts** | `0.7.0` |\n\n| **teaql-swift** | `0.7.0` |\n\n### Recent Server Commits\n\n```text\nf8e3f230 [2026-12-03 11:51:33] Merge pull request #357 from teaql/codex/cpp-assist-example-style\ne28347a0 [2026-12-03 11:48:31] Align C++ Assist examples with application workflows\ncfc4b187 [2026-12-03 07:15:31] Merge pull request #356 from teaql/codex/align-assist-preview-actions\n2d1f6def [2026-12-03 07:12:51] Align Assist preview rows by action\n3f9f6550 [2026-12-03 07:07:38] Merge pull request #355 from teaql/codex/cpp-assist-before-validation\n```\n\n",
+  "service_advertised_dotnet_runtime": "0.7.0",
+  "actual_consumer_public_runtime": "0.7.0",
+  "public_generation_targets": [
+    "dotnet-lib-core",
+    "dotnet-app-console"
+  ],
+  "client": "teaql 2.0.14",
+  "dotnet_sdk": "8.0.428",
+  "dotnet_runtime": "8.0.34",
+  "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+  "model_source_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+  "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "fresh_model_operations": 24,
+  "current_host_matches_all_model_operations": true,
+  "source_lock_sha256": "b547e49455420e92aa87d1db0f6815c3ecd5a6a41811a0fcdb0713d2b1444695",
+  "generated_archive_sha256": "63646ed30386b2a97ab7daa949243c2a5d139d156561ced859d26d3bbe5a7f73",
+  "generated_library_sha256": {
+    "dotnet-app-console/GeneratedSearchModels.cs": "b32a38067a5daf9c690e763d94492d9698269e0b77e60c5a73fbd71fe305138b",
+    "dotnet-app-console/teaql-i18n.json": "785b10a761a7e3d13b88878bc8702546b19f9bc637d28e76fa780fc79f97ca3d",
+    "dotnet-app-console/E.cs": "ca9d47f700f7e8c60b946b172227e27dab25d6790674c89f5c2481b1c9210788",
+    "dotnet-app-console/Q.cs": "23544e2f4b5ef34415fb0c29d94c51d4877c6476ab8cdbed5c130952ca8ceb97",
+    "dotnet-app-console/school-management-service-console.csproj": "92304c418f415278266a4c7fe4742d5c3c03cb7e30a854096cf3279dcaf8ecb9",
+    "dotnet-app-console/domain.zip": "859d53d2eb7dbe3cb05b4f860b967846df9a8adbc0ac87369e4f8f6a8a962219",
+    "dotnet-app-console/GeneratedRuntimeModule.cs": "5331337c0dcd075e4db592f5cbae009fbf194ef5bf2701ac37ff3219c84fd674",
+    "dotnet-app-console/Requests/SchoolTypeRequest.cs": "809bfb54e9d49be334150cfbfd89842fbd5f316f64bb2086919648b764fee598",
+    "dotnet-app-console/Requests/SchoolRequest.cs": "65fe52f792b95687fdf4bcffaf929b60a90d75a0765af8be142e6e54ac101236",
+    "dotnet-app-console/Requests/PlatformRequest.cs": "43040fc9844dd0d04dc8e0af86965b6b7a3392a939143fb0d8e755dd49e40c55",
+    "dotnet-app-console/teaql/model-provenance.json": "70d4a27da3ac72c62d12311dc512fb142448e612c17a71397d21576cf6b81752",
+    "dotnet-app-console/teaql/checker-model.json": "8e28ee16cddc21191816ed05999142fccb870bf42795f5a1f21268ebd4469e71",
+    "dotnet-app-console/Models/School.cs": "cb54e583854e81fb31b61f79252d72a21206f16cfb1ce5f128b67ba5ffe8f4dc",
+    "dotnet-app-console/Models/SchoolType.cs": "c8689d802030ca610cdc818ecc17900cb500b6ba6db4b17a41ba4d93fb181023",
+    "dotnet-app-console/Models/Platform.cs": "aa5bf8ada3ea21660630f86365e29913a24f181de9ffab6e1e532302de4e7d2d",
+    "dotnet-lib-core/GeneratedSearchModels.cs": "b32a38067a5daf9c690e763d94492d9698269e0b77e60c5a73fbd71fe305138b",
+    "dotnet-lib-core/teaql-i18n.json": "785b10a761a7e3d13b88878bc8702546b19f9bc637d28e76fa780fc79f97ca3d",
+    "dotnet-lib-core/E.cs": "ca9d47f700f7e8c60b946b172227e27dab25d6790674c89f5c2481b1c9210788",
+    "dotnet-lib-core/Q.cs": "23544e2f4b5ef34415fb0c29d94c51d4877c6476ab8cdbed5c130952ca8ceb97",
+    "dotnet-lib-core/domain.zip": "6e6b4ad7f6443f503b38fe62361d43ff364415e5fcff56506405f39b53c2219b",
+    "dotnet-lib-core/school-management-service-lib.csproj": "92304c418f415278266a4c7fe4742d5c3c03cb7e30a854096cf3279dcaf8ecb9",
+    "dotnet-lib-core/GeneratedRuntimeModule.cs": "5331337c0dcd075e4db592f5cbae009fbf194ef5bf2701ac37ff3219c84fd674",
+    "dotnet-lib-core/Requests/SchoolTypeRequest.cs": "809bfb54e9d49be334150cfbfd89842fbd5f316f64bb2086919648b764fee598",
+    "dotnet-lib-core/Requests/SchoolRequest.cs": "65fe52f792b95687fdf4bcffaf929b60a90d75a0765af8be142e6e54ac101236",
+    "dotnet-lib-core/Requests/PlatformRequest.cs": "43040fc9844dd0d04dc8e0af86965b6b7a3392a939143fb0d8e755dd49e40c55",
+    "dotnet-lib-core/teaql/model-provenance.json": "70d4a27da3ac72c62d12311dc512fb142448e612c17a71397d21576cf6b81752",
+    "dotnet-lib-core/teaql/checker-model.json": "8e28ee16cddc21191816ed05999142fccb870bf42795f5a1f21268ebd4469e71",
+    "dotnet-lib-core/Models/School.cs": "cb54e583854e81fb31b61f79252d72a21206f16cfb1ce5f128b67ba5ffe8f4dc",
+    "dotnet-lib-core/Models/SchoolType.cs": "c8689d802030ca610cdc818ecc17900cb500b6ba6db4b17a41ba4d93fb181023",
+    "dotnet-lib-core/Models/Platform.cs": "aa5bf8ada3ea21660630f86365e29913a24f181de9ffab6e1e532302de4e7d2d"
+  },
+  "generated_instructions_sha256": "ab694543a9c73783a033cc31c3cc2a5728be2eff2665b9c915d31996722fd15e",
+  "capture_stamp_operations": [
+    {
+      "operation": "evaluate",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "generate-library",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "generate-workspace",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "write-platform",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "query-platform",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "expression-platform",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "write-school",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "query-school",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "expression-school",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-platform-id",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-platform-name",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-id",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-version",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-name",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-address",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-platform",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-school_type",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-student_capacity",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-established_date",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-active",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-create_time",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "field-school-update_time",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "runtime-custom",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    },
+    {
+      "operation": "ensure-schema",
+      "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43"
+    }
+  ],
+  "scope": "Public source metadata from the same actual cold reader. Generated domain source was not read for API discovery. Application-owned unpooled connection and public runtime declarations compose this CLI only; no additional native or capability qualification."
+}

@@ -1,0 +1,13 @@
+{
+  "status": "FAIL",
+  "original_exit_code": 1,
+  "business_processes": 0,
+  "compiled": false,
+  "generated_library_unchanged": true,
+  "scratch_removed": true,
+  "diagnostic": "Exact NuGet package content hash: teaql.core",
+  "source_snapshot": "development-dotnet-school-source-001.tar.gz",
+  "source_snapshot_sha256": "e9b98f00cab41fb7d838c81447ea41bf553016fb101ef350be1bc569d9b23896",
+  "repair": "Keep raw public archive SHA256/SHA512 and NuGet catalog checks. Independently compute signed content hashes with the selected SDK NuGet.PackageArchiveReader.GetContentHash API,then compare the lock to those exact values. Raw archive digests are not packages.lock.json contentHash. No package/source/library gate removed.",
+  "authority_url": "https://github.com/NuGet/Home/issues/10787"
+}

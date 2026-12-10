@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "profile": "dotnet-school",
+  "primary_and_reader_same_execution": true,
+  "actual_exit_code": 0,
+  "primary_receipt_sha256": "ffaf0c058c0d660e32d7bfa08e314fa4fae5aa170a2c2e782d2bb10659660ca8",
+  "executed_guide_sha256": "f62d7cfbfc7a546d58558fa756b1d9c70c95ba18e26906316e634bfb2fb5c304",
+  "executed_bash_blocks": 5,
+  "executed_bash_blocks_sha256": [
+    "a1dcfb8274d003fabc2666abd0873bd679d4de1d88a0852dd5ecc3dfa119cfd8",
+    "cdcb18d9a84132e92a7e9a1881384835711a8dd7eb7d1c0e10b6a749111378bd",
+    "59db6bf7ad8f84cb3511393b195517729a9902719c2c3aba8d7601a01dfee880",
+    "916fc41da1976fca0162f6c2558173bc17bcc556ed7c9e7a2ae7314a8dc0d3dd",
+    "f42041c180cc519970128d584978970aa9c75463526dc2196889ad0e28bd879e"
+  ],
+  "launch_sha256": "e11c63d2fe880797dd4c158fdea119cb8a8dd5562882fabbc88c550a2923103c",
+  "fresh_owned_nuget_store": true,
+  "scope": "Five literal Bash blocks actually executed from a fresh owned public NuGet store and fresh Kit checkout with the exact owned public SDK8.0.428/runtime8.0.34.24 fresh caller-stamped model operations,30 unchanged SDK artifacts,exact five public0.7.0 signed archives plus independent SDK NuGet content hashes and installed library bytes,locked restore,two no-restore builds,4native/10SQL/17damaged/34rejections and one actual blank audit rejection. Pooling=false and actual SQLite handles1to0. No runtime source override,pooled server,physical FK/auth/role/TFP,other provider or cross-runtime DB qualification."
+}

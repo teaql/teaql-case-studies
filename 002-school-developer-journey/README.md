@@ -386,3 +386,25 @@ not create physical foreign keys. The module-verify,clock-parser and incomplete
 checksum-input failures retain their exact source recipes and original failures;
 all final assertions remain required. No external identity/roles,TFP,exporter,
 other provider/runtime or cross-runtime DB qualification follows.
+
+
+## Complete native .NET School and unpooled owned connection
+
+[Run the original School task in .NET](dotnet-school.md) with five public TeaQL
+0.7.0 NuGet packages, SDK 8.0.428/runtime 8.0.34 and SQLite 3.49.1 on Linux. The
+[dated receipt](verification-2026-12-10.dotnet-school.json),
+[five-block fresh-store reader](reader-dotnet-school-2026-12-10.json) and
+[generation binding](dotnet-generation-2026-12-10.json) retain 24 fresh operations,
+30 unchanged SDK artifacts, locked restore, two no-restore builds, four native
+processes and ten independent positive SQL checks. Seventeen retained damaged
+copies cause 34 actual semantic rejections, including under optimized Python.
+A blank audit reason is rejected by the actual runtime and never persists.
+
+The application owns its `SqliteConnection`, sets `Pooling=false`, awaits all
+work and disposes the connection. All four actual handle counts go from 1 to 0.
+Both raw signed NuGet archive hashes and independently computed SDK NuGet
+content hashes are checked. The original incorrect hash assumption and its
+source snapshot remain intact. The five-table projection declares no physical
+foreign keys; explicit independent checks verify references. This CLI does not
+qualify pooled servers, external identity/roles, TFP, another provider/runtime,
+telemetry export or cross-runtime database compatibility.
