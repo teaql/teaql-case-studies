@@ -1,0 +1,92 @@
+x-platform: &platform
+  DATABASE_URL: postgresql://case005:${CASE_SECRET:?}@postgres:5432/case005
+  SALT: ${CASE_SECRET}
+  ENCRYPTION_KEY: ${CASE_ENCRYPTION:?}
+  NEXTAUTH_URL: http://localhost:3000
+  NEXTAUTH_SECRET: ${CASE_SECRET}
+  TELEMETRY_ENABLED: "false"
+  CLICKHOUSE_MIGRATION_URL: clickhouse://clickhouse:9000
+  CLICKHOUSE_URL: http://clickhouse:8123
+  CLICKHOUSE_USER: case005
+  CLICKHOUSE_PASSWORD: ${CASE_SECRET}
+  CLICKHOUSE_CLUSTER_ENABLED: "false"
+  REDIS_HOST: redis
+  REDIS_AUTH: ${CASE_SECRET}
+  LANGFUSE_S3_EVENT_UPLOAD_BUCKET: langfuse
+  LANGFUSE_S3_EVENT_UPLOAD_REGION: us-east-1
+  LANGFUSE_S3_EVENT_UPLOAD_ACCESS_KEY_ID: case005
+  LANGFUSE_S3_EVENT_UPLOAD_SECRET_ACCESS_KEY: ${CASE_SECRET}
+  LANGFUSE_S3_EVENT_UPLOAD_ENDPOINT: http://objects:9000
+  LANGFUSE_S3_EVENT_UPLOAD_FORCE_PATH_STYLE: "true"
+  LANGFUSE_INGESTION_QUEUE_DELAY_MS: "100"
+  LANGFUSE_INGESTION_CLICKHOUSE_WRITE_INTERVAL_MS: "1000"
+
+x-dependencies: &dependencies
+  postgres: {condition: service_healthy}
+  clickhouse: {condition: service_healthy}
+  redis: {condition: service_healthy}
+  objects: {condition: service_healthy}
+
+services:
+  postgres:
+    image: pgvector/pgvector:0.8.2-pg16@sha256:00ba258a66dac104fd5171074a0084462a64a1369d8513f3d0a634e2f24d15bc
+    ports: ["127.0.0.1::5432"]
+    environment:
+      POSTGRES_USER: case005
+      POSTGRES_DB: case005
+      POSTGRES_PASSWORD: ${CASE_SECRET}
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "case005"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+  redis:
+    image: redis:7-alpine@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
+    command: ["redis-server", "--requirepass", "${CASE_SECRET}", "--maxmemory-policy", "noeviction"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+  clickhouse:
+    image: clickhouse/clickhouse-server:25.8-alpine@sha256:87e0a5b72f5465b18eacca7c76850e7ff551c9795c50e451f5646299e5e24146
+    environment:
+      CLICKHOUSE_USER: case005
+      CLICKHOUSE_PASSWORD: ${CASE_SECRET}
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8123/ping"]
+      interval: 2s
+      timeout: 3s
+      retries: 45
+  objects:
+    image: minio/minio:RELEASE.2023-03-20T20-16-18Z@sha256:6d770d7f255cda1f18d841ffc4365cb7e0d237f6af6a15fcdb587480cd7c3b93
+    entrypoint: ["/bin/sh", "-ec"]
+    command: ["mkdir -p /data/langfuse && exec minio server /data"]
+    environment:
+      MINIO_ROOT_USER: case005
+      MINIO_ROOT_PASSWORD: ${CASE_SECRET}
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:9000/minio/health/live"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+  worker:
+    image: langfuse/langfuse-worker:3.160.0@sha256:867e0c6c5b894288dd2e7a0f41399d6386a490761578bece97ab92df2cec40a0
+    environment: *platform
+    depends_on: *dependencies
+    restart: on-failure:3
+  web:
+    image: langfuse/langfuse:3.160.0@sha256:348c35b5f887eaf32610f0c4052d9c78be689c4610e72569a3ac880d4e43a772
+    ports: ["127.0.0.1::3000"]
+    environment:
+      <<: *platform
+      LANGFUSE_INIT_ORG_ID: case005
+      LANGFUSE_INIT_ORG_NAME: Case studies
+      LANGFUSE_INIT_PROJECT_ID: inventory
+      LANGFUSE_INIT_PROJECT_NAME: Inventory
+      LANGFUSE_INIT_PROJECT_PUBLIC_KEY: ${CASE_PUBLIC_KEY:?}
+      LANGFUSE_INIT_PROJECT_SECRET_KEY: ${CASE_SECRET_KEY:?}
+      LANGFUSE_INIT_USER_EMAIL: buyer@example.invalid
+      LANGFUSE_INIT_USER_NAME: Case buyer
+      LANGFUSE_INIT_USER_PASSWORD: ${CASE_SECRET}
+    depends_on: *dependencies

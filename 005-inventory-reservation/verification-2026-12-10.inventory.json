@@ -1,0 +1,181 @@
+{
+  "case": "005-inventory-reservation",
+  "status": "PASS",
+  "utc": "2026-12-10T03:04:46.562929+00:00",
+  "command": "bash run.sh NEW_RECEIPT.json",
+  "sourceCommit": "be39cae648039cdf00a2a242dfc132f2a000027b",
+  "inputsDifferingFromCommit": [],
+  "source_sha256": {
+    "compose.yaml": "fbb0e3310927110cab075b13627c683f357b6f58daad3738cc1797bf6cfa41c9",
+    "contracts.ts": "db2e78313ae376a7a2e855a85545bcc2164dd92eba1af4efbd41a08fa10303ef",
+    "evaluation.py": "7783ecb6981ddbf80b4bc8f5ba77ff30325fad5b450844c0fef05f03de0c2d9a",
+    "generated.py": "4cc1b4541315c9869c96f7c92f018303555a2461f0cc8db03e8222352c685376",
+    "generated.sha256": "40682c8bdfcf568c78efbeebaa2e386280a12643ce7e15943589f602f77200c2",
+    "model.xml": "6b4a35e88869099f88a7e43bfbc2a971e42f83c19973ff47f16d29721998ba87",
+    "package-lock.json": "1dc67380d5f0e427553786bc1c127122be7f0d2e432563e0f6776c5e393ad722",
+    "package.json": "cd6645fdb7389eb79b03bb9209f62ec4c2c7be552c89d87859659d15c16fae29",
+    "requirements.in": "dabaf809e59449debc4628b6061b9521e9a1f7e90c505fc18d6c81882cd92e9f",
+    "requirements.lock": "1af8b14ba3fd7a6875c2a345345f5a6f8c75649f9d1574de051820d8d2c6ce84",
+    "reservations.ts": "9e76a8997771ad1aa30ccf95e09c6713c084885746294021273175e0a7113edd",
+    "run.sh": "87645d641c91a869f874789e39efc34a3a306b0118f7471bd3b26ab94265e446",
+    "server.mts": "05dbaf0ada837ccb0e769c78437acc5d72ec44a416a3504531ee1a33fae0b580",
+    "services.py": "6f0da6f42bba156201ff4a95a35ccd460dd9ae0d71c0cbe181af88f2a0e762f6",
+    "terms.sql": "987a41eb010fa122ca7b1038016d890ed48e52d70b019e112193dd39f4454493",
+    "verify.py": "b56189bcd99fb01a68ffba6416ff2eb99e9dea8faf4840bd8e36f23ce9e6437f",
+    "workflow.py": "cf66f8dd17ef4f812cb535a149ec629ada9c780da5e99dc88b8f7fb4cff0db5e"
+  },
+  "model_source_sha256": "6b4a35e88869099f88a7e43bfbc2a971e42f83c19973ff47f16d29721998ba87",
+  "generation": {
+    "evaluation": {
+      "errors": 0,
+      "warnings": 0,
+      "suggestions": 0
+    },
+    "cli": "cargo-teaql 2.0.14",
+    "serverBuild": "20261203.115143",
+    "agentKitCommit": "77093b5fb9113ef869a129ffc6e67c4765000864",
+    "generatorVersion": "f8e3f230",
+    "modelUuid": "555c5a0d-c7cd-4f72-99c8-02c0cb2b59db",
+    "modelRevision": "sha256:c57f098dd65af516d306852310b8af07f33ffe34062cf0ccd9133403e8f73d9f",
+    "generatedFiles": 19,
+    "generatedSourceSha256": "1d9eef3b66b104ec301707564147dbcd0dd38b776050736da987aa15a1a5b19d"
+  },
+  "versions": {
+    "node": "v24.19.0",
+    "python": "3.12.16",
+    "sqliteOracle": "3.54.1",
+    "sqliteRuntime": "3.54.1",
+    "langchain-mcp-adapters": "0.3.2",
+    "langgraph": "1.3.1",
+    "langgraph-checkpoint-postgres": "3.2.1",
+    "psycopg": "3.3.10",
+    "@teaql/ai-sdk": "0.1.2",
+    "@teaql/teaql": "0.7.0",
+    "teaql-ts": "npm:@teaql/teaql@0.7.0",
+    "ai": "7.1.4",
+    "zod": "4.6.7",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "better-sqlite3": "13.2.0",
+    "pg": "8.23.1",
+    "@opentelemetry/api": "1.9.1",
+    "@opentelemetry/sdk-trace-node": "2.10.0",
+    "@opentelemetry/exporter-trace-otlp-proto": "0.221.0"
+  },
+  "results": {
+    "tools": {
+      "availability": {
+        "order": "PO-41",
+        "sku": "SKU-WIDGET",
+        "quantity": 4,
+        "revision": 1,
+        "available": 5
+      },
+      "vercelTrace": "8ca0f07a5eff4eaeda65fa10ead6d2dc",
+      "mcpTrace": "55fc217f2eb774f417dea8d94e7b5eee",
+      "crossTenant": "ACCESS_DENIED",
+      "sameTenantOtherBuyer": "ACCESS_DENIED"
+    },
+    "approval": {
+      "decline": "no reservation",
+      "changedOrder": "STALE_APPROVAL",
+      "reassignedOrder": "ACCESS_DENIED",
+      "checkpointBackend": "PostgresSaver",
+      "pausedThreadsReopenedInNewProcesses": 2,
+      "pending": "APPROVAL_REQUIRED"
+    },
+    "inventory": {
+      "winner": "PO-42",
+      "loser": "PO-41",
+      "loserOutcome": "OUT_OF_STOCK",
+      "rollback": {
+        "available": 5,
+        "receipts": []
+      },
+      "lostResponse": "disconnected after commit",
+      "replay": {
+        "receipt": "1",
+        "remaining": 1,
+        "order": "PO-42"
+      },
+      "changedPayload": "SUBMISSION_CONFLICT",
+      "independentSQLite": {
+        "available": 1,
+        "receipts": [
+          {
+            "order": "PO-42",
+            "quantity": 4,
+            "receipt": 1,
+            "remaining": 1,
+            "submission": "974efce0-da28-41c6-b56b-d39461e1138f"
+          }
+        ]
+      }
+    },
+    "langfuse": {
+      "version": "3.160.0",
+      "dataset": "five-unit-reservation",
+      "run": "approved-buyers",
+      "items": {
+        "PO-42": {
+          "trace": "0e08f45977cdc0df60f49e328680c523",
+          "outcome": "OK",
+          "sqlChildren": [
+            "teaql.insert",
+            "teaql.select",
+            "teaql.select",
+            "teaql.select",
+            "teaql.select",
+            "teaql.select",
+            "teaql.select",
+            "teaql.update"
+          ],
+          "datasetItem": "99f4d9ff-94a1-4ada-8c23-48d71a3e4e56",
+          "score": 1,
+          "scoreId": "e8fc4c87-8488-4a01-9fc1-7f6cff218173"
+        },
+        "PO-41": {
+          "trace": "d3665f0011e15778969ac2a8e2a0a0cb",
+          "outcome": "OUT_OF_STOCK",
+          "sqlChildren": [
+            "teaql.select",
+            "teaql.select",
+            "teaql.select",
+            "teaql.select"
+          ],
+          "datasetItem": "5485f8b0-7169-4ec7-81b9-f20a34a2a76a",
+          "score": 1,
+          "scoreId": "ea1bfe56-19dc-4403-85c1-ec3559c82a56"
+        },
+        "retry": {
+          "trace": "893918d8b454d0785fdf20c5026e5fd3",
+          "outcome": "OK",
+          "sqlChildren": [
+            "teaql.select",
+            "teaql.select",
+            "teaql.select"
+          ],
+          "datasetItem": "9ddc1d67-6b0f-4541-9c79-4ba03bb14a6e",
+          "score": 1,
+          "scoreId": "6e0acaa8-09ae-48c1-95af-4f19ad7a02c2"
+        }
+      }
+    },
+    "contracts": {
+      "pgvector": "0.8.2",
+      "postgres": "16.14 (Debian 16.14-1.pgdg12+1)",
+      "cosineDistances": {
+        "C-17": 0.20000003576278336,
+        "C-99": 5.143195512813392e-07,
+        "M-88": 0.0
+      },
+      "buyerCitation": {
+        "contract": "C-17",
+        "revision": 3,
+        "passage": "p2",
+        "body": "Four units can be held for one purchasing day."
+      },
+      "otherBuyerContract": "C-99",
+      "crossTenant": "ACCESS_DENIED"
+    }
+  }
+}
