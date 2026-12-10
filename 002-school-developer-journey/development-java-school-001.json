@@ -1,0 +1,31 @@
+{
+  "status": "FAIL",
+  "date": "2026-12-10",
+  "profile": "java-school-public-development",
+  "stage": "application dependency preparation",
+  "native_business_processes": 0,
+  "original_exit_code": 1,
+  "diagnostic": "Malformed POM: Expected root element 'project' but found 'ns0:project'",
+  "generated_sdk_files": 27,
+  "generated_library_unchanged": true,
+  "original_generated_core_and_application_compiled": true,
+  "failed_receipt_sha256": "49e5b5b11d601d30f32c400431df0d6065283bde4a7d82bfe0267eb5c7a366e6",
+  "stdout_sha256": "605f5bddf5ee5f1c2f20549f6d03beac1afe2ffc213aa5d998afcaf18e79b49d",
+  "stderr_sha256": "325deb6241222f025a509e530486c97a00e1499d3d784a4fdf585055ad4d74b5",
+  "source_snapshot": "development-java-school-source-001.tar.gz",
+  "source_snapshot_sha256": "b3d6ba7c79c0e64312bd9ab5d50714564f00b5618a11cbda4df951035a9e81f2",
+  "source_sha256_at_failure": {
+    "model.xml": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+    "SchoolNativeApp.java": "5ebbcf0f91df18917973e54ac1ae40919f60e21535b15ab148d0191c24762c66",
+    "WorkspaceTeaQLDatabase.java": "346a82cfa511b400fd190e8b9d1cdb371821e0a9d21f58295f84a93fd28582d9",
+    "school-java-fixture.json": "f8efb75dfa18e09ef18e18aa57949465fb9a381985f52aae795398684b31d722",
+    "java-release-lock.json": "fce1614ba5e3c826b5f317152f35b212e9f1172dedcd74c0cae027f2072414ae",
+    "java-maven-tool.json": "a7bcdd8e4e43ef2dbb634e128c9a867b0adb15469fce38572f9041768e773ef9",
+    "bootstrap_java_maven.py": "0812610ffd5b01ca714046f6a476934c9410d1dcdee3f78545bf9983cdbb7300",
+    "java_source_support.py": "ff99f24e6456c8723d6704c1f8cadf568f349a375db7c3f82c6996e8a44d3eb8",
+    "discover_java_school.py": "3daae5d641d6c17a2f7ccb71a56a5d8c41d351eff9215a6135abe96b8fdd6595",
+    "probe_java_school.py": "3ff6cbc7c8a094ac5b53266e0299cec6841c3eb5cf6f4145cd93fc6005a918e6"
+  },
+  "scratch_removed": true,
+  "correction": "Register the Maven default and xsi XML namespaces before serializing only the editable application POM. No generated-library edit, dependency override, skipped test or relaxed native gate."
+}

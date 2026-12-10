@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "profile": "java-school",
+  "date": "2026-12-10",
+  "primary_and_reader_same_execution": true,
+  "primary_receipt_sha256": "a2021f0587fde65c61509067db7adf227250993d0f52200313e536dffddac04a",
+  "executed_guide_sha256": "c925637c1301424c90a9bc0d6eff4719283f08cbd81db461954fa347d5ad24e3",
+  "executed_bash_blocks_sha256": [
+    "7714f285b755e38822f266a889e494e2c97bc715c07754a1f0952a9c03f382ec",
+    "5df32d9d76c0c2d55345508febe9734d5ab91cb47908ae6bb0d1fb57d7028a28",
+    "176f0e807abe9b4ea86c871ce7a7b742f1b1b0487ee6b9d6697bf61d0828f542",
+    "40406059ee3d1477371b6456436f7d8fc2ceca61e70c5ccf83d9547162a2b2c3",
+    "818d6da65b793f3098cf2db36954e2387bb05b493bf5ccef4689564e6e4a0111"
+  ],
+  "actual_exit_code": 0,
+  "source_scope": "Published Java6.4.0/SQLite native only; no authentication, TFP, browser, other provider/runtime or durable-delivery qualification.",
+  "owned_kit_source": "77093b5fb9113ef869a129ffc6e67c4765000864",
+  "scope": "Five exact Bash blocks; clean owned tools/Kit/public dependencies, fresh public generation and Assist, native and independent SQL/control verification. Dated primary adopts this one actual reader execution; earlier development runs are separate.",
+  "public_maven_store_scope": "Owned public store with explicit online dependency preparation; no source override or seed-copy option. Fresh consumer/build roots are independently checked."
+}

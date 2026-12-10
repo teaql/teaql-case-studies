@@ -1,0 +1,47 @@
+{
+  "profile": "PUBLISHED_JAVA_6.4.0_SCHOOL_SQLITE",
+  "runtime_release": "6.4.0",
+  "runtime_source": "d0c3e2fe055d1ea1f019f34485ea0154a07d6891",
+  "runtime_tag": "v6.4.0",
+  "runtime_repository": "https://github.com/teaql/teaql-java",
+  "client": "2.0.14",
+  "kit_revision": "77093b5fb9113ef869a129ffc6e67c4765000864",
+  "consumer_java": "25.0.2",
+  "maven": "3.9.11",
+  "repository": "https://nexus.teaql.io/repository/maven-releases/",
+  "artifacts": {
+    "io/teaql/teaql-dynamic-fields-api/6.4.0/teaql-dynamic-fields-api-6.4.0.jar": "283c1c7823309f3fb62b16b10de9b37b20714bef68ecc64397b3e57f241a8ac4",
+    "io/teaql/teaql-sql-portable/6.4.0/teaql-sql-portable-6.4.0.jar": "bc40d6a22d09c39cc0f54eccdaaeb19519e928a66d1e3cfe30d269aafbed19c2",
+    "io/teaql/teaql-utils/6.4.0/teaql-utils-6.4.0.jar": "b6749746efb24e11a95ace4558814f2da1d68fe710c3ad6ce9549415d0a323ca",
+    "io/teaql/teaql-core/6.4.0/teaql-core-6.4.0.jar": "cb0cff97a6a50ca0c36a1595230054551eb46c07fbd176a4a25fa5b3595d220f",
+    "io/teaql/teaql-sqlite/6.4.0/teaql-sqlite-6.4.0.jar": "5492611dcc9171b4a0278eae9cc1fd2a6e63d72efc5ca608027223032500a0cf",
+    "io/teaql/teaql-provider-jdbc/6.4.0/teaql-provider-jdbc-6.4.0.jar": "cc743ff07a106fe7ae121162ca0b0e7c050cd94c4f930ab00d4732b0c8ddf4a1",
+    "io/teaql/teaql-runtime/6.4.0/teaql-runtime-6.4.0.jar": "f9a1a2cc7e6d5c537e666563edfbd8be9f5cd38b5c0b55d972ff292c84395329",
+    "io/teaql/teaql-data-service-sql/6.4.0/teaql-data-service-sql-6.4.0.jar": "7a78773464dd622abb922ca0c935220985bef75274d9827306fb8a6fbfa2a9ff",
+    "io/teaql/teaql-tfp-endpoint/6.4.0/teaql-tfp-endpoint-6.4.0.jar": "97e35a65f71d9fd583a37381f7adb43f4fe65ab0d504d187a1d01d34a980063c"
+  },
+  "endpoint_artifacts": [
+    {
+      "url": "https://nexus.teaql.io/repository/maven-releases/io/teaql/teaql-tfp-endpoint/6.4.0/teaql-tfp-endpoint-6.4.0.pom",
+      "http_status": 200,
+      "bytes": 1478,
+      "sha256": "412dea482d1c753982767bf525acf4c61e92470d34a37689b312d5968ec73554"
+    },
+    {
+      "url": "https://nexus.teaql.io/repository/maven-releases/io/teaql/teaql-tfp-endpoint/6.4.0/teaql-tfp-endpoint-6.4.0.jar",
+      "http_status": 200,
+      "bytes": 23172,
+      "sha256": "97e35a65f71d9fd583a37381f7adb43f4fe65ab0d504d187a1d01d34a980063c"
+    }
+  ],
+  "tool_bootstrap_origin": {
+    "case": "004-order-change-delivery",
+    "included_main_source": "e42804057a5f436a4e308a873c3c9a4dab11ebce",
+    "sha256": {
+      "bootstrap_java_maven.py": "0812610ffd5b01ca714046f6a476934c9410d1dcdee3f78545bf9983cdbb7300",
+      "java-maven-tool.json": "a7bcdd8e4e43ef2dbb634e128c9a867b0adb15469fce38572f9041768e773ef9",
+      "java_source_support.py": "ff99f24e6456c8723d6704c1f8cadf568f349a375db7c3f82c6996e8a44d3eb8"
+    }
+  },
+  "scope": "Source/tag and exact published artifact locks only; no native/TFP/tenant qualification until actual run."
+}

@@ -28,11 +28,13 @@ links that canonical tutorial. Do not keep a second authoritative tutorial or
 application in a video folder.
 
 The [delivery register](video-series-deliverables.json) assigns all 97 planned
-videos. Four design-only subjects promise no runnable application. Cases 002 and 003 include their verified first Python/SQLite tutorials. The remaining
-case below is **in progress, with source-only execution evidence; it is not a
-completed published-package case**:
+videos. Four design-only subjects promise no runnable application. Cases 002 and
+003 include their verified first Python/SQLite tutorials. Case002 also has a
+separate [published Java/SQLite School tutorial](002-school-developer-journey/java-school.md).
+Case004 has a verified **source-preview** profile; its published-package capture
+failure remains separate:
 
-| ID | Planned case | Intended task | State |
+| ID | Case | Intended task | State |
 | --- | --- | --- | --- |
 | 004 | [Order change delivery](004-order-change-delivery/) | Durable capture, delivery retries and snapshot/tail recovery | Verified Java/SQLite source-preview tutorial and literal-reader run; published Java6.4 capture blocked |
 
@@ -40,7 +42,8 @@ The [TF-000 quick-start tutorial](002-school-developer-journey/quick-start.md)
 is now maintained in case 002. Later tutorial bodies will grow with their case implementations; case 002
 verifies its first task, growth and rules; case 003 verifies its Order workflow.
 Case 004 retains its public-release failures and separately identified source
-development receipt. Its runnable source-profile tutorial is still being packaged.
+development receipts. Its runnable source-preview tutorial, implementation and
+literal-reader receipt are included in main; it is not a published-package pass.
 Design-only subjects also have numbered tutorial owners in the register.
 
 For each actual video handoff, select the exact case revision already included

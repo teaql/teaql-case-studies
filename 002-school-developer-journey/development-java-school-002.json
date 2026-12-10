@@ -1,0 +1,29 @@
+{
+  "status": "FAIL",
+  "date": "2026-12-10",
+  "profile": "java-school-public-development",
+  "failed_step": "sql-seed-normal",
+  "original_exit_code": 1,
+  "diagnostic": "Python3.10 fromisoformat rejected legitimate JDBC fraction .09; native seed and both offline builds passed.",
+  "source_snapshot": "development-java-school-source-002.tar.gz",
+  "source_snapshot_sha256": "bfeb7e528db1231364ffc98b4f6a460594c0b4c7f2c25aea0c8537dec3eb096e",
+  "source_sha256_at_failure": {
+    "model.xml": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+    "SchoolNativeApp.java": "4fb1c3d404e1f0a8d815634beeb90c3cfe372560a38e130c3c7d4f78a4f2b9ae",
+    "WorkspaceTeaQLDatabase.java": "346a82cfa511b400fd190e8b9d1cdb371821e0a9d21f58295f84a93fd28582d9",
+    "school-java-fixture.json": "f8efb75dfa18e09ef18e18aa57949465fb9a381985f52aae795398684b31d722",
+    "java-release-lock.json": "fce1614ba5e3c826b5f317152f35b212e9f1172dedcd74c0cae027f2072414ae",
+    "java-maven-tool.json": "a7bcdd8e4e43ef2dbb634e128c9a867b0adb15469fce38572f9041768e773ef9",
+    "bootstrap_java_maven.py": "0812610ffd5b01ca714046f6a476934c9410d1dcdee3f78545bf9983cdbb7300",
+    "java_source_support.py": "ff99f24e6456c8723d6704c1f8cadf568f349a375db7c3f82c6996e8a44d3eb8",
+    "discover_java_school.py": "3daae5d641d6c17a2f7ccb71a56a5d8c41d351eff9215a6135abe96b8fdd6595",
+    "probe_java_school.py": "41191931d1b3c037ddd94ac328f6840aefc821323933a50b35c94540cd72a808",
+    "check_java_school_database.py": "533a159764df3b1069b1c234301648e3ac24c9642c83ca35c94b31180933d268"
+  },
+  "original_database_retained": true,
+  "original_native_receipt_sha256": "058792b737e62a982ae3043c9f5d3e2541a66ea68af1d9bd292d92eb6d1ffd28",
+  "stdout_sha256": "bc80ed700e46efdcd7af57f2b5f1e1011a2c62d69573ede76b2798d11db8e0d5",
+  "generated_library_unchanged": true,
+  "scratch_removed": true,
+  "correction": "Strict canonical JDBC1-3 fractional digits normalized for parsing, retaining precision/chronology/spelling and all business assertions. No runtime package or generated SDK change."
+}
