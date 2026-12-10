@@ -115,11 +115,14 @@
       "title": "Order change delivery",
       "status": "planned",
       "scope": "Deliver committed Order facts with scoped durable capture, retry/deduplication and snapshot-to-tail recovery.",
-      "profile": "Review current public Java/Rust SQLite implementations and run their exact consumers before scripting.",
+      "profile": "Linux Java/SQLite signed local IPC. Source runtime2b3eb5da and generator0a1ec8e2 pass; publishedJava6.4.0 capture remains failed. No Rust/provider/HTTP/TFP/cloud parity.",
       "tutorial_documents": [
         "README.md"
       ],
-      "tutorial_status": "planned"
+      "tutorial_status": "portable-preparation-and-literal-reader-pending",
+      "development_status": "source-only-native-passed",
+      "development_receipt": "004-order-change-delivery/development-java-delivery.json",
+      "published_package_status": "blocked"
     }
   ],
   "assignments": [

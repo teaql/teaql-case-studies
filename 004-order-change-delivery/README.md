@@ -31,11 +31,14 @@ discussion without promising a runnable implementation.
 
 **Portable preparation and a literal fresh-reader tutorial are still pending.**
 The case is not complete and has not acquired final video-script qualification.
-Review the public Java 6.4.0 and Rust 8.3.1 SQLite source
-identified by the video planning inputs, then select and run the exact released
-consumer profile. Keep the complete model, editable producer/consumer code,
-fixtures, pinned packages and bounded runner here. A source implementation is
-not automatically a passing published-package consumer.
+The retained public Java 6.4.0 attempt fails before durable capture. The successful
+development consumer instead requires both exact source candidates identified
+in its receipt. The current probe consumes a fresh generated-source archive,
+passing source-build receipt, explicit workspace config and isolated dependency
+store. It checks the actual current caller, clean source commits, artifact hashes
+and generated-library immutability. Portable preparation for these inputs is
+being packaged here before the final tutorial and reader replay. Rust is a
+planning source, not an executed runtime in this receipt.
 
 ## Verification results
 
