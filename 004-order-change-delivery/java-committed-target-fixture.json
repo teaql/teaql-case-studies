@@ -1,0 +1,95 @@
+{
+  "fixture_version": 1,
+  "sets": [
+    {
+      "protocol_version": 1,
+      "change_set_id": "case004-public-interop-1",
+      "source_runtime_id": "sqlite-order-source",
+      "source_sequence": "1",
+      "source_model_hash": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+      "source_transaction_id": "case004-public-tx-1",
+      "committed_at": "2026-10-16T00:00:00Z",
+      "audit": {
+        "actor_ref": "fixture:operator",
+        "comment": "Apply public synthetic Order graph",
+        "purpose": "Verify public framework target fixture",
+        "trace_id": "fixture-trace"
+      },
+      "mutations": [
+        {
+          "entity_type": "order",
+          "entity_id": "9007199254740993",
+          "operation": "create",
+          "base_version": null,
+          "committed_version": "1",
+          "fields": {
+            "order_number": "ORD-0001",
+            "status": "DRAFT",
+            "planned_date": "2026-10-16",
+            "occurred_at": "-315619199877",
+            "amount": "0",
+            "active": true,
+            "ratio": 0.5,
+            "optional_note": null,
+            "optional_label": "initial label"
+          },
+          "trace_chain": []
+        },
+        {
+          "entity_type": "order_item",
+          "entity_id": "9007199254740994",
+          "operation": "create",
+          "base_version": null,
+          "committed_version": "1",
+          "fields": {
+            "order": {
+              "entity_type": "order",
+              "entity_id": "9007199254740993"
+            },
+            "quantity": "2"
+          },
+          "trace_chain": []
+        }
+      ]
+    },
+    {
+      "protocol_version": 1,
+      "change_set_id": "case004-public-interop-2",
+      "source_runtime_id": "sqlite-order-source",
+      "source_sequence": "2",
+      "source_model_hash": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+      "source_transaction_id": "case004-public-tx-2",
+      "committed_at": "2026-10-16T00:00:00Z",
+      "audit": {
+        "actor_ref": "fixture:operator",
+        "comment": "Apply public synthetic Order graph",
+        "purpose": "Verify public framework target fixture",
+        "trace_id": "fixture-trace"
+      },
+      "mutations": [
+        {
+          "entity_type": "order",
+          "entity_id": "9007199254740993",
+          "operation": "update",
+          "base_version": "1",
+          "committed_version": "2",
+          "fields": {
+            "status": "SUBMITTED",
+            "optional_note": "submitted note",
+            "optional_label": null
+          },
+          "trace_chain": []
+        },
+        {
+          "entity_type": "order_item",
+          "entity_id": "9007199254740994",
+          "operation": "delete",
+          "base_version": "1",
+          "committed_version": "-2",
+          "fields": {},
+          "trace_chain": []
+        }
+      ]
+    }
+  ]
+}
