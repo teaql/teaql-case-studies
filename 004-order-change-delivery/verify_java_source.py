@@ -10,6 +10,7 @@ from java_source_support import clean_env, require, run, sha, write_json
 CASE = Path(__file__).resolve().parent
 SOURCES = ['CommittedOrderApp.java', 'WorkspaceTeaQLDatabase.java', 'CommittedDeliveryApp.java',
            'order-fixture.json', 'java-source-lock.json', 'java-committed-target-fixture.json',
+           'bootstrap_java_maven.py', 'java-maven-tool.json',
            'java_source_support.py', 'prepare_java_source.py', 'discover_java_source.py',
            'probe_java_delivery.py', 'verify_java_delivery_database.py', 'verify_java_capture_database.py',
            'probe_java_delivery_controls.py', 'verify_java_source.py']
