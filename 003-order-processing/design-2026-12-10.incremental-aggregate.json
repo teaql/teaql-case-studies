@@ -1,0 +1,72 @@
+{
+  "status": "PASS_WORKSHEET_ONLY",
+  "qualification": "DESIGN_ONLY",
+  "teaql_runtime_feature_verified": false,
+  "execution": "Python standard-library in-memory arithmetic; no TeaQL package, provider, network, worker or durable state",
+  "definition_versions": [
+    "worksheet-v1",
+    "worksheet-v2"
+  ],
+  "synthetic_source_keys": true,
+  "initial_total_minor": 11550,
+  "updated_total_minor": 12800,
+  "updated_order_minor": 5100,
+  "final_cells_by_model_object_id": {
+    "1001": 7700,
+    "1002": 5100
+  },
+  "checks": [
+    "bootstrap-recompute",
+    "correct-notebook-contribution",
+    "duplicate-event",
+    "two-routes-one-contribution",
+    "future-version-gap",
+    "same-id-different-bytes",
+    "before-value-mismatch",
+    "floating-point-money",
+    "move-between-object-cells",
+    "object-identity-survives-label-change",
+    "isolated-definition-recompute",
+    "source-fixture-unchanged"
+  ],
+  "rejected_inputs": [
+    {
+      "scenario": "future-version-gap",
+      "diagnostic": "Gap or stale source version"
+    },
+    {
+      "scenario": "same-id-different-bytes",
+      "diagnostic": "Same change identity with different content"
+    },
+    {
+      "scenario": "before-value-mismatch",
+      "diagnostic": "Before contribution mismatch"
+    },
+    {
+      "scenario": "floating-point-money",
+      "diagnostic": "Integer nonnegative minor units required"
+    }
+  ],
+  "contribution_identity": [
+    "definition version",
+    "stable source object key",
+    "target object cell"
+  ],
+  "pending_implementation": [
+    "durable Inbox and cell update in one transaction",
+    "committed change ingestion and relation routing",
+    "snapshot watermark and tail catch-up",
+    "calendar and definition migration",
+    "crash/retry/gap recovery",
+    "independent persistent rebuild reconciliation",
+    "performance and runtime/provider qualification"
+  ],
+  "source_sha256": {
+    "model.xml": "ef6c555b51e27de076892c6a88252d309342f8ef9090122f8cf0ef8a925dee5a",
+    "fixture.json": "b0180ff77b66ad175309c4b02e18f4b84227ed624dd952b5edd0058eaf7ecf32",
+    "incremental_aggregate_design.py": "6da46a54ad9ecf7bc6080e04ba347106c709aba196ee8eebb087d0538800d123"
+  },
+  "model_source_sha256": "ef6c555b51e27de076892c6a88252d309342f8ef9090122f8cf0ef8a925dee5a",
+  "profile_model": "model.xml",
+  "python_version": "3.10.12"
+}

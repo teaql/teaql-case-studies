@@ -168,3 +168,9 @@ endpoint and actual SQLite. Two same-role readers have separate Platform scope;
 24 actual HTTP scenarios, independent stored-state checks and a fresh
 five-block reader qualify this exact local assembly. It does not qualify TFP
 mutations, production authentication or another runtime/provider.
+
+
+Case 003 also contains a [design-only incremental aggregation worksheet](003-order-processing/incremental-aggregate-design.md).
+It runs standard-library arithmetic and correctness scenarios with the original
+Order fixture. It does not qualify a TeaQL materialization runtime, persistent
+worker or performance improvement.

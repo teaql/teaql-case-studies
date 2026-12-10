@@ -92,7 +92,8 @@
         "graph-queries.md",
         "retained-pages.md",
         "transaction-outcomes.md",
-        "cpp-documents.md"
+        "cpp-documents.md",
+        "incremental-aggregate-design.md"
       ],
       "tutorial_status": "verified-first-task",
       "verified_scope": "Eight first-flow operations and two real version-guarded conflict/rollback controls; 12 native processes including bootstrap and fixture seed; no aggregate/paging/tenant qualification",
@@ -111,7 +112,8 @@
       "transaction_outcomes_receipt": "003-order-processing/verification-2026-12-10.outcomes.json",
       "transaction_outcomes_scope": "Public Python0.7.0 / Linux / SQLite original Order model; nine processes: actual rollback and retained-intent retry, explicitly injected before/after delegate-commit acknowledgement loss with native unknown fences, actual App Audit post-commit failure and delivery-only retry; source-rendered Assist candidate undeployed; no natural SQLite network fault/durable Outbox/other runtime or provider qualification",
       "cpp_documents_receipt": "003-order-processing/verification-2026-12-10.cpp-documents.json",
-      "cpp_documents_scope": "Separate public C++0.2.0/C++20/Linux/SQLite3.53.2/private CLI document SPI adapter; protected metadata/Order edit/delete/replay/current permission/expiry/rotation/rollback/concurrency. No HTTP/browser auth/optional module/cloud/KMS/body encryption/parity."
+      "cpp_documents_scope": "Separate public C++0.2.0/C++20/Linux/SQLite3.53.2/private CLI document SPI adapter; protected metadata/Order edit/delete/replay/current permission/expiry/rotation/rollback/concurrency. No HTTP/browser auth/optional module/cloud/KMS/body encryption/parity.",
+      "incremental_design_scope": "DESIGN_ONLY. Python3.10 standard-library in-memory worksheet,12 checks/4 actual rejected inputs,normal/-O/literal reader. No TeaQL runtime/provider,durable aggregation,worker or performance qualification."
     },
     {
       "id": "004",
@@ -885,8 +887,10 @@
       "case_id": "003",
       "status": "design-only",
       "reason": "Tutorial/design discussion belongs with this case; no runnable implementation is promised.",
-      "tutorial_path": "003-order-processing/README.md",
-      "tutorial_status": "planned"
+      "tutorial_path": "003-order-processing/incremental-aggregate-design.md",
+      "tutorial_status": "verified-design-worksheet",
+      "design_receipt": "003-order-processing/design-2026-12-10.incremental-aggregate.json",
+      "qualification": "DESIGN_ONLY. Python3.10 standard-library in-memory worksheet,12 checks/4 actual rejected inputs,normal/-O/literal reader. No TeaQL runtime/provider,durable aggregation,worker or performance qualification."
     },
     {
       "episode_id": "TF-095",

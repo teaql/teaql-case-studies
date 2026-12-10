@@ -1,0 +1,17 @@
+{
+  "status": "PASS_WORKSHEET_ONLY",
+  "qualification": "DESIGN_ONLY",
+  "teaql_runtime_feature_verified": false,
+  "actual_exit_code": 0,
+  "actual_bash_blocks": 2,
+  "normal_and_optimized_equal": true,
+  "primary_and_reader_same_execution": true,
+  "primary_receipt": "design-2026-12-10.incremental-aggregate.json",
+  "primary_receipt_sha256": "b11b0b3ff6919c3a7201fb21f932af6bd1162d62d0f707481c76f2d262191441",
+  "executed_guide_sha256": "7e6ae9af5250c64a52134618770f8bea8625b28784e045ecf9cec5091417dc4c",
+  "executed_bash_blocks_sha256": [
+    "accd395b7cb10f9366a5d56f84cd9af39e1df6dd25be78fc1bc6f88a4c21d5de",
+    "e409dc1483feb5dfd12e5dcb24a5bec0163cace13daea56dae10f2fcf8cce6c2"
+  ],
+  "scope": "Python standard-library arithmetic worksheet only. No TeaQL runtime/provider/durable materialization or performance qualification."
+}
