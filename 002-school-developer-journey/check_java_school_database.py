@@ -41,6 +41,16 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def sql_time(value):
+    require(type(value) is str and re.fullmatch(r'\d{4}-\d\d-\d\d \d\d:\d\d:\d\d\.\d{1,3}', value),
+            'Invalid JDBC millisecond text shape')
+    fraction = value.rsplit('.', 1)[1]
+    require(len(fraction) == 1 or not fraction.endswith('0'), 'Noncanonical JDBC fraction spelling')
+    # strptime accepts the actual JDBC1-3 digit shape on Python3.10;
+    # fromisoformat on that interpreter accepts only3/6 fractional digits.
+    return datetime.strptime(value, '%Y-%m-%d %H:%M:%S.%f')
+
+
 def check(database, phase):
     require(phase in ['initial', 'updated'], 'Explicit expected SQL phase required')
     require(database.is_file(), 'Expected retained database')
@@ -80,7 +90,7 @@ def check(database, phase):
         for row, expected in zip(platforms, [fixture['platforms'][0], *fixture['platforms']]):
             require(row['id'] == platforms.index(row) + 1 and row['version'] == 1
                     and row['name'] == expected['name'] and row['base_url'] == expected['base_url'], 'Complete Platform business values')
-            require(datetime.fromisoformat(row['create_time']) == datetime.fromisoformat(row['update_time']), 'Platform managed timestamps unchanged')
+            require(sql_time(row['create_time']) == sql_time(row['update_time']), 'Platform managed timestamps unchanged')
         constants = output['school_type_data']['rows']
         require(constants == [{'platform': 1, 'id': 1001, 'name': 'Primary', 'code': 'PRIMARY', 'display_order': '1', 'version': 1},
                               {'platform': 1, 'id': 1002, 'name': 'Secondary', 'code': 'SECONDARY', 'display_order': '2', 'version': 1}], 'Complete immutable SchoolType values and Decimal text')
@@ -94,7 +104,7 @@ def check(database, phase):
             updated = phase == 'updated' and index == 0
             require(row['address'] == expected['updated_address' if updated else 'address'], 'School audited address')
             require(row['version'] == (2 if updated else 1), 'School original/updated optimistic version')
-            created, changed = datetime.fromisoformat(row['create_time']), datetime.fromisoformat(row['update_time'])
+            created, changed = sql_time(row['create_time']), sql_time(row['update_time'])
             require(created.tzinfo is None and changed.tzinfo is None and changed >= created
                     and created.microsecond % 1000 == changed.microsecond % 1000 == 0, 'School local millisecond timestamp types')
             require((changed > created) if updated else changed == created, 'School managed timestamp progression')

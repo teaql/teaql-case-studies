@@ -1,0 +1,130 @@
+{
+  "status": "PASS",
+  "date": "2026-12-10",
+  "profile": "java-school",
+  "runtime_origin": "release",
+  "commands": [
+    {
+      "step": "native-school",
+      "args": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/probe_java_school.py",
+        "--discovery",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-java-reader/run-001/discovery",
+        "--maven",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-java-reader/tools/apache-maven-3.9.11/bin/mvn",
+        "--cache",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-java-reader/maven-public",
+        "--java-home",
+        "/home/philip/.sdkman/candidates/java/25.0.2-graalce",
+        "--skill-dir",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-java-reader/agent-kit/skills/build-teaql-app",
+        "--report",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-java-reader/run-001/verification.evidence/native.json"
+      ],
+      "original_exit_code": 0,
+      "timed_out": false,
+      "stdout_sha256": "82bd31874fcc31360e5fae2a087d22af2a5dc4838783c4876f387c37fa823cd8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "sql-negative-controls",
+      "args": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/check_java_school_controls.py",
+        "--native",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-java-reader/run-001/verification.evidence/native.json",
+        "--report",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-java-reader/run-001/verification.evidence/controls.json"
+      ],
+      "original_exit_code": 0,
+      "timed_out": false,
+      "stdout_sha256": "ec7495b503eae63d8a9dc03d4da1d44b5ed03847f538a4944ffb6ed09d7fcea6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "source_sha256": {
+    "SchoolNativeApp.java": "4fb1c3d404e1f0a8d815634beeb90c3cfe372560a38e130c3c7d4f78a4f2b9ae",
+    "WorkspaceTeaQLDatabase.java": "346a82cfa511b400fd190e8b9d1cdb371821e0a9d21f58295f84a93fd28582d9",
+    "bootstrap_java_maven.py": "0812610ffd5b01ca714046f6a476934c9410d1dcdee3f78545bf9983cdbb7300",
+    "check_java_school_controls.py": "06c481309864f523b1d324905421181bf33eb2e6ee6a9245b79e65e8e9359213",
+    "check_java_school_database.py": "4dad250c7b4b834e187bd56b06eeb1fddb53f217e32f24a2f2609b9adb51ebde",
+    "discover_java_school.py": "3daae5d641d6c17a2f7ccb71a56a5d8c41d351eff9215a6135abe96b8fdd6595",
+    "java-maven-tool.json": "a7bcdd8e4e43ef2dbb634e128c9a867b0adb15469fce38572f9041768e773ef9",
+    "java-release-lock.json": "fce1614ba5e3c826b5f317152f35b212e9f1172dedcd74c0cae027f2072414ae",
+    "java_source_support.py": "ff99f24e6456c8723d6704c1f8cadf568f349a375db7c3f82c6996e8a44d3eb8",
+    "model.xml": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+    "probe_java_school.py": "3b404233266e8efe20fd5e1a3b417101b3c1532459405205447a8eaa0c815c5f",
+    "school-java-fixture.json": "f8efb75dfa18e09ef18e18aa57949465fb9a381985f52aae795398684b31d722",
+    "verify_java_school.py": "f1642e75a4013d5e55fc72560681df88a18adb5aafedf3316ba7ae9d9489c73b"
+  },
+  "profile_model": "model.xml",
+  "model_source_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+  "host": {
+    "system": "Linux",
+    "machine": "x86_64"
+  },
+  "scope": "Published Java6.4.0/SQLite native School task on the exact Linux JVM profile. Explicit application Platform filters are tested; no authentication/role policy, TFP, browser, other provider/runtime or durable delivery qualification.",
+  "published_runtime_version": "6.4.0",
+  "published_runtime_artifacts": {
+    "io/teaql/teaql-dynamic-fields-api/6.4.0/teaql-dynamic-fields-api-6.4.0.jar": "283c1c7823309f3fb62b16b10de9b37b20714bef68ecc64397b3e57f241a8ac4",
+    "io/teaql/teaql-sql-portable/6.4.0/teaql-sql-portable-6.4.0.jar": "bc40d6a22d09c39cc0f54eccdaaeb19519e928a66d1e3cfe30d269aafbed19c2",
+    "io/teaql/teaql-utils/6.4.0/teaql-utils-6.4.0.jar": "b6749746efb24e11a95ace4558814f2da1d68fe710c3ad6ce9549415d0a323ca",
+    "io/teaql/teaql-core/6.4.0/teaql-core-6.4.0.jar": "cb0cff97a6a50ca0c36a1595230054551eb46c07fbd176a4a25fa5b3595d220f",
+    "io/teaql/teaql-sqlite/6.4.0/teaql-sqlite-6.4.0.jar": "5492611dcc9171b4a0278eae9cc1fd2a6e63d72efc5ca608027223032500a0cf",
+    "io/teaql/teaql-provider-jdbc/6.4.0/teaql-provider-jdbc-6.4.0.jar": "cc743ff07a106fe7ae121162ca0b0e7c050cd94c4f930ab00d4732b0c8ddf4a1",
+    "io/teaql/teaql-runtime/6.4.0/teaql-runtime-6.4.0.jar": "f9a1a2cc7e6d5c537e666563edfbd8be9f5cd38b5c0b55d972ff292c84395329",
+    "io/teaql/teaql-data-service-sql/6.4.0/teaql-data-service-sql-6.4.0.jar": "7a78773464dd622abb922ca0c935220985bef75274d9827306fb8a6fbfa2a9ff",
+    "io/teaql/teaql-tfp-endpoint/6.4.0/teaql-tfp-endpoint-6.4.0.jar": "97e35a65f71d9fd583a37381f7adb43f4fe65ab0d504d187a1d01d34a980063c"
+  },
+  "provider_packages": {
+    "org/xerial/sqlite-jdbc/3.53.2.1/sqlite-jdbc-3.53.2.1.jar": {
+      "version": "3.53.2.1",
+      "sha256": "f55e405ed96d5ffe629e05b7b51b059e1c7d64527c0cc90a972fbac06730ccc1"
+    },
+    "com/zaxxer/HikariCP/6.3.0/HikariCP-6.3.0.jar": {
+      "version": "6.3.0",
+      "sha256": "07c6344059af30a135144209c7c8bd666b8823124422ec859864d209d4ab7ca1"
+    }
+  },
+  "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+  "submitted_model_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "fresh_model_operations": 22,
+  "current_host_matches_all_model_operations": true,
+  "generated_sdk_files": 27,
+  "generated_library_unchanged": true,
+  "native_business_processes": 4,
+  "independent_positive_sql_processes": 10,
+  "damaged_databases_retained": 9,
+  "independent_rejections": 18,
+  "final_native_builds_offline": true,
+  "native_receipt_sha256": "4228b4644d2805458978e20c7b770230421122f95bfcd3a54ada60a567b88b48",
+  "controls_receipt_sha256": "58ac5d16482b9736ffd61d6995c0f3221109e7fa1ad459d278828186458d1dda",
+  "discovery_receipt_sha256": "cf80eea337ac48068661456c9a8851714d60c874b027986c2147358c83597146",
+  "native_scratch_removed": true,
+  "native_logical_bytes_removed": 40683133,
+  "business_events": {
+    "create": 4,
+    "update": 1,
+    "ordinary_read": 0
+  },
+  "bootstrap_events": 3,
+  "domain_tables": 3,
+  "domain_rows": 7,
+  "infrastructure_tables": 1,
+  "infrastructure_rows": 3,
+  "original_versions": [
+    1,
+    1
+  ],
+  "final_versions": [
+    2,
+    1
+  ],
+  "source_model_unchanged": true
+}

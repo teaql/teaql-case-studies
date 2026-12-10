@@ -7,6 +7,7 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 import com.zaxxer.hikari.HikariConfig;
 import com.zaxxer.hikari.HikariDataSource;
 import io.teaql.core.meta.SimpleEntityMetaFactory;
+import io.teaql.core.GeneratedSchemaBootstrap;
 import io.teaql.core.sql.portable.IdSpaceIdGenerator;
 import io.teaql.core.sqlite.SqliteDataServiceExecutor;
 import io.teaql.provider.jdbc.JdbcSqlExecutor;
@@ -54,7 +55,9 @@ public final class SchoolNativeApp {
             context.putAttribute(ACTOR, actor);
             context.putAttribute(AppAuditEventSink.class.getName(), (AppAuditEventSink) (trusted, event) -> {
                 var record = new LinkedHashMap<String, Object>();
-                record.put("actor", trusted.getAttribute(ACTOR, String.class));
+                String bootstrap = trusted.getAttribute(GeneratedSchemaBootstrap.AUDIT_ACTOR_ATTRIBUTE, String.class);
+                record.put("actor", bootstrap == null ? trusted.getAttribute(ACTOR, String.class) : bootstrap);
+                record.put("category", bootstrap == null ? "business" : "runtime-bootstrap");
                 record.put("entity", event.entityType());
                 record.put("id", event.entityId());
                 record.put("kind", event.kind().toString());
