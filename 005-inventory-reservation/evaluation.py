@@ -24,13 +24,18 @@ def database(db):
     return {"available": stock[0][0], "receipts": [dict(row) for row in receipts]}
 
 
+def record_input(env, operation, review):
+    payload = {"operation": operation, **review}
+    expected = {"committedReceipts": 1, "remaining": 1}
+    item = langfuse(env, "dataset-items", {"datasetName": DATASET, "input": payload, "expectedOutput": expected})
+    saved = langfuse(env, "dataset-items/" + item["id"])
+    assert saved["input"] == payload and saved["expectedOutput"] == expected
+    return item["id"]
+
+
 def dataset(env, reviews):
     langfuse(env, "v2/datasets", {"name": DATASET, "description": "Two approved orders compete for five units."})
-    requests = {order: {"operation": "reserve", **review} for order, review in reviews.items()}
-    requests["retry"] = {"operation": "retry-winning-submission-after-disconnect"}
-    expected = {"committedReceipts": 1, "remaining": 1}
-    return {key: langfuse(env, "dataset-items", {"datasetName": DATASET, "input": payload,
-                 "expectedOutput": expected})["id"] for key, payload in requests.items()}
+    return {order: record_input(env, "reserve", review) for order, review in reviews.items()}
 
 
 def trace_result(env, trace_id, status, write):

@@ -26,7 +26,7 @@ import psycopg
 from psycopg import sql
 from langgraph.checkpoint.postgres import PostgresSaver
 
-from evaluation import database, dataset, evaluate
+from evaluation import database, dataset, evaluate, record_input
 from generated import source_digest
 from services import CASE, platform, request
 from workflow import application, mcp_call
@@ -232,7 +232,9 @@ def exercise(env, url, db, tokens, vector):
     loser, = set(ORDERS) - {winner}
     assert receipt["quantity"] == 4 and receipt["submission"] == reviews[winner]["submission"]
     assert results[winner]["delivery"] == "unknown" and results[loser]["state"]["result"]["status"] == "OUT_OF_STOCK"
-    assert step("inspect", winner, ORDERS[winner])["next"] == ["submit"]
+    interrupted = step("inspect", winner, ORDERS[winner])
+    assert interrupted["next"] == ["submit"] and interrupted["state"]["review"] == reviews[winner]
+    items["retry"] = record_input(env, "retry-after-disconnect", interrupted["state"]["review"])
     recovery = step("recover", winner, ORDERS[winner], "--adapter", "mcp")
     replay = recovery["state"]["result"]
     assert not recovery["next"] and recovery["process"] != results[winner]["process"]
@@ -275,6 +277,8 @@ def digest(path):
 
 
 def main():
+    if not __debug__:
+        raise RuntimeError("Run with Python assertions enabled")
     parser = argparse.ArgumentParser()
     parser.add_argument("workspace", type=Path)
     parser.add_argument("report", type=Path)
