@@ -29,7 +29,7 @@ def semantic(element):
 
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--discovery',type=Path,required=True);p.add_argument('--report',type=Path,required=True);p.add_argument('--maven',type=Path,required=True);p.add_argument('--cache',type=Path,required=True);p.add_argument('--java-home',type=Path,required=True);p.add_argument('--runtime-profile',choices=['release','source'],default='release');p.add_argument('--source-build',type=Path);p.add_argument('--runtime-config',type=Path);p.add_argument('--kit',type=Path);o=p.parse_args();o.report=o.report.resolve();e=o.report.with_suffix('.evidence')
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--discovery',type=Path,required=True);p.add_argument('--report',type=Path,required=True);p.add_argument('--maven',type=Path,required=True);p.add_argument('--cache',type=Path,required=True);p.add_argument('--java-home',type=Path,required=True);p.add_argument('--runtime-profile',choices=['release','source'],default='release');p.add_argument('--source-build',type=Path);p.add_argument('--runtime-config',type=Path);p.add_argument('--kit',type=Path);p.add_argument('--prepare-dependencies-only',action='store_true');o=p.parse_args();o.report=o.report.resolve();e=o.report.with_suffix('.evidence')
     if o.report.exists()or e.exists():p.error('Preserve prior native evidence; choose a new report')
     e.mkdir(mode=0o700,parents=True);report=dict(status='FAIL',scope='SOURCE DEVELOPMENT ONLY: actual separate JVM delivery, rollback, restart and snapshot/tail. No published-package qualification.',commands=[],source_sha256={n:sha(CASE/n)for n in ['model.xml','order-fixture.json','CommittedOrderApp.java','WorkspaceTeaQLDatabase.java','CommittedDeliveryApp.java','probe_java_delivery.py']})
     try:
@@ -110,9 +110,16 @@ def main():
                 require(report['kit_runtime_source']['runtimes']['java']['commit']==report['source_commit'],'Kit-selected exact Java source candidate')
                 report['kit_scope']='Other six declarations are resolver metadata only, not executed runtimes or qualification.'
             report['java_version']=run('java-version',[o.java_home/'bin/java','--version']);run('maven-version',[o.maven,'--version'])
-            common=[o.maven,'-B','-ntp','-o','-s',settings,'-gs',global_settings,'-Dmaven.repo.local='+str(o.cache.resolve())]
-            run('core-build',[*common,'-f',workspace/'lib/pom.xml','install']);run('application-build',[*common,'-f',workspace/'pom.xml','package'])
             require(o.runtime_profile=='source'and report.get('generator_origin')=='source','Current native profile requires explicit paired source candidates')
+            require(not o.prepare_dependencies_only or o.runtime_profile=='source', 'Online preparation is source-preview setup only')
+            common=[o.maven,'-B','-ntp',*([] if o.prepare_dependencies_only else ['-o']),'-s',settings,'-gs',global_settings,'-Dmaven.repo.local='+str(o.cache.resolve())]
+            run('core-build',[*common,'-f',workspace/'lib/pom.xml','install']);run('application-build',[*common,'-f',workspace/'pom.xml','package'])
+            if o.prepare_dependencies_only:
+                for name,h in built['source_artifacts'].items():require(sha(o.cache/name)==h,'Online setup changed pinned source artifact: '+name)
+                report.update(status='PASS_DEPENDENCY_PREPARATION', native_parent_commands=0,
+                    scope='Online dependency preparation only; no business/database/transport execution or native qualification.',
+                    scratch_logical_bytes_removed=report['scratch_logical_bytes_before_cleanup'])
+                return 0
             deployment=e/'deployment.key';fd=os.open(deployment,os.O_CREAT|os.O_EXCL|os.O_WRONLY,0o600)
             with os.fdopen(fd,'wb')as stream:stream.write(os.urandom(32))
             transport=e/'transport';transport.mkdir(mode=0o700)

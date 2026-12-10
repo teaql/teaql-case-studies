@@ -13,13 +13,14 @@ SOURCES = ['CommittedOrderApp.java', 'WorkspaceTeaQLDatabase.java', 'CommittedDe
            'bootstrap_java_maven.py', 'java-maven-tool.json',
            'java_source_support.py', 'prepare_java_source.py', 'discover_java_source.py',
            'probe_java_delivery.py', 'verify_java_delivery_database.py', 'verify_java_capture_database.py',
-           'probe_java_delivery_controls.py', 'verify_java_source.py']
+           'probe_java_delivery_controls.py', 'prepare_java_dependencies.py', 'verify_java_source.py']
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--preparation', type=Path, required=True)
     parser.add_argument('--discovery', type=Path, required=True)
+    parser.add_argument('--dependencies', type=Path, required=True)
     parser.add_argument('--report', type=Path, required=True)
     o = parser.parse_args()
     o.report = o.report.resolve()
@@ -36,6 +37,10 @@ def main():
         require(preparation['status'] == 'PASS' and preparation['profile'] == 'SOURCE-CANDIDATE-NOT-PUBLISHED',
                 'Passing explicit source preparation required')
         require(preparation['lock_sha256'] == sha(CASE / 'java-source-lock.json'), 'Preparation lock drift')
+        dependencies = json.loads(o.dependencies.read_text())
+        require(dependencies['status'] == 'PASS_DEPENDENCY_PREPARATION'
+                and dependencies['discovery_receipt_sha256'] == sha(o.discovery / 'result.json')
+                and dependencies['preparation_receipt_sha256'] == sha(o.preparation), 'Exact matching dependency setup required')
         runtime_path = Path(preparation['runtime_build'])
         generator_path = Path(preparation['generator_build'])
         runtime = json.loads(runtime_path.read_text())
@@ -53,6 +58,8 @@ def main():
             '--java-home', java_home, '--runtime-profile', 'source', '--source-build', runtime_path,
             '--runtime-config', preparation['runtime_config'], '--kit', preparation['kit']], CASE, env)
         native = json.loads(native_report.read_text())
+        require(all('-o' in row['args'] for row in native['commands'] if row['step'] in ['core-build', 'application-build']),
+                'Both full native verification builds must remain offline')
         require(native['status'] == 'PASS' and native['current_host_matches_all_model_operations']
                 and native['generated_library_unchanged'], 'Actual native source/caller/SDK gates required')
         discovery = json.loads((o.discovery / 'result.json').read_text())
@@ -72,6 +79,7 @@ def main():
             model_uuid=native['model_uuid'], submitted_model_sha256=native['submitted_model_sha256'],
             accepted_semantic_profile=native['accepted_semantic_profile'], accepted_model_hash=native['accepted_model_hash'],
             preparation_receipt_sha256=sha(o.preparation), runtime_build_sha256=sha(runtime_path),
+            dependency_preparation_receipt_sha256=sha(o.dependencies), native_builds_offline=True,
             generator_build_sha256=sha(generator_path), framework_tests=runtime['totals'], generator_tests=generator['totals'],
             discovery_receipt_sha256=sha(o.discovery / 'result.json'), evaluation=discovery['evaluation'],
             fresh_model_operations=len(discovery['stamps']), current_host_matches_all_model_operations=True,
