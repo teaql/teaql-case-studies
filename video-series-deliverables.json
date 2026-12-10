@@ -36,7 +36,8 @@
         "cache-lock.md",
         "cpp-attachments.md",
         "java-school.md",
-        "java-tfp-read.md"
+        "java-tfp-read.md",
+        "rust-school.md"
       ],
       "tutorial_status": "verified-first-task",
       "verified_scope": "TeaQL Python 0.7.0 / Python 3.10.12 / Linux x86_64 / file SQLite; first School create/read task; 7 tests",
@@ -73,7 +74,9 @@
       "cpp_attachments_receipt": "002-school-developer-journey/verification-2026-12-10.cpp-attachments.json",
       "cpp_attachments_scope": "Separate public C++0.2.0/C++20/Linux/SQLite3.53.2/local ObjectStorage application adapter; real PDF/PNG put/read/replace/NULL clear/stale compensation/committed audit failure; not optional Blob module/cloud/HTTP/encryption or parity.",
       "java_tfp_read_receipt": "002-school-developer-journey/verification-2026-12-10.java-tfp-read.json",
-      "java_tfp_read_scope": "Read-only application-owned loopback HTTP, synthetic private principal mapping, reader role plus trusted Platform scope, approved fields/page/purpose and fixed safe errors. Public Python 0.7.0 client / Java 6.4.0 endpoint / Linux / SQLite; 24 actual HTTP scenarios (7 positive queries,17 denials),4 independent SQL processes,27 unchanged SDK files,nine exact public Java JARs and96 installed public Python files. No TFP mutation,production IdP/TLS/browser,other runtime/provider,masking,encryption or durable-delivery qualification."
+      "java_tfp_read_scope": "Read-only application-owned loopback HTTP, synthetic private principal mapping, reader role plus trusted Platform scope, approved fields/page/purpose and fixed safe errors. Public Python 0.7.0 client / Java 6.4.0 endpoint / Linux / SQLite; 24 actual HTTP scenarios (7 positive queries,17 denials),4 independent SQL processes,27 unchanged SDK files,nine exact public Java JARs and96 installed public Python files. No TFP mutation,production IdP/TLS/browser,other runtime/provider,masking,encryption or durable-delivery qualification.",
+      "rust_school_receipt": "002-school-developer-journey/verification-2026-12-10.rust-school.json",
+      "rust_school_scope": "Published Rust8.3.1/rustc+Cargo1.97.1/Linux x86_64/file SQLite; original complete School model,24 fresh actual-caller operations,29 unchanged SDK files,six exact registry checksums,two committed Cargo locks/two offline builds,4 native processes,10 independent SQL positives,12 retained damaged DBs/24 rejections. Every runtime scope observes SQLite handles1\u21920. Explicit Platform predicate/local operator resource only; no identity/role/TFP,other host/provider/runtime,cross-runtime database reuse or durable delivery qualification."
     },
     {
       "id": "003",
@@ -792,9 +795,11 @@
     {
       "episode_id": "TF-082",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/rust-school.md",
+      "tutorial_status": "verified-public-package",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-10.rust-school.json",
+      "qualification": "Published Rust8.3.1/rustc+Cargo1.97.1/Linux x86_64/file SQLite; original complete School model,24 fresh actual-caller operations,29 unchanged SDK files,six exact registry checksums,two committed Cargo locks/two offline builds,4 native processes,10 independent SQL positives,12 retained damaged DBs/24 rejections. Every runtime scope observes SQLite handles1\u21920. Explicit Platform predicate/local operator resource only; no identity/role/TFP,other host/provider/runtime,cross-runtime database reuse or durable delivery qualification."
     },
     {
       "episode_id": "TF-083",

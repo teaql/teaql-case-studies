@@ -174,3 +174,11 @@ Case 003 also contains a [design-only incremental aggregation worksheet](003-ord
 It runs standard-library arithmetic and correctness scenarios with the original
 Order fixture. It does not qualify a TeaQL materialization runtime, persistent
 worker or performance improvement.
+
+
+Case 002's [complete native Rust School task](002-school-developer-journey/rust-school.md)
+uses public 8.3.1 packages and exact Cargo locks. Four processes, complete
+independent SQL/corruption controls and a fresh five-block reader verify the
+whole record update and actual SQLite handles closing after runtime scope.
+This is a separate Linux/SQLite profile; older Rust 8.3.0 recovery and historical
+receipts retain their original identities.
