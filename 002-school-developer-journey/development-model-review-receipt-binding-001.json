@@ -1,0 +1,9 @@
+{
+  "status": "FAIL",
+  "original_exit_code": 1,
+  "diagnostic": "Traceback (most recent call last):\n  File \"/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies-design/002-school-developer-journey/model_review_design.py\", line 87, in <module>\n    if __name__=='__main__':main()\n  File \"/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies-design/002-school-developer-journey/model_review_design.py\", line 82, in main\n    result=exercise();result['source_sha256']={n:sha(CASE/n)for n in ['model.xml','model-growth.xml','verification-2026-12-09.growth.json',Path(__file__).name,'model-review-authority.json']}\n  File \"/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies-design/002-school-developer-journey/model_review_design.py\", line 36, in exercise\n    require(retained['status']=='PASS'and retained['source_sha256']['model-growth.xml']==sha(CASE/'model-growth.xml'),'Exact retained candidate source receipt')\nKeyError: 'model-growth.xml'\n",
+  "source_snapshot": "development-model-review-receipt-binding-source-001.tar.gz",
+  "source_snapshot_sha256": "23a1a92a0303dd0493e0e0f3dd837570ac37820020ddda556dd9956431303ae0",
+  "teaql_runtime_feature_verified": false,
+  "repair": "Run a fresh model evaluation that binds exact candidate source and submitted hashes;the historical growth receipt has no direct candidate input hash. Preserve its original fields. Keep the exact candidate/evaluation gate rather than deriving a new pass from old receipt availability."
+}

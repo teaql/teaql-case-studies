@@ -1,0 +1,28 @@
+{
+  "status": "DESIGN_AUTHORITY_ONLY",
+  "sources": [
+    {
+      "id": "S059",
+      "repository": "teaql/teaql-conformance",
+      "revision": "352c9b4e916492457a2e5c2c3d21fcb9fafce359",
+      "path": "history/2026-10/20261002-exhibition-qa-training.md",
+      "sha256": "9995bd9b13299b7bc69f07df3018ab4c0852f09597c722aba31f9270cd4746a8",
+      "authority_url": "https://github.com/teaql/teaql-conformance/blob/352c9b4e916492457a2e5c2c3d21fcb9fafce359/history/2026-10/20261002-exhibition-qa-training.md",
+      "access": "repository authorization required",
+      "reader_url": null,
+      "reader_url_status": "internal authority; public write-up required for viewer-facing use"
+    },
+    {
+      "id": "S063",
+      "repository": "teaql/teaql-conformance",
+      "revision": "352c9b4e916492457a2e5c2c3d21fcb9fafce359",
+      "path": "model-aware-services/teaql-harness-workbench/contracts/project-identity.md",
+      "sha256": "143ea909c7edbc42c5a4788b9e7c14389a6b6510808dc23d177b81f00363e97c",
+      "authority_url": "https://github.com/teaql/teaql-conformance/blob/352c9b4e916492457a2e5c2c3d21fcb9fafce359/model-aware-services/teaql-harness-workbench/contracts/project-identity.md",
+      "access": "repository authorization required",
+      "reader_url": null,
+      "reader_url_status": "internal authority; public write-up required for viewer-facing use"
+    }
+  ],
+  "scope": "Six review/handoff artifact responsibilities and retained project identity. Neither authority supplies Workbench implementation qualification."
+}

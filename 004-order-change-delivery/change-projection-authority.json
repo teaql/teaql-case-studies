@@ -1,0 +1,15 @@
+{
+  "status": "DESIGN_AUTHORITY_ONLY",
+  "source": {
+    "id": "S057",
+    "repository": "teaql/teaql-conformance",
+    "revision": "352c9b4e916492457a2e5c2c3d21fcb9fafce359",
+    "path": "runtime/116-security/data-export/contracts/model-aware-masked-data-export.md",
+    "sha256": "ef268c128f390734aa3673458506c7f96b4cd48861a54e87f81702073de0cbce",
+    "authority_url": "https://github.com/teaql/teaql-conformance/blob/352c9b4e916492457a2e5c2c3d21fcb9fafce359/runtime/116-security/data-export/contracts/model-aware-masked-data-export.md",
+    "access": "repository authorization required",
+    "reader_url": null,
+    "reader_url_status": "internal authority; public write-up required for viewer-facing use"
+  },
+  "scope": "Pinned deferred raw/masked stream design only;this worksheet is not its implementation or new native delivery qualification."
+}

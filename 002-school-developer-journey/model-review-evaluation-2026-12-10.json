@@ -1,0 +1,91 @@
+{
+  "status": "PASS_MODEL_EVALUATION_ONLY",
+  "commands": [
+    {
+      "step": "client",
+      "args": [
+        "cargo-teaql",
+        "--version"
+      ],
+      "original_exit_code": 0,
+      "timed_out": false,
+      "stdout_sha256": "6c3907288560e18263c4c3ecd19e193f622b41aa37492c666e3f21f5f0cbf7f2",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "versions",
+      "args": [
+        "cargo-teaql",
+        "version"
+      ],
+      "original_exit_code": 0,
+      "timed_out": false,
+      "stdout_sha256": "8f9e41affb8e4df3381b5471363f7ca938dd8e0f1b08c30a25e55a45f2190394",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "actual-host",
+      "args": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-swift-reader/agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "capture"
+      ],
+      "original_exit_code": 0,
+      "timed_out": false,
+      "stdout_sha256": "80f96d320f718ac103128b04b150f1c55b96a42041476e31ead5b13115f1e17f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "stamp",
+      "args": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-swift-reader/agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "stamp",
+        "--input",
+        "/tmp/teaql-case002-review-evaluation-t1ks3lp6/model-growth.xml"
+      ],
+      "original_exit_code": 0,
+      "timed_out": false,
+      "stdout_sha256": "dbcd152f5f02a1f3a285322d2aa1accc5fbaa2a2eb285f775d75d3b8556641c0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "evaluate",
+      "args": [
+        "cargo-teaql",
+        "--endpoint-prefix",
+        "https://api.teaql.io/latest/",
+        "--input",
+        "/tmp/teaql-case002-review-evaluation-t1ks3lp6/model-growth.xml",
+        "evaluate"
+      ],
+      "original_exit_code": 0,
+      "timed_out": false,
+      "stdout_sha256": "9087692112a59aa19c344002db66a0de4ff556ac3e789d63997eac2f1e6f6bb6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "date": "2026-12-10",
+  "source_model": "model-growth.xml",
+  "source_model_sha256": "587349c78aa3cffd6ed934c011799a13cb5ac51c1e36889aa3b4b4052939cd3a",
+  "teaql_runtime_feature_verified": false,
+  "registered_disposable_root": "/tmp/teaql-case002-review-evaluation-t1ks3lp6",
+  "deployed_components": "using https://api.teaql.io/latest/version\n\n# TeaQL Component Versions\n\n| Component | Version |\n| --- | --- |\n| **Generator Server** | `20261203.115143` |\n| **teaql-java** | `6.4.0` |\n| **teaql-rs** | `8.3.0` |\n| **teaql-golang** | `v0.7.0` |\n| **teaql-python** | `0.7.0` |\n| **teaql-dotnet** | `0.7.0` |\n| **teaql-ts** | `0.7.0` |\n\n| **teaql-swift** | `0.7.0` |\n\n### Recent Server Commits\n\n```text\nf8e3f230 [2026-12-03 11:51:33] Merge pull request #357 from teaql/codex/cpp-assist-example-style\ne28347a0 [2026-12-03 11:48:31] Align C++ Assist examples with application workflows\ncfc4b187 [2026-12-03 07:15:31] Merge pull request #356 from teaql/codex/align-assist-preview-actions\n2d1f6def [2026-12-03 07:12:51] Align Assist preview rows by action\n3f9f6550 [2026-12-03 07:07:38] Merge pull request #355 from teaql/codex/cpp-assist-before-validation\n```\n\n",
+  "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "submitted_model_sha256": "0643eaefde91a03554d70c8e1defb330fe5a379e693e042948f51d9811db8f31",
+  "actual_actor": {
+    "agent": "codex",
+    "agent_version": "0.172.0",
+    "llm_provider": "openai",
+    "llm_model": "gpt-6.1-sol"
+  },
+  "fresh_model_operations": 1,
+  "scope": "Fresh public model evaluation of the saved optional-website candidate only. No generated library,application,Workbench UI,provider or new runtime behavior qualification.",
+  "scratch_logical_bytes_before_cleanup": 1365,
+  "scratch_removed": true
+}

@@ -1,0 +1,15 @@
+{
+  "status": "DESIGN_AUTHORITY_ONLY",
+  "source": {
+    "id": "S056",
+    "repository": "teaql/teaql-io-site",
+    "revision": "68d3c6d73107933ee74008982c0414f3d45b73f4",
+    "path": "docs/core/core-concepts/protected-field-encryption-design.md",
+    "sha256": "ff8e0e58ecb4db3a60e603ab550ec21e5012ba07fa7643a101cdde6c29bcf3f7",
+    "authority_url": "https://github.com/teaql/teaql-io-site/blob/68d3c6d73107933ee74008982c0414f3d45b73f4/docs/core/core-concepts/protected-field-encryption-design.md",
+    "access": "repository authorization required",
+    "reader_url": "https://teaql.io/docs/core/core-concepts/protected-field-encryption-design/",
+    "reader_url_status": "built-route candidate; verify public availability before publication"
+  },
+  "scope": "Design input only. This worksheet has no actual encryption/reveal endpoint and does not extend any native runtime receipt."
+}
