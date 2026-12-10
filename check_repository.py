@@ -25,7 +25,7 @@ def check_current_receipt(case,path,receipt):
 
 
 def main():
-    index=(ROOT/'README.md').read_text();ids=set();profiles=0
+    index=(ROOT/'README.md').read_text();ids=set();profiles=0;designs=0
     for case in sorted(p for p in ROOT.iterdir() if p.is_dir() and not p.name.startswith('.')):
         require(re.fullmatch(r'\d{3}-[a-z0-9]+(?:-[a-z0-9]+)*',case.name),case)
         require(case.name[:3] not in ids,'Duplicate case ID: '+str(case));ids.add(case.name[:3])
@@ -45,8 +45,16 @@ def main():
         for profile,(path,receipt) in current.items():
             check_current_receipt(case,path,receipt)
             profiles+=1
+        current_design={}
+        for path in sorted(case.glob('design-*.json')):
+            match=re.fullmatch(r'design-(\d{4}-\d{2}-\d{2})\.([a-z0-9-]+)\.json',path.name)
+            if match:current_design[match[2]]=(path,json.loads(path.read_text()))
+        for profile,(path,receipt) in current_design.items():
+            require(receipt['status']=='PASS_WORKSHEET_ONLY' and receipt['qualification']=='DESIGN_ONLY'
+                and receipt['teaql_runtime_feature_verified'] is False,'Design rehearsal must not become runtime qualification: '+str(path))
+            check_current_receipt(case,path,receipt);designs+=1
         print('PASS '+case.name+': layout, all Markdown links, Python syntax, '+str(len(current))+' current source profiles')
-    print('PASS '+str(len(ids))+' stable cases; '+str(profiles)+' independent current receipt/source identities; no hosted Actions')
+    print('PASS '+str(len(ids))+' stable cases; '+str(profiles)+' independent current receipt/source identities; '+str(designs)+' design-only worksheets; no hosted Actions')
 
 
 if __name__=='__main__':main()
