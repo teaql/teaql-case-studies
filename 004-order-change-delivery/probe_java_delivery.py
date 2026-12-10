@@ -66,6 +66,17 @@ def main():
 
         env={**os.environ,'JAVA_HOME':str(o.java_home.resolve()),'MAVEN_SKIP_RC':'true','TEAQL_TELEMETRY_ENABLED':'false','PYTHONDONTWRITEBYTECODE':'1'}
         for key in ['MAVEN_ARGS','MAVEN_OPTS','JAVA_TOOL_OPTIONS','JDK_JAVA_OPTIONS']:env.pop(key,None)
+        require(o.kit is not None,'Current Kit required for actual-host verification')
+        host_env={**env,'TEAQL_SKILL_DIR':str(o.kit/'skills/build-teaql-app')}
+        actual=subprocess.run([sys.executable,str(o.kit/'skills/build-teaql-app/scripts/model_provenance.py'),'capture'],
+            capture_output=True,timeout=60,check=True,env=host_env)
+        current=json.loads(actual.stdout)
+        for stamp in proof['stamps']:
+            require(all(stamp['discovery'][key]==current[key]for key in ['actor','session_id','turn_id']),
+                'Discovery must match the actual current nested actor/session/turn, not inherited tmux identity')
+        host_file=e/'actual-host-provenance.json';fd=os.open(host_file,os.O_CREAT|os.O_EXCL|os.O_WRONLY,0o600)
+        with os.fdopen(fd,'wb')as stream:stream.write(actual.stdout)
+        report.update(actual_host_capture_sha256=sha(host_file),current_host_matches_all_model_operations=True)
         with tempfile.TemporaryDirectory(prefix='teaql-case004-java-delivery-')as owned:
             own=Path(owned);report['registered_disposable_root']=owned
             with tarfile.open(archive)as tar:
@@ -171,6 +182,8 @@ def main():
             _,rejected=native_step('invalid-signature-rejected','bad-signature',expected=1)
             require(domain(rejected,'primary')==domain(replayed,'primary')and rows(rejected,'primary','teaql_event_inbox')==rows(replayed,'primary','teaql_event_inbox'),'Authentication failure cannot alter business or Inbox')
             require(len(rows(rejected,'primary','teaql_event_rejection'))==1,'Actual receiver rejection audit required')
+            _,readonly=native_step('target-ordinary-write-denied','target-write-denied',expected=19)
+            require(readonly['primary']==rejected['primary'],'Read-only target must reject actual generated audited save without changing any table')
             children=[]
             for path in sorted(transport.glob('*/process.json')):
                 item=json.loads(path.read_text());item['result_sha256']=sha(path);item['job']=path.parent.name;children.append(item)

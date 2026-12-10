@@ -116,6 +116,7 @@ public final class CommittedDeliveryApp {
     }
     private static final class PlannedRollback extends RuntimeException { }
     private static final class PlannedDeliveryFailure extends RuntimeException { }
+    private static final class ReadOnlyRejection extends RuntimeException { }
 
     private static void execute(String mode, Config config) throws Exception {
         if (mode.equals("init-source") || mode.equals("init-target")) {
@@ -129,6 +130,22 @@ public final class CommittedDeliveryApp {
             }
             System.out.println("CASE004_BOOTSTRAP_PASS mode=" + mode);
             return;
+        }
+        if (mode.equals("target-write-denied")) {
+            try (var pool = pool(config.target())) {
+                var sql = new JdbcSqlExecutor(pool);
+                try (var runtime = runtime(pool, sql, null)) {
+                    var context = context(runtime);
+                    new SqliteCommittedReceiver(sql, SOURCE, config.targetId(), config.model(),
+                        Map.of(KEY_ID, key(config))).ensureSchema(context);
+                    try { changeNote(context, config, "READ_ONLY_SENTINEL_NOT_COMMITTED"); }
+                    catch (io.teaql.core.TeaQLRuntimeException failure) {
+                        if (failure.getMessage().contains("READ_ONLY_TARGET")) throw new ReadOnlyRejection();
+                        throw failure;
+                    }
+                    throw new IllegalStateException("Target ordinary mutation unexpectedly accepted");
+                }
+            }
         }
         require(Files.isRegularFile(config.source()), "Explicit source bootstrap required");
         try (var pool = pool(config.source())) {
@@ -212,6 +229,8 @@ public final class CommittedDeliveryApp {
             System.err.println("CASE004_PLANNED_ROLLBACK"); System.exit(17);
         } catch (PlannedDeliveryFailure expected) {
             System.err.println("CASE004_PLANNED_DELIVERY_FAILURE"); System.exit(18);
+        } catch (ReadOnlyRejection expected) {
+            System.err.println("CASE004_READ_ONLY_TARGET_REJECTED"); System.exit(19);
         } catch (SqliteCommittedReceiver.ReceiverException failure) {
             System.err.println("CASE004_RECEIVER_REJECTED code=" + failure.code()); System.exit(21);
         } catch (Exception failure) {
