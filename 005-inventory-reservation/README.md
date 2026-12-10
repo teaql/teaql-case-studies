@@ -1,68 +1,44 @@
 # 005 — Inventory reservation with buyer approval
 
-**Status: proposal.** The integration and acceptance checks below are planned.
+Two buyers see five widgets available. Each needs four. One reservation can succeed. If that buyer loses the reply, they can recover the same receipt.
 
 ## Problem and source
 
-Two orders each need four units of the same item. Five units remain. A buyer
-asks an assistant to check availability and reserve the stock. The buyer can
-step away during approval, and the client can lose the reply after a successful
-reservation. On return, the buyer needs to know which order holds the stock and
-whether the request has already been processed.
-
-The quantities and competing orders come from the public
-[synthetic stock fixture](https://github.com/teaql/teaql-documentation-examples-and-evidence/blob/main/static/examples/order/p2-stock/fixture.json).
-The approval and Agent clients are proposed additions.
+The synthetic stock fixture supplies the quantities and competing orders. This case adds two Agent clients and a buyer who can leave during approval and resume later. Both buyers need an answer that agrees with the warehouse ledger. [Original stock fixture](https://github.com/teaql/teaql-documentation-examples-and-evidence/blob/21f0773fa3ea79d26dc75a44902ea15e51462086/static/examples/order/p2-stock/fixture.json)
 
 ## Design
 
-Start with two application operations, check availability and submit a
-reservation. The application explicitly selects its tools and input fields.
-For each call, the service authenticates the caller and builds a TeaQL
-`UserContext` to enforce tenant and buyer access. Both clients use the same
-handlers backed by the generated Order APIs.
-
-| Scenario | Integration | Acceptance target |
-| --- | --- | --- |
-| Share tools across Agent clients | Use the existing [TeaQL Vercel AI SDK adapter](https://github.com/teaql/teaql-ai-sdk) and the official [MCP TypeScript SDK](https://modelcontextprotocol.io/docs/sdk) for one TypeScript service. Connect a [Python LangChain MCP client](https://docs.langchain.com/oss/python/langchain/mcp). | Both clients see the same authorized availability result. A request from another tenant cannot read the order or reserve its stock. |
-| Resume a reservation after approval | Use [LangGraph interrupts](https://docs.langchain.com/oss/python/langgraph/interrupts) with a persistent [checkpointer](https://docs.langchain.com/oss/python/langgraph/checkpointers). | Restart while waiting for approval. Recheck the actor's authority and the approved order, quantity and version on resume. An edited order requires fresh approval. |
-| Trace a tool call and check its business result | Join the tool call to the TeaQL query or save with OpenTelemetry. Use [Langfuse OTLP tracing](https://langfuse.com/integrations/native/opentelemetry) and a [dataset](https://langfuse.com/docs/evaluation/experiments/datasets) for the competing-order and retry inputs. | A trace identifies the operation and outcome. An independent database read checks the winning order, one reservation receipt and one remaining unit. |
-| Find the purchasing terms applicable to an order (optional) | Use [pgvector](https://github.com/pgvector/pgvector) in a separate PostgreSQL profile. Bind the search to the buyer's authorized documents. | The result cites the readable contract, revision and passage. A more similar passage from another tenant stays outside the result. |
-
-Before requesting approval, the application allocates a business submission ID.
-The approval identifies the buyer, tenant, order, quantity and version they
-reviewed. Waiting for approval holds no database transaction. On submission,
-the application authorizes access and checks for a receipt keyed by tenant,
-operation and submission ID. A matching authorized retry returns the committed
-result even if the previous reply was lost. Reusing the ID with different
-inputs returns a conflict. For a new submission, check the approved version
-and available stock, then persist the reservation and receipt in one
-transaction.
+1. **Check the order.** An authenticated call to `checkAvailability` loads the buyer's order and its tenant's stock balance. The Vercel AI SDK and the Python LangChain MCP client call the same TypeScript handler. Its TeaQL `UserContext` gets the tenant and buyer from the server's credential map. [Tool adapters](server.mts) · [Business operations](reservations.ts)
+2. **Wait for the buyer.** Before the LangGraph interrupt, the service assigns a submission UUID and saves the buyer, tenant, order ID, SKU, quantity and order revision. The buyer sees that snapshot. Only the separate buyer credential can approve it. The graph checkpoints in PostgreSQL with the inventory transaction already closed. A fresh Python process can resume the thread. [Workflow](workflow.py) · [Domain model](model.xml)
+3. **Reserve or replay.** `submitReservation` rechecks order access and compares the input with the stored proposal. An authorized retry receives the committed receipt. Changed input with the same submission ID yields `SUBMISSION_CONFLICT`. A new allocation also requires current approval, the reviewed order revision and enough stock. The stock update and receipt insert use the same transaction-bound `UserContext`. The reservation table enforces a unique tenant/submission pair for this operation. [Reservation transaction](reservations.ts)
+4. **Check the outcome.** The tool exports an OpenTelemetry span to local Langfuse. The TeaQL SQL execution sink supplies child observations for the queries and saves. The evaluator reads SQLite through a separate connection, checks tool outcomes and SQL children against the committed rows, then reads back the three dataset items, their trace associations and scores. [Evaluator](evaluation.py)
+5. **Find the purchasing terms.** A separate PostgreSQL database holds passages and grants for specific contract revisions. The service authorizes the order, binds the authenticated tenant and buyer and the order's SKU, and ranks readable passages by cosine distance. The result carries the contract, revision, passage and quoted text. [Retrieval](contracts.ts) · [Synthetic passages and grants](terms.sql)
 
 ## Run
 
-The first milestone is a case-local, version-pinned TypeScript/SQLite runner
-using the generated library, the Vercel client and the Python MCP client.
-Its planned checks use the public five-unit fixture, submit the two different
-orders and replay the winning submission after losing its response. The
-LangGraph restart, Langfuse and PostgreSQL retrieval profiles each need their
-own setup and execution results.
+Use Linux, Git, Node.js 24 with npm, Python 3.12 with `venv` and pip, Bash, Docker with Compose, and `cargo-teaql` 2.0.14. Install the CLI with `cargo install cargo-teaql --version 2.0.14 --locked` if needed. The run uses the public generator, package indexes and container images. A deterministic model issues Vercel tool calls, so the case runs without a model-provider account.
 
-For a runnable approval example today, follow [Case 001's standalone run](../001-parent-confirmed-rsvp/README.md#run).
+```bash
+git clone https://github.com/teaql/teaql-case-studies.git
+cd teaql-case-studies/005-inventory-reservation
+bash run.sh "$PWD/my-reservation-run.json"
+```
+
+Supply a new receipt path for each run. Set `CASE_PYTHON` to the Python 3.12 executable if it has another name. The runner snapshots the case inputs, evaluates the model, checks the generated source against the qualified digest, installs locked dependencies, type-checks the application and runs all four profiles. Its services use random credentials, a fresh Compose project and loopback ports. It removes the test databases, containers, volumes and temporary dependencies after the run. Docker's shared image cache follows the host's retention policy. [Runner](run.sh) · [Service definitions](compose.yaml)
 
 ## Verification results
 
-Case 005 is awaiting implementation and its first execution receipt. Related
-runs already have scoped evidence:
+On 2026-12-10, `PO-42` reserved four units and `PO-41` received `OUT_OF_STOCK`. An independent SQLite read found one unit left and a single receipt belonging to `PO-42`. The receipt includes the source and package versions, generated source digest, warehouse rows, trace IDs, dataset item IDs and scores. [Execution receipt](verification-2026-12-10.inventory.json)
 
-- The [stock reservation receipt](https://github.com/teaql/teaql-documentation-examples-and-evidence/blob/21f0773fa3ea79d26dc75a44902ea15e51462086/static/examples/order/p2-stock/evidence/native-sqlite-2026-10-28.json) covers seven SQLite runtimes, 42 concurrency rounds and 392 database checks. It records the original inventory scenario.
-- The [Case 001 Python/SQLite receipt](../001-parent-confirmed-rsvp/verification-2026-12-07.json) covers ten parent-confirmation scenarios, including changed approval contents and repeated queue preparation.
-- [Case 002's trusted tool boundary](../002-school-developer-journey/tool-boundary.md) and [Case 003's transaction outcomes](../003-order-processing/transaction-outcomes.md) provide existing examples of tool grants and uncertain commit acknowledgement.
+| Profile | Observed result |
+| --- | --- |
+| Vercel and MCP tools | Both clients read 5 available and 4 requested. Both denied reads and submissions from the other tenant. Another buyer in the same tenant also received an access denial. |
+| Approval, restart and replay | Fresh processes reopened both paused threads. An edited order returned `STALE_APPROVAL` and a reassigned order returned `ACCESS_DENIED`. Two simultaneous submissions produced one four-unit receipt and one remaining unit. A bridge dropped the winner's HTTP reply after commit. Recovery through MCP returned that receipt. Forcing the receipt insert to fail left all 5 units and zero receipts. |
+| OpenTelemetry and Langfuse | The evaluator read back three scored items for the competing orders and the winner's retry. The winning trace contained a stock update and a receipt insert. The losing and replay traces contained reads only. |
+| pgvector terms | Buyer A received contract `C-17`, revision 3, passage `p2`. A nearer passage from another tenant, another buyer's contract, the superseded revision and a different SKU were excluded. Buyer B received their own contract `C-99`. |
 
 ## Scope and limitations
 
-Initial acceptance covers one SKU, one tenant-scoped reservation operation
-and one transactional data source. The case distinguishes the workflow
-checkpoint, the business receipt and the diagnostic trace. Inventory ownership
-is established by the committed business rows. Document retrieval has its own
-optional acceptance target.
+The run covers one TypeScript service process and one SQLite writer. PostgreSQL stores workflow checkpoints and, in a separate database, contract passages. The two Python workflow processes compete through the service. The synthetic fixture uses one SKU and fixed three-dimensional vectors so the permission and ranking checks are repeatable. Either approved order can win the race. The durable JSON receipt captures the observations before the local Langfuse instance is removed.
+
+Related cases cover the underlying seven-runtime stock fixture, a parent's independent confirmation, Agent tool grants and transaction outcomes. [Seven-runtime stock evidence](https://github.com/teaql/teaql-documentation-examples-and-evidence/blob/21f0773fa3ea79d26dc75a44902ea15e51462086/static/examples/order/p2-stock/evidence/native-sqlite-2026-10-28.json) · [Case 001 approval](../001-parent-confirmed-rsvp/verification-2026-12-07.json) · [Case 002 tools](../002-school-developer-journey/tool-boundary.md) · [Case 003 transactions](../003-order-processing/transaction-outcomes.md)
