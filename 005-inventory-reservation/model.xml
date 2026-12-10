@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root name="buyer-reservation-service" org="example" data_service="sqlite" _module_key="root" teaql_typescript_version="0.7.0" model_uuid="555c5a0d-c7cd-4f72-99c8-02c0cb2b59db" agent="codex" agent_version="0.169.0" llm_provider="openai" llm_model="gpt-6.2-astra" skill_version="2026.10.27.1">
+  <commerce_platform _name="Commerce platform" _module="Inventory reservations" _module_key="reservations" name="Warehouse" />
+  <customer_order _name="Customer order" _module="Inventory reservations" _module_key="reservations" commerce_platform="commerce_platform()" tenant_code="CEDAR" buyer_reference="BUYER-A" order_number="PO-41" sku_code="SKU-WIDGET" requested_quantity="4" />
+  <stock_balance _name="Stock balance" _module="Inventory reservations" _module_key="reservations" commerce_platform="commerce_platform()" tenant_code="CEDAR" sku_code="SKU-WIDGET" available_quantity="5" />
+  <reservation_proposal _name="Reservation proposal" _module="Inventory reservations" _module_key="reservations" customer_order="customer_order()" submission_key="SUBMISSION-FIXTURE" order_revision="1" requested_quantity="4" sku_code="SKU-WIDGET" buyer_reference="BUYER-A" tenant_code="CEDAR" buyer_approved="true" />
+  <stock_reservation _name="Stock reservation" _module="Inventory reservations" _module_key="reservations" reservation_proposal="reservation_proposal()" submission_key="SUBMISSION-FIXTURE" tenant_code="CEDAR" remaining_quantity="1" />
+</root>
