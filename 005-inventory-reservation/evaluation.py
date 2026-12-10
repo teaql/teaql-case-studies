@@ -52,6 +52,8 @@ def trace_result(env, trace_id, status, write):
 
 
 def evaluate(env, items, traces, oracle):
+    health = langfuse(env, "health")
+    assert health["status"] == "OK" and health["version"] == "3.160.0"
     [receipt] = oracle["receipts"]
     assert oracle["available"] == receipt["remaining"] == 1 and receipt["quantity"] == 4
     winner = receipt["order"]
@@ -74,4 +76,4 @@ def evaluate(env, items, traces, oracle):
         entries = langfuse(env, f"dataset-run-items?datasetId={dataset_id}&runName={RUN}")["data"]
         assert {(i["datasetItemId"], i["traceId"]) for i in entries} == {(items[k], v) for k, v in traces.items()}
     eventually(read_run)
-    return {"dataset": DATASET, "run": RUN, "items": outcomes}
+    return {"version": health["version"], "dataset": DATASET, "run": RUN, "items": outcomes}
