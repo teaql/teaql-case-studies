@@ -196,3 +196,12 @@ uses public v0.7.0 with exact module/sum/ZIP inputs and a fresh-store literal
 reader. Complete independent SQL/corruption checks and actual owned database
 pool close are verified; physical FK enforcement,external identity/TFP and
 other providers retain separate qualification.
+
+
+Case 002's [complete native .NET School task](002-school-developer-journey/dotnet-school.md)
+uses five published 0.7.0 NuGet packages, SDK 8.0.428/runtime 8.0.34 and file
+SQLite 3.49.1 on Linux. A fresh-store literal reader verifies complete creation,
+current-state correction, independent SQL/corruption controls and disposal of an
+explicitly unpooled owned connection. Raw signed archive hashes and NuGet content
+hashes are separate required checks. Pooled hosts and other runtime/provider
+capabilities need their own qualification.

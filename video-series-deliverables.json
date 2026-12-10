@@ -39,7 +39,8 @@
         "java-tfp-read.md",
         "rust-school.md",
         "typescript-school.md",
-        "go-school.md"
+        "go-school.md",
+        "dotnet-school.md"
       ],
       "tutorial_status": "verified-first-task",
       "verified_scope": "TeaQL Python 0.7.0 / Python 3.10.12 / Linux x86_64 / file SQLite; first School create/read task; 7 tests",
@@ -82,7 +83,9 @@
       "typescript_school_receipt": "002-school-developer-journey/verification-2026-12-10.typescript-school.json",
       "typescript_school_scope": "Exact published @teaql/teaql0.7.0/Node24.19.0/npm11.17.0/Linux x86_64/file SQLite full School task. Explicit Platform predicates only. Independent oracle checks references; this provider does not emit physical FK constraints. userIdentifier is not proof of actor attribution. No auth/roles,TFP,browser/Expo,other provider/runtime,telemetry export,durable delivery or cross-runtime DB qualification.",
       "go_school_receipt": "002-school-developer-journey/verification-2026-12-10.go-school.json",
-      "go_school_scope": "Exact public github.com/teaql/teaql-golangv0.7.0/Go1.27.4/Linux x86_64/CGO file SQLite full School task.27 unchanged SDK files;52 identical public dependencies verified independently from the local generated module. Actual database/sql pool obtained through the public runtime readiness resource and explicitly closed. No physical FK enforcement,external identity/role authorization,TFP,other provider/runtime,telemetry export or cross-runtime DB qualification."
+      "go_school_scope": "Exact public github.com/teaql/teaql-golangv0.7.0/Go1.27.4/Linux x86_64/CGO file SQLite full School task.27 unchanged SDK files;52 identical public dependencies verified independently from the local generated module. Actual database/sql pool obtained through the public runtime readiness resource and explicitly closed. No physical FK enforcement,external identity/role authorization,TFP,other provider/runtime,telemetry export or cross-runtime DB qualification.",
+      "dotnet_school_receipt": "002-school-developer-journey/verification-2026-12-10.dotnet-school.json",
+      "dotnet_school_scope": "Exact public five TeaQL0.7.0 NuGet packages/.NET SDK8.0.428/runtime8.0.34/Linux x86_64/SQLite3.49.1 full School task. Explicitly unpooled application-owned SqliteConnection closes after awaited work; no pooled server qualification. Raw signed archive hashes,independent NuGet content hashes,installed runtime files and30SDK artifacts checked. No physical FK enforcement,external identity/roles,TFP,other provider/runtime,exporter or cross-runtime DB qualification."
     },
     {
       "id": "003",
@@ -836,9 +839,11 @@
     {
       "episode_id": "TF-086",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/dotnet-school.md",
+      "tutorial_status": "verified-public-package",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-10.dotnet-school.json",
+      "qualification": "Exact public five TeaQL0.7.0 NuGet packages/.NET SDK8.0.428/runtime8.0.34/Linux x86_64/SQLite3.49.1 full School task. Explicitly unpooled application-owned SqliteConnection closes after awaited work; no pooled server qualification. Raw signed archive hashes,independent NuGet content hashes,installed runtime files and30SDK artifacts checked. No physical FK enforcement,external identity/roles,TFP,other provider/runtime,exporter or cross-runtime DB qualification."
     },
     {
       "episode_id": "TF-087",

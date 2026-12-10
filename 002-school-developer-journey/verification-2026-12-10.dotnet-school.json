@@ -1,0 +1,186 @@
+{
+  "status": "PASS",
+  "profile": "dotnet-school",
+  "runtime_origin": "release",
+  "commands": [
+    {
+      "step": "public-dotnet-school",
+      "args": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/probe_dotnet_school.py",
+        "--discovery",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-dotnet-reader/run-001/discovery",
+        "--skill-dir",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-dotnet-reader/agent-kit/skills/build-teaql-app",
+        "--dotnet-bin",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/toolchains/dotnet-sdk-8.0.428/dotnet",
+        "--cache-dir",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-dotnet-reader/nuget-public-sdk8.0.428",
+        "--report",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-dotnet-reader/run-001/verification.evidence/native.json"
+      ],
+      "original_exit_code": 0,
+      "timed_out": false,
+      "stdout_sha256": "a92d9d0ed03c517414689a17abcbf17d174c19379e3179bdf090fa9f7e9833d0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "independent-corruption-controls",
+      "args": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/check_dotnet_school_controls.py",
+        "--native",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-dotnet-reader/run-001/verification.evidence/native.json",
+        "--report",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-dotnet-reader/run-001/verification.evidence/controls.json"
+      ],
+      "original_exit_code": 0,
+      "timed_out": false,
+      "stdout_sha256": "94209c1cd2f14edff1210a850b86bd7c5405b57f9d478f681b04d1efe8b49616",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "date": "2026-12-10",
+  "profile_model": "model.xml",
+  "model_source_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+  "source_sha256": {
+    "NuGetContentHash.cs": "a0ea1632336c5f67630b285f8df3f59f9ada3da365788a70d994554d1086ce33",
+    "check_dotnet_school_controls.py": "1c4caeb38204bdeb1dfc3bc28902fd0d908d74684a71d65e68aa755ddb3eadc2",
+    "check_dotnet_school_database.py": "e7edc3e5bce23e59ac54b1a7228a3694e26bff61fe357afd637f69ba54abe4ca",
+    "check_java_school_database.py": "4dad250c7b4b834e187bd56b06eeb1fddb53f217e32f24a2f2609b9adb51ebde",
+    "development-dotnet-school-nuget-hash-001.json": "a69fb0a2d0a484eb2da521d93130ce95c1ff92996bfebb0015fb9a38f0a91d4f",
+    "development-dotnet-school-source-001.tar.gz": "e9b98f00cab41fb7d838c81447ea41bf553016fb101ef350be1bc569d9b23896",
+    "discover_dotnet_school.py": "68823ecfea0b94a7ec7436d36913cf10b7d498a7d65d937f6e83a131c2cc1b40",
+    "dotnet-release-lock.json": "b547e49455420e92aa87d1db0f6815c3ecd5a6a41811a0fcdb0713d2b1444695",
+    "java_source_support.py": "ff99f24e6456c8723d6704c1f8cadf568f349a375db7c3f82c6996e8a44d3eb8",
+    "model.xml": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+    "nuget-content-hash.csproj": "492d558ddb96332c7d72f10a6cba8bace2f2dfb659a8485d546e75dda3075659",
+    "probe_dotnet_school.py": "f7c6feeb486264618a5e92911dc9b0ecc64292a2aeab2bc0fef69daf7542f89d",
+    "school-dotnet.packages.lock.json": "f0714e8884a0ea893325580f4a602ae6a2df495e3ab586d9c8d295485aa70520",
+    "school-java-fixture.json": "f8efb75dfa18e09ef18e18aa57949465fb9a381985f52aae795398684b31d722",
+    "school_native.cs": "606a437b31f321fb10172fd26cb1c96547cc31be52cf97cda799005f598cb1a3",
+    "verify_dotnet_school.py": "df5346b9775d8e74ee121b864f259d2f194b3aa388202917f689fbdb92f9a641"
+  },
+  "host": {
+    "system": "Linux",
+    "machine": "x86_64"
+  },
+  "published_runtime_version": "0.7.0",
+  "dotnet_sdk": "8.0.428",
+  "dotnet_runtime": "8.0.34",
+  "published_runtime_packages": {
+    "teaql.core": {
+      "version": "0.7.0",
+      "contentHash": "qzQdoNM4AogiZSOCgnD96tU5NZbmQ+S8YcoJUtppl3pY2SrQ44wkl+AxrCSCACBmx6z6TsbbZ+Tgcx8nlY3Kfg==",
+      "archive_sha256": "a37217604d50086bbad89600ef155e669140f6228c246713bba5414f987adcde",
+      "installed_library_sha256": {
+        "lib/net8.0/TeaQL.Core.dll": "1b40bf445d6b1a92711f621c2e45766a46db4488fac0a6453296716622919fd2"
+      }
+    },
+    "teaql.dataservice": {
+      "version": "0.7.0",
+      "contentHash": "/zHgf/5J5KRr8nVqREXR+2+q6wWCU5VPNkFdm7r6/pSbQrp3HIyIJU/x5wI5oAJYmQbPOPZtFWKOa2/x1V+ToA==",
+      "archive_sha256": "e59aab85ecf7fbcb4984e3ca5052ccfd43ecf7dd4abc07c3f9c1893f555031b8",
+      "installed_library_sha256": {
+        "lib/net8.0/TeaQL.DataService.dll": "ef6ba045de3d28fc7064f01c2b54e279c25400c21b75c4705632a8ba04303d02"
+      }
+    },
+    "teaql.provider.sqlite": {
+      "version": "0.7.0",
+      "contentHash": "PxVfRNs9gm6h6EC/7Cc9y3bt+5HfUFeO2ZZWZtKRra7gKUrylJ06yvXUF8hA2+qBpyRv5KuJ+U0SmTJnLP+aDw==",
+      "archive_sha256": "fc8559f7db27b0591e4f90eaed5cd5f7b441180dc93fa691dcea77ad16ca1cde",
+      "installed_library_sha256": {
+        "lib/net8.0/TeaQL.Provider.Sqlite.dll": "875dcb1b938606eca443317f65abfcff2ddae402acaa1b8b0c71c95ed90597ab"
+      }
+    },
+    "teaql.runtime": {
+      "version": "0.7.0",
+      "contentHash": "0rmTR1zoC0b5vcqmMKghynDQ06hG2Kitst+LDkyVjNkjxmd6zMgfcw0Ws1KFYNfFuui3wq5TrG2b1F5MfCQU2Q==",
+      "archive_sha256": "36f12bb03df433ec3a6a251ad1b5ab99d4e5f7962fbdef61867471a154520d25",
+      "installed_library_sha256": {
+        "lib/net8.0/TeaQL.Runtime.dll": "1d18af8b358aa84a3d5a0de853f26e7cf27ed8439fb8d2e87da2a3d9ea6f072f"
+      }
+    },
+    "teaql.sql": {
+      "version": "0.7.0",
+      "contentHash": "4jFWMVdL8rmC7wXKZPWTjMg/6NNLF7hgdaoBLGEV6YddEdaRWrP+AHseaQqp/hlPEhl0hK3lEQ4CGa+LuXDF5Q==",
+      "archive_sha256": "36889c112e5c50c5cfac1c2f437677e6bbdecf998998f5d9b1ba82428b956b0b",
+      "installed_library_sha256": {
+        "lib/net8.0/TeaQL.Sql.dll": "7a8dc58a7bc44f1f0fbd03d62a13ef36751dc78043aa9f00492d3ca0293934cd"
+      }
+    }
+  },
+  "dependency_lock_sha256": "f0714e8884a0ea893325580f4a602ae6a2df495e3ab586d9c8d295485aa70520",
+  "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "fresh_model_operations": 24,
+  "current_host_matches_all_model_operations": true,
+  "generated_sdk_files": 30,
+  "generated_library_unchanged": true,
+  "native_business_processes": 4,
+  "independent_positive_sql_processes": 10,
+  "damaged_databases_retained": 17,
+  "independent_rejections": 34,
+  "blank_audit_rejections": 1,
+  "blank_audit_exception": "TeaQL.Core.RequestIntentException",
+  "original_versions": [
+    1,
+    1
+  ],
+  "final_versions": [
+    2,
+    1
+  ],
+  "business_events": [
+    4,
+    0,
+    1,
+    0
+  ],
+  "observed_bootstrap_events": [
+    3,
+    0,
+    0,
+    0
+  ],
+  "connection_pooling": false,
+  "sqlite_version": "3.49.1",
+  "actual_sqlite_handle_counts": [
+    {
+      "before": 1,
+      "after": 0
+    },
+    {
+      "before": 1,
+      "after": 0
+    },
+    {
+      "before": 1,
+      "after": 0
+    },
+    {
+      "before": 1,
+      "after": 0
+    }
+  ],
+  "physical_foreign_keys_declared": false,
+  "reference_integrity_checked": true,
+  "native_scratch_removed": true,
+  "native_logical_bytes_removed": 42410368,
+  "native_receipt_sha256": "6f8416e15ee5c2fd1decd9441f261b2c8f4d07c77e25b18d06241923b92688af",
+  "controls_receipt_sha256": "558248489a3814826cca1b7dfe9bc4826e42c66c61ffa97cb62f2c512b5c7a5c",
+  "domain_tables": 3,
+  "domain_rows": 7,
+  "infrastructure_tables": 2,
+  "infrastructure_rows": 3,
+  "physical_allocator_keys": [
+    "Platform",
+    "School",
+    "SchoolType"
+  ],
+  "scope": "Exact public five TeaQL0.7.0 NuGet packages/.NET SDK8.0.428/runtime8.0.34/Linux x86_64/SQLite3.49.1 full School task. Explicitly unpooled application-owned SqliteConnection closes after awaited work; no pooled server qualification. Raw signed archive hashes,independent NuGet content hashes,installed runtime files and30SDK artifacts checked. No physical FK enforcement,external identity/roles,TFP,other provider/runtime,exporter or cross-runtime DB qualification."
+}
