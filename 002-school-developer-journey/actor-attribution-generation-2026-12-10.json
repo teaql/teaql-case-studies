@@ -1,0 +1,283 @@
+{
+  "status": "PASS_GENERATION_SOURCE_BINDING",
+  "profile": "actor-attribution",
+  "primary_receipt_sha256": "3135736ceb963083c1220da13570bc8b531c5addadd0f642bbd47a7c1e923585",
+  "native_receipt_sha256": "0000c17a49f5a10d1dc211da622c9cd135ad5115959da90ed41d3f4d505fc942",
+  "observations_sha256": "d0d4e1d26977341ffa5a513f9426305c5f0488892ef12e2c43ac585864ec0344",
+  "generator_origin": "public-service",
+  "generator_server": "20261203.115143",
+  "generator_source_commit": "f8e3f23020e054a72c116a4d485223589afe69eb",
+  "captured_component_versions": "using https://api.teaql.io/latest/version\n\n# TeaQL Component Versions\n\n| Component | Version |\n| --- | --- |\n| **Generator Server** | `20261203.115143` |\n| **teaql-java** | `6.4.0` |\n| **teaql-rs** | `8.3.0` |\n| **teaql-golang** | `v0.7.0` |\n| **teaql-python** | `0.7.0` |\n| **teaql-dotnet** | `0.7.0` |\n| **teaql-ts** | `0.7.0` |\n\n| **teaql-swift** | `0.7.0` |\n\n### Recent Server Commits\n\n```text\nf8e3f230 [2026-12-03 11:51:33] Merge pull request #357 from teaql/codex/cpp-assist-example-style\ne28347a0 [2026-12-03 11:48:31] Align C++ Assist examples with application workflows\ncfc4b187 [2026-12-03 07:15:31] Merge pull request #356 from teaql/codex/align-assist-preview-actions\n2d1f6def [2026-12-03 07:12:51] Align Assist preview rows by action\n3f9f6550 [2026-12-03 07:07:38] Merge pull request #355 from teaql/codex/cpp-assist-before-validation\n```\n\n",
+  "client": "teaql 2.0.14",
+  "python": "3.10.12",
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "model_source_sha256": "3ad611603c8ce17d09f2a63cedf8035066aa7209ab177cb299b0a39b03ce2257",
+  "actual_actor": {
+    "agent": "codex",
+    "agent_version": "0.172.0",
+    "llm_provider": "openai",
+    "llm_model": "gpt-6.1-sol"
+  },
+  "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+  "current_host_matches_retained_model_stamps": true,
+  "fresh_model_operations": 18,
+  "capture_stamp_operations": [
+    {
+      "operation": "stamp-assist-ensure-schema",
+      "retained_stamp_sha256": "f985a7f4da5e500dc36a3aff169ac0237e122828be451f93b96ad75a1653bb79",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      },
+      "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+      "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+    },
+    {
+      "operation": "stamp-assist-expression-school",
+      "retained_stamp_sha256": "f985a7f4da5e500dc36a3aff169ac0237e122828be451f93b96ad75a1653bb79",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      },
+      "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+      "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+    },
+    {
+      "operation": "stamp-assist-i18n-school",
+      "retained_stamp_sha256": "f985a7f4da5e500dc36a3aff169ac0237e122828be451f93b96ad75a1653bb79",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      },
+      "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+      "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+    },
+    {
+      "operation": "stamp-assist-query-platform-id",
+      "retained_stamp_sha256": "f985a7f4da5e500dc36a3aff169ac0237e122828be451f93b96ad75a1653bb79",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      },
+      "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+      "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+    },
+    {
+      "operation": "stamp-assist-query-platform",
+      "retained_stamp_sha256": "f985a7f4da5e500dc36a3aff169ac0237e122828be451f93b96ad75a1653bb79",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      },
+      "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+      "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+    },
+    {
+      "operation": "stamp-assist-query-school-active",
+      "retained_stamp_sha256": "f985a7f4da5e500dc36a3aff169ac0237e122828be451f93b96ad75a1653bb79",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      },
+      "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+      "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+    },
+    {
+      "operation": "stamp-assist-query-school-address",
+      "retained_stamp_sha256": "f985a7f4da5e500dc36a3aff169ac0237e122828be451f93b96ad75a1653bb79",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      },
+      "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+      "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+    },
+    {
+      "operation": "stamp-assist-query-school-established_date",
+      "retained_stamp_sha256": "f985a7f4da5e500dc36a3aff169ac0237e122828be451f93b96ad75a1653bb79",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      },
+      "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+      "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+    },
+    {
+      "operation": "stamp-assist-query-school-id",
+      "retained_stamp_sha256": "f985a7f4da5e500dc36a3aff169ac0237e122828be451f93b96ad75a1653bb79",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      },
+      "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+      "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+    },
+    {
+      "operation": "stamp-assist-query-school-name",
+      "retained_stamp_sha256": "f985a7f4da5e500dc36a3aff169ac0237e122828be451f93b96ad75a1653bb79",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      },
+      "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+      "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+    },
+    {
+      "operation": "stamp-assist-query-school-reviewed_by_reference",
+      "retained_stamp_sha256": "f985a7f4da5e500dc36a3aff169ac0237e122828be451f93b96ad75a1653bb79",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      },
+      "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+      "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+    },
+    {
+      "operation": "stamp-assist-query-school-student_capacity",
+      "retained_stamp_sha256": "f985a7f4da5e500dc36a3aff169ac0237e122828be451f93b96ad75a1653bb79",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      },
+      "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+      "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+    },
+    {
+      "operation": "stamp-assist-query-school-version",
+      "retained_stamp_sha256": "f985a7f4da5e500dc36a3aff169ac0237e122828be451f93b96ad75a1653bb79",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      },
+      "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+      "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+    },
+    {
+      "operation": "stamp-assist-query-school",
+      "retained_stamp_sha256": "f985a7f4da5e500dc36a3aff169ac0237e122828be451f93b96ad75a1653bb79",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      },
+      "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+      "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+    },
+    {
+      "operation": "stamp-assist-runtime-custom-school",
+      "retained_stamp_sha256": "f985a7f4da5e500dc36a3aff169ac0237e122828be451f93b96ad75a1653bb79",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      },
+      "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+      "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+    },
+    {
+      "operation": "stamp-assist-write-school",
+      "retained_stamp_sha256": "f985a7f4da5e500dc36a3aff169ac0237e122828be451f93b96ad75a1653bb79",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      },
+      "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+      "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+    },
+    {
+      "operation": "stamp-evaluate",
+      "retained_stamp_sha256": "f985a7f4da5e500dc36a3aff169ac0237e122828be451f93b96ad75a1653bb79",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      },
+      "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+      "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+    },
+    {
+      "operation": "stamp-generate",
+      "retained_stamp_sha256": "f985a7f4da5e500dc36a3aff169ac0237e122828be451f93b96ad75a1653bb79",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      },
+      "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+      "skill_version": "77093b5fb9113ef869a129ffc6e67c4765000864"
+    }
+  ],
+  "generated_sdk_sha256": {
+    "teaql-i18n.json": "2089a4cb8b80476472bc1a599ef96b79db2b69e84cbae6b6ab2386a2d129b1f1",
+    "README.md": "03876c123444af56065da4de460e084216a56caeba764af08bbdf5b0c5175f84",
+    "Q.py": "32d715a390697c2918fb06e89a77041c9a915482882ea1f8137e722fe576cf14",
+    "domain.zip": "b662f5cc733a04c934dc04860477d8e9dc22ae1afc68e5fe66e4a7a78d68f98b",
+    "STANDARD_TELEMETRY.md": "03391e8a7ff96c207269a3374437d7a95a16ac6563c58d6b054ab38e3bda3712",
+    "runtime_module.py": "733c092e62f13bd336abfe0bfd0fdff61cf8649070139714abd5a710f0777a32",
+    "generated_search_models.py": "e93c3353b38a1718930d60c3cfb64d83f74554fa62ff9ccb10c4b2b6f88e9fed",
+    "pyproject.toml": "1b02300eaeeaf886c43525c57d06336e369755652f02d86ac235fe681e0f8b50",
+    "AGENTS.md": "ca588e01c85e786201367f4bb450e40b9489132ffe237c04c9fbea705eae9ba8",
+    "E.py": "cae4654e4406fd959d02d25da24e7782a1043067bfd9cf1b35149f98df0ba83b",
+    "app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "app/main.py": "70aff1b2411aec60341511aa40869fc10d1c2a8cca06fd20055ab1b23eccb416",
+    "requests/platform_request.py": "01960e9a4f2876a770caaf2be8656038c69d7998dc18931dbf5a3e692a5063eb",
+    "requests/school_request.py": "5936769b5d98cb4c87b7188a3260b49ac73d8bce217f8c01986e110780d8db81",
+    "requests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "requests/school_type_request.py": "ee5ebae405254daeb962866b182e271b4ea1ec482f105d4a7a8cf773c91f4d7e",
+    "teaql/model-provenance.json": "153149f0319bf5102944c016ecd60719b8dc8ec3bac5e6ccef9519320f8084ab",
+    "teaql/checker-model.json": "0d0c11dcbb92fb01435db4b35475d127212b1f1976e4924ae7024fe176d3d630",
+    "models/school.py": "09db54261308feb076024ab686ac66d78e1b0bbc44f2af4f439811507c11eb32",
+    "models/platform.py": "483cb0476dec1ed280bab1917eb7176de115e8e2d46263484d8040204bf291ba",
+    "models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "models/school_type.py": "012ecad367db6b6cf20208779a196b3d75ffcc77dc6d34e0fd67c8787fd32d58"
+  },
+  "generated_sdk_files": 22,
+  "generated_sdk_unchanged": true,
+  "original_sdk_archive_sha256": "4b8fd24dda231251da23c24087ac28b14b8c582d5d7a14ec33196b1f68f29c0b",
+  "public_runtime": {
+    "version": "0.7.0",
+    "direct_url": null,
+    "wheel_sha256": "64dfa07435b5412ab1261a118af12b3f34c675660cf49298037230e4f4e9d3e5",
+    "framework_modules": 92,
+    "changed": []
+  },
+  "native_application_source_changed": false,
+  "assist_scope": "source-rendered-candidate-not-deployed;original native runtime remains immutable public0.7.0",
+  "scope": "Exact public Python0.7.0/Python3.10.12/Linux x86_64/file SQLite existing native actor-attribution task only. Original business/verifier assertions unchanged;22original SDK artifacts and actual installed generated Python modules sealed;all92installed runtime modules match immutable public wheel. No other runtime/provider,external authentication,row/tenant authorization,encryption/reveal endpoint or general serialization qualification."
+}

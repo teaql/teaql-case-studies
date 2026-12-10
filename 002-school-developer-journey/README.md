@@ -452,3 +452,28 @@ and [literal reader](reader-model-review-design-2026-12-10.json) grant only
 failures stay retained. No Workbench UI, authenticated approval, migration or
 production application is implemented. The engineering name remains
 `teaql-harness-workbench`; no rejected replacement is adopted.
+
+## Observe masking and trusted business attribution
+
+[Compare diagnostic masking with actual storage](privacy-boundary.md) using the
+published Python 0.7.0 School application: five native processes, a masked safe
+audit/expanded SQL, one native match without an address projection and the
+original synthetic value observed independently in SQLite. The
+[receipt](verification-2026-12-10.privacy-boundary.json),
+[three-block reader](reader-privacy-boundary-2026-12-10.json) and
+[source binding](privacy-boundary-generation-2026-12-10.json) retain all original
+diagnostic assertions; masking is not database encryption or authorization.
+
+[Derive the reviewer from trusted context](actor-attribution.md) in the unchanged
+admissions application: eleven native processes, seventeen input/scope controls,
+stored actor changes and a real stale-write rejection. The
+[receipt](verification-2026-12-10.actor-attribution.json),
+[three-block reader](reader-actor-attribution-2026-12-10.json) and
+[source binding](actor-attribution-generation-2026-12-10.json) seal all 22 original
+SDK artifacts and all 92 installed public framework modules. Its bundled delta
+Assist recipe remains an undeployed source candidate. Neither a context identifier
+nor KSML caller metadata authenticates a business principal; external identity
+and row/tenant access policy remain separate application responsibilities.
+
+Both final dated receipts are the actual literal-reader executions. These tasks
+add no other runtime/provider, encryption endpoint or migration qualification.

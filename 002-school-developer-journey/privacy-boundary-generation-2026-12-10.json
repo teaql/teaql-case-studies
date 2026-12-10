@@ -1,0 +1,267 @@
+{
+  "status": "PASS_GENERATION_SOURCE_BINDING",
+  "profile": "privacy-boundary",
+  "primary_receipt_sha256": "191b78b40c04c331d814e2de03db1a96e4a2ce3045d3a45223d51e3eb84b332d",
+  "native_receipt_sha256": "e549af3c7c1020fb9d0f58ae684b2132e090dcaab0626339dd9a00b77f73ef30",
+  "observations_sha256": "1aa1b491118318288b64a348acaf5fed7cf90364cbbfd6d34698988ba3b0f302",
+  "generator_origin": "public-service",
+  "generator_server": "20261203.115143",
+  "generator_source_commit": "f8e3f23020e054a72c116a4d485223589afe69eb",
+  "captured_component_versions": "using https://api.teaql.io/latest/version\n\n# TeaQL Component Versions\n\n| Component | Version |\n| --- | --- |\n| **Generator Server** | `20261203.115143` |\n| **teaql-java** | `6.4.0` |\n| **teaql-rs** | `8.3.0` |\n| **teaql-golang** | `v0.7.0` |\n| **teaql-python** | `0.7.0` |\n| **teaql-dotnet** | `0.7.0` |\n| **teaql-ts** | `0.7.0` |\n\n| **teaql-swift** | `0.7.0` |\n\n### Recent Server Commits\n\n```text\nf8e3f230 [2026-12-03 11:51:33] Merge pull request #357 from teaql/codex/cpp-assist-example-style\ne28347a0 [2026-12-03 11:48:31] Align C++ Assist examples with application workflows\ncfc4b187 [2026-12-03 07:15:31] Merge pull request #356 from teaql/codex/align-assist-preview-actions\n2d1f6def [2026-12-03 07:12:51] Align Assist preview rows by action\n3f9f6550 [2026-12-03 07:07:38] Merge pull request #355 from teaql/codex/cpp-assist-before-validation\n```\n\n",
+  "client": "teaql 2.0.14",
+  "python": "3.10.12",
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "model_source_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+  "actual_actor": {
+    "agent": "codex",
+    "agent_version": "0.172.0",
+    "llm_provider": "openai",
+    "llm_model": "gpt-6.1-sol"
+  },
+  "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+  "current_host_matches_retained_model_stamps": true,
+  "fresh_model_operations": 20,
+  "capture_stamp_operations": [
+    {
+      "operation": null,
+      "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      }
+    },
+    {
+      "operation": null,
+      "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      }
+    },
+    {
+      "operation": null,
+      "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      }
+    },
+    {
+      "operation": null,
+      "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      }
+    },
+    {
+      "operation": null,
+      "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      }
+    },
+    {
+      "operation": null,
+      "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      }
+    },
+    {
+      "operation": null,
+      "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      }
+    },
+    {
+      "operation": null,
+      "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      }
+    },
+    {
+      "operation": null,
+      "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      }
+    },
+    {
+      "operation": null,
+      "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      }
+    },
+    {
+      "operation": null,
+      "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      }
+    },
+    {
+      "operation": null,
+      "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      }
+    },
+    {
+      "operation": "debug/school",
+      "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      }
+    },
+    {
+      "operation": "query/platform.school_list",
+      "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      }
+    },
+    {
+      "operation": "query/platform.name",
+      "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      }
+    },
+    {
+      "operation": "query/school.school_type",
+      "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      }
+    },
+    {
+      "operation": "query/school_type",
+      "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      }
+    },
+    {
+      "operation": "query/school_type.name",
+      "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      }
+    },
+    {
+      "operation": "expression/platform",
+      "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      }
+    },
+    {
+      "operation": "expression/school_type",
+      "model_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+      "actor": {
+        "agent": "codex",
+        "agent_version": "0.172.0",
+        "llm_provider": "openai",
+        "llm_model": "gpt-6.1-sol"
+      }
+    }
+  ],
+  "generated_sdk_sha256": {
+    "teaql-i18n.json": "785b10a761a7e3d13b88878bc8702546b19f9bc637d28e76fa780fc79f97ca3d",
+    "README.md": "03876c123444af56065da4de460e084216a56caeba764af08bbdf5b0c5175f84",
+    "Q.py": "32d715a390697c2918fb06e89a77041c9a915482882ea1f8137e722fe576cf14",
+    "domain.zip": "298fa28336b6c54f5267c844817bb35ef7198b098789d611b2b8a9eea3c2da4a",
+    "STANDARD_TELEMETRY.md": "03391e8a7ff96c207269a3374437d7a95a16ac6563c58d6b054ab38e3bda3712",
+    "runtime_module.py": "52d1c47522c0d8b11ce02c7db36107517f82fcdb0d767b8c8172e3eb7933bc29",
+    "generated_search_models.py": "9a119d9fa9cb1442f3ecf332107306b71e483945619e0263eff6ecc24258d452",
+    "pyproject.toml": "1b02300eaeeaf886c43525c57d06336e369755652f02d86ac235fe681e0f8b50",
+    "AGENTS.md": "ca588e01c85e786201367f4bb450e40b9489132ffe237c04c9fbea705eae9ba8",
+    "E.py": "6b0228a1ba820c82f549a7089e0c118161beeced5176375e823a92ff10d91707",
+    "app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "app/main.py": "70aff1b2411aec60341511aa40869fc10d1c2a8cca06fd20055ab1b23eccb416",
+    "requests/platform_request.py": "01960e9a4f2876a770caaf2be8656038c69d7998dc18931dbf5a3e692a5063eb",
+    "requests/school_request.py": "6227f50c8b9328e2c51088565ff2069e6b2657bcec38dcb5e00238981b85abeb",
+    "requests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "requests/school_type_request.py": "ee5ebae405254daeb962866b182e271b4ea1ec482f105d4a7a8cf773c91f4d7e",
+    "teaql/model-provenance.json": "6c81891d28bf35761476a35c384374a6a6360159c6fa6e21a126c73d73fd173b",
+    "teaql/checker-model.json": "8e28ee16cddc21191816ed05999142fccb870bf42795f5a1f21268ebd4469e71",
+    "models/school.py": "13b28a00450306e6683f6fc793147e6f8154bf0e5378e7d663eda0d804ea7070",
+    "models/platform.py": "483cb0476dec1ed280bab1917eb7176de115e8e2d46263484d8040204bf291ba",
+    "models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "models/school_type.py": "012ecad367db6b6cf20208779a196b3d75ffcc77dc6d34e0fd67c8787fd32d58"
+  },
+  "generated_sdk_files": 22,
+  "generated_sdk_unchanged": true,
+  "original_sdk_archive_sha256": "b5b620e064fb060c01836d31f1e725385a13cce4ff3bf414939f14c99f6dffa4",
+  "public_runtime": {
+    "version": "0.7.0",
+    "direct_url": null,
+    "wheel_sha256": "64dfa07435b5412ab1261a118af12b3f34c675660cf49298037230e4f4e9d3e5",
+    "framework_modules": 92,
+    "changed": []
+  },
+  "native_application_source_changed": false,
+  "assist_scope": "Current deployed public entity/field/debug Assist",
+  "scope": "Exact public Python0.7.0/Python3.10.12/Linux x86_64/file SQLite existing native privacy-boundary task only. Original business/verifier assertions unchanged;22original SDK artifacts and actual installed generated Python modules sealed;all92installed runtime modules match immutable public wheel. No other runtime/provider,external authentication,row/tenant authorization,encryption/reveal endpoint or general serialization qualification."
+}

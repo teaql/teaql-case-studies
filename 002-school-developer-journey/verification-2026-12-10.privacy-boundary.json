@@ -1,0 +1,126 @@
+{
+  "status": "PASS",
+  "profile": "privacy-boundary",
+  "runtime_origin": "release",
+  "date": "2026-12-10",
+  "profile_model": "model-diagnostics.xml",
+  "model_source_sha256": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+  "source_sha256": {
+    "audit_projection_control.py": "2b49b1bbe0f2232b53b3ac72599239bfbbdf6fd69a0f3359190025855726d645",
+    "check_admissions_database.py": "66f5a479b1d2238a6e2eb4291b4201676b5222ebc50c3f8fe6f1b659ad537347",
+    "check_diagnostics_database.py": "c4387c9241cb8202935102954e1c2f321c81a0f003a3b93da371fe1a840f2c63",
+    "check_readiness_database.py": "d85c86fdaf0e6b5a6d6998078cd1b1049a7e9ebad14b12780478fd76328023c3",
+    "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df",
+    "diagnostics-fixture.json": "cc9f04f91ecb4eb315d1775ad43f7991b9b4d4c2a9a8d2d7c142c25404af9954",
+    "diagnostics-framework-source.json": "e62f071971a2b654195e2cecc33496de1bfe21fc36ed40ef4665edca771498d6",
+    "diagnostics_assist.py": "b871b7de2f47bcda419cc4adafc5f2069d23a43ec6b4c3f9303f40e2f4ce9d1c",
+    "framework-rules-source.json": "43b2e6b9e5eb7aecb8b0b3127a4b1e0961bf6547b910c11d6fba20771564a7b6",
+    "java_source_support.py": "ff99f24e6456c8723d6704c1f8cadf568f349a375db7c3f82c6996e8a44d3eb8",
+    "model-diagnostics.xml": "9d0df3575aa214e4401268ec6dff80c0c78314a7675531e4d1769d534a437865",
+    "regeneration_consumer.py": "1f6f5db0320a6f312c5cff76d45c3f43d9266d6ccc25e777cef2559da768307c",
+    "school-fixture.json": "0ca01db749c5bedbbbb2a7ec6f2ed1fb2710275f5fb124e25a7d840aa413429c",
+    "school_app.py": "24feb2c778e613f57346f11d1184aeebdb2872ce31feeee0324eca0ed05d38d8",
+    "school_diagnostics.py": "c94f8bb86c8be865c64c7d4426319bed9dd88721f1358f17bdd909a46776237c",
+    "sql_evidence.py": "beffefbfdf5887a829416c6fff96e215633ced2bc84ed2cc1520b67921314f28",
+    "verify.py": "e86f78531856194dc2a9fb199bd7198ff7466ab8982a491434e7643423c9d538",
+    "verify_diagnostics.py": "2518df09e69e14ef102bf75dd8f3ed87530fb739659dbb9b270ae41ba82065ea",
+    "verify_privacy_attribution.py": "5edbc915800ab3f908479e0d55200be3822b215804844d78480b12c008bb0554"
+  },
+  "host": {
+    "system": "Linux",
+    "machine": "x86_64"
+  },
+  "commands": [
+    {
+      "step": "actual-host",
+      "args": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-privacy-boundary-reader-002/agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "capture"
+      ],
+      "original_exit_code": 0,
+      "timed_out": false,
+      "stdout_sha256": "ab2d74dcd4927a7a0b9f5d26abfb47e70392582d6d4e0ea62f4672f6c10517b8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "actual-host-after",
+      "args": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-privacy-boundary-reader-002/agent-kit/skills/build-teaql-app/scripts/model_provenance.py",
+        "capture"
+      ],
+      "original_exit_code": 0,
+      "timed_out": false,
+      "stdout_sha256": "fdbbb718e21526bc804d06d9a5261afc4eb875073530b6d13788b4d437752589",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "native_application_source_changed": false,
+  "published_runtime_version": "0.7.0",
+  "python": "3.10.12",
+  "actual_actor": {
+    "agent": "codex",
+    "agent_version": "0.172.0",
+    "llm_provider": "openai",
+    "llm_model": "gpt-6.1-sol"
+  },
+  "current_host_matches_retained_model_stamps": true,
+  "generated_sdk_files": 22,
+  "generated_sdk_unchanged": true,
+  "generated_sdk_sha256": {
+    "teaql-i18n.json": "785b10a761a7e3d13b88878bc8702546b19f9bc637d28e76fa780fc79f97ca3d",
+    "README.md": "03876c123444af56065da4de460e084216a56caeba764af08bbdf5b0c5175f84",
+    "Q.py": "32d715a390697c2918fb06e89a77041c9a915482882ea1f8137e722fe576cf14",
+    "domain.zip": "298fa28336b6c54f5267c844817bb35ef7198b098789d611b2b8a9eea3c2da4a",
+    "STANDARD_TELEMETRY.md": "03391e8a7ff96c207269a3374437d7a95a16ac6563c58d6b054ab38e3bda3712",
+    "runtime_module.py": "52d1c47522c0d8b11ce02c7db36107517f82fcdb0d767b8c8172e3eb7933bc29",
+    "generated_search_models.py": "9a119d9fa9cb1442f3ecf332107306b71e483945619e0263eff6ecc24258d452",
+    "pyproject.toml": "1b02300eaeeaf886c43525c57d06336e369755652f02d86ac235fe681e0f8b50",
+    "AGENTS.md": "ca588e01c85e786201367f4bb450e40b9489132ffe237c04c9fbea705eae9ba8",
+    "E.py": "6b0228a1ba820c82f549a7089e0c118161beeced5176375e823a92ff10d91707",
+    "app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "app/main.py": "70aff1b2411aec60341511aa40869fc10d1c2a8cca06fd20055ab1b23eccb416",
+    "requests/platform_request.py": "01960e9a4f2876a770caaf2be8656038c69d7998dc18931dbf5a3e692a5063eb",
+    "requests/school_request.py": "6227f50c8b9328e2c51088565ff2069e6b2657bcec38dcb5e00238981b85abeb",
+    "requests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "requests/school_type_request.py": "ee5ebae405254daeb962866b182e271b4ea1ec482f105d4a7a8cf773c91f4d7e",
+    "teaql/model-provenance.json": "6c81891d28bf35761476a35c384374a6a6360159c6fa6e21a126c73d73fd173b",
+    "teaql/checker-model.json": "8e28ee16cddc21191816ed05999142fccb870bf42795f5a1f21268ebd4469e71",
+    "models/school.py": "13b28a00450306e6683f6fc793147e6f8154bf0e5378e7d663eda0d804ea7070",
+    "models/platform.py": "483cb0476dec1ed280bab1917eb7176de115e8e2d46263484d8040204bf291ba",
+    "models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "models/school_type.py": "012ecad367db6b6cf20208779a196b3d75ffcc77dc6d34e0fd67c8787fd32d58"
+  },
+  "installed_generated_python_sha256": {
+    "E.py": "6b0228a1ba820c82f549a7089e0c118161beeced5176375e823a92ff10d91707",
+    "Q.py": "32d715a390697c2918fb06e89a77041c9a915482882ea1f8137e722fe576cf14",
+    "generated_search_models.py": "9a119d9fa9cb1442f3ecf332107306b71e483945619e0263eff6ecc24258d452",
+    "models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "models/platform.py": "483cb0476dec1ed280bab1917eb7176de115e8e2d46263484d8040204bf291ba",
+    "models/school.py": "13b28a00450306e6683f6fc793147e6f8154bf0e5378e7d663eda0d804ea7070",
+    "models/school_type.py": "012ecad367db6b6cf20208779a196b3d75ffcc77dc6d34e0fd67c8787fd32d58",
+    "requests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "requests/platform_request.py": "01960e9a4f2876a770caaf2be8656038c69d7998dc18931dbf5a3e692a5063eb",
+    "requests/school_request.py": "6227f50c8b9328e2c51088565ff2069e6b2657bcec38dcb5e00238981b85abeb",
+    "requests/school_type_request.py": "ee5ebae405254daeb962866b182e271b4ea1ec482f105d4a7a8cf773c91f4d7e",
+    "runtime_module.py": "52d1c47522c0d8b11ce02c7db36107517f82fcdb0d767b8c8172e3eb7933bc29"
+  },
+  "original_sdk_archive_sha256": "b5b620e064fb060c01836d31f1e725385a13cce4ff3bf414939f14c99f6dffa4",
+  "public_runtime": {
+    "version": "0.7.0",
+    "direct_url": null,
+    "wheel_sha256": "64dfa07435b5412ab1261a118af12b3f34c675660cf49298037230e4f4e9d3e5",
+    "framework_modules": 92,
+    "changed": []
+  },
+  "native_receipt_sha256": "e549af3c7c1020fb9d0f58ae684b2132e090dcaab0626339dd9a00b77f73ef30",
+  "native_scratch_removed": true,
+  "native_business_processes": 5,
+  "scope": "Exact public Python0.7.0/Python3.10.12/Linux x86_64/file SQLite existing native privacy-boundary task only. Original business/verifier assertions unchanged;22original SDK artifacts and actual installed generated Python modules sealed;all92installed runtime modules match immutable public wheel. No other runtime/provider,external authentication,row/tenant authorization,encryption/reveal endpoint or general serialization qualification.",
+  "masking_is_database_encryption": false,
+  "private_field": "school.address",
+  "independent_oracle_processes": 3,
+  "retained_damaged_databases": 2,
+  "synthetic_protocol_controls": 1
+}

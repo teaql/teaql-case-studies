@@ -223,3 +223,9 @@ Each has actual standard-library scenarios, source-bound receipts and a literal
 reader. They remain DESIGN_ONLY: no encryption/reveal endpoint, Workbench UI,
 production approval or governed streaming runtime is qualified. The engineering
 project name remains `teaql-harness-workbench`.
+
+Case 002 also contains [masking versus stored data](002-school-developer-journey/privacy-boundary.md)
+and [trusted reviewer attribution](002-school-developer-journey/actor-attribution.md),
+with literal readers, public Python 0.7.0 package/SDK sealing and independent
+SQLite checks. These are application-task qualifications, not encryption,
+authentication, row/tenant access policy or cross-runtime parity claims.

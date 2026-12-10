@@ -43,7 +43,9 @@
         "dotnet-school.md",
         "swift-school.md",
         "protected-reveal-design.md",
-        "model-review-design.md"
+        "model-review-design.md",
+        "privacy-boundary.md",
+        "actor-attribution.md"
       ],
       "tutorial_status": "verified-first-task",
       "verified_scope": "TeaQL Python 0.7.0 / Python 3.10.12 / Linux x86_64 / file SQLite; first School create/read task; 7 tests",
@@ -92,7 +94,11 @@
       "swift_school_receipt": "002-school-developer-journey/verification-2026-12-10.swift-school.json",
       "swift_school_scope": "Exact public Swift0.7.0/Swift6.3.3/Linux x86_64/SQLite3.37.2 full School task.33SDK artifacts unchanged,25 exact clean public SwiftPM packages,committed resolved input and two locked builds. Keep returned saved Swift struct values;real empty-audit rejection;native Date/SQL whole milliseconds;actual provider handle release1to0 after awaited owned scope. Six physical tables including native row audit and SQLite internal sequence;local actor attribution verified,not external identity authentication. No physical FK enforcement,iOS/macOS UI/cancellation/TFP,other provider/runtime,exporter or cross-runtime DB qualification.",
       "protected_reveal_design_receipt": "002-school-developer-journey/design-2026-12-10.protected-reveal.json",
-      "model_review_design_receipt": "002-school-developer-journey/design-2026-12-10.model-review.json"
+      "model_review_design_receipt": "002-school-developer-journey/design-2026-12-10.model-review.json",
+      "privacy_boundary_receipt": "002-school-developer-journey/verification-2026-12-10.privacy-boundary.json",
+      "privacy_boundary_scope": "Exact public Python0.7.0/Python3.10.12/Linux x86_64/file SQLite existing native privacy-boundary task only. Original business/verifier assertions unchanged;22original SDK artifacts and actual installed generated Python modules sealed;all92installed runtime modules match immutable public wheel. No other runtime/provider,external authentication,row/tenant authorization,encryption/reveal endpoint or general serialization qualification.",
+      "actor_attribution_receipt": "002-school-developer-journey/verification-2026-12-10.actor-attribution.json",
+      "actor_attribution_scope": "Exact public Python0.7.0/Python3.10.12/Linux x86_64/file SQLite existing native actor-attribution task only. Original business/verifier assertions unchanged;22original SDK artifacts and actual installed generated Python modules sealed;all92installed runtime modules match immutable public wheel. No other runtime/provider,external authentication,row/tenant authorization,encryption/reveal endpoint or general serialization qualification."
     },
     {
       "id": "003",
@@ -767,9 +773,11 @@
     {
       "episode_id": "TF-076",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/privacy-boundary.md",
+      "tutorial_status": "example-verified",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-10.privacy-boundary.json",
+      "verified_scope": "Exact public Python0.7.0/Python3.10.12/Linux x86_64/file SQLite existing native privacy-boundary task only. Original business/verifier assertions unchanged;22original SDK artifacts and actual installed generated Python modules sealed;all92installed runtime modules match immutable public wheel. No other runtime/provider,external authentication,row/tenant authorization,encryption/reveal endpoint or general serialization qualification."
     },
     {
       "episode_id": "TF-077",
@@ -781,9 +789,11 @@
     {
       "episode_id": "TF-078",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/actor-attribution.md",
+      "tutorial_status": "example-verified",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-10.actor-attribution.json",
+      "verified_scope": "Exact public Python0.7.0/Python3.10.12/Linux x86_64/file SQLite existing native actor-attribution task only. Original business/verifier assertions unchanged;22original SDK artifacts and actual installed generated Python modules sealed;all92installed runtime modules match immutable public wheel. No other runtime/provider,external authentication,row/tenant authorization,encryption/reveal endpoint or general serialization qualification."
     },
     {
       "episode_id": "TF-079",

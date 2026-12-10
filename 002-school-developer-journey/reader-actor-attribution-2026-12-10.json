@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "profile": "actor-attribution",
+  "primary_and_reader_same_execution": true,
+  "actual_exit_code": 0,
+  "primary_receipt_sha256": "3135736ceb963083c1220da13570bc8b531c5addadd0f642bbd47a7c1e923585",
+  "executed_guide_sha256": "c31dd107f34ee06acaaefd12d89836c864a17bb7deb20e2965091cd8946cb1a6",
+  "executed_bash_blocks": 3,
+  "executed_bash_blocks_sha256": [
+    "ab730db999427f11a821f57beab7ef3ddd370cc6cd3d941f64ab1f99b1556108",
+    "706ee977a199e87c14515ba095827de1f322cb87046489a2b53edf895a48667a",
+    "5722f19c2867440ab44886b629234d6757de247e7410b4aabf79d07769042887"
+  ],
+  "launch_sha256": "e3db4b34e8b068dab345b26207c015d30af9c7ce3fd9e14aefe16d5871aa6d0f",
+  "fresh_owned_pip_store": true,
+  "actor": {
+    "agent": "codex",
+    "agent_version": "0.172.0",
+    "llm_provider": "openai",
+    "llm_model": "gpt-6.1-sol"
+  },
+  "session_id": "01a23cbf-6ed0-73f2-8bc7-7987c464e20c",
+  "scope": "Exact public Python0.7.0/Python3.10.12/Linux x86_64/file SQLite existing native actor-attribution task only. Original business/verifier assertions unchanged;22original SDK artifacts and actual installed generated Python modules sealed;all92installed runtime modules match immutable public wheel. No other runtime/provider,external authentication,row/tenant authorization,encryption/reveal endpoint or general serialization qualification."
+}
