@@ -339,3 +339,9 @@ explicit profile projections. The original semver selection and missing-trait
 compile failures remain linked in the guide. This does not qualify identity,
 roles, TFP, another host/provider/runtime, cross-runtime database reuse or
 durable delivery; earlier Rust 8.3.0 and historical receipts keep their identity.
+
+The Rust [generation/source binding](rust-generation-2026-12-10.json) publishes
+the actual server build/source, submitted-model hash and all 29 generated-library
+fingerprints from that same cold reader. It explicitly preserves the service's
+advertised 8.3.0 and the separately verified consumer's 8.3.1 identities. The
+original dated native/reader receipts are unchanged.
