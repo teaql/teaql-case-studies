@@ -1,0 +1,235 @@
+{
+  "status": "PASS_SOURCE_DEVELOPMENT_END_TO_END",
+  "completed_case": false,
+  "published_package_pass": false,
+  "working_tutorial_packaging": "pending portable preparation and literal fresh-reader replay",
+  "runtime_source_commit": "2b3eb5da2178bf3ccc09d82fc3470ea229ae1528",
+  "generator_source_commit": "0a1ec8e2edc113e7116512228c3c5f060a06d831",
+  "executed_application_commit": "505fd2049d330e2b538d266877f6e4d31c27e762",
+  "executed_application_sha256": {
+    "model.xml": "ce5f2c903b892bcb214e4e2b6b46567e30d505237618da992ec5c6dc862ee935",
+    "order-fixture.json": "b0180ff77b66ad175309c4b02e18f4b84227ed624dd952b5edd0058eaf7ecf32",
+    "CommittedOrderApp.java": "e6e3ab7bda3f2d1ea6f8aaaf2b7fd462436bf6914038d3b254a577224f4a9a39",
+    "WorkspaceTeaQLDatabase.java": "28f323e66cf93e04cb4a0bc8106013bd7b3ed3de1525aee7ca0fac5bb36ad2b3",
+    "CommittedDeliveryApp.java": "69edafaf8e91a149d498c86a77d6cd3b503ef979be1dfc72b65c6eecd61c9ecc",
+    "probe_java_delivery.py": "794061a58e842d460def452aa4b28e8aa081516694aa847d0e31b0d8e1931300"
+  },
+  "runtime_profile": "Linux Java25.0.2 / Maven3.9.11 / SQLite3.53.2.1; isolated committed source candidate labeled6.4.0; not the published6.4.0 JARs",
+  "transport": "Bounded signed private local spool IPC between actual separate JVM processes; not HTTP, TFP, broker or cloud transport",
+  "model_uuid": "2692e970-3f8e-43de-be82-a86cc9d50d4a",
+  "submitted_model_sha256": "2d9f4104b732007daf5feff6888953b79966b1c9089b4a280739bc72171ee833",
+  "accepted_semantic_profile": {
+    "profile": "java-sqlite-explicit-utc-localdatetime-millis-v1",
+    "business_zone": "UTC",
+    "submitted_model_sha256": "2d9f4104b732007daf5feff6888953b79966b1c9089b4a280739bc72171ee833"
+  },
+  "accepted_model_hash": "sha256:ff21260b76b7d669c536a3e436e50afdaabc0c17991f1d3470aa9f2b9da28199",
+  "current_host_matches_all_model_operations": true,
+  "actual_host_capture_sha256": "d2f322621ec4393e9ae39231cdd075e08cb89a3a1ca7b3485b00666fcba50e03",
+  "native_receipt_sha256": "e59106fcc79ceac7301d65d4c9015c8729a41e5c78855b9509a7a6700f65af69",
+  "native_parent_commands": 20,
+  "native_receiver_processes": 11,
+  "receiver_original_exit_codes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    21,
+    0,
+    0,
+    0
+  ],
+  "command_exit_codes": [
+    {
+      "step": "runtime-source-verify",
+      "original": 0,
+      "expected": 0
+    },
+    {
+      "step": "java-version",
+      "original": 0,
+      "expected": 0
+    },
+    {
+      "step": "maven-version",
+      "original": 0,
+      "expected": 0
+    },
+    {
+      "step": "core-build",
+      "original": 0,
+      "expected": 0
+    },
+    {
+      "step": "application-build",
+      "original": 0,
+      "expected": 0
+    },
+    {
+      "step": "init-source",
+      "original": 0,
+      "expected": 0
+    },
+    {
+      "step": "init-primary",
+      "original": 0,
+      "expected": 0
+    },
+    {
+      "step": "prepare-zero",
+      "original": 0,
+      "expected": 0
+    },
+    {
+      "step": "snapshot-zero-lost-ack",
+      "original": 73,
+      "expected": 73
+    },
+    {
+      "step": "snapshot-zero-retry",
+      "original": 0,
+      "expected": 0
+    },
+    {
+      "step": "seed-three-order-graphs",
+      "original": 0,
+      "expected": 0
+    },
+    {
+      "step": "delivery-before-target-failure",
+      "original": 18,
+      "expected": 18
+    },
+    {
+      "step": "event-one-lost-ack",
+      "original": 73,
+      "expected": 73
+    },
+    {
+      "step": "event-restart-retry",
+      "original": 0,
+      "expected": 0
+    },
+    {
+      "step": "event-duplicate-noop",
+      "original": 0,
+      "expected": 0
+    },
+    {
+      "step": "init-recovery",
+      "original": 0,
+      "expected": 0
+    },
+    {
+      "step": "prepare-nonzero",
+      "original": 0,
+      "expected": 0
+    },
+    {
+      "step": "restore-nonzero",
+      "original": 0,
+      "expected": 0
+    },
+    {
+      "step": "audited-tail-update",
+      "original": 0,
+      "expected": 0
+    },
+    {
+      "step": "outer-transaction-rollback",
+      "original": 17,
+      "expected": 17
+    },
+    {
+      "step": "recovery-tail-next",
+      "original": 0,
+      "expected": 0
+    },
+    {
+      "step": "primary-tail-next",
+      "original": 0,
+      "expected": 0
+    },
+    {
+      "step": "original-snapshot-after-tail",
+      "original": 0,
+      "expected": 0
+    },
+    {
+      "step": "invalid-signature-rejected",
+      "original": 1,
+      "expected": 1
+    },
+    {
+      "step": "target-ordinary-write-denied",
+      "original": 19,
+      "expected": 19
+    }
+  ],
+  "orders": 3,
+  "lines": 6,
+  "outbox_sets": 4,
+  "snapshot_boundaries": [
+    0,
+    3
+  ],
+  "final_both_target_checkpoints": 4,
+  "snapshot_tail": {
+    "snapshot": 3,
+    "tail": 4,
+    "old_snapshot_replay_did_not_rewind_any_target_table": true
+  },
+  "source_business_and_outbox_rollback": true,
+  "actual_lost_ack_process_exits": [
+    73,
+    73
+  ],
+  "actual_target_readonly_rejection_exit": 19,
+  "invalid_signature_receiver_exit": 21,
+  "sdk_files": 32,
+  "sdk_unchanged_during_all_steps": true,
+  "framework_tests": {
+    "tests": 2000,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "framework_suites": 198,
+  "framework_receipt_sha256": "11e1a01c689cb6f2d0aa8923678a6458a3c1dc46f12397fb1aa6b4a496eaac76",
+  "public_maven_cache_unchanged": true,
+  "independent_sql": {
+    "oracle_sha256": "e910240fdca90b30b9c600b4f4135a6019aa0e4a16023e6a7ca233e0345fdb12",
+    "runner_sha256": "e2f62bf0666691a417397f269fd77841d4805beac4813902d1eb710701276b7f",
+    "receipt_sha256": "cf3e7551e34eb52581454755ce299efc0865a002d9acffd4e4e63d092a43814d",
+    "positive_processes": 2,
+    "control_scenarios": 19,
+    "damaged_databases_retained": 25,
+    "rejected_normal_and_optimized_processes": 38,
+    "all_original_database_bytes_unchanged": true,
+    "full_modeled_fields_and_native_types": true,
+    "source_fact_count": 10,
+    "snapshot_row_counts": [
+      4,
+      13
+    ],
+    "full_domain_rows_per_database": 13,
+    "current_and_historical_sql_bound_to_immutable_payloads": true
+  },
+  "owned_consumer_removed": true,
+  "removed_logical_bytes": 23397914,
+  "failures_preserved": [
+    "Published6.4.0 and explicit-UTC public captures fail; original receipts unchanged.",
+    "Deliveryfirst compiled and bootstrapped, then real receiver failed on missing teaql_decimal_valid; cold-connection regression RED preserved.",
+    "Deliverysecond completed actual lost-ACK/retry but strict domain equality rejected source .64 versus target .640; canonical-JDBC-formatter regression RED preserved.",
+    "First fresh discovery attempt002 failed at services before any model operation and inherited a stale tmux thread; it does not qualify current-host provenance. Corrected003 has32actual operations matched against actual current nested actor/session/turn."
+  ],
+  "remaining": [
+    "Portable case-owned source preparation and final tutorial with literal fresh-reader run.",
+    "Main inclusion and anonymous main-source/receipt/register verification before completed-case final video scripts.",
+    "Published generator and runtime artifacts remain unchanged; no public-release compatibility pass.",
+    "Continue the remaining19catalogue videos; this development receipt adds no video completion."
+  ]
+}

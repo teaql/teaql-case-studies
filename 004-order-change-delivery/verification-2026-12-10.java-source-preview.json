@@ -1,0 +1,153 @@
+{
+  "status": "PASS",
+  "profile": "java-source-preview",
+  "date": "2026-12-10",
+  "runtime_origin": "workspace",
+  "published_package_pass": false,
+  "commands": [
+    {
+      "step": "native-delivery",
+      "args": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/004-order-change-delivery/probe_java_delivery.py",
+        "--discovery",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case004-literal-reader/task-003/discovery",
+        "--report",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case004-literal-reader/task-003/verification.evidence/native.json",
+        "--maven",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case004-literal-reader/tools/apache-maven-3.9.11/bin/mvn",
+        "--cache",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case004-literal-reader/cache/java-m2",
+        "--java-home",
+        "/home/philip/.sdkman/candidates/java/25.0.2-graalce",
+        "--runtime-profile",
+        "source",
+        "--source-build",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case004-literal-reader/preparation/runtime/result.json",
+        "--runtime-config",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case004-literal-reader/preparation/teaql-workspace.yaml",
+        "--kit",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case004-literal-reader/workspaces/agent-kit"
+      ],
+      "original_exit_code": 0,
+      "timed_out": false,
+      "stdout_sha256": "38c4a9f975d67a9d30ff074c1cea6a81cd06e334ab77ed1ab292dcf7955eb472",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "independent-sql-controls",
+      "args": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/004-order-change-delivery/probe_java_delivery_controls.py",
+        "--delivery",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case004-literal-reader/task-003/verification.evidence/native.json",
+        "--report",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case004-literal-reader/task-003/verification.evidence/controls.json"
+      ],
+      "original_exit_code": 0,
+      "timed_out": false,
+      "stdout_sha256": "7290ab490d7f1e11c46b5d03724f470625306e3e3d3dd5123ecd16f006baea97",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "source_sha256": {
+    "CommittedOrderApp.java": "e6e3ab7bda3f2d1ea6f8aaaf2b7fd462436bf6914038d3b254a577224f4a9a39",
+    "WorkspaceTeaQLDatabase.java": "28f323e66cf93e04cb4a0bc8106013bd7b3ed3de1525aee7ca0fac5bb36ad2b3",
+    "CommittedDeliveryApp.java": "69edafaf8e91a149d498c86a77d6cd3b503ef979be1dfc72b65c6eecd61c9ecc",
+    "order-fixture.json": "b0180ff77b66ad175309c4b02e18f4b84227ed624dd952b5edd0058eaf7ecf32",
+    "java-source-lock.json": "8f68d50d7d417a6f0fb2cae3c5c1123e4d87149ab1a9f446550ad73ed0ba2450",
+    "java-committed-target-fixture.json": "e9d2fa951a966196b2e7738f09791448a3450be48e6fdcdaa18eb62af3218c92",
+    "bootstrap_java_maven.py": "0812610ffd5b01ca714046f6a476934c9410d1dcdee3f78545bf9983cdbb7300",
+    "java-maven-tool.json": "a7bcdd8e4e43ef2dbb634e128c9a867b0adb15469fce38572f9041768e773ef9",
+    "java_source_support.py": "ff99f24e6456c8723d6704c1f8cadf568f349a375db7c3f82c6996e8a44d3eb8",
+    "prepare_java_source.py": "c543584b9dcc5b76c399d78460edc4cc2f69077e95b06f62c6792be5a6ca7255",
+    "discover_java_source.py": "c036b387a8c58d8ed4284f6b3bc9b84cab416cb14d103e03351ebd08651f34c8",
+    "probe_java_delivery.py": "515f00aff91c5d5977d98d3699b39a12329f056dcb43224d9e369a7cad961a23",
+    "verify_java_delivery_database.py": "e910240fdca90b30b9c600b4f4135a6019aa0e4a16023e6a7ca233e0345fdb12",
+    "verify_java_capture_database.py": "724f797fcb1e542892b19e9cddda59860a66054570e20e0dc52be5f796695e7f",
+    "probe_java_delivery_controls.py": "e2f62bf0666691a417397f269fd77841d4805beac4813902d1eb710701276b7f",
+    "prepare_java_dependencies.py": "4237145839ace58b17d938d1f017694fdc74c9501d307181723f888371e0ffea",
+    "verify_java_source.py": "e39f62e43ceb8521eece35dc4c38d7e43eca981e971ec359f2220ec17793eb4d"
+  },
+  "model_source_sha256": "ce5f2c903b892bcb214e4e2b6b46567e30d505237618da992ec5c6dc862ee935",
+  "profile_model": "model.xml",
+  "scope": "Verified committed Java/SQLite source preview only; published6.4.0 failure retained",
+  "runtime_source_commit": "2b3eb5da2178bf3ccc09d82fc3470ea229ae1528",
+  "generator_source_commit": "0a1ec8e2edc113e7116512228c3c5f060a06d831",
+  "model_uuid": "2692e970-3f8e-43de-be82-a86cc9d50d4a",
+  "submitted_model_sha256": "2d9f4104b732007daf5feff6888953b79966b1c9089b4a280739bc72171ee833",
+  "accepted_semantic_profile": {
+    "profile": "java-sqlite-explicit-utc-localdatetime-millis-v1",
+    "business_zone": "UTC",
+    "submitted_model_sha256": "2d9f4104b732007daf5feff6888953b79966b1c9089b4a280739bc72171ee833"
+  },
+  "accepted_model_hash": "sha256:ff21260b76b7d669c536a3e436e50afdaabc0c17991f1d3470aa9f2b9da28199",
+  "preparation_receipt_sha256": "437109527f0b4cba9347e96ce6e2fd76ad95d30d097b4c22d8d249b41019951b",
+  "runtime_build_sha256": "e3930da3fb906d5fb10eac7f5e0812e23f3292af401a89af8d2f7a07537845f4",
+  "dependency_preparation_receipt_sha256": "4dd14fdc4f94f12d88dbf6e7fff2442683216aa1fd2e3cb6677e8ef777dd7b6c",
+  "native_builds_offline": true,
+  "generator_build_sha256": "3d48cd5c0168ec8170d4cff2c1eaf9a517e9db9de5c70670c5f7ee53b7385e0f",
+  "framework_tests": {
+    "tests": 2000,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "generator_tests": {
+    "tests": 15,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "discovery_receipt_sha256": "8d11b5303fa4014523e27da9611dbce48e64081f3c2e2e10aea5e6cd2981a29e",
+  "evaluation": {
+    "Errors": 0,
+    "Warnings": 0,
+    "Suggestions": 0
+  },
+  "fresh_model_operations": 32,
+  "current_host_matches_all_model_operations": true,
+  "actual_host_capture_sha256": "5f0beb1d02d715f54991ce707fb46345771ccdd2836758f37a0a745af635aa7c",
+  "native_receipt_sha256": "88d0caa2bfe36f366b5b2dd2df71a0581290e46ce6551c3bd50cb3bb512df880",
+  "controls_receipt_sha256": "75ff9a5eec3586d7e884da2d6c73f5fecbfd6b81d84af6002015416a20276863",
+  "native_parent_commands": 20,
+  "native_receiver_processes": 11,
+  "generated_sdk_files": 32,
+  "generated_library_unchanged": true,
+  "independent_positive_processes": 2,
+  "corruption_scenarios": 19,
+  "damaged_databases_retained": 25,
+  "independent_rejections": 38,
+  "source_sets": 4,
+  "source_facts": 10,
+  "domain_tables": 4,
+  "domain_rows_per_database": 13,
+  "snapshot_boundaries": [
+    0,
+    3
+  ],
+  "tail_sequence": 4,
+  "target_checkpoints": [
+    4,
+    4
+  ],
+  "target_inbox_rows": [
+    4,
+    1
+  ],
+  "actual_process_halt_codes": [
+    73,
+    73
+  ],
+  "actual_rollback_exit": 17,
+  "actual_before_delivery_failure_exit": 18,
+  "actual_receiver_auth_rejection_exit": 21,
+  "actual_readonly_target_rejection_exit": 19,
+  "native_scratch_removed": true,
+  "native_logical_bytes_removed": 23398069,
+  "remaining_limits": [
+    "No published-package compatibility pass, other runtime/provider, HTTP/TFP or cloud transport qualification.",
+    "Local private spool IPC uses a trusted deployment configuration and deployment-owned key.",
+    "Case qualification additionally requires tutorial, source, this receipt and catalog inclusion in origin/main."
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "status": "DEVELOPMENT_FAILURES_NOT_QUALIFIED",
+  "model_uuid": "2692e970-3f8e-43de-be82-a86cc9d50d4a",
+  "public_java_release": "6.4.0",
+  "public_java_revision": "d0c3e2fe055d1ea1f019f34485ea0154a07d6891",
+  "public_artifact_check_receipt_sha256": "20afe9c8ae14c24c74d80f17aea61dd46d9502d566b80ce58247b39acc2dfaad",
+  "discovery_receipt_sha256": "0d9e141f0e81d7cd7d0b40f594ffae919a86d474f647db47a59e8f5f3685ffce",
+  "runs": [
+    {
+      "name": "committed-java-capture-first",
+      "status": "FAIL",
+      "original_native_exit_code": 1,
+      "source_sha256": {
+        "model.xml": "ce5f2c903b892bcb214e4e2b6b46567e30d505237618da992ec5c6dc862ee935",
+        "order-fixture.json": "b0180ff77b66ad175309c4b02e18f4b84227ed624dd952b5edd0058eaf7ecf32",
+        "CommittedOrderApp.java": "9ccba9a51db4f905737f515cbb736e877044547c6be7dc522f8a182dc366fc6c",
+        "WorkspaceTeaQLDatabase.java": "28f323e66cf93e04cb4a0bc8106013bd7b3ed3de1525aee7ca0fac5bb36ad2b3",
+        "probe_java_capture.py": "f77731f83757a77d2e915e991cd5523701ce75d753fefdf67674a34bce410ef2"
+      },
+      "receipt_sha256": "63bc29ab57534bf9980896cc06d63739195ea3c1a9b27de06a8cc620811d44d4",
+      "runtime_origin": "release",
+      "runtime_version": "6.4.0",
+      "source_commit": null,
+      "generated_library_unchanged": null,
+      "diagnostic": "Zone-free LocalDateTime has no committed instant mapping",
+      "scratch_removed": true,
+      "logical_bytes_removed": null,
+      "scope": "Development actual audited source capture only. Publisher/receiver/restart/duplicate/snapshot/tail/rollback are NOT qualified by this probe."
+    },
+    {
+      "name": "committed-java-capture-public-repro",
+      "status": "FAIL",
+      "original_native_exit_code": 1,
+      "source_sha256": {
+        "model.xml": "ce5f2c903b892bcb214e4e2b6b46567e30d505237618da992ec5c6dc862ee935",
+        "order-fixture.json": "b0180ff77b66ad175309c4b02e18f4b84227ed624dd952b5edd0058eaf7ecf32",
+        "CommittedOrderApp.java": "9ccba9a51db4f905737f515cbb736e877044547c6be7dc522f8a182dc366fc6c",
+        "WorkspaceTeaQLDatabase.java": "28f323e66cf93e04cb4a0bc8106013bd7b3ed3de1525aee7ca0fac5bb36ad2b3",
+        "probe_java_capture.py": "b5df36c7e4f5da17bffde4a88081120d621f17545078a891643b86482f72517b"
+      },
+      "receipt_sha256": "b820bf0bb94bc82df028e23d6ba1ad8898fd10ee8ca10b3b02cebcfc6d71d449",
+      "runtime_origin": "release",
+      "runtime_version": "6.4.0",
+      "source_commit": null,
+      "generated_library_unchanged": true,
+      "diagnostic": "Zone-free LocalDateTime has no committed instant mapping",
+      "scratch_removed": true,
+      "logical_bytes_removed": 21167085,
+      "scope": "Development actual audited source capture only. Publisher/receiver/restart/duplicate/snapshot/tail/rollback are NOT qualified by this probe."
+    },
+    {
+      "name": "committed-java-explicit-utc-public",
+      "status": "FAIL",
+      "original_native_exit_code": 1,
+      "source_sha256": {
+        "model.xml": "ce5f2c903b892bcb214e4e2b6b46567e30d505237618da992ec5c6dc862ee935",
+        "order-fixture.json": "b0180ff77b66ad175309c4b02e18f4b84227ed624dd952b5edd0058eaf7ecf32",
+        "CommittedOrderApp.java": "1ad504409da21f2fc1843b87fb2ea146cf62a3cccbd43f6e6ed4e57e13966cb1",
+        "WorkspaceTeaQLDatabase.java": "28f323e66cf93e04cb4a0bc8106013bd7b3ed3de1525aee7ca0fac5bb36ad2b3",
+        "probe_java_capture.py": "01d5745e7816a5a32e8fc1aa84bbbcd614cfab3840729cf0c38bbf497f7ec0a5"
+      },
+      "receipt_sha256": "6daed9a94ebdf22ca2928c8e98de30fd2655196c428d5b823e9db7b8ecadd95d",
+      "runtime_origin": "release",
+      "runtime_version": "6.4.0",
+      "source_commit": null,
+      "generated_library_unchanged": true,
+      "diagnostic": "Zone-free LocalDateTime has no committed instant mapping",
+      "scratch_removed": true,
+      "logical_bytes_removed": 21167667,
+      "scope": "Development actual audited source capture only. Publisher/receiver/restart/duplicate/snapshot/tail/rollback are NOT qualified by this probe."
+    },
+    {
+      "name": "committed-java-explicit-utc-source",
+      "status": "FAIL",
+      "original_native_exit_code": 1,
+      "source_sha256": {
+        "model.xml": "ce5f2c903b892bcb214e4e2b6b46567e30d505237618da992ec5c6dc862ee935",
+        "order-fixture.json": "b0180ff77b66ad175309c4b02e18f4b84227ed624dd952b5edd0058eaf7ecf32",
+        "CommittedOrderApp.java": "1ad504409da21f2fc1843b87fb2ea146cf62a3cccbd43f6e6ed4e57e13966cb1",
+        "WorkspaceTeaQLDatabase.java": "28f323e66cf93e04cb4a0bc8106013bd7b3ed3de1525aee7ca0fac5bb36ad2b3",
+        "probe_java_capture.py": "01d5745e7816a5a32e8fc1aa84bbbcd614cfab3840729cf0c38bbf497f7ec0a5"
+      },
+      "receipt_sha256": "ec06ec5c365438903912e806a40217041cbaeab0992aed3dd4a36cd8937fb945",
+      "runtime_origin": "source",
+      "runtime_version": "6.4.0",
+      "source_commit": "8cff0eaaf673ebccd8742291dfa9444170c013db",
+      "generated_library_unchanged": true,
+      "diagnostic": "Committed entity names must use canonical KSML naming",
+      "scratch_removed": true,
+      "logical_bytes_removed": 21181556,
+      "scope": "Development actual audited source capture only. Publisher/receiver/restart/duplicate/snapshot/tail/rollback are NOT qualified by this probe."
+    }
+  ],
+  "limits": [
+    "The initial capture receipt predates the failure-path post-SDK-hash/size fix; missing values remain null, not invented.",
+    "CommittedModelNames source changes and source generator are not published releases.",
+    "Publisher, receiver, restart, duplicate delivery, snapshot/tail and full rollback are not qualified by capture-only probes.",
+    "Complete original model and timestamp fields retained; no generated domain-library edits or source API discovery."
+  ]
+}

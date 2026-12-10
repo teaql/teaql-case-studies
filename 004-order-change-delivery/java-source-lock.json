@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "profile": "SOURCE-CANDIDATE-NOT-PUBLISHED",
+  "repositories": {
+    "java": {
+      "repository": "https://github.com/teaql/teaql-java.git",
+      "revision": "2b3eb5da2178bf3ccc09d82fc3470ea229ae1528",
+      "version": "6.4.0",
+      "scope": "executed source candidate"
+    },
+    "rust": {
+      "repository": "https://github.com/teaql/teaql-rs.git",
+      "revision": "3e70328ec0971384ae833811d49e8b9b934844c3",
+      "version": "8.3.1",
+      "scope": "Kit configuration metadata only; not executed"
+    },
+    "golang": {
+      "repository": "https://github.com/teaql/teaql-golang.git",
+      "revision": "d14904404255f676402a2ec3b92770dd4308c123",
+      "version": "0.7.0",
+      "scope": "Kit configuration metadata only; not executed"
+    },
+    "typescript": {
+      "repository": "https://github.com/teaql/teaql-ts.git",
+      "revision": "527fb0ac5da770193afba295d4277155db3fc32d",
+      "version": "0.7.0",
+      "scope": "Kit configuration metadata only; not executed"
+    },
+    "swift": {
+      "repository": "https://github.com/teaql/teaql-swift.git",
+      "revision": "fe8fd5cf31d54a19d98baa161fbbb2a48fd0a9f7",
+      "version": "0.7.0",
+      "scope": "Kit configuration metadata only; not executed"
+    },
+    "dotnet": {
+      "repository": "https://github.com/teaql/teaql-dotnet.git",
+      "revision": "a7c9f944172e5c983c2a34e7e0a14004f8b93978",
+      "version": "0.7.0",
+      "scope": "Kit configuration metadata only; not executed"
+    },
+    "python": {
+      "repository": "https://github.com/teaql/teaql-python.git",
+      "revision": "97fef1f0a703f462cf0aa530e55baac1a537d323",
+      "version": "0.7.0",
+      "scope": "Kit configuration metadata only; not executed"
+    },
+    "generator": {
+      "repository": "https://github.com/teaql/teaql-code-gen.git",
+      "revision": "0a1ec8e2edc113e7116512228c3c5f060a06d831",
+      "version": "1.1.0 source candidate"
+    },
+    "agent-kit": {
+      "repository": "https://github.com/teaql/teaql-agent-kit.git",
+      "revision": "77093b5fb9113ef869a129ffc6e67c4765000864"
+    }
+  },
+  "tools": {
+    "cargo_teaql": "2.0.14",
+    "maven": "3.9.11",
+    "build_java_major": 17,
+    "consumer_java": "25.0.2"
+  },
+  "framework_fixture": {
+    "file": "java-committed-target-fixture.json",
+    "sha256": "e9d2fa951a966196b2e7738f09791448a3450be48e6fdcdaa18eb62af3218c92",
+    "authority": "https://github.com/teaql/teaql-java/blob/2b3eb5da2178bf3ccc09d82fc3470ea229ae1528/teaql-sqlite/src/test/java/io/teaql/sqlite/SqliteModelCheckedCommittedTargetTest.java",
+    "derivation": "Case-owned synthetic input implementing the public created/submitted/payload examples and expected target assertions. No private Conformance fixture or payload is required."
+  },
+  "generator_tests": [
+    "JavaCanonicalCommittedMetadataGenerationTest",
+    "JavaLibGenerationTest",
+    "JavaWorkspaceGenerationTest",
+    "JavaCreateAssistConformanceTest",
+    "JavaUpdateAssistConformanceTest",
+    "JavaProviderMaskingGenerationTest"
+  ],
+  "scope": "Only Java/SQLite source candidates execute. Other six runtime revisions satisfy the current seven-entry Kit config schema only; no parity claim. No Actions, deployment or package publication."
+}

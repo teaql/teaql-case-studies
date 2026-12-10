@@ -21,16 +21,18 @@ application in a video folder.
 
 The [delivery register](video-series-deliverables.json) assigns all 97 planned
 videos. Four design-only subjects promise no runnable application. Cases 002 and 003 include their verified first Python/SQLite tutorials. The remaining
-case directories below are **planning briefs, not completed or runnable cases**:
+case below is **in progress, with source-only execution evidence; it is not a
+completed published-package case**:
 
 | ID | Planned case | Intended task | State |
 | --- | --- | --- | --- |
-| 004 | [Order change delivery](004-order-change-delivery/) | Durable capture, delivery retries and snapshot/tail recovery | Planned; no implementation or execution receipt |
+| 004 | [Order change delivery](004-order-change-delivery/) | Durable capture, delivery retries and snapshot/tail recovery | Verified Java/SQLite source-preview tutorial and literal-reader run; published Java6.4 capture blocked |
 
 The [TF-000 quick-start tutorial](002-school-developer-journey/quick-start.md)
 is now maintained in case 002. Later tutorial bodies will grow with their case implementations; case 002
 verifies its first task, growth and rules; case 003 verifies its Order workflow.
-Case 004 remains a planning brief.
+Case 004 retains its public-release failures and separately identified source
+development receipt. Its runnable source-profile tutorial is still being packaged.
 Design-only subjects also have numbered tutorial owners in the register.
 
 For each actual video handoff, select the exact case revision already included
@@ -103,7 +105,7 @@ Case 003's [transaction outcome tutorial](003-order-processing/transaction-outco
 executes confirmed rollback with retained intent, explicitly injected uncertain
 commit acknowledgements and post-commit application delivery failure. Public
 Python0.7.0/SQLite is verified; the detailed Assist recipe is a source candidate,
-and volatile delivery is separate from Case 004's planned durable stream work.
+and volatile delivery is separate from Case 004's separately verified source-preview durable stream work.
 
 Case 002's [admissions tutorial](002-school-developer-journey/admissions.md)
 contains the complete cross-field/partial-update and trusted-reviewer application,

@@ -1,0 +1,104 @@
+{
+  "status": "PASS_SOURCE_DEVELOPMENT_CAPTURE_ONLY",
+  "qualified_published_package": false,
+  "qualified_complete_delivery_case": false,
+  "application_commit": "b1d214d7cc254e8f9d679df9868960494a42a68c",
+  "runtime_source_commit": "72c7f08bd1031e602db833af61f301f95d58425a",
+  "generator_source_commit": "0a1ec8e2edc113e7116512228c3c5f060a06d831",
+  "runtime_version_label": "6.4.0 source candidate, not published6.4.0 behavior",
+  "model_uuid": "2692e970-3f8e-43de-be82-a86cc9d50d4a",
+  "submitted_model_sha256": "4e693d271a344a6db5caef91aa12b27b14f8cf0217ba27c78df969d3d23d068d",
+  "accepted_semantic_profile": {
+    "profile": "java-sqlite-explicit-utc-localdatetime-millis-v1",
+    "business_zone": "UTC",
+    "submitted_model_sha256": "4e693d271a344a6db5caef91aa12b27b14f8cf0217ba27c78df969d3d23d068d"
+  },
+  "accepted_model_hash": "sha256:afbe6cf7880e459a585e870e7f90a1c7ed83c533fd72c54a06a55e39e069c05b",
+  "executed_sources_sha256": {
+    "model.xml": "ce5f2c903b892bcb214e4e2b6b46567e30d505237618da992ec5c6dc862ee935",
+    "order-fixture.json": "b0180ff77b66ad175309c4b02e18f4b84227ed624dd952b5edd0058eaf7ecf32",
+    "CommittedOrderApp.java": "e6e3ab7bda3f2d1ea6f8aaaf2b7fd462436bf6914038d3b254a577224f4a9a39",
+    "WorkspaceTeaQLDatabase.java": "28f323e66cf93e04cb4a0bc8106013bd7b3ed3de1525aee7ca0fac5bb36ad2b3",
+    "probe_java_capture.py": "40f70e543ddcb679d14727ffcbb1f07fee4171e86f36063e1cc43c11cde06252"
+  },
+  "framework_full_reactor": {
+    "tests": 1998,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1,
+    "skip_reason": "shared fixture path was not supplied",
+    "receipt_sha256": "3fd311c13e929d460538579d2cd3adcc519c14497f4a6a32f5c81f8576a3e0ac"
+  },
+  "conformance_fixture_followup": {
+    "tests": 15,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "fixture_source": {
+      "commit": "7991975b28a329dac56a33066c97c9f7a217522e",
+      "path": "runtime/502-infrastructure-committed-mutation/fixtures/committed-mutation-set/v1/order-graph.json",
+      "sha256": "4d74c311650ddfcfa728ff96a9ba701e485148968a5a76645325a1cd4222c846"
+    },
+    "receipt_sha256": "09170e179dc664b298666c271da472eba7069f0f5a740e7eebbf24740ab765b7",
+    "counting": "The15 focused tests rerun existing target tests; they are not15 additional unique tests."
+  },
+  "generator_regression": {
+    "tests": 15,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "receipt_sha256": "910140f4e207682bd23916e597ab1b698f5f6fb4ee30780e95dd3cdee9d36aa7"
+  },
+  "fresh_discovery": {
+    "evaluation": {
+      "Errors": 0,
+      "Warnings": 0,
+      "Suggestions": 0
+    },
+    "model_operations": 32,
+    "receipt_sha256": "1919d8f12d4f4de2bd8fd1c3875b35cfddb2f7ee74bea09564912fa27764be39",
+    "sdk_change_boundary_sha256": "7744326affd54ee5ee23b69fbe1ede3a87898c76bb444c5c083c22300509277c",
+    "scope": "31 of32 SDK files match original public generation; only newly generated EntityMetaRegistry changes. No emitted SDK file hand-edited."
+  },
+  "native_capture": {
+    "processes": 1,
+    "orders": 3,
+    "lines": 6,
+    "outbox_sets": 3,
+    "generated_sdk_files": 32,
+    "generated_library_unchanged": true,
+    "receipt_sha256": "ea034e36d16217f2a4ff8deefea25388f391a5eb703753f1ed67ec669df2a953",
+    "database_sha256": "61f439b257719f9ff61b20ee078d0cba311d2423d67a23c3d80e8acc60489ab0",
+    "database_retained_private": true,
+    "scratch_removed": true,
+    "scratch_logical_bytes_removed": 21111634
+  },
+  "independent_oracle": {
+    "domain_tables": 4,
+    "committed_facts": 9,
+    "all_model_fields_and_types": true,
+    "exact_utc_millisecond_projection": true,
+    "positive_processes": 2,
+    "damaged_databases": 16,
+    "rejected_processes": 32,
+    "normal_and_optimized": true,
+    "all_damaged_databases_retained": true,
+    "receipt_sha256": "c6b9265be8877bb0073f70bc4cf502f56850994ed77a84c9c212441b87aad4e5",
+    "oracle_sha256": "724f797fcb1e542892b19e9cddda59860a66054570e20e0dc52be5f796695e7f",
+    "runner_sha256": "607bbea8a672a87362c52aceac7109a6bafefd1df1e10f917eaf1a5186685e77"
+  },
+  "failures_preserved": [
+    "Public6.4.0 timestamp capture failure, including explicit UTC configuration.",
+    "Source8cff timestamp fix gets past capture but fails canonical entity-name assertion.",
+    "Generator canonical metadata RED:1test/1failure; first GREEN environment errors retained; second GREEN ID-capability fixture failure retained.",
+    "Source3d46 new canonical fixture uses wrong table metadata key; fixed through public tableName contract, original test error retained.",
+    "First damage-control attempt lacks connection-local teaql_decimal_valid; original failure and exact reproduction retained. Real schema triggers remain enabled after adding the exact public plain-decimal validator solely to owned test-copy writers."
+  ],
+  "remaining": [
+    "Run real publisher and authenticated model-checked receiver across process boundaries.",
+    "Prove rollback, retry, lost acknowledgement and durable restart semantics.",
+    "Prove snapshot atN plus tailN+1, duplicate receipts and no rewind.",
+    "Published packages and generator remain unchanged; do not present source success as a released-version pass.",
+    "Case004 must reach origin/main with its complete tutorial, implementation and qualified receipt before completed-case video scripts."
+  ]
+}
