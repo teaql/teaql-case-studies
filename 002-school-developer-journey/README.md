@@ -408,3 +408,26 @@ source snapshot remain intact. The five-table projection declares no physical
 foreign keys; explicit independent checks verify references. This CLI does not
 qualify pooled servers, external identity/roles, TFP, another provider/runtime,
 telemetry export or cross-runtime database compatibility.
+
+
+## Complete native Swift School and saved value semantics
+
+[Run the original School task in Swift](swift-school.md) with published TeaQL
+0.7.0, Swift 6.3.3 and SQLite 3.37.2 on Linux. The
+[dated receipt](verification-2026-12-10.swift-school.json),
+[five-block fresh-store reader](reader-swift-school-2026-12-10.json) and
+[generation binding](swift-generation-2026-12-10.json) retain 24 fresh operations,
+33 unchanged SDK artifacts, 25 exact clean public package checkouts, committed
+resolved input and two locked builds. Four native processes, ten independent
+SQL positives and 22 retained damaged copies/44 rejections check complete
+creation, current-state correction, all six physical tables and row-audit state.
+
+Keep the value returned by `save(context)`; Swift does not update the original
+struct copy in place. The runtime rejects a blank audit reason. Native absolute
+Date values, UTC formatting, actual caller windows and SQLite whole milliseconds
+agree. Eight persisted row audits preserve bootstrap/business actor distinctions;
+the local actor string proves attribution, not external authentication. After
+awaited owned scope ends, actual SQLite handles go from 1 to 0 in all four
+completed processes. No invented close API, physical FK enforcement, iOS/macOS,
+cancellation/streams, TFP, other provider/exporter or cross-runtime DB claim is
+made. The tool-manager dispatch failure and its exact source snapshot remain.

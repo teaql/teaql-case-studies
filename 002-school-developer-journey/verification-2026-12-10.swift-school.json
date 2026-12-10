@@ -1,0 +1,586 @@
+{
+  "status": "PASS",
+  "profile": "swift-school",
+  "runtime_origin": "release",
+  "commands": [
+    {
+      "step": "public-swift-school",
+      "args": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/probe_swift_school.py",
+        "--discovery",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-swift-reader/run-001/discovery",
+        "--skill-dir",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-swift-reader/agent-kit/skills/build-teaql-app",
+        "--swift-bin",
+        "/home/philip/.local/bin/swift",
+        "--cache-dir",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-swift-reader/swiftpm-public-swift6.3.3",
+        "--report",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-swift-reader/run-001/verification.evidence/native.json"
+      ],
+      "original_exit_code": 0,
+      "timed_out": false,
+      "stdout_sha256": "a675b2ac8c408afaaceeb6823593636d4fb3ff9f337536538560bcdbb071c2c9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "independent-corruption-controls",
+      "args": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/check_swift_school_controls.py",
+        "--native",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-swift-reader/run-001/verification.evidence/native.json",
+        "--report",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-swift-reader/run-001/verification.evidence/controls.json"
+      ],
+      "original_exit_code": 0,
+      "timed_out": false,
+      "stdout_sha256": "e0c0df5202dce568183154568cddf38af42a09a9dae508a157f78d961a2ea509",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "date": "2026-12-10",
+  "profile_model": "model.xml",
+  "model_source_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+  "source_sha256": {
+    "check_java_school_database.py": "4dad250c7b4b834e187bd56b06eeb1fddb53f217e32f24a2f2609b9adb51ebde",
+    "check_swift_school_controls.py": "093ad503f5255c5d5ed9117adc5f547cf5043a0d9590f1381e5ebc7cc7d5f795",
+    "check_swift_school_database.py": "775b72bbc81331ff3d7adb3ba43f5436204a71ea76b37a092d4ddb46d4945934",
+    "development-swift-school-tool-dispatch-001.json": "53766b405cf81d3ae0ec7a9c786322bf7b732be775125cad5b588922f65b7268",
+    "development-swift-school-tool-dispatch-source-001.tar.gz": "28abe32c3140709f404dbd296902d772ea9a56c8355b7ea27fe53f268375ca86",
+    "discover_swift_school.py": "9cf9d4c3b407f740c1997cd18b32b4244885a4ab1d0bd13e1edc2510fcad94a3",
+    "java_source_support.py": "ff99f24e6456c8723d6704c1f8cadf568f349a375db7c3f82c6996e8a44d3eb8",
+    "model.xml": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+    "probe_swift_school.py": "0324dc7390c7d9dc07a99ecc89c036f0bdb6864a14affe395732bc97abf1057a",
+    "school-java-fixture.json": "f8efb75dfa18e09ef18e18aa57949465fb9a381985f52aae795398684b31d722",
+    "school-swift.Package.resolved": "a9c72a5f85effd1802013687f8105b5b940021634b50bfda63288d67771292a7",
+    "school_native.swift": "0eefdbeef657423dd6e9a705232436e0e46ef539c4e0e21788986df0cb131c80",
+    "swift-release-lock.json": "8b758474e17b77aa4538357bfed5738eb764c574eb4ebd79fda7d008395eaf4a",
+    "verify_swift_school.py": "6e8eb0f2f22e0c79f79702e3bcaafef684e784b81a26fb8ce1d14035757863ba"
+  },
+  "host": {
+    "system": "Linux",
+    "machine": "x86_64"
+  },
+  "published_runtime_version": "0.7.0",
+  "swift": "6.3.3",
+  "swift_target": "x86_64-unknown-linux-gnu",
+  "public_runtime_source_commit": "fe8fd5cf31d54a19d98baa161fbbb2a48fd0a9f7",
+  "public_runtime_source_sha256": {
+    "Sources/TeaQLCore/LoadedEntitySnapshot.swift": "9a0915e9906cc37195cb014011955ee2a8d266616d0342f3c146fd15a0ed6f8c",
+    "Sources/TeaQLCore/Value.swift": "668692b69ece2ca9e2959078613bbc387000b49797340259d9a462a1b95ec0e8",
+    "Sources/TeaQLCore/RequestIntent.swift": "606f9c880cc8a7028e31e507bfde0c2bddcf58880bcecae37bfe3c8654fced51",
+    "Sources/TeaQLCore/RuntimeModule.swift": "7ba349948630f08538ce22df147dd882370538497ff52039b9146da79dbf4a47",
+    "Sources/TeaQLCore/LocalLock.swift": "8b22210e4658407747eef15b157e3b4a066038b3340bbf7a3eb9e3a371f51f8a",
+    "Sources/TeaQLCore/CheckerMessagePresentation.swift": "37aa029f95d1ab250a137487244b175709e873ce298148d6c8306f31e76e6cc8",
+    "Sources/TeaQLCore/SQLParameterLogPolicy.swift": "3000e6f034390ec4749c5c9139d8196e9c38376197fa20cba52ae383839119e2",
+    "Sources/TeaQLCore/StandaloneFixInvocation.swift": "e132e54186db5e430917113ad87b59ddbb98dd25c7854045e6fd570d821d79d9",
+    "Sources/TeaQLCore/GraphReadback.swift": "d6b951e16044066d3ab63aa20f047790319edac1715f03c183d429d73455de13",
+    "Sources/TeaQLCore/ExpressionPath.swift": "d7930210d38419e19ed13209b4f96cc415a9d65f9da57da802d1b2cdd1013381",
+    "Sources/TeaQLCore/GraphPreparationExecutor.swift": "28af46aed315fc88ec93cf03efaf7fd99e6d00bb08948ffc7c345ac09da231db",
+    "Sources/TeaQLCore/SQLLogRenderer.swift": "759d2b16eccb26e366405d88da88dd9f99d110e3d7a3b15362e517b321653470",
+    "Sources/TeaQLCore/CheckerMessageCatalog.swift": "7174c45229b110bd886af32f977d0981188e18246254f61bb0c9713126939a3a",
+    "Sources/TeaQLCore/DynamicSearchDecimal.swift": "3628db40800e3d99adacb1703b0b0b3fbb2cecad2bcc11ed208d74d8fbd28c9d",
+    "Sources/TeaQLCore/DynamicSearch.swift": "0de4eae634e8c7d53e1bd2c5ed47ff599974ac3b65e94342537c2a997a8d21a7",
+    "Sources/TeaQLCore/SQLDiagnosticExecutor.swift": "30e22d6b3d63182a64e02508e1aaa684eda0b4c1de4e7d57a7429e1b4a215836",
+    "Sources/TeaQLCore/ExactDecimal.swift": "ba82794a43c149544adbe3e0e908b64c3ba6454a59a636edcb955377e2868fb0",
+    "Sources/TeaQLCore/I18n.swift": "1a15ebd3d5e247f0bdcdd7a94c1beacf6b8e9ff697e31f8e16c735a41e5b4a12",
+    "Sources/TeaQLCore/ObjectLocation.swift": "71e5c9731568db35f847bbe9fadf659824c57a69be22fc435b1ffc9860377fea",
+    "Sources/TeaQLCore/ObjectStorage.swift": "3bc0077b4423729f9ab9916d6440e9bae02fb633dafb7a8c9b073770a4d3d93c",
+    "Sources/TeaQLCore/EntityRoot.swift": "3aea2be5b30cb6dec644feb8fcbf84ef79b146e366329830e4612a1dadd14314",
+    "Sources/TeaQLCore/ContextRootAdmission.swift": "32d63bc0c08bcf7dd6b551e0905ab813af4ed83cc76c1fd9c38a2d3c0597ecd7",
+    "Sources/TeaQLCore/GeneratedScalarSearch.swift": "bcfe2ef5b558eb5a324a7d7ff62deb4822c7996521e594c7290ad3819d75672b",
+    "Sources/TeaQLCore/LoadedScalarRestoration.swift": "1ddc0d143fda7f39cbdb0e5f4213748a2150f607f79ba1d3de2a6ea872e14edd",
+    "Sources/TeaQLCore/TelemetryStartup.swift": "c352b9d1c56f1321fcd66065155eb8496d638956f467d5030cf1e6f8a794c3a5",
+    "Sources/TeaQLCore/CheckerPrivacy.swift": "bf356b5fe56d5620403a1c359d45573e45a6a02cedbe3c8c2b45fbaa74544d2c",
+    "Sources/TeaQLCore/ModeledInteger32.swift": "2ecd725ef5d4470ce1b7c001fdddbbeccae2d8eeaa5d1b79934710a9ce982dbe",
+    "Sources/TeaQLCore/QueryProjectionSnapshot.swift": "4537bc088ab37c7b0c859b3e8a965031dc818c1e8a46fcf586152dd4eca084cd",
+    "Sources/TeaQLCore/Query.swift": "b168d3d27a36d7a41434dcbb983caf70cdeb50925524f5d6bb86cb5c51146966",
+    "Sources/TeaQLCore/SmartList.swift": "49254f4cbe174004b83444e1237b497bf0d36eb90d566fdb56b07ff2822d8c7a",
+    "Sources/TeaQLCore/ModeledBoolean.swift": "0ae13c0cbdf91e3ba2bb28cf56bdde217181dd1b574eece55878821cb310bb32",
+    "Sources/TeaQLCore/GraphMutationSession.swift": "8686b05166269bc6b20406ccc4787f04fdb423c9c03f8466c9935f03ea375b19",
+    "Sources/TeaQLCore/WireFields.swift": "9e452b54c83d7b1bf124eaa7e46ad51fa011a27ca0a521385ac76790e3c286e2",
+    "Sources/TeaQLCore/RuntimeLogger.swift": "f272469473cfadeb5fb4b9b6fc4ec93260f506e71549548e92d255c5d238abf3",
+    "Sources/TeaQLCore/QueryRequestScope.swift": "e2577563cabcfc0b41eb4d03d2a77434d853d3097158179515ea85ea1f5da9a3",
+    "Sources/TeaQLCore/MutationPolicy.swift": "9ed22f649b112061a1c7b62eaa8a248f3b4cf7c120e7654cb4fc3bf8a49ee912",
+    "Sources/TeaQLCore/SQLTelemetryObservation.swift": "2cbca66fcbf2dcd40a5837159c24072c8f1beb9debcd5189123d91a9c3892bd2",
+    "Sources/TeaQLCore/LogPrivacy.swift": "cd6ae7944d198a15bccc219df788623f02742ae7ab7e07ad033b7747b7c25111",
+    "Sources/TeaQLCore/Metadata.swift": "1d4a89158eba4bfc38736513dbc5c74e5422ac1f04c305c12c28d52827d4e6bc",
+    "Sources/TeaQLCore/CheckerMessages.swift": "64cd7f3970284557b83f0384740cb6b25a27cd92be9ec09fdf8a0cbaff5166ab",
+    "Sources/TeaQLCore/EntityCreationError.swift": "408e5786b637b0441769639c863b61b3f8a6ae11f377fa46410c8d293ef77ddc",
+    "Sources/TeaQLCore/UserContextTransaction.swift": "a35b4d826f65790862f88ecd27183fea0b25e9bd1d368e1458aa92cf094be88c",
+    "Sources/TeaQLCore/InternalIDGenerator.swift": "89d58a97280c9101be3dba074336e0223f993afd7bd936e86b5040205fc31086",
+    "Sources/TeaQLCore/MutationVersion.swift": "fbbdc8c8d6f4e78eacf46a0a04ffed616916f89e52f1916d9575c2603cf899a3",
+    "Sources/TeaQLCore/Runtime.swift": "b335106ec703403b7fae7b6c0f5d370588d168e6da9db4ce7fa3f3572b3a03b9",
+    "Sources/TeaQLCore/RuntimeTelemetry.swift": "b2d578f24fe37c37cc67c3c09d5795d84061232a0e525811bf51e271c86df04c",
+    "Sources/TeaQLCore/ContextFix.swift": "c1437b8d78550f604d1b4e1918ff331258ec4d5d127df96db9a3e2ce011ba8cd",
+    "Sources/TeaQLCore/BusinessClock.swift": "d821b27e4579a7d5825672292690bd50e8ed384cf8eccf8c60b0fa15137c1f19",
+    "Sources/TeaQLCore/PreparedGraphMutations.swift": "25802121f05747b6f195e101e42a40a337c255443080e75a02a8aa060027c081",
+    "Sources/TeaQLCore/Tools.swift": "d40ea9fa8b48d59946f980a470de688e87dacabc54f94b231230c786d4d42511",
+    "Sources/TeaQLCore/LocalCache.swift": "7b6aca0ef18a2dcaf541f773f59bcd02c390cd0c024e3bd4409c2f7202a0c39f",
+    "Sources/TeaQLCore/CanonicalMutationFields.swift": "7abfde26d1fbc67e69545b580a8ec343028be0f6a10098fce5a686aa9d36cc6c",
+    "Sources/TeaQLCore/TraceChain.swift": "55c7a8d16f2ec68ca742b5f049b67e57a58c4d279ac8690272272461234dcdda",
+    "Sources/TeaQLCore/Resources/additional-length-units-v1.json": "86a3c1d30fc4aee6e5ccee7f9ecdd2686887c53381fe39047ce7ced8847a1f67",
+    "Sources/TeaQLCore/Resources/checker-presentation-v1.json": "310bacc637b01eb28795fba39095fc57aaaf23b109c3214deff16414cdd7f9f2",
+    "Sources/TeaQLCore/Resources/natural-messages-v1.json": "ebf1b0acf70f75adeda358400f2eff24f0a06e5868ef1f98d7bcdb8522baa350",
+    "Sources/TeaQLCore/Resources/builtin-messages-v1.json": "d8c5e5c3ef8c0e9bdb25c7708869ba69c7868c1d85405758d7c82e29bbae9c71",
+    "Sources/TeaQLSQL/SQLCompiler.swift": "306e2214b91176b8dbab1d37a065b5f59aaf5a2cff6f0c1044bf7d0279f5a001",
+    "Sources/TeaQLSQLite/SQLiteDataService.swift": "8851817b40a697c59f0ec04c86ef7fb215ed16096572ad91c3f9950dfd491dcc",
+    "Sources/TeaQLSQLite/ExactDecimal.swift": "f4a3e8ecd0be42116cf79a3942c1036d1a0778e2e2ea7f02cf0197b47f6b230c",
+    "Sources/TeaQLSQLite/SQLiteTransactionLease.swift": "aa9d335f3a24e592ec2577d6ebbd22403f998a68c93f16c80a4cc6f5272b37f1"
+  },
+  "public_resolved_packages": [
+    {
+      "identity": "grpc-swift",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/grpc/grpc-swift.git",
+      "state": {
+        "revision": "65d0084f6d7db34b0dfcb1c956b8dd8da8ef9d23",
+        "version": "1.27.6"
+      }
+    },
+    {
+      "identity": "opentelemetry-swift",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/open-telemetry/opentelemetry-swift.git",
+      "state": {
+        "revision": "9f350e65e1ae4555da5a0c215b2f1883dbffd2ef",
+        "version": "2.6.0"
+      }
+    },
+    {
+      "identity": "opentelemetry-swift-core",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/open-telemetry/opentelemetry-swift-core.git",
+      "state": {
+        "revision": "c6fcee77cfc21ba400366f12475217c7b6e1d605",
+        "version": "2.6.0"
+      }
+    },
+    {
+      "identity": "swift-algorithms",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/apple/swift-algorithms.git",
+      "state": {
+        "revision": "87e50f483c54e6efd60e885f7f5aa946cee68023",
+        "version": "1.2.1"
+      }
+    },
+    {
+      "identity": "swift-asn1",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/apple/swift-asn1.git",
+      "state": {
+        "revision": "811e7af3a1829600a9bc34e03ff70d2e849c28c7",
+        "version": "1.7.6"
+      }
+    },
+    {
+      "identity": "swift-async-algorithms",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/apple/swift-async-algorithms.git",
+      "state": {
+        "revision": "13713a4ffdee8abd929f92568ee9462a46ae26e0",
+        "version": "1.1.7"
+      }
+    },
+    {
+      "identity": "swift-atomics",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/apple/swift-atomics.git",
+      "state": {
+        "revision": "0442cb5a3f98ab802acb777929fdb446bda11a34",
+        "version": "1.3.1"
+      }
+    },
+    {
+      "identity": "swift-certificates",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/apple/swift-certificates.git",
+      "state": {
+        "revision": "64101f4859486cba9480e325a1faeac9343a1300",
+        "version": "1.22.0"
+      }
+    },
+    {
+      "identity": "swift-collections",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/apple/swift-collections.git",
+      "state": {
+        "revision": "1fafba0208bc3daf47ecd707fc41d2f40c4337e7",
+        "version": "1.7.7"
+      }
+    },
+    {
+      "identity": "swift-crypto",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/apple/swift-crypto.git",
+      "state": {
+        "revision": "b0b1963823fe828065ef49c09c8c9489f43cf7be",
+        "version": "5.2.0"
+      }
+    },
+    {
+      "identity": "swift-distributed-tracing",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/apple/swift-distributed-tracing.git",
+      "state": {
+        "revision": "d9acf0253296504eb10d8f961ed79b8dddf83ac2",
+        "version": "1.8.0"
+      }
+    },
+    {
+      "identity": "swift-http-structured-headers",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/apple/swift-http-structured-headers.git",
+      "state": {
+        "revision": "933538faa42c432d385f02e07df0ace7c5ecfc47",
+        "version": "1.7.0"
+      }
+    },
+    {
+      "identity": "swift-http-types",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/apple/swift-http-types.git",
+      "state": {
+        "revision": "bff4b6903cdc99dda49649dd52f46c11cfd3ed50",
+        "version": "1.8.0"
+      }
+    },
+    {
+      "identity": "swift-log",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/apple/swift-log.git",
+      "state": {
+        "revision": "a8e21d20ba39cdcbd148faf0ea78c7c28206449c",
+        "version": "1.18.0"
+      }
+    },
+    {
+      "identity": "swift-metrics",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/apple/swift-metrics.git",
+      "state": {
+        "revision": "5da0b6ea2a89dcce222eec559289e298d357d0a5",
+        "version": "2.13.1"
+      }
+    },
+    {
+      "identity": "swift-nio",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/apple/swift-nio.git",
+      "state": {
+        "revision": "7934ad32eaff7925ae07ec4eb1b06e7cfaabd0c8",
+        "version": "2.106.0"
+      }
+    },
+    {
+      "identity": "swift-nio-extras",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/apple/swift-nio-extras.git",
+      "state": {
+        "revision": "4534b6f4cbe78fb0948613f9c141c7f2542e5664",
+        "version": "1.35.4"
+      }
+    },
+    {
+      "identity": "swift-nio-http2",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/apple/swift-nio-http2.git",
+      "state": {
+        "revision": "bf446775a1683f5dc13240f56de2f9c55c299431",
+        "version": "1.46.1"
+      }
+    },
+    {
+      "identity": "swift-nio-ssl",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/apple/swift-nio-ssl.git",
+      "state": {
+        "revision": "ed3f2e75492a4a9349119cfab0a9d3d8121b18f2",
+        "version": "2.38.1"
+      }
+    },
+    {
+      "identity": "swift-nio-transport-services",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/apple/swift-nio-transport-services.git",
+      "state": {
+        "revision": "67787bb645a5e67d2edcdfbe48a216cc549222d5",
+        "version": "1.28.0"
+      }
+    },
+    {
+      "identity": "swift-numerics",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/apple/swift-numerics.git",
+      "state": {
+        "revision": "0c0290ff6b24942dadb83a929ffaaa1481df04a2",
+        "version": "1.1.1"
+      }
+    },
+    {
+      "identity": "swift-protobuf",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/apple/swift-protobuf.git",
+      "state": {
+        "revision": "0c8bd809d31c7322762454fbc2395ce25d1e661f",
+        "version": "1.43.0"
+      }
+    },
+    {
+      "identity": "swift-service-lifecycle",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/swift-server/swift-service-lifecycle.git",
+      "state": {
+        "revision": "a18ee16b8039866fd919bdb4e8e906882d4ecc75",
+        "version": "2.13.0"
+      }
+    },
+    {
+      "identity": "swift-system",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/apple/swift-system.git",
+      "state": {
+        "revision": "640e5755b5826f4437eaeedd366fd776737db62c",
+        "version": "1.9.0"
+      }
+    },
+    {
+      "identity": "teaql-swift",
+      "kind": "remoteSourceControl",
+      "location": "https://github.com/teaql/teaql-swift.git",
+      "state": {
+        "revision": "fe8fd5cf31d54a19d98baa161fbbb2a48fd0a9f7",
+        "version": "0.7.0"
+      }
+    }
+  ],
+  "public_package_checkouts": [
+    {
+      "identity": "grpc-swift",
+      "location": "https://github.com/grpc/grpc-swift.git",
+      "revision": "65d0084f6d7db34b0dfcb1c956b8dd8da8ef9d23",
+      "clean": true
+    },
+    {
+      "identity": "opentelemetry-swift",
+      "location": "https://github.com/open-telemetry/opentelemetry-swift.git",
+      "revision": "9f350e65e1ae4555da5a0c215b2f1883dbffd2ef",
+      "clean": true
+    },
+    {
+      "identity": "opentelemetry-swift-core",
+      "location": "https://github.com/open-telemetry/opentelemetry-swift-core.git",
+      "revision": "c6fcee77cfc21ba400366f12475217c7b6e1d605",
+      "clean": true
+    },
+    {
+      "identity": "swift-algorithms",
+      "location": "https://github.com/apple/swift-algorithms.git",
+      "revision": "87e50f483c54e6efd60e885f7f5aa946cee68023",
+      "clean": true
+    },
+    {
+      "identity": "swift-asn1",
+      "location": "https://github.com/apple/swift-asn1.git",
+      "revision": "811e7af3a1829600a9bc34e03ff70d2e849c28c7",
+      "clean": true
+    },
+    {
+      "identity": "swift-async-algorithms",
+      "location": "https://github.com/apple/swift-async-algorithms.git",
+      "revision": "13713a4ffdee8abd929f92568ee9462a46ae26e0",
+      "clean": true
+    },
+    {
+      "identity": "swift-atomics",
+      "location": "https://github.com/apple/swift-atomics.git",
+      "revision": "0442cb5a3f98ab802acb777929fdb446bda11a34",
+      "clean": true
+    },
+    {
+      "identity": "swift-certificates",
+      "location": "https://github.com/apple/swift-certificates.git",
+      "revision": "64101f4859486cba9480e325a1faeac9343a1300",
+      "clean": true
+    },
+    {
+      "identity": "swift-collections",
+      "location": "https://github.com/apple/swift-collections.git",
+      "revision": "1fafba0208bc3daf47ecd707fc41d2f40c4337e7",
+      "clean": true
+    },
+    {
+      "identity": "swift-crypto",
+      "location": "https://github.com/apple/swift-crypto.git",
+      "revision": "b0b1963823fe828065ef49c09c8c9489f43cf7be",
+      "clean": true
+    },
+    {
+      "identity": "swift-distributed-tracing",
+      "location": "https://github.com/apple/swift-distributed-tracing.git",
+      "revision": "d9acf0253296504eb10d8f961ed79b8dddf83ac2",
+      "clean": true
+    },
+    {
+      "identity": "swift-http-structured-headers",
+      "location": "https://github.com/apple/swift-http-structured-headers.git",
+      "revision": "933538faa42c432d385f02e07df0ace7c5ecfc47",
+      "clean": true
+    },
+    {
+      "identity": "swift-http-types",
+      "location": "https://github.com/apple/swift-http-types.git",
+      "revision": "bff4b6903cdc99dda49649dd52f46c11cfd3ed50",
+      "clean": true
+    },
+    {
+      "identity": "swift-log",
+      "location": "https://github.com/apple/swift-log.git",
+      "revision": "a8e21d20ba39cdcbd148faf0ea78c7c28206449c",
+      "clean": true
+    },
+    {
+      "identity": "swift-metrics",
+      "location": "https://github.com/apple/swift-metrics.git",
+      "revision": "5da0b6ea2a89dcce222eec559289e298d357d0a5",
+      "clean": true
+    },
+    {
+      "identity": "swift-nio",
+      "location": "https://github.com/apple/swift-nio.git",
+      "revision": "7934ad32eaff7925ae07ec4eb1b06e7cfaabd0c8",
+      "clean": true
+    },
+    {
+      "identity": "swift-nio-extras",
+      "location": "https://github.com/apple/swift-nio-extras.git",
+      "revision": "4534b6f4cbe78fb0948613f9c141c7f2542e5664",
+      "clean": true
+    },
+    {
+      "identity": "swift-nio-http2",
+      "location": "https://github.com/apple/swift-nio-http2.git",
+      "revision": "bf446775a1683f5dc13240f56de2f9c55c299431",
+      "clean": true
+    },
+    {
+      "identity": "swift-nio-ssl",
+      "location": "https://github.com/apple/swift-nio-ssl.git",
+      "revision": "ed3f2e75492a4a9349119cfab0a9d3d8121b18f2",
+      "clean": true
+    },
+    {
+      "identity": "swift-nio-transport-services",
+      "location": "https://github.com/apple/swift-nio-transport-services.git",
+      "revision": "67787bb645a5e67d2edcdfbe48a216cc549222d5",
+      "clean": true
+    },
+    {
+      "identity": "swift-numerics",
+      "location": "https://github.com/apple/swift-numerics.git",
+      "revision": "0c0290ff6b24942dadb83a929ffaaa1481df04a2",
+      "clean": true
+    },
+    {
+      "identity": "swift-protobuf",
+      "location": "https://github.com/apple/swift-protobuf.git",
+      "revision": "0c8bd809d31c7322762454fbc2395ce25d1e661f",
+      "clean": true
+    },
+    {
+      "identity": "swift-service-lifecycle",
+      "location": "https://github.com/swift-server/swift-service-lifecycle.git",
+      "revision": "a18ee16b8039866fd919bdb4e8e906882d4ecc75",
+      "clean": true
+    },
+    {
+      "identity": "swift-system",
+      "location": "https://github.com/apple/swift-system.git",
+      "revision": "640e5755b5826f4437eaeedd366fd776737db62c",
+      "clean": true
+    },
+    {
+      "identity": "teaql-swift",
+      "location": "https://github.com/teaql/teaql-swift.git",
+      "revision": "fe8fd5cf31d54a19d98baa161fbbb2a48fd0a9f7",
+      "clean": true
+    }
+  ],
+  "dependency_lock_sha256": "a9c72a5f85effd1802013687f8105b5b940021634b50bfda63288d67771292a7",
+  "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "fresh_model_operations": 24,
+  "current_host_matches_all_model_operations": true,
+  "generated_sdk_files": 33,
+  "generated_library_unchanged": true,
+  "native_business_processes": 4,
+  "independent_positive_sql_processes": 10,
+  "damaged_databases_retained": 22,
+  "independent_rejections": 44,
+  "blank_audit_rejections": 1,
+  "blank_audit_exception": "TeaQLCore.RequestIntentError",
+  "original_versions": [
+    1,
+    1
+  ],
+  "final_versions": [
+    2,
+    1
+  ],
+  "business_events": [
+    4,
+    0,
+    1,
+    0
+  ],
+  "observed_bootstrap_events": [
+    3,
+    0,
+    0,
+    0
+  ],
+  "sqlite_version": "3.37.2",
+  "actual_sqlite_handle_counts": [
+    {
+      "before": 1,
+      "after": 0
+    },
+    {
+      "before": 1,
+      "after": 0
+    },
+    {
+      "before": 1,
+      "after": 0
+    },
+    {
+      "before": 1,
+      "after": 0
+    }
+  ],
+  "physical_foreign_keys_declared": false,
+  "reference_integrity_checked": true,
+  "native_scratch_removed": true,
+  "native_logical_bytes_removed": 669788529,
+  "native_receipt_sha256": "52c1da56f65c7e394e5ed2ace867a85c56233ea9a2d84a4ac3a4b13c865eeadb",
+  "controls_receipt_sha256": "8f8128fa7fc5e6d62edf6139b8ed41d929f472ff5e8e8fe3bef2868ea4928bd0",
+  "domain_tables": 3,
+  "domain_rows": 7,
+  "infrastructure_tables": 3,
+  "allocator_rows": 3,
+  "row_audit_events": 8,
+  "physical_allocator_keys": [
+    "Platform",
+    "School",
+    "SchoolType"
+  ],
+  "local_business_actor": "case002-swift-local-operator",
+  "scope": "Exact public Swift0.7.0/Swift6.3.3/Linux x86_64/SQLite3.37.2 full School task.33SDK artifacts unchanged,25 exact clean public SwiftPM packages,committed resolved input and two locked builds. Keep returned saved Swift struct values;real empty-audit rejection;native Date/SQL whole milliseconds;actual provider handle release1to0 after awaited owned scope. Six physical tables including native row audit and SQLite internal sequence;local actor attribution verified,not external identity authentication. No physical FK enforcement,iOS/macOS UI/cancellation/TFP,other provider/runtime,exporter or cross-runtime DB qualification."
+}

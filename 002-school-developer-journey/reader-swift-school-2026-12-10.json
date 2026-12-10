@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "profile": "swift-school",
+  "primary_and_reader_same_execution": true,
+  "actual_exit_code": 0,
+  "primary_receipt_sha256": "daa982c65e882f76b05a6c3278984f1b69e1983fb8497f0a12e10455aaacfc00",
+  "executed_guide_sha256": "8d46282a4165f76b9cc5cb9b87424f1d29396900b54bb5b86653a82a6c61ef15",
+  "executed_bash_blocks": 5,
+  "executed_bash_blocks_sha256": [
+    "82f55648aff38b2fee2bae78f5146e8c9c828028415226016dee541e90171086",
+    "cdcb18d9a84132e92a7e9a1881384835711a8dd7eb7d1c0e10b6a749111378bd",
+    "6fb32acd64271f81874eec4367e9bb8ca2a72a9b1c3ba01f2b01b87297a4a22e",
+    "937e7b9dc23a8147e73a266807c74f4e244b33f04c19e3aa4ff7c48d172c356d",
+    "a6a58b637ad96d4712bc1e8e60cbb30c8ddf56d84fe07442bcb0e2074dc3a218"
+  ],
+  "launch_sha256": "7f0aa047b3e59112f93be3d6524c5a8119d5d58ad8ce3e1583b904f9829981a2",
+  "fresh_owned_swiftpm_store": true,
+  "scope": "Five literal Bash blocks actually executed from fresh owned public SwiftPM cache/config/security and fresh Kit checkout with actual Swift6.3.3/Linux x86_64.24fresh caller-stamped model operations,33unchanged SDK artifacts,25exact clean public package checkouts,locked resolve/two locked builds,4native/10SQL/22damaged/44rejections,real blank audit rejection,eight native row audits and actual scope release1to0. Keep returned saved struct values. No runtime source override,physical FK,external authentication,iOS/macOS,TFP,other provider or cross-runtime DB qualification."
+}

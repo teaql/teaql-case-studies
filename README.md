@@ -205,3 +205,11 @@ current-state correction, independent SQL/corruption controls and disposal of an
 explicitly unpooled owned connection. Raw signed archive hashes and NuGet content
 hashes are separate required checks. Pooled hosts and other runtime/provider
 capabilities need their own qualification.
+
+
+Case 002's [complete native Swift School task](002-school-developer-journey/swift-school.md)
+uses published 0.7.0, Swift 6.3.3 and SQLite 3.37.2 on Linux. A fresh-store literal
+reader checks the exact public dependency graph, complete saved struct values,
+current-state correction, independent SQL/corruption controls, local row-audit
+attribution and actual handle release after awaited owned scope. iOS/macOS,
+external authentication, TFP and other providers remain separate qualifications.
