@@ -302,3 +302,21 @@ TF-088. [Its receipt](verification-2026-12-10.cpp-attachments.json) and
 C++0.2.0/C++20/Linux/SQLite3.53.2 and this application adapter. They do not
 extend the Python or historical seven-runtime receipts to C++, cloud storage,
 optional Blob modules, HTTP read URLs, encryption or every native capability.
+
+
+## Read-only Python client to Java TFP endpoint
+
+[Read an authorized School](java-tfp-read.md) through an application-owned
+loopback HTTP boundary, published Python 0.7.0 client, published Java 6.4.0
+endpoint and real School SQLite database. The [native/HTTP receipt](verification-2026-12-10.java-tfp-read.json)
+and [five-block literal reader](reader-java-tfp-read-2026-12-10.json) verify seven
+positive client queries, seventeen HTTP denials, four independent SQL checks and
+unchanged complete database bytes. Both readers share a role but receive only
+their own Platform's School; a role does not replace trusted resource scope.
+
+The application owns principal lookup, role/purpose/page/field/transport policy
+and safe selected-field serialization. This read-only profile qualifies no TFP
+mutation, production IdP/TLS/browser, other runtime/provider, masking, encryption
+or durable change delivery. The separate native Java task above keeps its own
+local-operator scope. Original error-classification and release-checker failures
+remain in the linked development receipts and small exact source snapshots.

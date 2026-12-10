@@ -1,0 +1,24 @@
+{
+  "status": "FAIL",
+  "profile": "java-school-tfp-read-only-development",
+  "failure": "Duplicate JSON input was rejected as generic HTTP failure, failing the required400/401 boundary. Actual client assertion and original exit retained. No completed TFP qualification.",
+  "original_client_exit_code": 1,
+  "server_original_exit_code": 0,
+  "source_sha256": {
+    "probe_java_school_tfp.py": "fdf41f41fb65c2be5c2e497068e0def3ca9ca67cd3c4ecfabf45a95bcc028c0b",
+    "SchoolTfpReadEndpointApp.java": "a0c3443bcf9b9dcf358fbffb5eee915613370e2094ca41a6076f55d5a746988d",
+    "school_tfp_client.py": "e466d26f740467375ce3e513d9c95c844615cf2974bf860e5f9db3952a9b1879",
+    "SchoolNativeApp.java": "4fb1c3d404e1f0a8d815634beeb90c3cfe372560a38e130c3c7d4f78a4f2b9ae",
+    "WorkspaceTeaQLDatabase.java": "346a82cfa511b400fd190e8b9d1cdb371821e0a9d21f58295f84a93fd28582d9",
+    "school-java-fixture.json": "f8efb75dfa18e09ef18e18aa57949465fb9a381985f52aae795398684b31d722",
+    "java-release-lock.json": "fce1614ba5e3c826b5f317152f35b212e9f1172dedcd74c0cae027f2072414ae",
+    "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df",
+    "check_java_school_database.py": "4dad250c7b4b834e187bd56b06eeb1fddb53f217e32f24a2f2609b9adb51ebde",
+    "java_source_support.py": "ff99f24e6456c8723d6704c1f8cadf568f349a375db7c3f82c6996e8a44d3eb8"
+  },
+  "source_snapshot": "development-java-school-tfp-source-001.tar.gz",
+  "source_snapshot_sha256": "827933c2f1b46414c6a556a7456441675bc898bf150aed1216b4f0c563aaaee4",
+  "native_scratch_removed": true,
+  "full_diagnostics_retained_local": true,
+  "private_credentials_and_original_database_retained_local": true
+}

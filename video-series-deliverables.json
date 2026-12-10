@@ -35,7 +35,8 @@
         "provider-switch.md",
         "cache-lock.md",
         "cpp-attachments.md",
-        "java-school.md"
+        "java-school.md",
+        "java-tfp-read.md"
       ],
       "tutorial_status": "verified-first-task",
       "verified_scope": "TeaQL Python 0.7.0 / Python 3.10.12 / Linux x86_64 / file SQLite; first School create/read task; 7 tests",
@@ -70,7 +71,9 @@
       "cache_lock_scope": "Published Python0.7.0 immutable wheel / Linux / original School model / SQLite. Trusted-context scoped cache keys/five input or setup rejections versus raw ungoverned process cache; actual audited800->900 update, stale process-memory view, explicit invalidation/refill, positive and unset/nonpositive TTL, native same-process lock contention/ownership/lease/timeout, actual child cache miss and same-name local lock acquisition while parent still holds it. Source-rendered undeployed Assist candidate only, not deployed public help. No remote cache/lock, distributed exclusion/fencing, authentication, other runtime/provider/host or migration qualification.",
       "cache_lock_assist_status": "Source-rendered undeployed generator candidate PR365; native runtime remains immutable published0.7.0",
       "cpp_attachments_receipt": "002-school-developer-journey/verification-2026-12-10.cpp-attachments.json",
-      "cpp_attachments_scope": "Separate public C++0.2.0/C++20/Linux/SQLite3.53.2/local ObjectStorage application adapter; real PDF/PNG put/read/replace/NULL clear/stale compensation/committed audit failure; not optional Blob module/cloud/HTTP/encryption or parity."
+      "cpp_attachments_scope": "Separate public C++0.2.0/C++20/Linux/SQLite3.53.2/local ObjectStorage application adapter; real PDF/PNG put/read/replace/NULL clear/stale compensation/committed audit failure; not optional Blob module/cloud/HTTP/encryption or parity.",
+      "java_tfp_read_receipt": "002-school-developer-journey/verification-2026-12-10.java-tfp-read.json",
+      "java_tfp_read_scope": "Read-only application-owned loopback HTTP, synthetic private principal mapping, reader role plus trusted Platform scope, approved fields/page/purpose and fixed safe errors. Public Python 0.7.0 client / Java 6.4.0 endpoint / Linux / SQLite; 24 actual HTTP scenarios (7 positive queries,17 denials),4 independent SQL processes,27 unchanged SDK files,nine exact public Java JARs and96 installed public Python files. No TFP mutation,production IdP/TLS/browser,other runtime/provider,masking,encryption or durable-delivery qualification."
     },
     {
       "id": "003",
@@ -643,9 +646,11 @@
     {
       "episode_id": "TF-064",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/java-tfp-read.md",
+      "tutorial_status": "verified-public-package",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-10.java-tfp-read.json",
+      "qualification": "Read-only application-owned loopback HTTP, synthetic private principal mapping, reader role plus trusted Platform scope, approved fields/page/purpose and fixed safe errors. Public Python 0.7.0 client / Java 6.4.0 endpoint / Linux / SQLite; 24 actual HTTP scenarios (7 positive queries,17 denials),4 independent SQL processes,27 unchanged SDK files,nine exact public Java JARs and96 installed public Python files. No TFP mutation,production IdP/TLS/browser,other runtime/provider,masking,encryption or durable-delivery qualification."
     },
     {
       "episode_id": "TF-065",
@@ -721,16 +726,20 @@
     {
       "episode_id": "TF-074",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/java-tfp-read.md",
+      "tutorial_status": "verified-public-package",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-10.java-tfp-read.json",
+      "qualification": "Read-only application-owned loopback HTTP, synthetic private principal mapping, reader role plus trusted Platform scope, approved fields/page/purpose and fixed safe errors. Public Python 0.7.0 client / Java 6.4.0 endpoint / Linux / SQLite; 24 actual HTTP scenarios (7 positive queries,17 denials),4 independent SQL processes,27 unchanged SDK files,nine exact public Java JARs and96 installed public Python files. No TFP mutation,production IdP/TLS/browser,other runtime/provider,masking,encryption or durable-delivery qualification."
     },
     {
       "episode_id": "TF-075",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/java-tfp-read.md",
+      "tutorial_status": "verified-public-package",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-10.java-tfp-read.json",
+      "qualification": "Read-only application-owned loopback HTTP, synthetic private principal mapping, reader role plus trusted Platform scope, approved fields/page/purpose and fixed safe errors. Public Python 0.7.0 client / Java 6.4.0 endpoint / Linux / SQLite; 24 actual HTTP scenarios (7 positive queries,17 denials),4 independent SQL processes,27 unchanged SDK files,nine exact public Java JARs and96 installed public Python files. No TFP mutation,production IdP/TLS/browser,other runtime/provider,masking,encryption or durable-delivery qualification."
     },
     {
       "episode_id": "TF-076",
@@ -756,9 +765,11 @@
     {
       "episode_id": "TF-079",
       "case_id": "002",
-      "status": "planned",
-      "tutorial_path": "002-school-developer-journey/README.md",
-      "tutorial_status": "planned"
+      "status": "example-verified",
+      "tutorial_path": "002-school-developer-journey/java-tfp-read.md",
+      "tutorial_status": "verified-public-package",
+      "verification_receipt": "002-school-developer-journey/verification-2026-12-10.java-tfp-read.json",
+      "qualification": "Read-only application-owned loopback HTTP, synthetic private principal mapping, reader role plus trusted Platform scope, approved fields/page/purpose and fixed safe errors. Public Python 0.7.0 client / Java 6.4.0 endpoint / Linux / SQLite; 24 actual HTTP scenarios (7 positive queries,17 denials),4 independent SQL processes,27 unchanged SDK files,nine exact public Java JARs and96 installed public Python files. No TFP mutation,production IdP/TLS/browser,other runtime/provider,masking,encryption or durable-delivery qualification."
     },
     {
       "episode_id": "TF-080",

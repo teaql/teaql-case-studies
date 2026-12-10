@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "profile": "java-python-tfp-read-only",
+  "primary_and_reader_same_execution": true,
+  "actual_exit_code": 0,
+  "primary_receipt": "verification-2026-12-10.java-tfp-read.json",
+  "primary_receipt_sha256": "1ced9421f10ddf531cba97ac4179042382bfb389d6549d064257aecd5d7d32e3",
+  "executed_guide": "java-tfp-read.md",
+  "executed_guide_sha256": "d3b759e3a454121abb449296bdcfababcfb30b69709ad7f68827ca17f88b8365",
+  "executed_bash_blocks": 5,
+  "executed_bash_blocks_sha256": [
+    "ab59b65d8445f289167806d652de746bafcea613978f39ff961ccc7d4173b0eb",
+    "5df32d9d76c0c2d55345508febe9734d5ab91cb47908ae6bb0d1fb57d7028a28",
+    "176f0e807abe9b4ea86c871ce7a7b742f1b1b0487ee6b9d6697bf61d0828f542",
+    "a7ee1035909874e9498fa8d94ce6194e0e771ec214f918736abcc726e4937bd9",
+    "9aebfc66e94c405b92ec62dec9c2e3655bba9e52f6f83aa3f0fb66afa4b93cf3"
+  ],
+  "launch_sha256": "32fda5d50c7f264012756d016b278753fb8e5e4686697480aad9e1323116a914",
+  "scope": "Fresh owned tools/Kit/public Maven store. Five Bash blocks actually executed, fresh current-host22 discovery, exact public Java/Python package bytes,24 real HTTP scenarios,4 independent SQL processes, complete cleanup. No seeded dependency store, source override, mock HTTP or mutation qualification."
+}

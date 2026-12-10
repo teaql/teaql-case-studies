@@ -1,0 +1,298 @@
+{
+  "status": "PASS",
+  "profile": "java-python-tfp-read-only",
+  "date": "2026-12-10",
+  "runtime_origin": "release",
+  "profile_model": "model.xml",
+  "model_source_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+  "source_sha256": {
+    "SchoolNativeApp.java": "4fb1c3d404e1f0a8d815634beeb90c3cfe372560a38e130c3c7d4f78a4f2b9ae",
+    "SchoolTfpReadEndpointApp.java": "58dde756a6a7833b1ba1e8a466c42f6c084b04a24524869f82548c3d4cccd86c",
+    "WorkspaceTeaQLDatabase.java": "346a82cfa511b400fd190e8b9d1cdb371821e0a9d21f58295f84a93fd28582d9",
+    "check_java_school_database.py": "4dad250c7b4b834e187bd56b06eeb1fddb53f217e32f24a2f2609b9adb51ebde",
+    "check_tfp_python_release.py": "3f06527b51977b18871d8c0fa1d5e47f84992ff8a8e6f629e85ceb575ecd88e6",
+    "dependencies.txt": "1d33f962ad61d9ee2c6135a9205b6c3fd6f82582980454283e23e385117434df",
+    "java-release-lock.json": "fce1614ba5e3c826b5f317152f35b212e9f1172dedcd74c0cae027f2072414ae",
+    "java_source_support.py": "ff99f24e6456c8723d6704c1f8cadf568f349a375db7c3f82c6996e8a44d3eb8",
+    "model.xml": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+    "probe_java_school_tfp.py": "0f9d31b4972e2d05c9bec4fca76818ba7f215998fe5806694a14473194694949",
+    "school-java-fixture.json": "f8efb75dfa18e09ef18e18aa57949465fb9a381985f52aae795398684b31d722",
+    "school_tfp_client.py": "01538201d4e1e0ba9545e9fe04ef25275a0604d3423002bf4f3f127657558bba",
+    "tfp-python-release-lock.json": "ebdedbc7ac9485cd1d18187919725c7d165745f860f80a99d70ef579ac4d2a78",
+    "verify_java_school_tfp.py": "81cf2337ec5b7276f3086109863db6ed98d7d3562676616ce87dbcbaf65f2c2a"
+  },
+  "commands": [
+    {
+      "step": "public-tfp-task",
+      "args": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/probe_java_school_tfp.py",
+        "--discovery",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-java-tfp-reader/run-001/discovery",
+        "--skill-dir",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-java-tfp-reader/agent-kit/skills/build-teaql-app",
+        "--maven",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-java-tfp-reader/tools/apache-maven-3.9.11/bin/mvn",
+        "--cache",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-java-tfp-reader/maven-public",
+        "--java-home",
+        "/home/philip/.sdkman/candidates/java/25.0.2-graalce",
+        "--report",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-java-tfp-reader/run-001/verification.evidence/native.json"
+      ],
+      "original_exit_code": 0,
+      "timed_out": false,
+      "stdout_sha256": "f074b5dd8734ac79b58721581dad6a121a7ab63d07a30f0ad59690a78dc71701",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "host": {
+    "system": "Linux",
+    "machine": "x86_64"
+  },
+  "scope": "Read-only application-owned loopback HTTP/principal/role/field/page/purpose assembly; public Python client and public Java endpoint, real School SQLite. No TFP mutation, production IdP/TLS/browser/other runtime or provider qualification.",
+  "published_java_version": "6.4.0",
+  "published_python_version": "0.7.0",
+  "published_runtime_artifacts": {
+    "io/teaql/teaql-dynamic-fields-api/6.4.0/teaql-dynamic-fields-api-6.4.0.jar": "283c1c7823309f3fb62b16b10de9b37b20714bef68ecc64397b3e57f241a8ac4",
+    "io/teaql/teaql-sql-portable/6.4.0/teaql-sql-portable-6.4.0.jar": "bc40d6a22d09c39cc0f54eccdaaeb19519e928a66d1e3cfe30d269aafbed19c2",
+    "io/teaql/teaql-utils/6.4.0/teaql-utils-6.4.0.jar": "b6749746efb24e11a95ace4558814f2da1d68fe710c3ad6ce9549415d0a323ca",
+    "io/teaql/teaql-core/6.4.0/teaql-core-6.4.0.jar": "cb0cff97a6a50ca0c36a1595230054551eb46c07fbd176a4a25fa5b3595d220f",
+    "io/teaql/teaql-sqlite/6.4.0/teaql-sqlite-6.4.0.jar": "5492611dcc9171b4a0278eae9cc1fd2a6e63d72efc5ca608027223032500a0cf",
+    "io/teaql/teaql-provider-jdbc/6.4.0/teaql-provider-jdbc-6.4.0.jar": "cc743ff07a106fe7ae121162ca0b0e7c050cd94c4f930ab00d4732b0c8ddf4a1",
+    "io/teaql/teaql-runtime/6.4.0/teaql-runtime-6.4.0.jar": "f9a1a2cc7e6d5c537e666563edfbd8be9f5cd38b5c0b55d972ff292c84395329",
+    "io/teaql/teaql-data-service-sql/6.4.0/teaql-data-service-sql-6.4.0.jar": "7a78773464dd622abb922ca0c935220985bef75274d9827306fb8a6fbfa2a9ff",
+    "io/teaql/teaql-tfp-endpoint/6.4.0/teaql-tfp-endpoint-6.4.0.jar": "97e35a65f71d9fd583a37381f7adb43f4fe65ab0d504d187a1d01d34a980063c"
+  },
+  "provider_packages": {
+    "org/xerial/sqlite-jdbc/3.53.2.1/sqlite-jdbc-3.53.2.1.jar": {
+      "version": "3.53.2.1",
+      "sha256": "f55e405ed96d5ffe629e05b7b51b059e1c7d64527c0cc90a972fbac06730ccc1"
+    },
+    "com/zaxxer/HikariCP/6.3.0/HikariCP-6.3.0.jar": {
+      "version": "6.3.0",
+      "sha256": "07c6344059af30a135144209c7c8bd666b8823124422ec859864d209d4ab7ca1"
+    }
+  },
+  "python_release_files": {
+    "status": "PASS",
+    "release": "0.7.0",
+    "direct_url": null,
+    "wheel_sha256": "64dfa07435b5412ab1261a118af12b3f34c675660cf49298037230e4f4e9d3e5",
+    "installed_namespace_files": 96,
+    "namespace_manifest_sha256": "a3c13489ca77ffb45bd33e48a2a9586ed82628a1b875b45ad111433f5e000bb0",
+    "scope": "File fingerprinting only; no API discovery from implementation."
+  },
+  "generated_sdk_files": 27,
+  "generated_library_unchanged": true,
+  "fresh_model_operations": 22,
+  "current_host_matches_all_model_operations": true,
+  "actual_http_scenarios": 24,
+  "positive_client_queries": 7,
+  "denied_http_requests": 17,
+  "independent_sql_processes": 4,
+  "client_checks": [
+    {
+      "scenario": "reader-a-own-id",
+      "status": "PASS",
+      "ids": [
+        1
+      ]
+    },
+    {
+      "scenario": "reader-a-other-id",
+      "status": "PASS",
+      "ids": []
+    },
+    {
+      "scenario": "reader-b-own-id",
+      "status": "PASS",
+      "ids": [
+        2
+      ]
+    },
+    {
+      "scenario": "reader-b-other-id",
+      "status": "PASS",
+      "ids": []
+    },
+    {
+      "scenario": "reader-a-all-is-scoped",
+      "status": "PASS",
+      "ids": [
+        1
+      ]
+    },
+    {
+      "scenario": "reader-b-all-is-scoped",
+      "status": "PASS",
+      "ids": [
+        2
+      ]
+    },
+    {
+      "scenario": "missing-credential",
+      "status": "PASS",
+      "http_status": 401,
+      "code": "TFP_UNAUTHORIZED"
+    },
+    {
+      "scenario": "unknown-credential",
+      "status": "PASS",
+      "http_status": 401,
+      "code": "TFP_UNAUTHORIZED"
+    },
+    {
+      "scenario": "role-denied",
+      "status": "PASS",
+      "http_status": 400,
+      "code": "TFP_POLICY_VIOLATION"
+    },
+    {
+      "scenario": "hidden-field",
+      "status": "PASS",
+      "http_status": 400,
+      "code": "TFP_FORBIDDEN_FIELD"
+    },
+    {
+      "scenario": "other-entity",
+      "status": "PASS",
+      "http_status": 400,
+      "code": "TFP_FORBIDDEN_ENTITY"
+    },
+    {
+      "scenario": "page-too-large",
+      "status": "PASS",
+      "http_status": 400,
+      "code": "TFP_POLICY_VIOLATION"
+    },
+    {
+      "scenario": "integer-overflow-page",
+      "status": "PASS",
+      "http_status": 400,
+      "code": "TFP_POLICY_VIOLATION"
+    },
+    {
+      "scenario": "blank-comment",
+      "status": "PASS",
+      "http_status": 400,
+      "code": "TFP_INVALID_REQUEST"
+    },
+    {
+      "scenario": "unapproved-purpose",
+      "status": "PASS",
+      "http_status": 400,
+      "code": "TFP_POLICY_VIOLATION"
+    },
+    {
+      "scenario": "forged-trusted-tenant",
+      "status": "PASS",
+      "http_status": 400,
+      "code": "TFP_POLICY_VIOLATION"
+    },
+    {
+      "scenario": "forged-authenticated-actor",
+      "status": "PASS",
+      "http_status": 400,
+      "code": "TFP_INVALID_REQUEST"
+    },
+    {
+      "scenario": "unknown-protocol-property",
+      "status": "PASS",
+      "http_status": 400,
+      "code": "TFP_INVALID_REQUEST"
+    },
+    {
+      "scenario": "duplicate-protocol-property",
+      "status": "PASS",
+      "http_status": 400,
+      "code": "TFP_INVALID_REQUEST"
+    },
+    {
+      "scenario": "oversize-body",
+      "status": "PASS",
+      "http_status": 400,
+      "code": "TFP_INVALID_REQUEST"
+    },
+    {
+      "scenario": "query-string-denied",
+      "status": "PASS",
+      "http_status": 400,
+      "code": "TFP_INVALID_REQUEST"
+    },
+    {
+      "scenario": "wrong-method",
+      "status": "PASS",
+      "http_status": 400,
+      "code": "TFP_INVALID_REQUEST"
+    },
+    {
+      "scenario": "mutation-route-denied",
+      "status": "PASS",
+      "http_status": 400,
+      "code": "TFP_INVALID_REQUEST"
+    },
+    {
+      "scenario": "reader-a-after-denials",
+      "status": "PASS",
+      "ids": [
+        1
+      ]
+    }
+  ],
+  "server_observations": {
+    "requests": [
+      {
+        "rows": 1,
+        "operation": "query",
+        "actor": "reader-a"
+      },
+      {
+        "rows": 0,
+        "operation": "query",
+        "actor": "reader-a"
+      },
+      {
+        "rows": 1,
+        "operation": "query",
+        "actor": "reader-b"
+      },
+      {
+        "rows": 0,
+        "operation": "query",
+        "actor": "reader-b"
+      },
+      {
+        "rows": 1,
+        "operation": "query",
+        "actor": "reader-a"
+      },
+      {
+        "rows": 1,
+        "operation": "query",
+        "actor": "reader-b"
+      },
+      {
+        "rows": 1,
+        "operation": "query",
+        "actor": "reader-a"
+      }
+    ],
+    "mutation_audits": [],
+    "server_stopped": true,
+    "workers_terminated": true,
+    "cleanup": [
+      "runtime-closed",
+      "pool-closed"
+    ],
+    "status": "PASS_PROCESS_LIFECYCLE_ONLY"
+  },
+  "database_sha256": "be82ede4dc587e0ab44e9969bd895029667e82aae0c2238c2edf2d4a6e57760b",
+  "private_credentials_absent_from_captured_output": true,
+  "final_native_builds_offline": true,
+  "server_original_exit_code": 0,
+  "native_receipt_sha256": "d8ba69f4b680d22d21cbe4fee52f0d6e89a5e65ca2ff46cc03b517d66dc5cdb1",
+  "native_scratch_removed": true,
+  "native_logical_bytes_removed": 118339474,
+  "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2"
+}
