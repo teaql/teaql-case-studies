@@ -282,6 +282,8 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("workspace", type=Path)
     parser.add_argument("report", type=Path)
+    parser.add_argument("checkout", type=Path)
+    parser.add_argument("commit")
     args = parser.parse_args()
     if args.report.exists():
         parser.error("Choose a new receipt path")
@@ -295,11 +297,18 @@ def main():
     assert source_digest(workspace)[0] == (CASE / "generated.sha256").read_text().strip()
     sources = [p for p in CASE.iterdir() if p.suffix in (".ts", ".mts", ".py", ".sql", ".xml", ".yaml", ".sh",
                ".in", ".lock") or p.name in ("package.json", "package-lock.json", "generated.sha256")]
+    source_hashes = {p.name: digest(p) for p in sorted(sources)}
+    prefix = subprocess.check_output(["git", "rev-parse", "--show-prefix"], cwd=args.checkout, text=True).strip()
+    changed = []
+    for name, observed in source_hashes.items():
+        saved = subprocess.run(["git", "show", f"{args.commit}:{prefix}{name}"], cwd=args.checkout, capture_output=True)
+        if saved.returncode or sha256(saved.stdout).hexdigest() != observed:
+            changed.append(name)
     data = {
         "case": "005-inventory-reservation", "status": "PASS", "utc": datetime.now(timezone.utc).isoformat(),
         "command": "bash run.sh NEW_RECEIPT.json",
-        "sourceCommit": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=CASE, text=True).strip(),
-        "source_sha256": {p.name: digest(p) for p in sorted(sources)},
+        "sourceCommit": args.commit, "inputsDifferingFromCommit": changed,
+        "source_sha256": source_hashes,
         "model_source_sha256": digest(CASE / "model.xml"),
         "generation": json.loads((workspace / "generation-receipt.json").read_text()),
         "versions": {"node": subprocess.check_output(["node", "-v"], text=True).strip(),
