@@ -17,3 +17,11 @@ package availability and this inventory are not execution qualification. Test
 another tenant and same requested ID at actual read/write boundaries. Retain
 failures, private credentials and original/damaged DBs; publish no working
 feature tutorial until the end-to-end task and reader replay pass.
+
+
+The native task now has its separate published-package receipt and literal
+reader. The additional read-only TFP assembly above also completed its actual
+24 HTTP scenarios and fresh five-block reader; see java-tfp-read.md. This does
+not change the native task's scope or qualify a mutating TFP endpoint. All new
+HTTP and principal policy lives in editable application files, with the
+generated library unchanged.

@@ -159,3 +159,11 @@ The separate native C++ companions are maintained in
 and [Case 003: protected Order documents](003-order-processing/cpp-documents.md).
 Their public-package/native receipts are separate from the Python learning path
 and historical seven-runtime evidence.
+
+
+Case 002's [read-only TFP task](002-school-developer-journey/java-tfp-read.md)
+connects the public Python 0.7.0 client to an application-owned Java 6.4.0 HTTP
+endpoint and actual SQLite. Two same-role readers have separate Platform scope;
+24 actual HTTP scenarios, independent stored-state checks and a fresh
+five-block reader qualify this exact local assembly. It does not qualify TFP
+mutations, production authentication or another runtime/provider.
