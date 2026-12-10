@@ -1,4 +1,5 @@
 //! Whole School task through discovered public Rust APIs; application-owned source.
+use school_management_service_core::teaql_core::Entity;
 use school_management_service_core::{
     generated_json_field_naming_profile, service_runtime, AuditedSave, Platform, School,
     ServiceRuntimeConfig, TeaqlRuntime, E, Q,
