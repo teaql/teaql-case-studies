@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "runtime_release": "0.7.0",
+  "runtime_repository": "https://github.com/teaql/teaql-swift",
+  "runtime_tag_refs": [
+    "f516d15f4b62591b1a687cec40c11bd855612c75\trefs/tags/0.7.0",
+    "fe8fd5cf31d54a19d98baa161fbbb2a48fd0a9f7\trefs/tags/0.7.0^{}"
+  ],
+  "runtime_source_commit": "fe8fd5cf31d54a19d98baa161fbbb2a48fd0a9f7",
+  "public_manifest_url": "https://raw.githubusercontent.com/teaql/teaql-swift/fe8fd5cf31d54a19d98baa161fbbb2a48fd0a9f7/Package.swift",
+  "public_manifest_sha256": "a6b8eb7135090a1c00f40a321c5bee95a11057c3c8beef85d5157f35b9c68a98",
+  "swift": "6.3.3",
+  "swift_target": "x86_64-unknown-linux-gnu",
+  "client": "2.0.14",
+  "kit_revision": "77093b5fb9113ef869a129ffc6e67c4765000864",
+  "scope": "Published tag and public package manifest only. Actual full Linux Swift School/SQLite behavior and other hosts pending independent execution."
+}
