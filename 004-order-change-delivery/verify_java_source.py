@@ -55,6 +55,9 @@ def main():
         native = json.loads(native_report.read_text())
         require(native['status'] == 'PASS' and native['current_host_matches_all_model_operations']
                 and native['generated_library_unchanged'], 'Actual native source/caller/SDK gates required')
+        discovery = json.loads((o.discovery / 'result.json').read_text())
+        require(discovery['evaluation'] == {'Errors': 0, 'Warnings': 0, 'Suggestions': 0}
+                and len(discovery['stamps']) == 32, 'Complete fresh model operation record required')
         controls_report = e / 'controls.json'
         run(report, e, 'independent-sql-controls', [sys.executable, CASE / 'probe_java_delivery_controls.py',
             '--delivery', native_report, '--report', controls_report], CASE, env)
@@ -70,6 +73,9 @@ def main():
             accepted_semantic_profile=native['accepted_semantic_profile'], accepted_model_hash=native['accepted_model_hash'],
             preparation_receipt_sha256=sha(o.preparation), runtime_build_sha256=sha(runtime_path),
             generator_build_sha256=sha(generator_path), framework_tests=runtime['totals'], generator_tests=generator['totals'],
+            discovery_receipt_sha256=sha(o.discovery / 'result.json'), evaluation=discovery['evaluation'],
+            fresh_model_operations=len(discovery['stamps']), current_host_matches_all_model_operations=True,
+            actual_host_capture_sha256=native['actual_host_capture_sha256'],
             native_receipt_sha256=sha(native_report), controls_receipt_sha256=sha(controls_report),
             native_parent_commands=native['native_parent_commands'], native_receiver_processes=len(native['native_receiver_children']),
             generated_sdk_files=len(native['generated_library_before']), generated_library_unchanged=True,
