@@ -1,0 +1,389 @@
+{
+  "observed_at": "2026-12-10T13:58:40.664973+00:00",
+  "status": "PASS",
+  "scope": "Published Python 0.7.0; SQLite; application revision envelopes and synchronous safe-event subscriber",
+  "commands": [
+    {
+      "step": "stamp-evaluate",
+      "exit_code": 0,
+      "output_sha256": "794e874a954cc06714dce51851da6ee9b1dc750bcce47ec9a6e09ed93ff71e0b"
+    },
+    {
+      "step": "version-evaluate",
+      "exit_code": 0,
+      "output_sha256": "6c3907288560e18263c4c3ecd19e193f622b41aa37492c666e3f21f5f0cbf7f2"
+    },
+    {
+      "step": "evaluate",
+      "exit_code": 0,
+      "output_sha256": "7438bb8cf63e124ff980a8e562f2fcda6f5bc6245be131b247facda16feede2c"
+    },
+    {
+      "step": "stamp-generate",
+      "exit_code": 0,
+      "output_sha256": "794e874a954cc06714dce51851da6ee9b1dc750bcce47ec9a6e09ed93ff71e0b"
+    },
+    {
+      "step": "version-generate",
+      "exit_code": 0,
+      "output_sha256": "6c3907288560e18263c4c3ecd19e193f622b41aa37492c666e3f21f5f0cbf7f2"
+    },
+    {
+      "step": "generate",
+      "exit_code": 0,
+      "output_sha256": "be59fe88fa9703eee86b2ca55332169bdaf6d340400dfa449402550792a19476"
+    },
+    {
+      "step": "stamp-assist-write-source_document",
+      "exit_code": 0,
+      "output_sha256": "794e874a954cc06714dce51851da6ee9b1dc750bcce47ec9a6e09ed93ff71e0b"
+    },
+    {
+      "step": "version-assist-write-source_document",
+      "exit_code": 0,
+      "output_sha256": "6c3907288560e18263c4c3ecd19e193f622b41aa37492c666e3f21f5f0cbf7f2"
+    },
+    {
+      "step": "assist-write-source_document",
+      "exit_code": 0,
+      "output_sha256": "09acfe9fcb87bb61131c924388c56bfb580b7e259e195930b036afe37ec49903"
+    },
+    {
+      "step": "stamp-assist-write-financial_filing",
+      "exit_code": 0,
+      "output_sha256": "794e874a954cc06714dce51851da6ee9b1dc750bcce47ec9a6e09ed93ff71e0b"
+    },
+    {
+      "step": "version-assist-write-financial_filing",
+      "exit_code": 0,
+      "output_sha256": "6c3907288560e18263c4c3ecd19e193f622b41aa37492c666e3f21f5f0cbf7f2"
+    },
+    {
+      "step": "assist-write-financial_filing",
+      "exit_code": 0,
+      "output_sha256": "e79d71f4114d1c8df904273eedc1d20f1f548365763b4f1c9cab4b7717a10bea"
+    },
+    {
+      "step": "stamp-assist-query-filing_workspace",
+      "exit_code": 0,
+      "output_sha256": "794e874a954cc06714dce51851da6ee9b1dc750bcce47ec9a6e09ed93ff71e0b"
+    },
+    {
+      "step": "version-assist-query-filing_workspace",
+      "exit_code": 0,
+      "output_sha256": "6c3907288560e18263c4c3ecd19e193f622b41aa37492c666e3f21f5f0cbf7f2"
+    },
+    {
+      "step": "assist-query-filing_workspace",
+      "exit_code": 0,
+      "output_sha256": "e09699b1384e5790bea3206b9f37add1a5c1243c4355374a7312dceba325b928"
+    },
+    {
+      "step": "stamp-assist-query-financial_filing",
+      "exit_code": 0,
+      "output_sha256": "794e874a954cc06714dce51851da6ee9b1dc750bcce47ec9a6e09ed93ff71e0b"
+    },
+    {
+      "step": "version-assist-query-financial_filing",
+      "exit_code": 0,
+      "output_sha256": "6c3907288560e18263c4c3ecd19e193f622b41aa37492c666e3f21f5f0cbf7f2"
+    },
+    {
+      "step": "assist-query-financial_filing",
+      "exit_code": 0,
+      "output_sha256": "92abdff4244d14fe3e3450cda5fc24a26aaf5c2835bf80fbdfd1833a3a245665"
+    },
+    {
+      "step": "stamp-assist-query-financial_filing.id",
+      "exit_code": 0,
+      "output_sha256": "794e874a954cc06714dce51851da6ee9b1dc750bcce47ec9a6e09ed93ff71e0b"
+    },
+    {
+      "step": "version-assist-query-financial_filing.id",
+      "exit_code": 0,
+      "output_sha256": "6c3907288560e18263c4c3ecd19e193f622b41aa37492c666e3f21f5f0cbf7f2"
+    },
+    {
+      "step": "assist-query-financial_filing.id",
+      "exit_code": 0,
+      "output_sha256": "73a605e649ca7c4f72dd65ab87b63af9136145a0d1f20762cbbe74ac2eb211a2"
+    },
+    {
+      "step": "stamp-assist-query-financial_filing.filing_workspace",
+      "exit_code": 0,
+      "output_sha256": "794e874a954cc06714dce51851da6ee9b1dc750bcce47ec9a6e09ed93ff71e0b"
+    },
+    {
+      "step": "version-assist-query-financial_filing.filing_workspace",
+      "exit_code": 0,
+      "output_sha256": "6c3907288560e18263c4c3ecd19e193f622b41aa37492c666e3f21f5f0cbf7f2"
+    },
+    {
+      "step": "assist-query-financial_filing.filing_workspace",
+      "exit_code": 0,
+      "output_sha256": "de749357a79b4e7299531dd653dca092e2496784fc3a4cc7964f0b84e80ac4ec"
+    },
+    {
+      "step": "stamp-assist-query-source_document",
+      "exit_code": 0,
+      "output_sha256": "794e874a954cc06714dce51851da6ee9b1dc750bcce47ec9a6e09ed93ff71e0b"
+    },
+    {
+      "step": "version-assist-query-source_document",
+      "exit_code": 0,
+      "output_sha256": "6c3907288560e18263c4c3ecd19e193f622b41aa37492c666e3f21f5f0cbf7f2"
+    },
+    {
+      "step": "assist-query-source_document",
+      "exit_code": 0,
+      "output_sha256": "e8a53dbe2f47985f6d2f493be6581b9257848b11b5226c6d344e4878cb5b9b7f"
+    },
+    {
+      "step": "stamp-assist-query-source_document.id",
+      "exit_code": 0,
+      "output_sha256": "794e874a954cc06714dce51851da6ee9b1dc750bcce47ec9a6e09ed93ff71e0b"
+    },
+    {
+      "step": "version-assist-query-source_document.id",
+      "exit_code": 0,
+      "output_sha256": "6c3907288560e18263c4c3ecd19e193f622b41aa37492c666e3f21f5f0cbf7f2"
+    },
+    {
+      "step": "assist-query-source_document.id",
+      "exit_code": 0,
+      "output_sha256": "976fd818516d6d4dd47fa2e83d5558e2374045ec663f10b2d69548d643fd8c94"
+    },
+    {
+      "step": "stamp-assist-query-source_document.filing_workspace",
+      "exit_code": 0,
+      "output_sha256": "794e874a954cc06714dce51851da6ee9b1dc750bcce47ec9a6e09ed93ff71e0b"
+    },
+    {
+      "step": "version-assist-query-source_document.filing_workspace",
+      "exit_code": 0,
+      "output_sha256": "6c3907288560e18263c4c3ecd19e193f622b41aa37492c666e3f21f5f0cbf7f2"
+    },
+    {
+      "step": "assist-query-source_document.filing_workspace",
+      "exit_code": 0,
+      "output_sha256": "478e3f4b1a0fff074188cb3147a9d36234f252c18950746b3f9a0193d7a0c69f"
+    },
+    {
+      "step": "stamp-assist-expression-financial_filing",
+      "exit_code": 0,
+      "output_sha256": "794e874a954cc06714dce51851da6ee9b1dc750bcce47ec9a6e09ed93ff71e0b"
+    },
+    {
+      "step": "version-assist-expression-financial_filing",
+      "exit_code": 0,
+      "output_sha256": "6c3907288560e18263c4c3ecd19e193f622b41aa37492c666e3f21f5f0cbf7f2"
+    },
+    {
+      "step": "assist-expression-financial_filing",
+      "exit_code": 0,
+      "output_sha256": "4a4784cb01c557c1161e2705f97ef7dc77bff27b877250e5a065d0755d54a5b1"
+    },
+    {
+      "step": "stamp-assist-expression-source_document",
+      "exit_code": 0,
+      "output_sha256": "794e874a954cc06714dce51851da6ee9b1dc750bcce47ec9a6e09ed93ff71e0b"
+    },
+    {
+      "step": "version-assist-expression-source_document",
+      "exit_code": 0,
+      "output_sha256": "6c3907288560e18263c4c3ecd19e193f622b41aa37492c666e3f21f5f0cbf7f2"
+    },
+    {
+      "step": "assist-expression-source_document",
+      "exit_code": 0,
+      "output_sha256": "2710677f0af41c4bd6c02ae34d37f2785b11014a13fbc9ca70ebc6d614a1650f"
+    },
+    {
+      "step": "stamp-assist-runtime-custom-financial_filing",
+      "exit_code": 0,
+      "output_sha256": "794e874a954cc06714dce51851da6ee9b1dc750bcce47ec9a6e09ed93ff71e0b"
+    },
+    {
+      "step": "version-assist-runtime-custom-financial_filing",
+      "exit_code": 0,
+      "output_sha256": "6c3907288560e18263c4c3ecd19e193f622b41aa37492c666e3f21f5f0cbf7f2"
+    },
+    {
+      "step": "assist-runtime-custom-financial_filing",
+      "exit_code": 0,
+      "output_sha256": "c71b4cbe51c007f96fe90abdb6439a4dceb521e4bc635ac0726cb01fbe028f12"
+    },
+    {
+      "step": "stamp-assist-ensure-schema-financial_filing",
+      "exit_code": 0,
+      "output_sha256": "794e874a954cc06714dce51851da6ee9b1dc750bcce47ec9a6e09ed93ff71e0b"
+    },
+    {
+      "step": "version-assist-ensure-schema-financial_filing",
+      "exit_code": 0,
+      "output_sha256": "6c3907288560e18263c4c3ecd19e193f622b41aa37492c666e3f21f5f0cbf7f2"
+    },
+    {
+      "step": "assist-ensure-schema-financial_filing",
+      "exit_code": 0,
+      "output_sha256": "533503eb37303f381df818a90bac42ce20c5d84ab5338c4d5271e6861cd3c153"
+    },
+    {
+      "step": "venv",
+      "exit_code": 0,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "install-published",
+      "exit_code": 0,
+      "output_sha256": "55168ab8212fde4bc6db31b39189ad1ee97c3ad6b2fc7ecde28bdece2f6fff3b"
+    },
+    {
+      "step": "compile",
+      "exit_code": 0,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "native-scenarios",
+      "exit_code": 0,
+      "output_sha256": "cf2c7ee800a6830d6d804d64d4b1ebd87677e67cd550d7fd549006127f0335ff"
+    },
+    {
+      "step": "demo-write",
+      "exit_code": 0,
+      "output_sha256": "9ca0b60b932b380add0d23b967a102245f369dede7034d859aa9675a891a020d"
+    },
+    {
+      "step": "demo-fresh-process-read",
+      "exit_code": 0,
+      "output_sha256": "8c0eebddec3c0116dd9da569522ed3113316b97d0713fb3813c6d0ae03e2614b"
+    }
+  ],
+  "case_id": "006-financial-filing-revisions",
+  "runner_sha256": "a5d67f8eb2e4edc721b2cd225cbfafaa104968b5c644f149b7bad7133bce2661",
+  "python": "3.15.0",
+  "model_source_sha256": "4ccf915161c8629da74664478806e110a01432b931313c96c018ecf17b11b15b",
+  "endpoint_prefix": "https://api.teaql.io/latest/",
+  "source_sha256": {
+    "filing_service.py": "13aef590f98489e9ca6bf59f6a013afe128befd4de998b2cc41b9e3168eb4b7a",
+    "history_store.py": "0860d8d25803229173c0366f95598a3247e67309657280473e38980062d3e6f0",
+    "example.py": "e97f74a5631dfe061c4b582f0f72a6416c776bfac03997382c03771995f9d479",
+    "demo.py": "141c6efa50ed5db9544d0d6c9efa0ae8e6ad492bc8e9571ee0eb6fad4991a3bd",
+    "fixtures.json": "95fb9cdabeadf9aafe23a40db7c5cb54c5729a69b8973d8105cbfdb05a9e1923",
+    "dependencies.txt": "243916ae1abfab4f891e8920b6d3a134725bc4c56656bfd142be27e810389ea1"
+  },
+  "free_bytes_before_run": 149822869504,
+  "cli": "teaql 2.0.14",
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "evaluated_model_sha256": "4ccf915161c8629da74664478806e110a01432b931313c96c018ecf17b11b15b",
+  "generated_guide_sha256": "efb0e908b72ed200e01a1a92b1d943e48517527bf5b05a9d22d30b9d5d84ca7d",
+  "runtime": {
+    "package": "teaql",
+    "version": "0.7.0",
+    "artifact": {
+      "url": "https://files.pythonhosted.org/packages/2a/0c/b7ba66bf9b2f58e3b2b897d4b085d88bcdfb9da6ffb004602c548f2da787/teaql-0.7.0-py3-none-any.whl",
+      "archive_info": {
+        "hashes": {
+          "sha256": "64dfa07435b5412ab1261a118af12b3f34c675660cf49298037230e4f4e9d3e5"
+        },
+        "hash": "sha256=64dfa07435b5412ab1261a118af12b3f34c675660cf49298037230e4f4e9d3e5"
+      }
+    }
+  },
+  "resolved_packages": [
+    "PyMySQL==1.2.4",
+    "Pygments==2.21.0",
+    "aiomysql==0.3.2",
+    "aiosqlite==0.22.1",
+    "annotated-doc==0.0.7",
+    "annotated-types==0.8.0",
+    "anyio==4.16.0",
+    "asyncpg==0.32.0",
+    "certifi==2026.11.20",
+    "cffi==2.1.1",
+    "click==8.5.1",
+    "cryptography==51.0.0",
+    "fastapi==0.165.0",
+    "filing-history-service-web==1.0.0",
+    "h11==0.16.0",
+    "httpcore==1.0.9",
+    "httpx==0.29.0",
+    "idna==3.20",
+    "iniconfig==2.3.1",
+    "opentelemetry-api==1.45.3",
+    "packaging==26.4",
+    "pluggy==1.7.0",
+    "pycparser==3.12",
+    "pydantic==2.14.4",
+    "pydantic_core==2.50.5",
+    "pytest==9.0.2",
+    "starlette==1.10.0",
+    "teaql==0.7.0",
+    "typing-inspection==0.4.5",
+    "typing_extensions==4.16.0",
+    "uvicorn==0.55.0"
+  ],
+  "tests": {
+    "passed": 13,
+    "failed": 0,
+    "names": [
+      "test_fresh_process_reads_the_persisted_history",
+      "test_generated_write_without_snapshot_is_detected_as_a_gap",
+      "test_historical_snapshot_corruption_is_detected",
+      "test_missing_revision_is_not_silently_skipped",
+      "test_replaying_the_same_real_event_is_idempotent",
+      "test_rollback_emits_no_committed_revision",
+      "test_source_content_corruption_is_detected",
+      "test_stale_entity_is_rejected_by_native_optimistic_locking",
+      "test_subscriber_control_rejects_conflicting_replay",
+      "test_subscriber_controls_reject_masked_or_truncated_fields",
+      "test_subscriber_failure_is_after_commit_and_exposes_capture_gap",
+      "test_three_revisions_preserve_values_actors_reasons_and_source_chain",
+      "test_wrong_workspace_cannot_read_filing_or_history"
+    ]
+  },
+  "demonstration": {
+    "filing_id": 1,
+    "revisions": [
+      {
+        "actor": "analyst-alex",
+        "currency": "USD",
+        "reason": "Initial filing",
+        "revenue_minor": 12500000,
+        "revision": 1,
+        "source_key": "annual-original",
+        "source_sha256": "9762e9bd1747d5145575759a4d5a8b33000163793ab0b8bed586fa0e3d99679f"
+      },
+      {
+        "actor": "reviewer-blair",
+        "currency": "USD",
+        "reason": "Correct revenue classification",
+        "revenue_minor": 12000000,
+        "revision": 2,
+        "source_key": "annual-amendment-1",
+        "source_sha256": "9cb743553ebf7aaee2a808eb02fa9edfddbdbbe7ba702259bf8581455afb0169"
+      },
+      {
+        "actor": "analyst-alex",
+        "currency": "USD",
+        "reason": "Include reconciled sales",
+        "revenue_minor": 12150000,
+        "revision": 3,
+        "source_key": "annual-amendment-2",
+        "source_sha256": "eb9fea0001ebe12f01cbb491cbba248117d7bf9cb16ce90c3a948a70fec5696b"
+      }
+    ],
+    "source_lineage": [
+      "annual-original",
+      "annual-amendment-1",
+      "annual-amendment-2"
+    ]
+  },
+  "generated_files_unchanged": 21,
+  "scratch_bytes_before_cleanup": 68621125,
+  "scratch_removed": true
+}

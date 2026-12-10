@@ -1,0 +1,5 @@
+[
+  {"key":"annual-original","text":"SYNTHETIC EXAMPLE. FY2026 annual filing. Revenue: USD 125000.00.","supersedes":"NONE","revenue_minor":12500000,"note":"Initial filing","actor":"analyst-alex"},
+  {"key":"annual-amendment-1","text":"SYNTHETIC EXAMPLE. FY2026 amendment 1. Revenue: USD 120000.00. Reclassification correction.","supersedes":"annual-original","revenue_minor":12000000,"note":"Correct revenue classification","actor":"reviewer-blair"},
+  {"key":"annual-amendment-2","text":"SYNTHETIC EXAMPLE. FY2026 amendment 2. Revenue: USD 121500.00. Reconciled omitted sales.","supersedes":"annual-amendment-1","revenue_minor":12150000,"note":"Include reconciled sales","actor":"analyst-alex"}
+]

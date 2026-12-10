@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root name="filing-history-service" org="example" data_service="sqlite" _module_key="root" model_uuid="84b43b21-4e41-4b1c-8c16-f79b01b94793" agent="codex" agent_version="0.171.0-alpha.13.2" llm_provider="openai" llm_model="gpt-6.1-sol" skill_version="2026.10.27.1">
+  <filing_workspace _name="Filing workspace" _module="Filings" _module_key="filings" _audit_value_max_len="4096" workspace_name="Example filing workspace" />
+  <source_document _name="Source document" _module="Sources" _module_key="sources" _audit_value_max_len="4096" filing_workspace="filing_workspace()" source_key="example-fy2026-original" source_uri="https://example.invalid/filings/fy2026-original.txt" content_sha256="aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" source_text="text()" supersedes_key="NONE" />
+  <financial_filing _name="Financial filing" _module="Filings" _module_key="filings" _audit_value_max_len="4096" filing_workspace="filing_workspace()" filing_key="EXAMPLE-FY2026" reporting_period="FY2026" revenue_minor="12500000" currency_code="USD" source_document="source_document()" source_locator="Statement of operations: revenue" revision_note="Initial filing" revision_number="1" snapshot_json="text()" />
+</root>
