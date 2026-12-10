@@ -1,0 +1,21 @@
+{
+  "status": "FAIL",
+  "original_exit_code": 1,
+  "diagnostic": "Exact committed module/sum inputs",
+  "native_child_status": "PASS_NATIVE_AND_SQL",
+  "business_processes": 4,
+  "independent_positive_sql_processes": 8,
+  "generated_library_unchanged": true,
+  "scratch_removed": true,
+  "source_snapshot": "development-go-school-source-005.tar.gz",
+  "source_snapshot_sha256": "37b7481097f2152fb06ac2ab793104cf683cae52c6b1c14e4d84b4a544935a93",
+  "original_input_sha256": {
+    "go.mod": "ec6f9657cb75a6a59ad47ff77b6972d6385e734778f5c6cc44a1d52082afe36b",
+    "go.sum": "24fc0bcb297e32c59971b12ec7c8dd3724ff80bfe24be51aa3f6121cdd74a11f"
+  },
+  "effective_dependency_sha256": {
+    "go.mod": "ec6f9657cb75a6a59ad47ff77b6972d6385e734778f5c6cc44a1d52082afe36b",
+    "go.sum": "c6544caf27359b1c6487335ca74ec214a35b682ed9b7af7be69f546200f09f1b"
+  },
+  "repair": "Public download-all added missing Go sum entries after initial tidy. Retain exact gate and update only the locked checksum input from actual verified public graph; reject any future dependency-preparation drift before compilation/business. Runtime versions,SDK,assertions and module-verify graph equality unchanged."
+}

@@ -189,3 +189,10 @@ uses public TeaQL0.7.0 with an exact npm lock and a fresh-store literal reader.
 Four processes,full independent SQL/corruption checks and explicit SQLite close
 are verified. Browser/Expo,physical FK enforcement and audit actor propagation
 are separate boundaries; this does not extend another runtime's receipts.
+
+
+Case002's [complete native Go School task](002-school-developer-journey/go-school.md)
+uses public v0.7.0 with exact module/sum/ZIP inputs and a fresh-store literal
+reader. Complete independent SQL/corruption checks and actual owned database
+pool close are verified; physical FK enforcement,external identity/TFP and
+other providers retain separate qualification.

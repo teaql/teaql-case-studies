@@ -1,0 +1,25 @@
+{
+  "status": "FAIL",
+  "original_exit_code": 1,
+  "generated_library_unchanged": true,
+  "scratch_removed": true,
+  "source_sha256": {
+    "model.xml": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+    "school_native.go": "b0c2406e67b9b545d8e11a28ff69886bbea0b801ae814e1b26acfbf977a8d6b1",
+    "go-release-lock.json": "3998db3dfa8a7ce909128580106c9ff773ebf29b7d283eaf2e661e7972d74b9d",
+    "discover_go_school.py": "988ffead145cefd877096fd34327c1fb47eecf02dedbfdfc18544dc8577441cc",
+    "probe_go_school.py": "99051682aaaa6cfcae29b85cf243eccd890b039ef9fbc5dcaa1608599a4a7a08",
+    "java_source_support.py": "ff99f24e6456c8723d6704c1f8cadf568f349a375db7c3f82c6996e8a44d3eb8",
+    "school-java-fixture.json": "f8efb75dfa18e09ef18e18aa57949465fb9a381985f52aae795398684b31d722",
+    "check_go_school_database.py": "11c8d6bbab9039b0f4306d5853fac6637141eaa9d0b079a656f566cf85fdc5a2",
+    "check_java_school_database.py": "4dad250c7b4b834e187bd56b06eeb1fddb53f217e32f24a2f2609b9adb51ebde",
+    "school-go.mod": "ec6f9657cb75a6a59ad47ff77b6972d6385e734778f5c6cc44a1d52082afe36b",
+    "school-go.sum": "24fc0bcb297e32c59971b12ec7c8dd3724ff80bfe24be51aa3f6121cdd74a11f"
+  },
+  "source_snapshot": "development-go-school-source-003.tar.gz",
+  "source_snapshot_sha256": "e57ae14233dc98c641e3b2b489ead394eca91b9639541513d42c4b843d5c5b7d",
+  "business_processes": 3,
+  "independent_positive_sql_processes": 6,
+  "diagnostic": "Invalid isoformat string: '2026-12-10T04:50:41.76+00:00'",
+  "repair": "Parse RFC3339Nano fractional seconds with strptime,including one/two-digit fractions or no fraction. Still require UTC,whole milliseconds and exact integer SQL/time-window correspondence. Native application/generated SDK and SQL assertions unchanged."
+}

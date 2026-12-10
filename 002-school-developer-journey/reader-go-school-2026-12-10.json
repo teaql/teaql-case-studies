@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "profile": "go-school",
+  "primary_and_reader_same_execution": true,
+  "actual_exit_code": 0,
+  "primary_receipt_sha256": "6ed5f89e98b54176f7654704900c4066242fbfc10c3a027bbc70af17005d99ea",
+  "executed_guide_sha256": "aafa3082cfdad576280729deb0bc40114b420fb551421a6882498df75bd6e8f8",
+  "executed_bash_blocks": 5,
+  "executed_bash_blocks_sha256": [
+    "bcc039b6e3092c684a5e9af636f4ad374145b63fa4c00dde1dcf4dcab877e967",
+    "cdcb18d9a84132e92a7e9a1881384835711a8dd7eb7d1c0e10b6a749111378bd",
+    "0a9c62886d1c7b27b96aca6dcefb52aa74f468ed6c27ac0229b126a473d00cb0",
+    "8c5d32a63f8257c589ae4879688f89a796e33f20c3c0ebc388c7aa544de2a106",
+    "7f7435e252acbe9874c60d86f4e13860296519fa3601c706733e0772cda4c735"
+  ],
+  "launch_sha256": "6de8ac3b24a65368bfa58c69b404b6c78c89ca4b9b6a9de05ff3074dd44468d8",
+  "fresh_owned_go_module_and_build_store": true,
+  "scope": "Five literal Bash blocks actually executed from a fresh owned public Go module/build store and fresh Kit checkout.24fresh caller-stamped model operations,27unchanged SDK files,exact public runtime module/sums/ZIP bytes,52 identical public dependencies verified,2readonly builds,4native/10SQL/17damaged/34rejections and actual database/sql pool handles1to0. No runtime source override,physical FK/auth/role/TFP,other provider or cross-runtime DB qualification."
+}

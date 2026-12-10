@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "runtime_module": "github.com/teaql/teaql-golang",
+  "runtime_release": "v0.7.0",
+  "runtime_repository": "https://github.com/teaql/teaql-golang",
+  "runtime_tag_refs": [
+    "748c29142c41f317e312070c741efa9b01ea0d1b\trefs/tags/v0.7.0",
+    "d14904404255f676402a2ec3b92770dd4308c123\trefs/tags/v0.7.0^{}"
+  ],
+  "module_sum": "h1:2pzqWD08bmmowP1DM0Eya2Rnc/VXFvpAEVzRTwowMtk=",
+  "go_mod_sum": "h1:z6ptFUFzaX6ic0FY9djZEHz+HMhTLOZhXgNbPunJTRA=",
+  "public_zip_sha256": "9843b66eee2ce6329ccc8c1c28ed01ea5e92a1062249439b61d21498ea148d45",
+  "public_go_mod_sha256": "b23d5f05f1a09d7ca697526dd01e3c2ae2128f8884d6cb103a31e7277b0dac20",
+  "go": "1.27.4",
+  "client": "2.0.14",
+  "kit_revision": "77093b5fb9113ef869a129ffc6e67c4765000864",
+  "scope": "Exact public module/source/checksums and toolchain only. Native complete School task,SQLite lifetime and endpoint qualification pending."
+}
