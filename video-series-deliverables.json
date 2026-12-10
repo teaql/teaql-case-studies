@@ -775,7 +775,7 @@
       "case_id": "002",
       "status": "example-verified",
       "tutorial_path": "002-school-developer-journey/privacy-boundary.md",
-      "tutorial_status": "example-verified",
+      "tutorial_status": "verified-public-package",
       "verification_receipt": "002-school-developer-journey/verification-2026-12-10.privacy-boundary.json",
       "verified_scope": "Exact public Python0.7.0/Python3.10.12/Linux x86_64/file SQLite existing native privacy-boundary task only. Original business/verifier assertions unchanged;22original SDK artifacts and actual installed generated Python modules sealed;all92installed runtime modules match immutable public wheel. No other runtime/provider,external authentication,row/tenant authorization,encryption/reveal endpoint or general serialization qualification."
     },
@@ -791,7 +791,7 @@
       "case_id": "002",
       "status": "example-verified",
       "tutorial_path": "002-school-developer-journey/actor-attribution.md",
-      "tutorial_status": "example-verified",
+      "tutorial_status": "verified-public-package",
       "verification_receipt": "002-school-developer-journey/verification-2026-12-10.actor-attribution.json",
       "verified_scope": "Exact public Python0.7.0/Python3.10.12/Linux x86_64/file SQLite existing native actor-attribution task only. Original business/verifier assertions unchanged;22original SDK artifacts and actual installed generated Python modules sealed;all92installed runtime modules match immutable public wheel. No other runtime/provider,external authentication,row/tenant authorization,encryption/reveal endpoint or general serialization qualification."
     },
