@@ -1,0 +1,175 @@
+{
+  "status": "PASS",
+  "profile": "rust-school",
+  "runtime_origin": "release",
+  "commands": [
+    {
+      "step": "public-rust-school",
+      "args": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/probe_rust_school.py",
+        "--discovery",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-rust-reader/run-001/discovery",
+        "--skill-dir",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-rust-reader/agent-kit/skills/build-teaql-app",
+        "--target-dir",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-rust-reader/target-rust8.3.1-debug0",
+        "--report",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-rust-reader/run-001/verification.evidence/native.json"
+      ],
+      "original_exit_code": 0,
+      "timed_out": false,
+      "stdout_sha256": "eec8cedbf10ee2a6d023a08a96aad1532cbd28b114a6114989f03fdd0d6e16ea",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "independent-corruption-controls",
+      "args": [
+        "/usr/bin/python3",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/teaql-case-studies/002-school-developer-journey/check_rust_school_controls.py",
+        "--native",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-rust-reader/run-001/verification.evidence/native.json",
+        "--report",
+        "/home/philip/workspace/align-teaql-cpp/.alignment/workspaces/case002-rust-reader/run-001/verification.evidence/controls.json"
+      ],
+      "original_exit_code": 0,
+      "timed_out": false,
+      "stdout_sha256": "32699f3006d6e207610a6ec953565f34e79bfc9b6a516011d72eba27c069c861",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "date": "2026-12-10",
+  "profile_model": "model.xml",
+  "model_source_sha256": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+  "source_sha256": {
+    "check_java_school_database.py": "4dad250c7b4b834e187bd56b06eeb1fddb53f217e32f24a2f2609b9adb51ebde",
+    "check_rust_school_controls.py": "111f8c62f836a5c06c577a3903c0c452d87f575259e7d8c04cf056e61fdcbbc3",
+    "check_rust_school_database.py": "07b68969fbaa32a66b21b339f8ee5f33177e5e6dc4a53c9123cc0f9be8a544ee",
+    "discover_rust_school.py": "c309ce8d94a586d1ea968efae238f98c165a4e3831cf896bf25c7824b3e4f88e",
+    "java_source_support.py": "ff99f24e6456c8723d6704c1f8cadf568f349a375db7c3f82c6996e8a44d3eb8",
+    "model.xml": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+    "probe_rust_school.py": "863092e8798a7cfd241352e8c3a450965ce1c11522af1b88ceec3a8889615b89",
+    "rust-release-lock.json": "8bb838a3192fe1b0379641cd68abbcd5b0522e96fd95b3b654e13ce4b6d487a4",
+    "school-java-fixture.json": "f8efb75dfa18e09ef18e18aa57949465fb9a381985f52aae795398684b31d722",
+    "school-rust-original.Cargo.lock": "5170501de721ca92f255b148c4ea5087dc88ca794f1623807b8f4d0c64381d92",
+    "school-rust.Cargo.lock": "7481b59f89a59e40deb5678a15b6886ebfe335babf270d201deb7f7a1fb087d9",
+    "school-rust.Cargo.toml": "3bd741cb4b44e30fdbdfdb8c3f21e353721edae260993b64762c4b550237eb67",
+    "school_native.rs": "c21e15b533f2e4b7f62d8ec649af12933a52d655c8d57681219aff7245632dd8",
+    "verify_rust_school.py": "6339b1c052c8a73db31094ff8e7532cc4dcaf10216327e74d30d1815e7c2b1bb"
+  },
+  "host": {
+    "system": "Linux",
+    "machine": "x86_64"
+  },
+  "published_runtime_version": "8.3.1",
+  "runtime_packages": [
+    {
+      "name": "teaql-core",
+      "version": "8.3.1",
+      "source": "registry+https://github.com/rust-lang/crates.io-index"
+    },
+    {
+      "name": "teaql-data-service",
+      "version": "8.3.1",
+      "source": "registry+https://github.com/rust-lang/crates.io-index"
+    },
+    {
+      "name": "teaql-macros",
+      "version": "8.3.1",
+      "source": "registry+https://github.com/rust-lang/crates.io-index"
+    },
+    {
+      "name": "teaql-provider-sqlite",
+      "version": "8.3.1",
+      "source": "registry+https://github.com/rust-lang/crates.io-index"
+    },
+    {
+      "name": "teaql-runtime",
+      "version": "8.3.1",
+      "source": "registry+https://github.com/rust-lang/crates.io-index"
+    },
+    {
+      "name": "teaql-sql",
+      "version": "8.3.1",
+      "source": "registry+https://github.com/rust-lang/crates.io-index"
+    }
+  ],
+  "published_crate_checksums": {
+    "teaql-core": "934e6072e19452de463acc3a77b538e31d1ba20a7dcb0c68467470c1c96125c1",
+    "teaql-data-service": "8225f6817715d5e9a22747f3f7dffa3cf761de39ffd4a1887c7b431431c81739",
+    "teaql-macros": "fe49d49edb488fbabaf928f5e30b86f69c20767969846684680fb9231e7fc658",
+    "teaql-provider-sqlite": "be6abbdbc1e1951eb0f40ef1881d4ddbbc7250dae00e6ca5d5112124f057f097",
+    "teaql-runtime": "9037c7bbe21b8e594c677d000bff3b0e97aa35b40479fe931f3030eca48da44b",
+    "teaql-sql": "e05a80e6e2eec82ac7b0408e91d54c305068f370543b8e6f70beea5541bbc5dc"
+  },
+  "consumer_lock_sha256": "7481b59f89a59e40deb5678a15b6886ebfe335babf270d201deb7f7a1fb087d9",
+  "original_lock_sha256": "5170501de721ca92f255b148c4ea5087dc88ca794f1623807b8f4d0c64381d92",
+  "model_uuid": "614def4b-0bc2-4a39-b74d-b35ce7a9b2b2",
+  "evaluation": {
+    "errors": 0,
+    "warnings": 0,
+    "suggestions": 0
+  },
+  "fresh_model_operations": 24,
+  "current_host_matches_all_model_operations": true,
+  "generated_sdk_files": 29,
+  "generated_library_unchanged": true,
+  "native_business_processes": 4,
+  "independent_positive_sql_processes": 10,
+  "damaged_databases_retained": 12,
+  "independent_rejections": 24,
+  "original_versions": [
+    1,
+    1
+  ],
+  "final_versions": [
+    2,
+    1
+  ],
+  "business_events": [
+    4,
+    0,
+    1,
+    0
+  ],
+  "observed_bootstrap_events": [
+    3,
+    0,
+    0,
+    0
+  ],
+  "actual_sqlite_handle_counts": [
+    {
+      "before": 1,
+      "after": 0
+    },
+    {
+      "before": 1,
+      "after": 0
+    },
+    {
+      "before": 1,
+      "after": 0
+    },
+    {
+      "before": 1,
+      "after": 0
+    }
+  ],
+  "final_native_builds_offline": true,
+  "native_scratch_removed": true,
+  "native_logical_bytes_removed": 1350615,
+  "owned_package_cleanup_logical_bytes": 92214022,
+  "native_receipt_sha256": "006a8f1af8a8b29554724e7e08069f1a948b7a6a8ba3d34469410c2c74eb3637",
+  "controls_receipt_sha256": "20020a836b7119892d784b35e19b87a5f87232bb17dad7e37ea602ef3410f799",
+  "domain_tables": 3,
+  "domain_rows": 7,
+  "infrastructure_tables": 1,
+  "infrastructure_rows": 3,
+  "physical_allocator_keys": [
+    "platform",
+    "school",
+    "school _type"
+  ],
+  "scope": "Exact public Rust8.3.1/rustc1.97.1/Linux/SQLite full School native and independent SQL task. Explicit Platform predicates/local operator resource only; no authentication,role/TFP,other provider/runtime,browser,cross-runtime database reuse or durable delivery qualification. Internal allocator spelling is a literal observed physical projection,not a canonical wire entity-name claim."
+}

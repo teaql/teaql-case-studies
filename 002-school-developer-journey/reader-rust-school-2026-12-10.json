@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "profile": "rust-school",
+  "primary_and_reader_same_execution": true,
+  "actual_exit_code": 0,
+  "primary_receipt_sha256": "4619daa3a885e27013a27745df64cf74219f3ed9facd563bd0f2e5780f961241",
+  "executed_guide_sha256": "c9fbe13091d5149f1a3373a84616abe7ee8751dae915b38bf2f84f70f5f190ea",
+  "executed_bash_blocks": 5,
+  "executed_bash_blocks_sha256": [
+    "ac4163ccd25eeb845a27db24b16c2b6351e332202d5eaa4a09b09b469ba1a1c6",
+    "cdcb18d9a84132e92a7e9a1881384835711a8dd7eb7d1c0e10b6a749111378bd",
+    "2b2b0990507defd38e80f0e66a380dae082de9e70962bb47c7e939713204184e",
+    "4ba17b80f71c381acebbc9c4665b715b61332f0c08da5610ab3ffe0c28c66902",
+    "05dbb38a8ec4f3620880077eaeef0abf7cebcfe552129658b87a45511f1fa276"
+  ],
+  "launch_sha256": "a56a9e5c0838f08674205b8ccc6e63379984e415bc1170e5f637342c864a7586",
+  "fresh_owned_cargo_store_and_target": true,
+  "scope": "Five Bash blocks actually executed from a fresh owned Cargo store/target and Kit checkout. Fresh24 public model/generation/Assist,exact six Rust8.3.1 registry checksums,two committed Cargo locks/two offline builds,4 native/10 SQL/12 damaged/24 rejections,real OS SQLite handles1\u21920. No source override,auth/TFP,other provider/runtime or cross-runtime database reuse qualification."
+}

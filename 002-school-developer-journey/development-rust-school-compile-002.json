@@ -1,0 +1,22 @@
+{
+  "status": "FAIL",
+  "failure": "Original public workspace compiled; handwritten entry omitted the Entity trait import explicitly shown by current Write Assist. Compiler E0599 identifies the single required import. No generated file changed; no business execution or runtime defect claimed.",
+  "original_wrapper_exit_code": 1,
+  "original_compile_exit_code": 101,
+  "source_snapshot": "development-rust-school-source-002.tar.gz",
+  "source_snapshot_sha256": "3e4863584c067109043e89bf38a6fce18170056ca9d88a62abd59d3c96cc7272",
+  "source_sha256": {
+    "model.xml": "43f54b2f6e90f5e4575f6bfe9bfe1b13b37357f2836ef0eeb337ee78c2709c43",
+    "school_native.rs": "a2eaecf295ad51e256d0bd6eec616ff389157c86d9ff9692463e7392f43d394f",
+    "school-rust.Cargo.toml": "3bd741cb4b44e30fdbdfdb8c3f21e353721edae260993b64762c4b550237eb67",
+    "rust-release-lock.json": "8bb838a3192fe1b0379641cd68abbcd5b0522e96fd95b3b654e13ce4b6d487a4",
+    "discover_rust_school.py": "c309ce8d94a586d1ea968efae238f98c165a4e3831cf896bf25c7824b3e4f88e",
+    "probe_rust_school.py": "43e719d1fa4d7354807899a4bbe78bc2f80b0adc49d6f6f2fc0f93bc2a529cfc",
+    "java_source_support.py": "ff99f24e6456c8723d6704c1f8cadf568f349a375db7c3f82c6996e8a44d3eb8",
+    "school-java-fixture.json": "f8efb75dfa18e09ef18e18aa57949465fb9a381985f52aae795398684b31d722"
+  },
+  "consumer_lock_sha256": "7481b59f89a59e40deb5678a15b6886ebfe335babf270d201deb7f7a1fb087d9",
+  "generated_library_unchanged": true,
+  "owned_package_cleanup": "PASS",
+  "native_scratch_removed": true
+}
