@@ -1,0 +1,126 @@
+{
+  "status": "PASS",
+  "profile": "npm+SQLite",
+  "started": "2026-12-14T07:08:19.538393+00:00",
+  "node": "v22.22.1",
+  "packages": {
+    "@teaql/teaql": "0.7.0",
+    "better-sqlite3": "13.2.0",
+    "typescript": "5.9.3",
+    "@opentelemetry/sdk-trace-base": "2.10.0"
+  },
+  "model_source_sha256": "44d20c0d236de9c79f767054deba773e11aa6ae4eaed1ede98cf7c6ed8d18495",
+  "runner_sha256": "56f149b29ffa29a5016c8b9dc4d9943db1110e624bb10f26749cbe5cf8daefd2",
+  "source_sha256": {
+    "orders.ts": "12ffac0995cd7b1a8d08df1ca7275595b698660dffe8b3f8c51b26a3c526d4fb",
+    "package.json": "fe8b0b78a3cb0824ad47b00ab045844b809ac76d86a1a0cb4fdcd7c6bfb89060",
+    "package-lock.json": "fd272c9c15427467413e04d02d13e473b50ebdc6935853256dd587fb153f9796",
+    "tsconfig.json": "c906312463d475256687f218b57dddb0c4d2cb0638862f24e8bf06d1f6924b66",
+    "domain.zip": "2bcf5d180757d6eb6b974e9dfcad7716ab3dd9d6fe3a5e41233696805a1127d2",
+    "generated-hashes.json": "c0cd82ce103f29ffb397902bc571b2ed204e357e049fad4ed037bdbfcdc65305",
+    "build-waterfall.cjs": "6f784573ba1bfd64a4c94bb152eeb6df47126b187717297958642520fe95e2ee",
+    "readback.cjs": "967b019c6af700ba378a9ba80c7d0bdfaf6c4e4c983d20c5d9e5612f4e5693a5",
+    "intent-waterfall.mjs": "a4003c05851320218c372899356a18c048663a480a1122d944fb75a81a93cea0",
+    "native-order-tree.mjs": "36a8efb4dec216cb534ce514c3e4592071a6a9de352993c1162d59997682785c",
+    "article.json": "a3ca9488c7ac138149964a07d10e363f6b6b63cbaecd9b54e002da42d8a34fba",
+    "openobserve.sql": "614668f148a2298b1e08ee552766a3aa646672a1f3bba2eccd84d5f6eed784d7"
+  },
+  "cases": [
+    {
+      "label": "A",
+      "items": [
+        "Box 1",
+        "Box 2",
+        "Box 3"
+      ],
+      "preview": [
+        "Box 1",
+        "Box 2",
+        "Box 3"
+      ],
+      "itemCount": 3,
+      "displayed": 3
+    },
+    {
+      "label": "B",
+      "items": [
+        "Box 1",
+        "Box 2",
+        "Box 3",
+        "Box 4"
+      ],
+      "preview": [
+        "Box 1",
+        "Box 2",
+        "Box 3"
+      ],
+      "itemCount": 4,
+      "displayed": 4
+    },
+    {
+      "label": "C",
+      "items": [
+        "Box 1",
+        "Box 2",
+        "Box 3",
+        "Box 4",
+        "Box 5"
+      ],
+      "preview": [
+        "Box 1",
+        "Box 2",
+        "Box 3"
+      ],
+      "itemCount": 5,
+      "displayed": 5
+    },
+    {
+      "label": "D",
+      "items": [
+        "Box 1",
+        "Box 2",
+        "Box 3",
+        "Box 4",
+        "Box 5"
+      ],
+      "preview": [
+        "Box 1",
+        "Box 2",
+        "Box 3"
+      ],
+      "itemCount": null,
+      "displayed": 3
+    }
+  ],
+  "articleReplay": "PASS",
+  "live": {
+    "service": "teaql-cui-0d2b0ac71381",
+    "pageSQL": 31,
+    "traces": [
+      {
+        "label": "A",
+        "traceId": "2dabe5712be278d40797c6038f7d4d46",
+        "spans": 19,
+        "SQL": 8
+      },
+      {
+        "label": "B",
+        "traceId": "4073c2adc893c3efc0df1690a90f4742",
+        "spans": 19,
+        "SQL": 8
+      },
+      {
+        "label": "C",
+        "traceId": "fd131059beeec4f8fa86317209ab249b",
+        "spans": 19,
+        "SQL": 8
+      },
+      {
+        "label": "D",
+        "traceId": "5685313b11be4bd6702dc26e51c5d860",
+        "spans": 17,
+        "SQL": 7
+      }
+    ]
+  }
+}
