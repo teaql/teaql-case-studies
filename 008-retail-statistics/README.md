@@ -4,6 +4,8 @@ Store E2 sold CNY 1,200 in October, twice as much as the other stores combined. 
 
 [Model](model.xml) · [Sales and returns](RetailSeed.java) · [Queries](RetailReports.java) · [Assertions](ReportChecks.java) · [Run receipt](verification-2026-12-28.json)
 
+**Follow-up** · [One query, four order summaries with `statsFrom`](stats-from.md) returns a status distribution, paid sales by channel, spend by member and daily totals on each store. Run `python3 -B verify_stats_from.py` in this directory. [Java source](StoreDashboard.java) · [Separate receipt](verification-2026-12-28.stats-from.json)
+
 ## Problem and source
 
 A buyer is deciding whether to reorder a day pack. The store report shows strong sales, but six returned packs could not go back into inventory. To measure the loss we need both the refund to the customer and the amount of inventory cost recovered.
