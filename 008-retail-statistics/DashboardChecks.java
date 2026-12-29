@@ -21,14 +21,30 @@ import java.util.TreeMap;
 /** Read the seeded database in another JVM and check a single store-list execution. */
 public final class DashboardChecks {
     private record Totals(long orders, long amount) {}
-    private record View(String alias, String dimension) {}
+    private record View(String alias, String relation, String dimension) {
+        String key(Map<?, ?> row, boolean rollup) {
+            // rollUpTo keeps the KSML relation name and nests the selected code under it.
+            if (rollup && relation != null) {
+                if (!(row.get(relation) instanceof Map<?, ?> parent)
+                        || !(parent.get(dimension) instanceof String code) || code.isBlank()) {
+                    throw new AssertionError("Missing code at " + relation + "." + dimension);
+                }
+                return code;
+            }
+            if (row.get(dimension) == null) throw new AssertionError("Missing dimension " + dimension);
+            return row.get(dimension).toString();
+        }
+    }
     private static final List<View> VIEWS = List.of(
-            new View("byStatus", "status"), new View("byChannel", "channel"),
-            new View("byMember", "member"), new View("byDay", "day"));
+            new View("byStatus", "order_status", "status"),
+            new View("byChannel", "sales_channel", "channel"),
+            new View("byMember", "member_account", "member"),
+            new View("byDay", null, "day"));
 
     public static void main(String[] args) throws Exception {
-        if (args.length != 1 || !Files.isRegularFile(Path.of(args[0]))) {
-            throw new IllegalArgumentException("Expected the SQLite database created by RetailDemo seed");
+        boolean rollup = args.length == 2 && "--rollup".equals(args[1]);
+        if ((!rollup && args.length != 1) || !Files.isRegularFile(Path.of(args[0]))) {
+            throw new IllegalArgumentException("Expected a seeded SQLite database and optional --rollup");
         }
         var config = new HikariConfig();
         config.setJdbcUrl("jdbc:sqlite:" + Path.of(args[0]).toAbsolutePath());
@@ -47,13 +63,15 @@ public final class DashboardChecks {
                     throw new AssertionError("Unexpected write during dashboard read");
                 });
                 context.ensureSchema();
-                var stores = StoreDashboard.load(context, YearMonth.of(2026, 10), "CNY");
-                check(stores);
+                var month = YearMonth.of(2026, 10);
+                var stores = rollup ? NestedStoreDashboard.load(context, month, "CNY")
+                        : StoreDashboard.load(context, month, "CNY");
+                check(stores, rollup);
             }
         }
     }
 
-    private static void check(Iterable<RetailStore> stores) {
+    private static void check(Iterable<RetailStore> stores, boolean rollup) {
         var paid = Map.of("E1", new Totals(1, 20000), "E2", new Totals(2, 120000),
                 "W1", new Totals(1, 40000));
         var seen = new java.util.TreeSet<String>();
@@ -67,7 +85,7 @@ public final class DashboardChecks {
                     require(!store.hasDynamicProperty(view.alias()), code + " unexpectedly has " + view.alias());
                     continue;
                 }
-                var buckets = read(store, view);
+                var buckets = read(store, view, rollup);
                 groups += buckets.size();
                 long count = 0, amount = 0;
                 for (var entry : buckets.entrySet()) {
@@ -84,20 +102,19 @@ public final class DashboardChecks {
         }
         require(seen.equals(java.util.Set.of("E1", "E2", "E3", "E4", "W1")), "Wrong store set");
         require(groups == 16, "Wrong number of groups");
-        System.out.println("PASS Java dashboard: 5 stores, 4 independent breakdowns, 16 groups");
+        System.out.println("PASS Java dashboard: 5 stores, 4 independent breakdowns, 16 groups "
+                + (rollup ? "(rollUpTo codes)" : "(direct IDs)"));
     }
 
-    private static Map<String, Totals> read(RetailStore store, View view) {
+    private static Map<String, Totals> read(RetailStore store, View view, boolean rollup) {
         require(store.hasDynamicProperty(view.alias()), "Missing " + view.alias());
         Object value = store.getDynamicProperty(view.alias());
         if (!(value instanceof List<?> rows)) throw new AssertionError("Expected a grouped list");
         var buckets = new TreeMap<String, Totals>();
         for (var item : rows) {
-            if (!(item instanceof Map<?, ?> row) || row.get(view.dimension()) == null) {
-                throw new AssertionError("Missing dimension " + view.dimension());
-            }
+            if (!(item instanceof Map<?, ?> row)) throw new AssertionError("Expected a grouped row");
             var totals = new Totals(integer(row.get("orders")), integer(row.get("amount")));
-            String key = row.get(view.dimension()).toString();
+            String key = view.key(row, rollup);
             require(buckets.put(key, totals) == null, "Duplicate group " + key);
         }
         return buckets;

@@ -1,7 +1,7 @@
 """Cross-check the Java dashboard against October 2026 CNY order headers in read-only SQLite."""
 
+import argparse
 import sqlite3
-import sys
 from contextlib import closing
 from pathlib import Path
 
@@ -41,8 +41,8 @@ def read_report(path, labels):
             if len(fields) != 6:
                 raise ValueError(f"Invalid BUCKET on line {number}")
             store, alias, raw = fields[1:4]
-            # Java groups references by their IDs. Resolve each in its own table.
-            label = raw if alias == "byDay" else labels[alias][raw]
+            # Direct grouping returns IDs. A roll-up already returns business codes.
+            label = raw if labels is None or alias == "byDay" else labels[alias][raw]
             key = store, alias, label
             if key in buckets:
                 raise ValueError(f"Invalid or duplicate BUCKET on line {number}")
@@ -51,24 +51,27 @@ def read_report(path, labels):
 
 
 def main():
-    if len(sys.argv) != 3:
-        raise SystemExit("Usage: python3 -B check_dashboard.py <db> <report-output-file>")
-    uri = Path(sys.argv[1]).resolve(strict=True).as_uri() + "?mode=ro"
+    parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
+    parser.add_argument("db", type=Path)
+    parser.add_argument("report", type=Path)
+    parser.add_argument("--rollup", action="store_true", help="Expect business codes from rollUpTo")
+    args = parser.parse_args()
+    uri = args.db.resolve(strict=True).as_uri() + "?mode=ro"
     with closing(sqlite3.connect(uri, uri=True)) as db:
         db.execute("PRAGMA query_only = ON")
         db.execute("BEGIN")
-        labels = {
+        labels = None if args.rollup else {
             "byStatus": dict(db.execute("SELECT CAST(id AS TEXT), code FROM order_status_data")),
             "byChannel": dict(db.execute("SELECT CAST(id AS TEXT), code FROM sales_channel_data")),
             "byMember": dict(db.execute("SELECT CAST(id AS TEXT), member_code FROM member_account_data")),
         }
-        stores, actual = read_report(Path(sys.argv[2]), labels)
+        stores, actual = read_report(args.report, labels)
         codes = [row[0] for row in db.execute("SELECT store_code FROM retail_store_data ORDER BY store_code")]
         expected = expected_buckets(db)
     if codes != ["E1", "E2", "E3", "E4", "W1"] or sorted(stores) != codes:
         raise ValueError(f"Expected all five stores, got SQLite {codes} and Java {sorted(stores)}")
-    if {key[0] for key in expected} != {"E1", "E2", "W1"}:
-        raise ValueError("Expected October orders only at E1, E2 and W1")
+    if len(expected) != 16 or {key[0] for key in expected} != {"E1", "E2", "W1"}:
+        raise ValueError("Expected 16 October groups across E1, E2 and W1")
     for key in sorted(expected.keys() | actual.keys()):
         if actual.get(key) != expected.get(key):
             raise ValueError(f"{key}: expected {expected.get(key)}, got {actual.get(key)}")

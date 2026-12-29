@@ -1,0 +1,100 @@
+{
+  "status": "PASS",
+  "date": "2026-12-29",
+  "profile": "java-sqlite",
+  "base_case_commit": "fc19a42c597aa429761c0bb6bce7df7bab2a1af6",
+  "data": "Synthetic retail group in a fresh SQLite database",
+  "commands": [
+    {
+      "command": "python3 -B verify.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -B verify.py --offline",
+      "exit_code": 0
+    }
+  ],
+  "environment": {
+    "os": "Darwin",
+    "architecture": "arm64",
+    "jdk": "21.0.6",
+    "maven": "3.9.9",
+    "python": "3.15.0",
+    "oracle_sqlite": "3.54.0",
+    "teaql_java": "6.4.1",
+    "sqlite_jdbc": "3.53.2.1"
+  },
+  "runtime_origin": "Published Maven dependencies with a shared download cache, followed by an offline replay. The TeaQL JAR hashes match fresh downloads from the TeaQL Maven release repository. SQLite JDBC and HikariCP match the December 28 receipt. No local runtime source overrides.",
+  "runtime_source": "50824919200f7ff2993776a7a5003a9037b71ff0",
+  "artifact_sha256": {
+    "io/teaql/teaql-provider-jdbc/6.4.1/teaql-provider-jdbc-6.4.1.jar": "ce647ec7d57944a3ef547620ddfb924e4aa558c7991c3d383cb755fefdbe1551",
+    "io/teaql/teaql-utils/6.4.1/teaql-utils-6.4.1.jar": "61e3079493dfbfae15600a57469fd3ac74c9ed24b1d32541f1da8cdea3b45313",
+    "io/teaql/teaql-data-service-sql/6.4.1/teaql-data-service-sql-6.4.1.jar": "89efb016f691e81866f0b062f2079d1b6984bd40587dd7c6fc956c5f912285d7",
+    "io/teaql/teaql-core/6.4.1/teaql-core-6.4.1.jar": "11c387324b03bbe54ed8061d394c14c9605d3f2ca52c467b58fe7a785030dff5",
+    "io/teaql/teaql-dynamic-fields-api/6.4.1/teaql-dynamic-fields-api-6.4.1.jar": "08e7fdfad46b6154076000a439b0591545ae5bf523d65738e344cf6e9b8b0fe7",
+    "io/teaql/teaql-sql-portable/6.4.1/teaql-sql-portable-6.4.1.jar": "aa849fafd4f085b053dcc409b37f9a260a9ae6d6c6c493627f7f7bedbb7cd14a",
+    "com/zaxxer/HikariCP/6.3.0/HikariCP-6.3.0.jar": "07c6344059af30a135144209c7c8bd666b8823124422ec859864d209d4ab7ca1",
+    "org/xerial/sqlite-jdbc/3.53.2.1/sqlite-jdbc-3.53.2.1.jar": "f55e405ed96d5ffe629e05b7b51b059e1c7d64527c0cc90a972fbac06730ccc1",
+    "io/teaql/teaql-sqlite/6.4.1/teaql-sqlite-6.4.1.jar": "402ae4fd8b4e54db7268251c63ef870bba9d0eb5c66f49c3ce580fe4d9ce59ff",
+    "io/teaql/teaql-runtime/6.4.1/teaql-runtime-6.4.1.jar": "e20978ff339eabb4bbc5de8527b13c65ce01f19f35f0b74984b8c7c4e0445412"
+  },
+  "profile_model": "model.xml",
+  "model_source_sha256": "d59a9678f5e9da3f9725325e04759bbc703757252d3c82e6543d84776804a6a0",
+  "source_sha256": {
+    "ReportChecks.java": "35f99f244af41f067e0e37d5c4be7f292c3b8396dbc88df6116c698b5befd7b2",
+    "RetailDemo.java": "21a08db6dad6cfad1a88cc1073f4740c39b1c850bb3cc89e5544048b3bb49ebb",
+    "RetailReports.java": "9e53d4ca6831620a0915a1a96c63dbf817e16f694adae5d0b2e533fc8c23e500",
+    "RetailSeed.java": "6420c63ffe4c6afd5c0dd7be3150ea230ff841a3eb70cc47cf6078067f9ae171",
+    "check_store.py": "043e7c724e3001e3198cb993673219149f0771f64d6feecade475f12434c34b8",
+    "java-app-console.zip": "69fcf2f35bf27c389bd6c931bda855048645d8278719a960a66a4b660f3245e3",
+    "pom.xml": "0d7b398c526acbdad6c643155b3711ee22cbb164cb07582274d255a179d6c53b",
+    "verify.py": "7d31134c670b3eaa80ac46843479fb0c5e521275515f530ba9eacfb877914fdc"
+  },
+  "generated_workspace": {
+    "service": "java-app-console",
+    "endpoint": "https://api.teaql.io/latest/",
+    "generator_source": "b868aaf4fbabd7324185e3929056f4e92038a143",
+    "generator_build": "20261229.111250",
+    "model_evaluation": {
+      "errors": 0,
+      "warnings": 0,
+      "suggestions": 0,
+      "solids": 54
+    },
+    "client": "io.teaql:teaql-maven-plugin:1.1.1",
+    "guide": "AGENTS.md",
+    "guide_sha256": "a2f38346569242c4ace839aa0468bc2c6146dff861bb6e04381adaee3901b890",
+    "archive": "java-app-console.zip",
+    "default_version_probe": "The model without the explicit Java pin also generated 6.4.1 in both POMs.",
+    "unchanged_library_files": 72
+  },
+  "verification": "A fresh build and seed for each run. Online and offline runs returned identical selected lines. The verifier removed both temporary workspaces.",
+  "scenarios": [
+    "Paginated online orders and full status facets",
+    "Store area by region and across all stores",
+    "Empty, free and qualifying baskets",
+    "Member and currency reconciliation",
+    "Paid sales, distinct members, credit attribution and gross profit at two cutoffs"
+  ],
+  "checks": [
+    "Separate JVMs for seed and reports. An independent read-only SQLite check verifies stored rows."
+  ],
+  "logging": "SLF4J used its no-operation fallback.",
+  "selected_stdout": [
+    "Retail seed completed: 76 business audit events",
+    "PASS seed",
+    "01 Online orders (fen) OrderPage[number=SO-002, amount=20000, matching=3, preview=3, lines=5, byStatus={CANCELLED=Totals[orders=0, amount=null], CONFIRMED=Totals[orders=0, amount=null], DRAFT=Totals[orders=1, amount=10000], PAID=Totals[orders=2, amount=50000]}]",
+    "02 Store area (square meters) StoreSize[regions={EAST=RegionSize[stores=4, sqm=3200, average=800.0], WEST=RegionSize[stores=1, sqm=100, average=100.0]}, perRegion=450.0, perStore=660.0, populationVariance=78400.0, sampleVariance=98000.0, populationDeviation=280.0, sampleDeviation=313.04951684997053]",
+    "03 Empty orders, gifts and bulk purchases (fen) {ORD-1001=Basket[lines=2, amount=3850, qualifyingLines=1, qualifyingAmount=1350], ORD-1002=Basket[lines=2, amount=3850, qualifyingLines=1, qualifyingAmount=1350], ORD-1003=Basket[lines=2, amount=3850, qualifyingLines=1, qualifyingAmount=1350], ORD-1004=Basket[lines=0, amount=null, qualifyingLines=0, qualifyingAmount=null], ORD-1005=Basket[lines=1, amount=0, qualifyingLines=0, qualifyingAmount=null]}",
+    "04 USD orders (cents) Reconciliation[total=Totals[orders=8, amount=35350], grouped={CANCELLED=Totals[orders=3, amount=13100], CONFIRMED=Totals[orders=2, amount=10400], DRAFT=Totals[orders=3, amount=11850]}, facets={CANCELLED=3, CONFIRMED=2, DRAFT=3, PAID=0}, firstPage=[ORD-EXPORT-0001, ORD-EXPORT-0002, ORD-EXPORT-0003], pageAmount=13100, cancelled=[ORD-EXPORT-0007, ORD-EXPORT-0008, ORD-EXPORT-0009]]",
+    "05 October sales (fen) Performance[activeStores={E1=Margin[sales=20000, originalCost=12000, refunds=3000, recoveredCost=1800, buyers=1], E2=Margin[sales=120000, originalCost=104400, refunds=30000, recoveredCost=0, buyers=2], W1=Margin[sales=40000, originalCost=24000, refunds=0, recoveredCost=0, buyers=1]}, distinctBuyers=2]",
+    "E1 net sales = 17000 fen, gross profit = 6800 fen",
+    "E2 net sales = 90000 fen, gross profit = -14400 fen",
+    "W1 net sales = 40000 fen, gross profit = 16000 fen",
+    "05 Settled returns (fen) [CreditDetail[credit=RC-0001, order=SO-002, store=E1, category=APPAREL, sku=SKU-003, original=OriginalLine[sold=2, amount=6000, unitCost=1800], units=1, refund=3000, recovered=1800], CreditDetail[credit=RC-0003, order=SO-004, store=E2, category=GEAR, sku=SKU-005, original=OriginalLine[sold=18, amount=90000, unitCost=4800], units=6, refund=30000, recovered=0]]",
+    "October gross profit (fen)  Oct 31 = 8400  Nov 5 = 7200",
+    "PASS report",
+    "PASS SQLite: line and return limits, store statistics, conditional sums, order totals, wrong JOIN control, gross profit and export reconciliation",
+    "PASS SQLite checks and 72 unchanged generated library files"
+  ]
+}

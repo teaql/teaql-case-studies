@@ -15,8 +15,8 @@ import zipfile
 
 
 ROOT = Path(__file__).resolve().parent
-MODEL_SHA = "5d167c471dfa8f0dbbc8da5676e5fa08d98be26c5eb038b3731b603eff61c857"
-ARCHIVE_SHA = "837ec3c42a4447d7a39b97eb9d590ea004c2b79ced1812b4ca9d9063b32c7f22"
+MODEL_SHA = "d59a9678f5e9da3f9725325e04759bbc703757252d3c82e6543d84776804a6a0"
+ARCHIVE_SHA = "69fcf2f35bf27c389bd6c931bda855048645d8278719a960a66a4b660f3245e3"
 SOURCES = Path("src/main/java/com/example/retailinsightservice")
 MAIN = "com.example.retailinsightservice.RetailDemo"
 

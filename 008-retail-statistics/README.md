@@ -2,9 +2,9 @@
 
 Store E2 sold CNY 1,200 in October, twice as much as the other stores combined. It also lost CNY 144 on merchandise. Run this case to find the order, item and return behind the loss, then move the reporting date forward five days.
 
-[Model](model.xml) · [Sales and returns](RetailSeed.java) · [Queries](RetailReports.java) · [Assertions](ReportChecks.java) · [Run receipt](verification-2026-12-28.json)
+[Model](model.xml) · [Sales and returns](RetailSeed.java) · [Queries](RetailReports.java) · [Assertions](ReportChecks.java) · [Run receipt](verification-2026-12-29.json)
 
-**Follow-up** · [One query, four order summaries with `statsFrom`](stats-from.md) returns a status distribution, paid sales by channel, spend by member and daily totals on each store. Run `python3 -B verify_stats_from.py` in this directory. [Java source](StoreDashboard.java) · [Separate receipt](verification-2026-12-28.stats-from.json)
+**Follow-up** · [One query, four order summaries with `statsFrom`](stats-from.md) returns a status distribution, paid sales by channel, spend by member and daily totals on each store. Run `python3 -B verify_stats_from.py` in this directory. [Group by ID](StoreDashboard.java) · [Group by business code with `rollUpTo`](NestedStoreDashboard.java) · [Separate receipt](verification-2026-12-29.stats-from.json)
 
 ## Problem and source
 
@@ -106,11 +106,11 @@ For E1, the customer returned two shirts from one line on different dates. Each 
 
 ## Verification results
 
-The [dated receipt](verification-2026-12-28.json) records the Java 6.4.0 runtime dependencies, source hashes, commands and output. All five reports passed on SQLite. At October 31, the chain had CNY 1,470 in net sales and CNY 84 in gross profit. By November 5 the same orders had CNY 1,440 in net sales and CNY 72 in gross profit. Store buyer counts add to four, but only two distinct members bought across the chain.
+The [dated receipt](verification-2026-12-29.json) records the Java 6.4.1 runtime dependencies, source hashes, commands and output. All five reports passed on SQLite. At October 31, the chain had CNY 1,470 in net sales and CNY 84 in gross profit. By November 5 the same orders had CNY 1,440 in net sales and CNY 72 in gross profit. Store buyer counts add to four, but only two distinct members bought across the chain.
 
 ## Scope and limitations
 
 - The case uses one isolated chain with unique reporting codes and a small, bounded data set. There is no tenant isolation test or concurrent posting workflow.
 - Each query selects one currency. The fixture uses integer minor units and does no currency conversion. All gross profit figures exclude rent, payroll, taxes and shipping.
 - For settled credits, `credit_date` is the settlement date. The case assumes the original payment status, store and product category remain fixed. It revisits an October sales cohort and does not reconstruct a closed accounting period.
-- The generated Java workspace is a fixed source fixture. The case tests TeaQL Java 6.4.0 with SQLite only. The historical run used cached Maven dependencies. See [the assertions](ReportChecks.java) before changing the data or the reporting rules.
+- The generated Java workspace is a fixed source fixture. The case tests TeaQL Java 6.4.1 with SQLite only. Both the application and domain library pin the published runtime. The [earlier reports](verification-2026-12-28.json) and [earlier dashboard](verification-2026-12-28.stats-from.json) record the 6.4.0 run. See [the assertions](ReportChecks.java) before changing the data or the reporting rules.

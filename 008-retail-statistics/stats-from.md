@@ -1,6 +1,6 @@
 # One store query, four independent order summaries
 
-The sales desk needs to see draft orders. The channel, customer and daily sales reports must exclude them. [StoreDashboard.java](StoreDashboard.java) returns both views on each store using four named `statsFromSalesOrdersAs` projections and a single `executeForList(context)` call.
+The sales desk needs to see draft orders. The channel, customer and daily sales reports must exclude them. The [ID version](StoreDashboard.java) and the [business code version](NestedStoreDashboard.java) each return both views on every store using four named `statsFromSalesOrdersAs` projections and a single `executeForList(context)` call.
 
 ## Run it
 
@@ -11,7 +11,7 @@ cd 008-retail-statistics
 python3 -B verify_stats_from.py
 ```
 
-The first build may download Maven dependencies. If they are cached, add `--offline`. The [runner](verify_stats_from.py) reuses the [original model](model.xml), [generated source archive](java-app-console.zip) and [synthetic orders](RetailSeed.java). It builds the application, seeds a fresh file in one JVM and runs the dashboard in another. No generator or separate database service is required.
+The first build may download Maven dependencies. If they are cached, add `--offline`. The [runner](verify_stats_from.py) reuses the [retail model](model.xml), [generated source archive](java-app-console.zip) and [synthetic orders](RetailSeed.java). It builds the application, seeds one SQLite file, then runs each version in a fresh JVM against the same orders. No generator or separate database service is required.
 
 ## Start with the order scope
 
@@ -58,16 +58,49 @@ return Q.retailStoresWithMinimalFields().selectStoreCode()
         .executeForList(context);
 ```
 
+## Ask for codes instead of IDs
+
+An ID alone can be ambiguous on screen. In this fixture `1001` means DRAFT in the status table and ONLINE in the channel table. [NestedStoreDashboard.load](NestedStoreDashboard.java) keeps the same order measures, paid filter and four parent aliases. It changes where the first three grouping keys come from.
+
+```java
+var byStatus = orders.copy()
+        .comment("Include every order status, even drafts");
+byStatus.rollUpToOrderStatus().groupByCodeAs("status").limit(100)
+        .comment("Use the status code for each group");
+
+var paid = orders.copy().withOrderStatusIsPaid();
+var byChannel = paid.copy()
+        .comment("Split paid orders by sales channel");
+byChannel.rollUpToSalesChannel().groupByCodeAs("channel").limit(100)
+        .comment("Use the channel code for each group");
+
+var byMember = paid.copy()
+        .comment("Split paid orders by member");
+byMember.rollUpToMemberAccount().groupByMemberCodeAs("member").limit(100)
+        .comment("Use the member code for each group");
+```
+
+Keep `byDay` on the order because the business date already lives there. Each `rollUpTo…` returns the related request for you to configure. Pass the original order request, such as `byChannel`, to `statsFromSalesOrdersAs`. That keeps the count and amount at order level.
+
+[DashboardChecks](DashboardChecks.java) reads each list with `getDynamicProperty` after checking its presence. With the nested request, a channel row has `orders` and `amount` at the top level. Its `sales_channel` map contains `channel`. Similarly, read `order_status.status` and `member_account.member`. The day key stays at `day`.
+
 ## Read the groups
 
-The Java output uses a tab-separated line per bucket. The columns are the record type, store code, alias, dimension key, order count and amount. For example, these are the two channels for store E2.
+The Java output uses a tab-separated line per bucket. The columns are the record type, store code, alias, dimension key, order count and amount. For example, these are the two channels for store E2 with direct grouping.
 
 ```text
 BUCKET	E2	byChannel	1001	1	30000
 BUCKET	E2	byChannel	1002	1	90000
 ```
 
-The Java relationship groups return IDs. Interpret each ID in its own table. In this model `1001` means DRAFT for a status and ONLINE for a channel. The [independent SQLite checker](check_dashboard.py) resolves these labels and member codes, then compares every group with the original orders. Its output includes these lines.
+Here is the same result with the related codes. The order counts and amounts are unchanged.
+
+```text
+BUCKET	E2	byChannel	COUNTER	1	90000
+BUCKET	E2	byChannel	ONLINE	1	30000
+```
+
+The [independent SQLite checker](check_dashboard.py) resolves IDs only for the first version and checks both versions against the original orders. Its output includes these lines.
 
 ```text
 E1 byStatus DRAFT=10000 PAID=20000 fen
@@ -89,8 +122,15 @@ To find how much each member spent **in each channel**, group by the pair on a s
 
 ## Verification and scope
 
-The [run receipt](verification-2026-12-28.stats-from.json) covers five stores, four views and 16 groups. The runner also interchanges the E2 channel amounts in a copy of the output. The total is unchanged, yet the checker must reject the altered channel groups. The temporary files are removed on exit.
+The [Java 6.4.1 and SQLite run](verification-2026-12-29.stats-from.json) checks five stores, four views and 16 groups per version. For each version the runner swaps the E2 channel amounts in a copy of the output. A total-only check would pass. The group comparison rejects both altered reports.
 
-This case covers the published TeaQL Java 6.4.0 runtime with SQLite. One application-level query may involve multiple database statements. The explicit limits are sized for this fixture. The dashboard measures original order amounts before refunds. See the [gross profit case](README.md#trace-the-loss) for return accounting.
+To discover the generated method, use Java Query Assist with this model. Start with the store and follow its reverse collection to the grouped method.
 
-The tested code groups directly on fields of `SalesOrder`. A separate attempt to nest `rollUpTo` inside these child projections raised `Statistical membership requires a prepared request scope`. The working example makes no claim about that combination. The hosted Java Assist help omitted the grouped method. A local, model-aware help rendering exposed its signature for this run. Neither the published runtime nor the generated application library was changed.
+```sh
+cargo teaql --endpoint-prefix https://api.teaql.io/latest/ java-assist-query/retail_store --input model.xml
+cargo teaql --endpoint-prefix https://api.teaql.io/latest/ java-assist-query/retail_store.sales_order_list --input model.xml
+```
+
+Look for `.statsFromSalesOrdersAs(alias, childRequest)`. The [6.4.0 receipt](verification-2026-12-28.stats-from.json) records the earlier nested request failure and the gap in hosted help.
+
+One application-level query may involve multiple database statements. The explicit limits are sized for this fixture, whose reporting codes uniquely identify individual groups. In a model with shared codes, grouping by code can merge records. The dashboard measures original order amounts before refunds. See the [gross profit case](README.md#trace-the-loss) for return accounting.
